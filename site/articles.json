@@ -1800,5 +1800,45 @@
         "audio_url": "audio/20261122T102204-632c7b13-zh.mp3"
       }
     }
+  },
+  {
+    "id": "20261128T183606-1c121d9d",
+    "date": "2026-11-28T18:36+00:00",
+    "theme": "Technologies d'IA et d'accessibilité dans le gaming moderne",
+    "title": "Technologies d'IA et d'accessibilité dans le gaming moderne : détails insuffisants dans les sources",
+    "summary": "Les résultats récupérés signalent une actualité liée à Technologies d'IA et d'accessibilité dans le gaming moderne, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
+    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
+    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
+    "sources": [
+      {
+        "title": "KONKR Pocket ADVANCE ICE Blue : ce qui change (et ce qui reste identique) avec cette édition limitée",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 28 Nov 2026 17:00:23 +0000",
+        "description": "La GBA Glacier revisitée.",
+        "url": "https://fr.ign.com/ayaneo-konkr-pocket-advance/94322/konkr-pocket-advance-ice-blue-ce-qui-change-et-ce-qui-reste-identique-avec-cette-edition-limitee",
+        "source_type": "media"
+      },
+      {
+        "title": "Perdre ses six étoiles dans GTA 6 est censé être impossible, ce qui n'empêche pas les fans de tout tenter pour y arriver",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 28 Nov 2026 10:57:51 +0000",
+        "description": "Et quand on dit tout.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94323/perdre-ses-six-etoiles-dans-gta-6-est-cense-etre-impossible-ce-qui-nempeche-pas-les-fans-de-tout-ten",
+        "source_type": "media"
+      },
+      {
+        "title": "TRIMUI Brick Hammer Pro U : la console portable Android en série limitée enfin disponible",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 28 Nov 2026 05:11:27 +0000",
+        "description": "Du métal sous Android 15.",
+        "url": "https://fr.ign.com/trimui-brick-hammer-pro-u/94320/trimui-brick-hammer-pro-u-la-console-portable-android-en-serie-limitee-enfin-disponible",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "audio_url": "audio/20261128T183606-1c121d9d.mp3"
   }
 ]
