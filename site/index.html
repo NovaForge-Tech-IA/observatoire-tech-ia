@@ -9,8 +9,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="description" content="NEXORA — média indépendant : actualités publiques sur la technologie, l'intelligence artificielle et les jeux vidéo, avec articles et documentaires sourcés.">
-<title>NEXORA — Tech, IA & Gaming</title>
+<meta name="description" content="Zyveriq — média indépendant : actualités publiques sur la technologie, l'intelligence artificielle et les jeux vidéo, avec articles et documentaires sourcés.">
+<title>Zyveriq — Tech, IA & Gaming</title>
 <style>
 :root{color-scheme:dark;--bg:#080b18;--panel:#11172a;--panel2:#151d34;--line:#26314d;--text:#f3f6ff;--muted:#9aa8c7;--cyan:#52e3ff;--violet:#9b83ff;--green:#54e6ad;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#25215a 0,transparent 38%),var(--bg);color:var(--text);min-height:100vh}
@@ -50,7 +50,7 @@ aside{background:#fff;border-color:#e4e0d7}
 footer{color:#777b72}
 
 
-/* Identité originale NEXORA — dessinée en CSS, sans police ni image distante. */
+/* Identité originale Zyveriq — dessinée en CSS, sans police ni image distante. */
 :root{
   --bg:#f1f0e9;--panel:#fffefa;--panel2:#e9ede4;--line:#d9ded3;
   --text:#202b25;--muted:#66736a;--cyan:#426b57;--violet:#a47750;--green:#477b58;
@@ -87,34 +87,120 @@ footer{letter-spacing:.12em;line-height:1.8}
 @media(max-width:600px){.hero{padding:23px 19px}.hero:after{right:-35px;top:5%;opacity:.55}.hero h1{font-size:37px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
-.challenge-section{margin:34px 0 10px}.challenge-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.challenge-card{background:#fff;border:1px solid #e4e0d7;border-radius:12px;padding:16px;display:flex;flex-direction:column;min-height:205px}.challenge-number{font-size:10px;letter-spacing:.12em;color:#55745f;font-weight:800}.challenge-card h3{font:500 18px Georgia,serif;margin:12px 0 7px}.challenge-card p{font-size:12px;line-height:1.65;color:#62695f;flex:1}.challenge-card button,.challenge-footer button{border:1px solid #55745f;background:#f0f4ee;color:#304a36;border-radius:8px;padding:9px 11px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}.challenge-card button[aria-pressed="true"]{background:#dcebdd}.challenge-score{font-size:13px;color:#55745f;white-space:nowrap}.challenge-rank{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0 4px;padding:12px 14px;border:1px solid #dce2d7;border-radius:10px;background:#f5f6f0;font-size:11px;color:#62695f}.challenge-rank strong{font:500 17px Georgia,serif;color:#294b38}.challenge-rank span:last-child{margin-left:auto}.challenge-footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:11px;color:#62695f}.challenge-footer span:first-child{font-weight:800;color:#405e46}.challenge-footer span:nth-child(2){flex:1}.challenge-footer button{padding:6px 9px}.challenge-footer .challenge-import-label{border:1px solid #55745f;background:#f0f4ee;color:#304a36;border-radius:8px;padding:6px 9px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}@media(max-width:700px){.challenge-grid{grid-template-columns:1fr}.challenge-card{min-height:0}}</style>
+.challenge-section{margin:34px 0 10px}.challenge-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.challenge-card{background:#fff;border:1px solid #e4e0d7;border-radius:12px;padding:16px;display:flex;flex-direction:column;min-height:205px}.challenge-number{font-size:10px;letter-spacing:.12em;color:#55745f;font-weight:800}.challenge-card h3{font:500 18px Georgia,serif;margin:12px 0 7px}.challenge-card p{font-size:12px;line-height:1.65;color:#62695f;flex:1}.challenge-card button,.challenge-footer button{border:1px solid #55745f;background:#f0f4ee;color:#304a36;border-radius:8px;padding:9px 11px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}.challenge-card button[aria-pressed="true"]{background:#dcebdd}.challenge-score{font-size:13px;color:#55745f;white-space:nowrap}.challenge-rank{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0 4px;padding:12px 14px;border:1px solid #dce2d7;border-radius:10px;background:#f5f6f0;font-size:11px;color:#62695f}.challenge-rank strong{font:500 17px Georgia,serif;color:#294b38}.challenge-rank span:last-child{margin-left:auto}.challenge-footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:11px;color:#62695f}.challenge-footer span:first-child{font-weight:800;color:#405e46}.challenge-footer span:nth-child(2){flex:1}.challenge-footer button{padding:6px 9px}.challenge-footer .challenge-import-label{border:1px solid #55745f;background:#f0f4ee;color:#304a36;border-radius:8px;padding:6px 9px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}@media(max-width:700px){.challenge-grid{grid-template-columns:1fr}.challenge-card{min-height:0}}
+/* Navigation simplifiée Zyveriq : interface sobre, lisible et adaptée au mobile. */
+:root{color-scheme:dark;--bg:#212121;--panel:#2b2b2b;--panel2:#303030;--line:#3a3a3a;--text:#f4f4f4;--muted:#b4b4b4;--cyan:#d7d7d7;--violet:#aaa;--green:#8bc49a}
+body{background:var(--bg);color:var(--text)}
+.shell{grid-template-columns:238px minmax(0,1fr)}
+aside{background:#171717;border-right:1px solid #303030;padding:20px 12px;z-index:5}
+.brand{padding:4px 10px 24px;gap:11px}
+.logo{width:34px;height:34px;border-radius:10px;background:#303030;color:#fff;font-family:inherit;font-size:18px}
+.logo:after{display:none}
+.brand strong{font-family:inherit;font-size:14px;letter-spacing:.08em;color:#fff}
+.brand small{font-size:10px;color:#a6a6a6;letter-spacing:.02em}
+.navlabel{padding:8px 12px;color:#888;font-size:10px}
+.nav{display:flex;flex-direction:column;gap:3px}
+.nav a{padding:11px 12px;border-radius:9px;color:#d1d1d1;font-size:13px;margin:0;gap:12px}
+.nav a:hover,.nav a.active{background:#2b2b2b;color:#fff;box-shadow:none}
+.nav a.active{outline:1px solid #3a3a3a}
+.nav i{font-size:16px;color:#aaa}
+.nav-divider{height:1px;background:#333;margin:12px 8px}
+.sidebottom{display:none}
+main{max-width:1050px;padding:24px clamp(18px,4vw,48px) 55px}
+.topbar{margin-bottom:24px;padding-bottom:14px;border-bottom:1px solid #353535}
+.crumb{color:#aaa}
+.language-label{color:#bbb}
+#language{background:#2b2b2b;color:#eee;border-color:#444}
+.live{background:#26352a;border-color:#3d5a43;color:#b8e3c1}
+.hero{padding:25px 0 28px;border:0;border-bottom:1px solid #383838;border-radius:0;background:transparent;box-shadow:none;margin-bottom:24px}
+.hero:after{display:none}
+.hero .eyebrow{color:#aaa}
+.hero h1{font-family:inherit;font-weight:600;font-size:clamp(28px,4vw,40px);letter-spacing:-.035em;line-height:1.15}
+.hero p{color:#c1c1c1;font-size:14px;line-height:1.7}
+.btn{background:#303030;color:#eee;border:1px solid #484848;border-radius:9px}
+.btn.primary{background:#f2f2f2;color:#202020;border-color:#f2f2f2}
+.btn:hover{box-shadow:none}
+.featuregrid{display:none!important}
+.sectionhead{margin:28px 0 14px}
+.sectionhead h2{font-family:inherit;font-weight:600;font-size:19px;color:#f5f5f5}
+.sectionhead p{color:#aaa}
+.article-tools{background:#292929;border-color:#404040;border-radius:11px}
+.article-tools label{color:#ddd}
+.article-tools input,.article-tools select{background:#353535;color:#f5f5f5;border-color:#505050}
+.article{background:#292929;border:1px solid #3d3d3d;border-radius:12px;box-shadow:none;border-top:1px solid #3d3d3d}
+.article h3{font-family:inherit;font-size:16px;font-weight:600;color:#f4f4f4}
+.article p{color:#c2c2c2}
+.article .meta{color:#bcbcbc}
+.article a{color:#d7d7d7;text-decoration:underline;text-underline-offset:3px}
+.article audio{max-width:100%}
+.feature{background:#292929;border-color:#3d3d3d;box-shadow:none;border-radius:12px}
+.feature h3{font-family:inherit;font-weight:600}
+.feature p{color:#c2c2c2}
+.challenge-card,.challenge-rank{background:#292929;border-color:#3d3d3d;color:#eee}
+.challenge-card p,.challenge-local-note{color:#bbb}
+.challenge-card button,.challenge-footer button,.challenge-import-label{background:#383838;color:#eee;border:1px solid #505050;border-radius:8px}
+.notice{background:#302d25;border-color:#514a39;color:#e3d5b3}
+footer{color:#888}
+@media(max-width:900px){
+ .shell{grid-template-columns:minmax(0,1fr)}
+ aside{position:sticky;top:0;height:auto;padding:10px 14px;background:#171717}
+ .brand{padding:0 4px 8px}
+ .nav{display:flex;flex-direction:row;overflow-x:auto;gap:4px;margin-top:4px;padding-bottom:2px}
+ .nav a{white-space:nowrap;padding:9px 11px;font-size:12px}
+ .nav-divider{width:1px;height:25px;flex:0 0 1px;margin:5px 5px}
+ .navlabel{display:none}
+ main{padding-top:18px}
+}
+@media(max-width:600px){
+ .topbar{align-items:flex-start}
+ .hero{padding:18px 0 22px}
+ .hero h1{font-size:31px}
+ .hero-actions{margin-top:14px}
+ .articlegrid{grid-template-columns:1fr}
+}
+
+
+/* Apparition progressive des contenus au défilement, sans bloquer le contenu. */
+@media (prefers-reduced-motion: no-preference) {
+ .nexora-reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.2,1)}
+ .nexora-reveal.is-visible{opacity:1;transform:translateY(0)}
+ .nav a,.btn,.challenge-card{transition:background-color .18s ease,border-color .18s ease,transform .18s ease}
+ .challenge-card:hover{transform:translateY(-2px)}
+}
+@media (prefers-reduced-motion: reduce) {
+ .nexora-reveal{opacity:1!important;transform:none!important;transition:none!important}
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+html{scroll-behavior:smooth;scroll-padding-top:18px}
+
+</style>
 </head>
 <body>
 <div class="shell">
 <aside>
-<div class="brand"><div class="logo">N</div><div><strong>NEXORA</strong><small>TECHNOLOGIE · IA · JEUX VIDÉO</small></div></div>
+<div class="brand"><div class="logo">N</div><div><strong>Zyveriq</strong><small>TECHNOLOGIE · IA · JEUX VIDÉO</small></div></div>
 <div class="navlabel" data-i18n="navLabel">LE MÉDIA</div>
-<nav class="nav">
+<nav class="nav" aria-label="Navigation principale">
 <a class="active" href="#accueil"><i>⌂</i><span data-i18n="home">Accueil</span></a>
-<a href="#publications"><i>◉</i><span data-i18n="news">Actualités</span></a>
+<a href="#publications"><i>⌕</i><span data-i18n="news">Actualités</span></a>
 <a href="#documentaires"><i>▶</i><span data-i18n="docs">Documentaires</span></a>
-<a href="./ville-demo.html"><i>▦</i><span data-i18n="simulation">Simulation</span></a>
 <a href="#challenges"><i>★</i><span data-i18n="challengesNav">Défis</span></a>
-<a href="./methode.html"><i>≋</i><span data-i18n="methodology">Méthode</span></a>
+<div class="nav-divider" aria-hidden="true"></div>
 <a href="./atelier.html"><i>✦</i><span data-i18n="atelierNav">Atelier</span></a>
+<a href="./methode.html"><i>≋</i><span data-i18n="methodology">Méthode</span></a>
 <a href="./espace.html"><i>⌘</i><span data-i18n="controlNav">Pilotage</span></a>
 </nav>
 <div class="sidebottom"><b data-i18n="independent">Média indépendant</b><p data-i18n="sideDescription">Des publications consacrées à la technologie, à l’intelligence artificielle et au jeu vidéo.</p></div>
 </aside>
 <main id="accueil">
-<div class="topbar"><div class="crumb" data-i18n="crumb">NEXORA / MÉDIA PUBLIC</div><div class="top-actions"><label class="language-label" for="language" data-i18n="languageLabel">Langue</label><select id="language" aria-label="Language"><option value="fr">Français</option><option value="en">English</option><option value="es">Español</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ar">العربية</option><option value="zh">中文</option></select><div class="live"><span class="dot"></span><span data-i18n="live">PUBLICATIONS AUTOMATISÉES</span></div></div></div>
+<div class="topbar"><div class="crumb" data-i18n="crumb">Zyveriq / MÉDIA PUBLIC</div><div class="top-actions"><label class="language-label" for="language" data-i18n="languageLabel">Langue</label><select id="language" aria-label="Language"><option value="fr">Français</option><option value="en">English</option><option value="es">Español</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ar">العربية</option><option value="zh">中文</option></select><div class="live"><span class="dot"></span><span data-i18n="live">PUBLICATIONS AUTOMATISÉES</span></div></div></div>
 <section class="hero"><div><div class="eyebrow" data-i18n="eyebrow">TECHNOLOGIE · IA · JEUX VIDÉO</div><h1 data-i18n="heroTitle">Comprendre ce qui change.<br>Distinguer l’essentiel.</h1><p data-i18n="heroDescription">Un média indépendant qui suit l’actualité technologique, l’intelligence artificielle, le gaming, le matériel et la cybersécurité. Les publications présentent leurs sources afin de permettre aux lecteurs de vérifier les informations.</p></div><div class="hero-actions"><a class="btn primary" href="#publications" data-i18n="readNews">Lire les actualités →</a><a class="btn" href="#documentaires" data-i18n="watchDocs">Voir les documentaires</a></div></section>
 <section class="featuregrid" style="margin:24px 0">
 <article class="feature"><div class="eyebrow" data-i18n="news">ACTUALITÉS</div><h3 data-i18n="sourceTitle">Des informations accompagnées de leurs sources</h3><p data-i18n="sourceDescription">Les articles sont préparés à partir de sources publiques. Les éléments incertains doivent être considérés avec prudence et vérifiés auprès des publications originales.</p></article>
 <article class="feature"><div class="eyebrow" data-i18n="audioVideo">AUDIO ET VIDÉO</div><h3 data-i18n="formatsTitle">Des formats pour approfondir</h3><p data-i18n="formatsDescription">Certains dossiers sont proposés en narration audio et en documentaire vidéo. Les fichiers publiés sont conservés pendant leur période d’archivage indiquée.</p></article>
 </section>
 <section id="publications">
-<div class="sectionhead"><div><h2 data-i18n="latestNews">Dernières actualités</h2><p data-i18n="publishedArticles">Articles publiés par NEXORA.</p><p class="language-note" data-i18n="contentLanguageNote">Les articles et leurs sources restent dans leur langue d’origine.</p>
+<div class="sectionhead"><div><h2 data-i18n="latestNews">Dernières actualités</h2><p data-i18n="publishedArticles">Articles publiés par Zyveriq.</p><p class="language-note" data-i18n="contentLanguageNote">Les articles et leurs sources restent dans leur langue d’origine.</p>
 <p class="translation-coverage" id="translation-coverage" aria-live="polite">Articles entièrement traduits (texte + audio) : calcul en cours…</p></div><span id="status" data-article-status="loading">Chargement…</span></div>
 <div class="article-tools"><label for="article-search" data-i18n="searchLabel">Rechercher</label><input id="article-search" type="search" autocomplete="off" aria-label="Rechercher dans les articles"><label for="article-category" data-i18n="filterLabel">Catégorie</label><select id="article-category"><option value="all" data-i18n="filterAll">Toutes</option><option value="tech" data-i18n="filterTech">Technologie</option><option value="ai" data-i18n="filterAi">Intelligence artificielle</option><option value="gaming" data-i18n="filterGaming">Jeux vidéo</option><option value="security" data-i18n="filterSecurity">Cybersécurité</option></select><span id="article-filter-count" aria-live="polite"></span></div><div id="articles" class="articlegrid"><div class="empty" data-article-label="loading">Récupération des publications…</div></div><div id="article-no-results" class="empty" hidden data-i18n="noResults">Aucun article ne correspond à cette recherche.</div>
 </section>
@@ -123,7 +209,7 @@ footer{letter-spacing:.12em;line-height:1.8}
 <article class="feature" style="min-height:0"><div class="eyebrow" data-i18n="latestEdition">DERNIÈRE ÉDITION</div><h3 id="video-title">Chargement du documentaire…</h3><video id="latest-video" controls playsinline preload="metadata" style="display:block;width:100%;max-height:520px;background:#17202b;border-radius:12px;margin:14px 0"></video><p id="video-expiry">La vidéo est conservée dans les archives pendant la durée indiquée.</p><audio id="latest-audio" controls preload="none" style="width:100%"></audio><p><a class="btn" href="./documentaire-test.html" data-i18n="openDocumentary">Ouvrir la page documentaire →</a></p></article>
 </section>
 <section id="challenges" class="challenge-section">
-<div class="sectionhead"><div><h2 id="challenge-title">Défis NEXORA</h2><p id="challenge-description">Des missions courtes pour apprendre à vérifier et comprendre l'actualité.</p></div><strong id="challenge-score" class="challenge-score">0 points</strong></div>
+<div class="sectionhead"><div><h2 id="challenge-title">Défis Zyveriq</h2><p id="challenge-description">Des missions courtes pour apprendre à vérifier et comprendre l'actualité.</p></div><strong id="challenge-score" class="challenge-score">0 points</strong></div>
 <div class="challenge-grid">
 <article class="challenge-card"><div class="challenge-number">01 · 20 PTS</div><h3 id="challenge-task-0">Vérifier une source</h3><p id="challenge-desc-0">Ouvre une source originale d'un article et vérifie qu'elle soutient bien l'information.</p><button type="button" data-challenge-index="0" aria-pressed="false">Valider le défi</button></article>
 <article class="challenge-card"><div class="challenge-number">02 · 15 PTS</div><h3 id="challenge-task-1">Écouter un article</h3><p id="challenge-desc-1">Écoute un extrait audio et compare-le avec le résumé écrit.</p><button type="button" data-challenge-index="1" aria-pressed="false">Valider le défi</button></article>
@@ -133,7 +219,7 @@ footer{letter-spacing:.12em;line-height:1.8}
 <article class="challenge-card"><div class="challenge-number">06 · 15 PTS</div><h3 id="challenge-task-5">Distinguer fait et opinion</h3><p id="challenge-desc-5">Repère une affirmation factuelle et une appréciation personnelle dans un article.</p><button type="button" data-challenge-index="5" aria-pressed="false">Valider le défi</button></article>
 </div><div class="challenge-rank" aria-live="polite"><span id="challenge-rank-label">Rang local</span><strong id="challenge-rank">Observateur</strong><span id="challenge-next-rank">Prochain rang : Curieux à 20 points</span></div><div class="challenge-footer"><span id="challenge-progress">0/6 réalisés</span><span id="challenge-local-note">Progression enregistrée uniquement sur cet appareil : ce n'est pas un classement mondial.</span><button type="button" id="challenge-reset">Réinitialiser</button><button type="button" id="challenge-export">Exporter ma progression</button><label class="challenge-import-label" id="challenge-import-label" for="challenge-import-file">Importer une sauvegarde</label><input type="file" id="challenge-import-file" accept=".json,application/json" hidden><span id="challenge-transfer-status" role="status" aria-live="polite"></span></div></section>
 <div class="notice" data-i18n="notice">⚠️ Certains textes et narrations sont préparés avec l’aide de l’intelligence artificielle. Ils peuvent contenir des erreurs : les sources originales restent la référence. Les fonctions non publiées ne sont pas présentées ici comme des services disponibles.</div>
-<footer data-i18n="footer">NEXORA · MÉDIA INDÉPENDANT SUR LA TECH, L’IA ET LE JEU VIDÉO</footer>
+<footer data-i18n="footer">Zyveriq · MÉDIA INDÉPENDANT SUR LA TECH, L’IA ET LE JEU VIDÉO</footer>
 </main></div>
 <script>
 (async()=>{try{const r=await fetch("./documentaire-test.json",{cache:"no-store"});if(!r.ok)throw new Error("manifest");const m=await r.json();const v=document.getElementById("latest-video");v.src="./video/"+encodeURIComponent(m.video_file);const a=document.getElementById("latest-audio");if(a&&m.audio_file)a.src="./audio/"+encodeURIComponent(m.audio_file);document.getElementById("video-title").textContent=m.title||"Documentaire récent";document.getElementById("video-expiry").textContent="Conservation prévue jusqu’au "+new Date(m.expires_at).toLocaleDateString("fr-FR")+". Les anciennes éditions restent dans les archives lorsqu’elles sont encore dans leur période de conservation.";}catch(e){document.getElementById("video-title").textContent="Aucune vidéo publiée pour le moment.";document.getElementById("video-expiry").textContent="Réessaie plus tard ou consulte la page documentaire.";}})();
@@ -154,7 +240,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
 (()=> {
  const translations = {
   fr: {
-   pageTitle:"NEXORA — Tech, IA & Gaming",pageDescription:"Actualités publiques sur la technologie, l’intelligence artificielle et les jeux vidéo, avec articles et documentaires sourcés.",crumb:"NEXORA / MÉDIA PUBLIC", languageLabel:"Langue", live:"PUBLICATIONS AUTOMATISÉES",
+   pageTitle:"Zyveriq — Tech, IA & Gaming",pageDescription:"Actualités publiques sur la technologie, l’intelligence artificielle et les jeux vidéo, avec articles et documentaires sourcés.",crumb:"Zyveriq / MÉDIA PUBLIC", languageLabel:"Langue", live:"PUBLICATIONS AUTOMATISÉES",
    navLabel:"LE MÉDIA",home:"Accueil",news:"Actualités",docs:"Documentaires",simulation:"Simulation",challengesNav:"Défis",methodology:"Méthode",atelierNav:"Atelier",controlNav:"控制中心",controlNav:"لوحة التحكم",controlNav:"Painel",controlNav:"Kontrollzentrum",controlNav:"Panel",controlNav:"Control centre",controlNav:"Pilotage",independent:"Média indépendant",
    sideDescription:"Des publications consacrées à la technologie, à l’intelligence artificielle et au jeu vidéo.",
    eyebrow:"TECHNOLOGIE · IA · JEUX VIDÉO",heroTitle:"Comprendre ce qui change.<br>Distinguer l’essentiel.",
@@ -163,13 +249,13 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    sourceDescription:"Les articles sont préparés à partir de sources publiques. Les éléments incertains doivent être considérés avec prudence et vérifiés auprès des publications originales.",
    audioVideo:"AUDIO ET VIDÉO",formatsTitle:"Des formats pour approfondir",
    formatsDescription:"Certains dossiers sont proposés en narration audio et en documentaire vidéo. Les fichiers publiés sont conservés pendant leur période d’archivage indiquée.",
-   latestNews:"Dernières actualités",publishedArticles:"Articles publiés par NEXORA.",searchLabel:"Rechercher",filterLabel:"Catégorie",filterAll:"Toutes",filterTech:"Technologie",filterAi:"Intelligence artificielle",filterGaming:"Jeux vidéo",filterSecurity:"Cybersécurité",noResults:"Aucun article ne correspond à cette recherche.",documentaries:"Documentaires",
+   latestNews:"Dernières actualités",publishedArticles:"Articles publiés par Zyveriq.",searchLabel:"Rechercher",filterLabel:"Catégorie",filterAll:"Toutes",filterTech:"Technologie",filterAi:"Intelligence artificielle",filterGaming:"Jeux vidéo",filterSecurity:"Cybersécurité",noResults:"Aucun article ne correspond à cette recherche.",documentaries:"Documentaires",
    availableEditions:"Éditions audio et vidéo disponibles.",latestEdition:"DERNIÈRE ÉDITION",
    notice:"⚠️ Certains textes et narrations sont préparés avec l’aide de l’intelligence artificielle. Ils peuvent contenir des erreurs : les sources originales restent la référence. Les fonctions non publiées ne sont pas présentées ici comme des services disponibles.",
-   footer:"NEXORA · MÉDIA INDÉPENDANT SUR LA TECH, L’IA ET LE JEU VIDÉO"
+   footer:"Zyveriq · MÉDIA INDÉPENDANT SUR LA TECH, L’IA ET LE JEU VIDÉO"
   },
   en: {
-   pageTitle:"NEXORA — Tech, AI & Gaming",pageDescription:"Public technology, artificial intelligence and gaming news, with sourced articles and documentaries.",crumb:"NEXORA / PUBLIC MEDIA", languageLabel:"Language", live:"AUTOMATED PUBLICATIONS",
+   pageTitle:"Zyveriq — Tech, AI & Gaming",pageDescription:"Public technology, artificial intelligence and gaming news, with sourced articles and documentaries.",crumb:"Zyveriq / PUBLIC MEDIA", languageLabel:"Language", live:"AUTOMATED PUBLICATIONS",
    navLabel:"THE MEDIA",home:"Home",news:"News",docs:"Documentaries",simulation:"City simulation",challengesNav:"Challenges",methodology:"Our method",atelierNav:"Workshop",independent:"Independent media",
    sideDescription:"Publications covering technology, artificial intelligence and video games.",
    eyebrow:"TECHNOLOGY · AI · GAMING",heroTitle:"Understand what is changing.<br>Focus on what matters.",
@@ -178,60 +264,60 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    sourceDescription:"Articles are prepared from public sources. Uncertain claims should be treated cautiously and checked against the original publications.",
    audioVideo:"AUDIO AND VIDEO",formatsTitle:"More ways to explore a topic",
    formatsDescription:"Some reports are available as audio narration and video documentaries. Published files are retained for the stated archive period.",
-   latestNews:"Latest news",publishedArticles:"Articles published by NEXORA.",searchLabel:"Search",filterLabel:"Category",filterAll:"All",filterTech:"Technology",filterAi:"Artificial intelligence",filterGaming:"Gaming",filterSecurity:"Cybersecurity",noResults:"No articles match this search.",documentaries:"Documentaries",
+   latestNews:"Latest news",publishedArticles:"Articles published by Zyveriq.",searchLabel:"Search",filterLabel:"Category",filterAll:"All",filterTech:"Technology",filterAi:"Artificial intelligence",filterGaming:"Gaming",filterSecurity:"Cybersecurity",noResults:"No articles match this search.",documentaries:"Documentaries",
    availableEditions:"Available audio and video editions.",latestEdition:"LATEST EDITION",
    notice:"⚠️ Some texts and narration are prepared with the help of AI and may contain errors. Original sources remain the reference. Unpublished features are not presented as available services.",
-   footer:"NEXORA · INDEPENDENT TECH, AI AND GAMING MEDIA"
+   footer:"Zyveriq · INDEPENDENT TECH, AI AND GAMING MEDIA"
   },
   es: {
-   pageTitle:"NEXORA — Tecnología, IA & Gaming",pageDescription:"Noticias públicas sobre tecnología, inteligencia artificial y videojuegos, con artículos y documentales con fuentes.",crumb:"NEXORA / MEDIO PÚBLICO",languageLabel:"Idioma",live:"PUBLICACIONES AUTOMÁTICAS",navLabel:"EL MEDIO",home:"Inicio",news:"Noticias",docs:"Documentales",simulation:"Simulación urbana",challengesNav:"Retos",methodology:"Método",atelierNav:"Taller",independent:"Medio independiente",
+   pageTitle:"Zyveriq — Tecnología, IA & Gaming",pageDescription:"Noticias públicas sobre tecnología, inteligencia artificial y videojuegos, con artículos y documentales con fuentes.",crumb:"Zyveriq / MEDIO PÚBLICO",languageLabel:"Idioma",live:"PUBLICACIONES AUTOMÁTICAS",navLabel:"EL MEDIO",home:"Inicio",news:"Noticias",docs:"Documentales",simulation:"Simulación urbana",challengesNav:"Retos",methodology:"Método",atelierNav:"Taller",independent:"Medio independiente",
    sideDescription:"Publicaciones sobre tecnología, inteligencia artificial y videojuegos.",eyebrow:"TECNOLOGÍA · IA · VIDEOJUEGOS",
    heroTitle:"Comprender lo que cambia.<br>Distinguir lo esencial.",heroDescription:"Un medio independiente sobre tecnología, inteligencia artificial, videojuegos, hardware y ciberseguridad. Los artículos incluyen fuentes para que los lectores puedan verificar la información.",
    readNews:"Leer las noticias →",watchDocs:"Ver documentales",sourceTitle:"Información acompañada de sus fuentes",sourceDescription:"Los artículos se preparan a partir de fuentes públicas. Las afirmaciones inciertas deben comprobarse en las publicaciones originales.",
    audioVideo:"AUDIO Y VÍDEO",formatsTitle:"Formatos para profundizar",formatsDescription:"Algunos informes están disponibles como narración de audio y documentales en vídeo.",
-   latestNews:"Últimas noticias",publishedArticles:"Artículos publicados por NEXORA.",searchLabel:"Buscar",filterLabel:"Categoría",filterAll:"Todas",filterTech:"Tecnología",filterAi:"Inteligencia artificial",filterGaming:"Videojuegos",filterSecurity:"Ciberseguridad",noResults:"Ningún artículo coincide con esta búsqueda.",documentaries:"Documentales",availableEditions:"Ediciones de audio y vídeo disponibles.",latestEdition:"ÚLTIMA EDICIÓN",
+   latestNews:"Últimas noticias",publishedArticles:"Artículos publicados por Zyveriq.",searchLabel:"Buscar",filterLabel:"Categoría",filterAll:"Todas",filterTech:"Tecnología",filterAi:"Inteligencia artificial",filterGaming:"Videojuegos",filterSecurity:"Ciberseguridad",noResults:"Ningún artículo coincide con esta búsqueda.",documentaries:"Documentales",availableEditions:"Ediciones de audio y vídeo disponibles.",latestEdition:"ÚLTIMA EDICIÓN",
    notice:"⚠️ Algunos textos y narraciones se preparan con ayuda de IA y pueden contener errores. Las fuentes originales siguen siendo la referencia.",
-   footer:"NEXORA · MEDIO INDEPENDIENTE DE TECNOLOGÍA, IA Y VIDEOJUEGOS"
+   footer:"Zyveriq · MEDIO INDEPENDIENTE DE TECNOLOGÍA, IA Y VIDEOJUEGOS"
   },
   de: {
-   pageTitle:"NEXORA — Tech, KI & Gaming",pageDescription:"Öffentliche Nachrichten über Technik, künstliche Intelligenz und Gaming mit belegten Artikeln und Dokumentationen.",crumb:"NEXORA / ÖFFENTLICHES MEDIUM",languageLabel:"Sprache",live:"AUTOMATISCHE VERÖFFENTLICHUNGEN",navLabel:"DAS MEDIUM",home:"Startseite",news:"Nachrichten",docs:"Dokumentationen",simulation:"Stadtsimulation",challengesNav:"Herausforderungen",methodology:"Methode",atelierNav:"Werkstatt",independent:"Unabhängiges Medium",
+   pageTitle:"Zyveriq — Tech, KI & Gaming",pageDescription:"Öffentliche Nachrichten über Technik, künstliche Intelligenz und Gaming mit belegten Artikeln und Dokumentationen.",crumb:"Zyveriq / ÖFFENTLICHES MEDIUM",languageLabel:"Sprache",live:"AUTOMATISCHE VERÖFFENTLICHUNGEN",navLabel:"DAS MEDIUM",home:"Startseite",news:"Nachrichten",docs:"Dokumentationen",simulation:"Stadtsimulation",challengesNav:"Herausforderungen",methodology:"Methode",atelierNav:"Werkstatt",independent:"Unabhängiges Medium",
    sideDescription:"Beiträge über Technologie, künstliche Intelligenz und Videospiele.",eyebrow:"TECHNOLOGIE · KI · GAMING",
    heroTitle:"Verstehen, was sich verändert.<br>Das Wesentliche erkennen.",heroDescription:"Ein unabhängiges Medium zu Technologie, künstlicher Intelligenz, Gaming, Hardware und Cybersicherheit. Beiträge enthalten Quellen, damit Leser die Informationen überprüfen können.",
    readNews:"Nachrichten lesen →",watchDocs:"Dokumentationen ansehen",sourceTitle:"Informationen mit Quellen",sourceDescription:"Artikel werden anhand öffentlicher Quellen erstellt. Unsichere Aussagen sollten anhand der Originalveröffentlichungen überprüft werden.",
    audioVideo:"AUDIO UND VIDEO",formatsTitle:"Formate für vertiefende Einblicke",formatsDescription:"Einige Beiträge sind als Audiobeitrag und Videodokumentation verfügbar.",
-   latestNews:"Neueste Nachrichten",publishedArticles:"Von NEXORA veröffentlichte Artikel.",searchLabel:"Suchen",filterLabel:"Kategorie",filterAll:"Alle",filterTech:"Technologie",filterAi:"Künstliche Intelligenz",filterGaming:"Gaming",filterSecurity:"Cybersicherheit",noResults:"Keine Artikel entsprechen dieser Suche.",documentaries:"Dokumentationen",availableEditions:"Verfügbare Audio- und Videoausgaben.",latestEdition:"NEUESTE AUSGABE",
+   latestNews:"Neueste Nachrichten",publishedArticles:"Von Zyveriq veröffentlichte Artikel.",searchLabel:"Suchen",filterLabel:"Kategorie",filterAll:"Alle",filterTech:"Technologie",filterAi:"Künstliche Intelligenz",filterGaming:"Gaming",filterSecurity:"Cybersicherheit",noResults:"Keine Artikel entsprechen dieser Suche.",documentaries:"Dokumentationen",availableEditions:"Verfügbare Audio- und Videoausgaben.",latestEdition:"NEUESTE AUSGABE",
    notice:"⚠️ Einige Texte und Erzählungen werden mit KI erstellt und können Fehler enthalten. Maßgeblich bleiben die Originalquellen.",
-   footer:"NEXORA · UNABHÄNGIGES MEDIUM FÜR TECH, KI UND GAMING"
+   footer:"Zyveriq · UNABHÄNGIGES MEDIUM FÜR TECH, KI UND GAMING"
   },
   pt: {
-   pageTitle:"NEXORA — Tech, IA & Gaming",pageDescription:"Notícias públicas sobre tecnologia, inteligência artificial e jogos, com artigos e documentários com fontes.",crumb:"NEXORA / MÍDIA PÚBLICA",languageLabel:"Idioma",live:"PUBLICAÇÕES AUTOMÁTICAS",navLabel:"A MÍDIA",home:"Início",news:"Notícias",docs:"Documentários",simulation:"Simulação urbana",challengesNav:"Desafios",methodology:"Método",atelierNav:"Oficina",independent:"Mídia independente",
+   pageTitle:"Zyveriq — Tech, IA & Gaming",pageDescription:"Notícias públicas sobre tecnologia, inteligência artificial e jogos, com artigos e documentários com fontes.",crumb:"Zyveriq / MÍDIA PÚBLICA",languageLabel:"Idioma",live:"PUBLICAÇÕES AUTOMÁTICAS",navLabel:"A MÍDIA",home:"Início",news:"Notícias",docs:"Documentários",simulation:"Simulação urbana",challengesNav:"Desafios",methodology:"Método",atelierNav:"Oficina",independent:"Mídia independente",
    sideDescription:"Publicações sobre tecnologia, inteligência artificial e jogos.",eyebrow:"TECNOLOGIA · IA · JOGOS",
    heroTitle:"Entenda o que está mudando.<br>Veja o que realmente importa.",heroDescription:"Uma publicação independente sobre tecnologia, inteligência artificial, jogos, hardware e cibersegurança. Os artigos apresentam fontes para que os leitores possam verificar as informações.",
    readNews:"Ler notícias →",watchDocs:"Ver documentários",sourceTitle:"Informações acompanhadas de fontes",sourceDescription:"Os artigos são preparados a partir de fontes públicas. Afirmações incertas devem ser verificadas nas publicações originais.",
    audioVideo:"ÁUDIO E VÍDEO",formatsTitle:"Formatos para aprofundar",formatsDescription:"Alguns relatórios estão disponíveis em narração de áudio e documentários em vídeo.",
-   latestNews:"Últimas notícias",publishedArticles:"Artigos publicados pela NEXORA.",searchLabel:"Pesquisar",filterLabel:"Categoria",filterAll:"Todas",filterTech:"Tecnologia",filterAi:"Inteligência artificial",filterGaming:"Jogos",filterSecurity:"Cibersegurança",noResults:"Nenhum artigo corresponde a esta pesquisa.",documentaries:"Documentários",availableEditions:"Edições de áudio e vídeo disponíveis.",latestEdition:"EDIÇÃO MAIS RECENTE",
+   latestNews:"Últimas notícias",publishedArticles:"Artigos publicados pela Zyveriq.",searchLabel:"Pesquisar",filterLabel:"Categoria",filterAll:"Todas",filterTech:"Tecnologia",filterAi:"Inteligência artificial",filterGaming:"Jogos",filterSecurity:"Cibersegurança",noResults:"Nenhum artigo corresponde a esta pesquisa.",documentaries:"Documentários",availableEditions:"Edições de áudio e vídeo disponíveis.",latestEdition:"EDIÇÃO MAIS RECENTE",
    notice:"⚠️ Alguns textos e narrações são preparados com ajuda de IA e podem conter erros. As fontes originais continuam sendo a referência.",
-   footer:"NEXORA · MÍDIA INDEPENDENTE DE TECNOLOGIA, IA E JOGOS"
+   footer:"Zyveriq · MÍDIA INDEPENDENTE DE TECNOLOGIA, IA E JOGOS"
   },
   ar: {
-   pageTitle:"NEXORA — التقنية والذكاء الاصطناعي والألعاب",pageDescription:"أخبار عامة عن التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو مع مقالات وأفلام وثائقية موثقة.",crumb:"NEXORA / الإعلام العام",languageLabel:"اللغة",live:"منشورات آلية",navLabel:"الإعلام",home:"الرئيسية",news:"الأخبار",docs:"أفلام وثائقية",simulation:"محاكاة المدينة",challengesNav:"التحديات",methodology:"المنهجية",atelierNav:"ورشة الإنشاء",independent:"إعلام مستقل",
+   pageTitle:"Zyveriq — التقنية والذكاء الاصطناعي والألعاب",pageDescription:"أخبار عامة عن التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو مع مقالات وأفلام وثائقية موثقة.",crumb:"Zyveriq / الإعلام العام",languageLabel:"اللغة",live:"منشورات آلية",navLabel:"الإعلام",home:"الرئيسية",news:"الأخبار",docs:"أفلام وثائقية",simulation:"محاكاة المدينة",challengesNav:"التحديات",methodology:"المنهجية",atelierNav:"ورشة الإنشاء",independent:"إعلام مستقل",
    sideDescription:"منشورات حول التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو.",eyebrow:"التكنولوجيا · الذكاء الاصطناعي · الألعاب",
    heroTitle:"افهم ما يتغير.<br>وركّز على الأهم.",heroDescription:"منصة إعلامية مستقلة تتابع التكنولوجيا والذكاء الاصطناعي والألعاب والأجهزة والأمن السيبراني. تتضمن المقالات مصادر للتحقق من المعلومات.",
    readNews:"اقرأ الأخبار ←",watchDocs:"شاهد الأفلام الوثائقية",sourceTitle:"معلومات مدعومة بمصادرها",sourceDescription:"تُعد المقالات بالاعتماد على مصادر عامة. ينبغي التحقق من الادعاءات غير المؤكدة بالرجوع إلى المنشورات الأصلية.",
    audioVideo:"الصوت والفيديو",formatsTitle:"طرق متعددة للتعمق",formatsDescription:"تتوفر بعض التقارير بصيغة تعليق صوتي وأفلام وثائقية مصورة.",
-   latestNews:"آخر الأخبار",publishedArticles:"مقالات NEXORA المنشورة.",searchLabel:"بحث",filterLabel:"الفئة",filterAll:"الكل",filterTech:"التكنولوجيا",filterAi:"الذكاء الاصطناعي",filterGaming:"الألعاب",filterSecurity:"الأمن السيبراني",noResults:"لا توجد مقالات تطابق هذا البحث.",documentaries:"أفلام وثائقية",availableEditions:"إصدارات صوتية ومرئية متاحة.",latestEdition:"أحدث إصدار",
+   latestNews:"آخر الأخبار",publishedArticles:"مقالات Zyveriq المنشورة.",searchLabel:"بحث",filterLabel:"الفئة",filterAll:"الكل",filterTech:"التكنولوجيا",filterAi:"الذكاء الاصطناعي",filterGaming:"الألعاب",filterSecurity:"الأمن السيبراني",noResults:"لا توجد مقالات تطابق هذا البحث.",documentaries:"أفلام وثائقية",availableEditions:"إصدارات صوتية ومرئية متاحة.",latestEdition:"أحدث إصدار",
    notice:"⚠️ تُعد بعض النصوص والتعليقات الصوتية بمساعدة الذكاء الاصطناعي وقد تتضمن أخطاء. تظل المصادر الأصلية هي المرجع.",
-   footer:"NEXORA · إعلام مستقل للتكنولوجيا والذكاء الاصطناعي والألعاب"
+   footer:"Zyveriq · إعلام مستقل للتكنولوجيا والذكاء الاصطناعي والألعاب"
   },
   zh: {
-   pageTitle:"NEXORA — 科技、人工智能与游戏",pageDescription:"提供科技、人工智能和电子游戏公共新闻，以及附有来源的文章和纪录片。",crumb:"NEXORA / 公共媒体",languageLabel:"语言",live:"自动发布",navLabel:"媒体",home:"首页",news:"新闻",docs:"纪录片",simulation:"城市模拟",challengesNav:"挑战",methodology:"编辑方法",atelierNav:"创作工坊",independent:"独立媒体",
+   pageTitle:"Zyveriq — 科技、人工智能与游戏",pageDescription:"提供科技、人工智能和电子游戏公共新闻，以及附有来源的文章和纪录片。",crumb:"Zyveriq / 公共媒体",languageLabel:"语言",live:"自动发布",navLabel:"媒体",home:"首页",news:"新闻",docs:"纪录片",simulation:"城市模拟",challengesNav:"挑战",methodology:"编辑方法",atelierNav:"创作工坊",independent:"独立媒体",
    sideDescription:"关注科技、人工智能和电子游戏的出版内容。",eyebrow:"科技 · 人工智能 · 游戏",
    heroTitle:"理解正在发生的变化。<br>关注真正重要的内容。",heroDescription:"独立关注科技、人工智能、游戏、硬件和网络安全的媒体。文章提供来源，方便读者核实信息。",
    readNews:"阅读新闻 →",watchDocs:"观看纪录片",sourceTitle:"提供来源的信息",sourceDescription:"文章依据公开来源编写。不确定的信息应谨慎看待，并通过原始出版物核实。",
    audioVideo:"音频与视频",formatsTitle:"深入了解的更多形式",formatsDescription:"部分专题提供音频讲述和视频纪录片。",
-   latestNews:"最新新闻",publishedArticles:"NEXORA 发布的文章。",searchLabel:"搜索",filterLabel:"类别",filterAll:"全部",filterTech:"科技",filterAi:"人工智能",filterGaming:"游戏",filterSecurity:"网络安全",noResults:"没有符合此搜索的文章。",documentaries:"纪录片",availableEditions:"可观看的音频和视频版本。",latestEdition:"最新版本",
+   latestNews:"最新新闻",publishedArticles:"Zyveriq 发布的文章。",searchLabel:"搜索",filterLabel:"类别",filterAll:"全部",filterTech:"科技",filterAi:"人工智能",filterGaming:"游戏",filterSecurity:"网络安全",noResults:"没有符合此搜索的文章。",documentaries:"纪录片",availableEditions:"可观看的音频和视频版本。",latestEdition:"最新版本",
    notice:"⚠️ 部分文本和旁白由人工智能辅助制作，可能存在错误。原始来源仍是核实依据。",
-   footer:"NEXORA · 独立科技、人工智能与游戏媒体"
+   footer:"Zyveriq · 独立科技、人工智能与游戏媒体"
   }
  };
  const articleUi = {
@@ -279,13 +365,13 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
  };
  
 const challengeUi={
-fr:{title:"Défis NEXORA",description:"Six missions pour apprendre à vérifier les informations et comprendre l'actualité.",points:"points",completed:"réalisés",mark:"Valider le défi",done:"Défi validé",reset:"Réinitialiser",export:"Exporter ma progression",import:"Importer une sauvegarde",importSuccess:"Progression importée.",importError:"Fichier de sauvegarde invalide.",local:"Progression enregistrée uniquement sur cet appareil : ce n'est pas un classement mondial.",tasks:[["Vérifier une source","Ouvre une source originale d'un article et vérifie qu'elle soutient bien l'information."],["Écouter un article","Écoute un extrait audio et compare-le avec le résumé écrit."],["Repérer une incertitude","Trouve une information qui reste à confirmer et identifie ce qui manque."]],extraTasks:[["Comparer deux sources","Trouve une deuxième source indépendante et compare les faits rapportés."],["Vérifier une date","Compare la date de publication avec la date de l'événement décrit."],["Distinguer fait et opinion","Repère une affirmation factuelle et une appréciation personnelle dans un article."]]},
-en:{title:"NEXORA challenges",description:"Six missions to learn how to verify information and understand the news.",points:"points",completed:"completed",mark:"Complete challenge",done:"Challenge completed",reset:"Reset",export:"Export progress",import:"Import backup",importSuccess:"Progress imported.",importError:"Invalid backup file.",local:"Progress is saved only on this device; this is not a global leaderboard.",tasks:[["Check a source","Open an article's original source and check that it supports the claim."],["Listen to an article","Listen to an audio excerpt and compare it with the written summary."],["Spot uncertainty","Find a claim that still needs confirmation and identify what is missing."]],extraTasks:[["Compare two sources","Find a second independent source and compare the reported facts."],["Check a date","Compare the publication date with the date of the event described."],["Separate fact from opinion","Identify a factual claim and a personal judgement in an article."]]},
-es:{title:"Retos NEXORA",description:"Seis misiones para aprender a verificar la información y comprender las noticias.",points:"puntos",completed:"completados",mark:"Completar reto",done:"Reto completado",reset:"Reiniciar",export:"Exportar progreso",import:"Importar copia",importSuccess:"Progreso importado.",importError:"Archivo de copia no válido.",local:"El progreso se guarda solo en este dispositivo; no es una clasificación mundial.",tasks:[["Verificar una fuente","Abre la fuente original de un artículo y comprueba que respalda la información."],["Escuchar un artículo","Escucha un fragmento de audio y compáralo con el resumen escrito."],["Detectar incertidumbre","Encuentra una afirmación pendiente de confirmación e identifica qué falta."]],extraTasks:[["Comparar dos fuentes","Busca una segunda fuente independiente y compara los hechos."],["Verificar una fecha","Compara la fecha de publicación con la fecha del acontecimiento descrito."],["Distinguir hecho y opinión","Identifica una afirmación factual y una valoración personal en un artículo."]]},
-de:{title:"NEXORA-Herausforderungen",description:"Sechs Aufgaben, um Informationen zu prüfen und Nachrichten besser zu verstehen.",points:"Punkte",completed:"abgeschlossen",mark:"Aufgabe abschließen",done:"Abgeschlossen",reset:"Zurücksetzen",export:"Fortschritt exportieren",import:"Sicherung importieren",importSuccess:"Fortschritt importiert.",importError:"Ungültige Sicherungsdatei.",local:"Der Fortschritt wird nur auf diesem Gerät gespeichert; dies ist keine globale Rangliste.",tasks:[["Quelle prüfen","Öffne die Originalquelle eines Artikels und prüfe, ob sie die Aussage stützt."],["Artikel anhören","Höre einen Audioausschnitt und vergleiche ihn mit der schriftlichen Zusammenfassung."],["Unsicherheit erkennen","Finde eine noch unbestätigte Aussage und erkenne, welche Belege fehlen."]],extraTasks:[["Zwei Quellen vergleichen","Finde eine zweite unabhängige Quelle und vergleiche die berichteten Fakten."],["Datum prüfen","Vergleiche das Veröffentlichungsdatum mit dem Datum des beschriebenen Ereignisses."],["Fakt und Meinung trennen","Erkenne eine Tatsachenbehauptung und eine persönliche Bewertung in einem Artikel."]]},
-pt:{title:"Desafios NEXORA",description:"Seis missões para aprender a verificar informações e compreender as notícias.",points:"pontos",completed:"concluídos",mark:"Concluir desafio",done:"Desafio concluído",reset:"Reiniciar",export:"Exportar progresso",import:"Importar cópia",importSuccess:"Progresso importado.",importError:"Ficheiro de cópia inválido.",local:"O progresso é guardado apenas neste dispositivo; não é uma classificação mundial.",tasks:[["Verificar uma fonte","Abre a fonte original de um artigo e confirma se sustenta a informação."],["Ouvir um artigo","Ouve um excerto de áudio e compara-o com o resumo escrito."],["Identificar incerteza","Encontra uma afirmação por confirmar e identifica o que está em falta."]],extraTasks:[["Comparar duas fontes","Encontra uma segunda fonte independente e compara os factos relatados."],["Verificar uma data","Compara a data de publicação com a data do acontecimento descrito."],["Distinguir facto e opinião","Identifica uma afirmação factual e uma avaliação pessoal num artigo."]]},
-ar:{title:"تحديات NEXORA",description:"ست مهام لتعلّم التحقق من المعلومات وفهم الأخبار.",points:"نقاط",completed:"مكتملة",mark:"إكمال التحدي",done:"اكتمل التحدي",reset:"إعادة ضبط",export:"تصدير التقدم",import:"استيراد نسخة",importSuccess:"تم استيراد التقدم.",importError:"ملف النسخة غير صالح.",local:"يُحفظ التقدم على هذا الجهاز فقط؛ هذه ليست قائمة ترتيب عالمية.",tasks:[["تحقق من مصدر","افتح المصدر الأصلي لمقال وتأكد من أنه يدعم المعلومة."],["استمع إلى مقال","استمع إلى مقطع صوتي وقارنه بالملخص المكتوب."],["اكتشف عدم اليقين","اعثر على معلومة تحتاج إلى تأكيد وحدد ما ينقصها."]],extraTasks:[["قارن مصدرين","اعثر على مصدر مستقل ثانٍ وقارن الحقائق المذكورة."],["تحقق من التاريخ","قارن تاريخ النشر بتاريخ الحدث الموصوف."],["ميز الحقيقة عن الرأي","حدد ادعاءً واقعياً وتقييماً شخصياً في مقال."]]},
-zh:{title:"NEXORA 挑战",description:"通过六项任务学习核实信息并理解新闻。",points:"积分",completed:"已完成",mark:"完成挑战",done:"挑战已完成",reset:"重置",export:"导出进度",import:"导入备份",importSuccess:"进度已导入。",importError:"备份文件无效。",local:"进度仅保存在此设备上；这不是全球排行榜。",tasks:[["核实来源","打开文章的原始来源，确认它是否支持相关说法。"],["收听文章","收听一段音频，并与文字摘要进行比较。"],["识别不确定性","找出仍需确认的信息，并判断缺少哪些证据。"]],extraTasks:[["比较两个来源","寻找第二个独立来源并比较报道的事实。"],["核对日期","比较发布日期与所描述事件发生的日期。"],["区分事实与观点","在文章中找出事实陈述和个人评价。"]]}
+fr:{title:"Défis Zyveriq",description:"Six missions pour apprendre à vérifier les informations et comprendre l'actualité.",points:"points",completed:"réalisés",mark:"Valider le défi",done:"Défi validé",reset:"Réinitialiser",export:"Exporter ma progression",import:"Importer une sauvegarde",importSuccess:"Progression importée.",importError:"Fichier de sauvegarde invalide.",local:"Progression enregistrée uniquement sur cet appareil : ce n'est pas un classement mondial.",tasks:[["Vérifier une source","Ouvre une source originale d'un article et vérifie qu'elle soutient bien l'information."],["Écouter un article","Écoute un extrait audio et compare-le avec le résumé écrit."],["Repérer une incertitude","Trouve une information qui reste à confirmer et identifie ce qui manque."]],extraTasks:[["Comparer deux sources","Trouve une deuxième source indépendante et compare les faits rapportés."],["Vérifier une date","Compare la date de publication avec la date de l'événement décrit."],["Distinguer fait et opinion","Repère une affirmation factuelle et une appréciation personnelle dans un article."]]},
+en:{title:"Zyveriq challenges",description:"Six missions to learn how to verify information and understand the news.",points:"points",completed:"completed",mark:"Complete challenge",done:"Challenge completed",reset:"Reset",export:"Export progress",import:"Import backup",importSuccess:"Progress imported.",importError:"Invalid backup file.",local:"Progress is saved only on this device; this is not a global leaderboard.",tasks:[["Check a source","Open an article's original source and check that it supports the claim."],["Listen to an article","Listen to an audio excerpt and compare it with the written summary."],["Spot uncertainty","Find a claim that still needs confirmation and identify what is missing."]],extraTasks:[["Compare two sources","Find a second independent source and compare the reported facts."],["Check a date","Compare the publication date with the date of the event described."],["Separate fact from opinion","Identify a factual claim and a personal judgement in an article."]]},
+es:{title:"Retos Zyveriq",description:"Seis misiones para aprender a verificar la información y comprender las noticias.",points:"puntos",completed:"completados",mark:"Completar reto",done:"Reto completado",reset:"Reiniciar",export:"Exportar progreso",import:"Importar copia",importSuccess:"Progreso importado.",importError:"Archivo de copia no válido.",local:"El progreso se guarda solo en este dispositivo; no es una clasificación mundial.",tasks:[["Verificar una fuente","Abre la fuente original de un artículo y comprueba que respalda la información."],["Escuchar un artículo","Escucha un fragmento de audio y compáralo con el resumen escrito."],["Detectar incertidumbre","Encuentra una afirmación pendiente de confirmación e identifica qué falta."]],extraTasks:[["Comparar dos fuentes","Busca una segunda fuente independiente y compara los hechos."],["Verificar una fecha","Compara la fecha de publicación con la fecha del acontecimiento descrito."],["Distinguir hecho y opinión","Identifica una afirmación factual y una valoración personal en un artículo."]]},
+de:{title:"Zyveriq-Herausforderungen",description:"Sechs Aufgaben, um Informationen zu prüfen und Nachrichten besser zu verstehen.",points:"Punkte",completed:"abgeschlossen",mark:"Aufgabe abschließen",done:"Abgeschlossen",reset:"Zurücksetzen",export:"Fortschritt exportieren",import:"Sicherung importieren",importSuccess:"Fortschritt importiert.",importError:"Ungültige Sicherungsdatei.",local:"Der Fortschritt wird nur auf diesem Gerät gespeichert; dies ist keine globale Rangliste.",tasks:[["Quelle prüfen","Öffne die Originalquelle eines Artikels und prüfe, ob sie die Aussage stützt."],["Artikel anhören","Höre einen Audioausschnitt und vergleiche ihn mit der schriftlichen Zusammenfassung."],["Unsicherheit erkennen","Finde eine noch unbestätigte Aussage und erkenne, welche Belege fehlen."]],extraTasks:[["Zwei Quellen vergleichen","Finde eine zweite unabhängige Quelle und vergleiche die berichteten Fakten."],["Datum prüfen","Vergleiche das Veröffentlichungsdatum mit dem Datum des beschriebenen Ereignisses."],["Fakt und Meinung trennen","Erkenne eine Tatsachenbehauptung und eine persönliche Bewertung in einem Artikel."]]},
+pt:{title:"Desafios Zyveriq",description:"Seis missões para aprender a verificar informações e compreender as notícias.",points:"pontos",completed:"concluídos",mark:"Concluir desafio",done:"Desafio concluído",reset:"Reiniciar",export:"Exportar progresso",import:"Importar cópia",importSuccess:"Progresso importado.",importError:"Ficheiro de cópia inválido.",local:"O progresso é guardado apenas neste dispositivo; não é uma classificação mundial.",tasks:[["Verificar uma fonte","Abre a fonte original de um artigo e confirma se sustenta a informação."],["Ouvir um artigo","Ouve um excerto de áudio e compara-o com o resumo escrito."],["Identificar incerteza","Encontra uma afirmação por confirmar e identifica o que está em falta."]],extraTasks:[["Comparar duas fontes","Encontra uma segunda fonte independente e compara os factos relatados."],["Verificar uma data","Compara a data de publicação com a data do acontecimento descrito."],["Distinguir facto e opinião","Identifica uma afirmação factual e uma avaliação pessoal num artigo."]]},
+ar:{title:"تحديات Zyveriq",description:"ست مهام لتعلّم التحقق من المعلومات وفهم الأخبار.",points:"نقاط",completed:"مكتملة",mark:"إكمال التحدي",done:"اكتمل التحدي",reset:"إعادة ضبط",export:"تصدير التقدم",import:"استيراد نسخة",importSuccess:"تم استيراد التقدم.",importError:"ملف النسخة غير صالح.",local:"يُحفظ التقدم على هذا الجهاز فقط؛ هذه ليست قائمة ترتيب عالمية.",tasks:[["تحقق من مصدر","افتح المصدر الأصلي لمقال وتأكد من أنه يدعم المعلومة."],["استمع إلى مقال","استمع إلى مقطع صوتي وقارنه بالملخص المكتوب."],["اكتشف عدم اليقين","اعثر على معلومة تحتاج إلى تأكيد وحدد ما ينقصها."]],extraTasks:[["قارن مصدرين","اعثر على مصدر مستقل ثانٍ وقارن الحقائق المذكورة."],["تحقق من التاريخ","قارن تاريخ النشر بتاريخ الحدث الموصوف."],["ميز الحقيقة عن الرأي","حدد ادعاءً واقعياً وتقييماً شخصياً في مقال."]]},
+zh:{title:"Zyveriq 挑战",description:"通过六项任务学习核实信息并理解新闻。",points:"积分",completed:"已完成",mark:"完成挑战",done:"挑战已完成",reset:"重置",export:"导出进度",import:"导入备份",importSuccess:"进度已导入。",importError:"备份文件无效。",local:"进度仅保存在此设备上；这不是全球排行榜。",tasks:[["核实来源","打开文章的原始来源，确认它是否支持相关说法。"],["收听文章","收听一段音频，并与文字摘要进行比较。"],["识别不确定性","找出仍需确认的信息，并判断缺少哪些证据。"]],extraTasks:[["比较两个来源","寻找第二个独立来源并比较报道的事实。"],["核对日期","比较发布日期与所描述事件发生的日期。"],["区分事实与观点","在文章中找出事实陈述和个人评价。"]]}
 };
 const challengePoints=[20,15,15,20,15,15];let challengeState=[false,false,false,false,false,false];
 try{const saved=JSON.parse(localStorage.getItem("nexora-challenges-v1")||"null");if(Array.isArray(saved)&&saved.length>=3&&saved.length<=6&&saved.every(v=>typeof v==="boolean"))challengeState=[...saved,...Array(6-saved.length).fill(false)];}catch(_){}
@@ -353,4 +439,24 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || ["localho
   }, {once:true});
 }
 </script>
+
+<script>
+/* Animation progressive accessible : si JS/IntersectionObserver manque, le contenu reste visible. */
+(function(){
+  const reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(reduce||!("IntersectionObserver" in window)) return;
+  const targets=document.querySelectorAll("main>section, main>.notice, main>footer, #documentaires .feature, .challenge-card");
+  targets.forEach(el=>el.classList.add("nexora-reveal"));
+  const observer=new IntersectionObserver((entries,obs)=>{
+    entries.forEach(entry=>{
+      if(entry.isIntersecting){
+        entry.target.classList.add("is-visible");
+        obs.unobserve(entry.target);
+      }
+    });
+  },{root:null,rootMargin:"0px 0px -7% 0px",threshold:0.06});
+  targets.forEach(el=>observer.observe(el));
+})();
+</script>
+
 </body></html>

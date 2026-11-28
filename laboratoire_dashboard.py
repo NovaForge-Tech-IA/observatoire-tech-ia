@@ -108,17 +108,30 @@ def create_server(port: int = 8765, queue: MissionQueue | None = None, token: st
             value = self.headers.get("Authorization", "")
             return value.startswith("Bearer ") and secrets.compare_digest(value[7:], access_token)
 
+        def valid_host(self):
+            # Bloque le DNS rebinding : aucun nom de domaine externe ne doit
+            # pouvoir servir la page locale et récupérer son jeton d'accès.
+            expected = f"127.0.0.1:{self.server.server_port}"
+            return secrets.compare_digest(self.headers.get("Host", "").lower(), expected)
+
         def valid_origin(self):
-            origin = self.headers.get("Origin")
-            return not origin or secrets.compare_digest(origin.rstrip("/"), f"http://127.0.0.1:{self.server.server_port}")
+            origin = self.headers.get("Origin", "")
+            expected = f"http://127.0.0.1:{self.server.server_port}"
+            return bool(origin) and secrets.compare_digest(origin.rstrip("/"), expected)
 
         def read_json(self):
+            content_type = self.headers.get("Content-Type", "").split(";", 1)[0].strip().lower()
+            if content_type != "application/json":
+                raise ValueError("Type de contenu refusé : application/json obligatoire.")
             size = self.headers.get("Content-Length", "")
             if not size.isdigit() or not 1 <= int(size) <= MAX_BODY_BYTES:
                 raise ValueError("Taille de requête invalide.")
             return json.loads(self.rfile.read(int(size)).decode("utf-8"))
 
         def do_GET(self):
+            if not self.valid_host():
+                self.send_json(421, {"error": "Nom d'hôte refusé."})
+                return
             if self.path == "/":
                 body = PAGE.replace("__TOKEN__", json.dumps(access_token)).encode()
                 self.send_data(200, body, "text/html; charset=utf-8")
@@ -151,6 +164,9 @@ def create_server(port: int = 8765, queue: MissionQueue | None = None, token: st
             self.send_json(404, {"error": "Route introuvable."})
 
         def do_POST(self):
+            if not self.valid_host():
+                self.send_json(421, {"error": "Nom d'hôte refusé."})
+                return
             if not self.authorized():
                 self.send_json(401, {"error": "Authentification locale requise."})
                 return

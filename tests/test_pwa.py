@@ -11,7 +11,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
         self.assertEqual(manifest["start_url"], "./")
         self.assertEqual(manifest["scope"], "./")
-        self.assertEqual(manifest["short_name"], "NEXORA")
+        self.assertEqual(manifest["short_name"], "Zyveriq")
         self.assertEqual(manifest["display"], "standalone")
         self.assertTrue((SITE / manifest["icons"][0]["src"]).is_file())
 

@@ -224,3 +224,17 @@ __marimo__/
 # Etat interne de la ville virtuelle : ne jamais versionner ni publier
 /data/gouvernement.json
 /site/data/gouvernement.json
+
+# Secrets locaux et fichiers d'identité : ne jamais versionner
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+.secrets/
+.aws/
+.ssh/
+credentials.json
+service-account*.json

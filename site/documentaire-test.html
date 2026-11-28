@@ -58,7 +58,7 @@ small{color:#9eafd0}
   };
   const selector = document.getElementById("language");
   function applyLanguage(language) {
-    const lang = labels[language] ? language : "fr";
+    const lang = labels[language] && (language === "fr" || translatedMedia[language]) ? language : "fr";
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
     document.title = labels[lang].pageTitle;
@@ -74,6 +74,12 @@ small{color:#9eafd0}
   const audio = document.getElementById("documentary-audio");
   const track = document.getElementById("subtitle-track");
   const translatedMedia = JSON.parse(document.getElementById("translation-data").textContent || "{}");
+  for (const option of selector.options) {
+    if (option.value !== "fr" && !translatedMedia[option.value]) {
+      option.disabled = true;
+      option.textContent += " (médias indisponibles)";
+    }
+  }
   const baseVideo = video.getAttribute("src");
   const baseAudio = audio.getAttribute("src");
   const baseTitle = document.querySelector("header h1").textContent;

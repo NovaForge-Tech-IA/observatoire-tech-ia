@@ -32,6 +32,10 @@ jobs:
         run: ruff check . --output-format=github --ignore TRY004,ISC004,PERF102,SIM117
       - name: Analyser les risques de sécurité Python
         run: bandit -r . -x ./tests -ll
+      - name: Auditer les dépendances Python (pip-audit)
+        run: |
+          python -m pip install --disable-pip-version-check pip-audit==2.10.1
+          pip-audit -r requirements.txt
 
   secrets:
     name: Recherche de secrets (Gitleaks)
@@ -189,7 +193,11 @@ jobs:
               if (await documentarySelector.count() !== 1) {
                 failures.push('Documentaire : sélecteur de langue absent.');
               } else {
-                for (const lang of ['en', 'es', 'de', 'pt', 'ar', 'zh', 'fr']) {
+                const portugueseOption = page.locator('#language option[value="pt"]');
+                if (!(await portugueseOption.isDisabled())) {
+                  failures.push('Documentaire : le portugais doit être désactivé tant que ses médias traduits ne sont pas complets.');
+                }
+                for (const lang of ['en', 'es', 'de', 'ar', 'zh', 'fr']) {
                   await documentarySelector.selectOption(lang);
                   const actual = await page.locator('html').evaluate(el => ({lang: el.lang, dir: el.dir}));
                   if (actual.lang !== lang) failures.push('Documentaire : langue non appliquée : ' + lang);
@@ -212,21 +220,7 @@ jobs:
             const privateState = await page.request.get('http://127.0.0.1:4173/site/data/gouvernement.json');
             if (privateState.status() !== 404) failures.push('Sécurité : les données de la ville ne doivent pas être publiées.');
 
-            // La ville publique doit proposer une vue 3D légère ou conserver son repli 2D.
-            const cityDemo = await page.goto('http://127.0.0.1:4173/site/ville-demo.html', {waitUntil: 'domcontentloaded'});
-            if (!cityDemo || !cityDemo.ok()) {
-              failures.push('Ville : démonstration publique inaccessible.');
-            } else {
-              const view3dButton = page.locator('#view-3d');
-              await view3dButton.click();
-              const webglUnavailable = await view3dButton.isDisabled();
-              const view3dVisible = await page.locator('#city-view-3d').isVisible();
-              const view2dVisible = await page.locator('#city-view').isVisible();
-              if (!webglUnavailable && !view3dVisible) failures.push('Ville : le mode WebGL 3D ne s’affiche pas.');
-              if (webglUnavailable && !view2dVisible) failures.push('Ville : le repli 2D a disparu sans WebGL.');
-              await page.locator('#view-2d').click();
-              if (!(await page.locator('#city-view').isVisible())) failures.push('Ville : retour à la vue 2D impossible.');
-            }
+            // La ville virtuelle est retirée du site public; seuls les contrôles de confidentialité restent actifs.
 
             // Vérifie l'atelier public : génération locale d'un ZIP Godot, sans téléversement.
             const workshop = await page.goto('http://127.0.0.1:4173/site/atelier.html', {waitUntil: 'domcontentloaded'});
