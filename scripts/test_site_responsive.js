@@ -137,7 +137,7 @@ async function inspectPage(browser, route, viewport) {
       const germanPageTitle = await page.title();
       const germanSimulation = await page.locator('nav a[href="./ville-demo.html"] [data-i18n="simulation"]').textContent();
       const germanChallenges = await page.locator('nav a[href="#challenges"] [data-i18n="challengesNav"]').textContent();
-      if (germanPageTitle !== "NEXORA — Tech, KI & Gaming" || germanSimulation !== "Stadtsimulation" || germanChallenges !== "Herausforderungen") {
+      if (germanPageTitle !== "Zyveriq — Tech, KI & Gaming" || germanSimulation !== "Stadtsimulation" || germanChallenges !== "Herausforderungen") {
         fail("Accueil : le titre ou les liens de navigation ne sont pas traduits en allemand.");
       }
       const germanSources = await sourceLabels.first().textContent();
@@ -219,7 +219,7 @@ async function inspectPage(browser, route, viewport) {
         fail("Défis : la progression locale n'est pas conservée après rechargement.");
       }
       await page.selectOption("#language", "en");
-      if ((await page.locator("#challenge-title").textContent()) !== "NEXORA challenges") {
+      if ((await page.locator("#challenge-title").textContent()) !== "Zyveriq challenges") {
         fail("Défis : le tableau n'est pas traduit en anglais.");
       }
       if ((await page.locator('[data-challenge-index="0"]').textContent()) !== "Challenge completed") {
@@ -360,8 +360,8 @@ async function inspectPage(browser, route, viewport) {
       if (!(await page.locator("#" + id).count())) fail("Ville démo : indicateur absent " + id + ".");
     }
     const checkNexoraBrand = async () => {
-      if (!(await page.title()).endsWith("NEXORA")) {
-        fail("Ville démo : la marque NEXORA manque dans le titre pour " + (await page.locator("#language").inputValue()) + ".");
+      if (!(await page.title()).endsWith("Zyveriq")) {
+        fail("Ville démo : la marque Zyveriq manque dans le titre pour " + (await page.locator("#language").inputValue()) + ".");
       }
     };
     await page.selectOption("#language", "en");
