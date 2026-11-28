@@ -6,7 +6,7 @@
 const { chromium } = require("playwright");
 
 const BASE = process.env.SITE_BASE_URL || "http://127.0.0.1:4173";
-const PAGES = ["/site/index.html", "/site/documentaire-test.html", "/site/ville-demo.html", "/site/methode.html", "/site/atelier.html"];
+const PAGES = ["/site/index.html", "/site/documentaire-test.html", "/site/methode.html", "/site/atelier.html"];
 const failures = [];
 
 function fail(message) { failures.push(message); }
@@ -135,9 +135,8 @@ async function inspectPage(browser, route, viewport) {
       const originalArticleAudio = await page.locator("#articles .article audio").first().getAttribute("src");
       await page.selectOption("#language", "de");
       const germanPageTitle = await page.title();
-      const germanSimulation = await page.locator('nav a[href="./ville-demo.html"] [data-i18n="simulation"]').textContent();
       const germanChallenges = await page.locator('nav a[href="#challenges"] [data-i18n="challengesNav"]').textContent();
-      if (germanPageTitle !== "Zyveriq — Tech, KI & Gaming" || germanSimulation !== "Stadtsimulation" || germanChallenges !== "Herausforderungen") {
+      if (germanPageTitle !== "Zyveriq — Tech, KI & Gaming" || germanChallenges !== "Herausforderungen") {
         fail("Accueil : le titre ou les liens de navigation ne sont pas traduits en allemand.");
       }
       const germanSources = await sourceLabels.first().textContent();
@@ -325,89 +324,7 @@ async function inspectPage(browser, route, viewport) {
     }
   }
 
-  if (route === "/site/ville-demo.html") {
-    const districts = page.locator("[data-district]");
-    if (await districts.count() !== 4) fail("Ville démo : les quatre quartiers ne sont pas présents.");
-    const cityCanvas = page.locator("#city-view");
-    if (await cityCanvas.count() !== 1) {
-      fail("Ville démo : la vue isométrique interactive est absente.");
-    } else {
-      const canvasState = await cityCanvas.evaluate(canvas => ({
-        width: canvas.width,
-        height: canvas.height,
-        context: Boolean(canvas.getContext("2d")),
-      }));
-      if (canvasState.width !== 900 || canvasState.height !== 420 || !canvasState.context) {
-        fail("Ville démo : le rendu isométrique ne peut pas être initialisé.");
-      }
-      const bounds = await cityCanvas.boundingBox();
-      if (bounds) {
-        await cityCanvas.click({position:{x:bounds.width*0.75,y:bounds.height*0.25}});
-        if (await page.locator('[data-district="energie"]').getAttribute("aria-pressed") !== "true") {
-          fail("Ville démo : la sélection d'un quartier depuis la carte ne fonctionne pas.");
-        }
-      }
-    }
-    const initialDetail = await page.locator("#district-detail").textContent();
-    await page.locator('[data-district="mobilite"]').click();
-    const selected = await page.locator('[data-district="mobilite"]').getAttribute("aria-pressed");
-    if (selected !== "true") fail("Ville démo : la sélection d'un quartier ne fonctionne pas.");
-    const detail = await page.locator("#district-detail").textContent();
-    if (!detail.trim() || detail === initialDetail) {
-      fail("Ville démo : le panneau de détail ne suit pas le quartier sélectionné.");
-    }
-    for (const id of ["energy", "mobility", "air", "projects"]) {
-      if (!(await page.locator("#" + id).count())) fail("Ville démo : indicateur absent " + id + ".");
-    }
-    const checkNexoraBrand = async () => {
-      if (!(await page.title()).endsWith("Zyveriq")) {
-        fail("Ville démo : la marque Zyveriq manque dans le titre pour " + (await page.locator("#language").inputValue()) + ".");
-      }
-    };
-    await page.selectOption("#language", "en");
-    if (!(await page.locator("[data-i18n='cityCaption']").textContent()).includes("Interactive isometric view")) {
-      fail("Ville démo : la légende isométrique n'est pas traduite en anglais.");
-    }
-    if ((await page.locator("h1").textContent()) !== "Experimental city") {
-      fail("Ville démo : le titre anglais n'est pas appliqué.");
-    }
-    await checkNexoraBrand();
-    await page.selectOption("#language", "es");
-    if ((await page.locator("#map-title").textContent()) !== "Mapa de distritos") {
-      fail("Ville démo : le titre espagnol de la carte n'est pas appliqué.");
-    }
-    await checkNexoraBrand();
-    await page.selectOption("#language", "de");
-    if ((await page.locator("#metrics-title").textContent()) !== "Demo-Kennzahlen") {
-      fail("Ville démo : le titre allemand des indicateurs n'est pas appliqué.");
-    }
-    await checkNexoraBrand();
-    await page.selectOption("#language", "pt");
-    if ((await page.locator("#map-title").textContent()) !== "Mapa dos bairros") {
-      fail("Ville démo : le titre portugais de la carte n'est pas appliqué.");
-    }
-    await checkNexoraBrand();
-    await page.selectOption("#language", "ar");
-    const arabicCity = await page.evaluate(() => ({
-      direction: document.documentElement.dir,
-      title: document.querySelector("h1")?.textContent,
-    }));
-    if (arabicCity.direction !== "rtl" || arabicCity.title !== "مدينة تجريبية") {
-      fail("Ville démo : traduction arabe ou direction RTL incorrecte.");
-    }
-    await checkNexoraBrand();
-    await page.selectOption("#language", "zh");
-    if ((await page.locator("h1").textContent()) !== "实验城市") {
-      fail("Ville démo : le titre chinois n'est pas appliqué.");
-    }
-    await checkNexoraBrand();
-    await page.selectOption("#language", "fr");
-    await checkNexoraBrand();
-    const disclaimer = await page.locator(".warning").textContent();
-    if (!disclaimer.includes("fictive") || !disclaimer.includes("aucune donnée interne")) {
-      fail("Ville démo : avertissement de simulation fictive ou de confidentialité absent.");
-    }
-  }
+
 
   if (pageErrors.length) {
     fail(route + " : erreurs navigateur : " + pageErrors.slice(0, 3).join(" | "));
