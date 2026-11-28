@@ -6,13 +6,13 @@ credentials, and never contacts external hosts. Do not expose it publicly.
 """
 from __future__ import annotations
 
+import json
+import time
 from collections import deque
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from threading import Lock
 from urllib.parse import urlsplit
-import json
-import re
 
 HOST = "127.0.0.1"
 PORT = 8766
@@ -33,14 +33,11 @@ DECOYS = {
     "/api/internal": ("API interne", "Réponse simulée : ressource de démonstration."),
     "/phpmyadmin": ("Base de données", "Interface factice sans base de données derrière."),
 }
-SENSITIVE_QUERY = re.compile(r"(token|password|passwd|secret|key)=([^&]*)", re.I)
-
-
 def _record(path: str, kind: str) -> None:
     # Deliberately omit IP addresses, cookies, headers, query strings and bodies.
     with _event_lock:
         _events.append({
-            "at": datetime.now(timezone.utc).isoformat(),
+            "at": datetime.now(UTC).isoformat(),
             "path": path[:160],
             "event": kind,
         })
@@ -94,7 +91,10 @@ class DecoyHandler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         parsed = urlsplit(self.path)
         path = parsed.path[:160]
-        if not _allowed("local-client", __import__("time").monotonic()):
+        if self.headers.get("Host") != f"{HOST}:{PORT}":
+            self._reply(421, "Hôte refusé", "Cette simulation accepte uniquement son adresse locale officielle.")
+            return
+        if not _allowed("local-client", time.monotonic()):
             _record(path, "rate_limited")
             self._reply(429, "Patientez", "Limite de démonstration atteinte.")
             return
@@ -110,6 +110,9 @@ class DecoyHandler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:
         # Never read or save the submitted body; never accept credentials.
+        if self.headers.get("Host") != f"{HOST}:{PORT}":
+            self._reply(421, "Hôte refusé", "Cette simulation accepte uniquement son adresse locale officielle.")
+            return
         _record(urlsplit(self.path).path[:160], "post_rejected")
         self._reply(405, "Méthode refusée", "Aucune donnée envoyée n'est traitée.")
 
