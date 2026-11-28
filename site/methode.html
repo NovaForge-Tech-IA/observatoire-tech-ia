@@ -45,4 +45,5 @@ zh:{language:"语言",eyebrow:"编辑透明度",title:"我们的编辑方法",in
 };
 const selector=document.getElementById("language");function setLanguage(lang){const t=texts[lang]||texts.fr;document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.title=t.title+" — Zyveriq";document.querySelectorAll("[data-i18n]").forEach(node=>{if(t[node.dataset.i18n])node.textContent=t[node.dataset.i18n];});selector.value=lang;try{localStorage.setItem("observatoire-language",lang);}catch(_){}}
 let saved=null;try{saved=localStorage.getItem("observatoire-language");}catch(_){}const detected=(navigator.language||"fr").slice(0,2);setLanguage(saved&&texts[saved]?saved:(texts[detected]?detected:"fr"));selector.addEventListener("change",()=>setLanguage(selector.value));})();
-</script></body></html>
+</script><script src="./zyveriq-motion.js" defer></script>
+</body></html>
