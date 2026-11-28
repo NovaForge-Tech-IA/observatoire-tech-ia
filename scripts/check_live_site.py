@@ -1,4 +1,4 @@
-"""Vérifie le site NEXORA réellement publié et ses médias publics."""
+"""Vérifie le site Zyveriq réellement publié et ses médias publics."""
 from __future__ import annotations
 
 import json
@@ -59,7 +59,7 @@ def _request_with_retry(req: Request):
 def request(url: str, method: str = "HEAD"):
     global checks
     checks += 1
-    req = Request(url, method=method, headers={"User-Agent": "NEXORA-Live-Healthcheck/1.0"})
+    req = Request(url, method=method, headers={"User-Agent": "Zyveriq-Live-Healthcheck/1.0"})
     try:
         return _request_with_retry(req)
     except HTTPError as exc:
@@ -95,7 +95,7 @@ def read_json(path: str, label: str):
     url = urljoin(BASE_URL, path)
     checks += 1
     try:
-        req = Request(url, headers={"User-Agent": "NEXORA-Live-Healthcheck/1.0"})
+        req = Request(url, headers={"User-Agent": "Zyveriq-Live-Healthcheck/1.0"})
         with _request_with_retry(req) as response:
             if response.status != 200:
                 raise RuntimeError(f"HTTP {response.status}")
@@ -138,7 +138,7 @@ def main() -> int:
     print(f"Surveillance de production : {BASE_URL}")
     for path, label, mime in (
         ("", "page racine", "text/html"),
-        ("site/index.html", "accueil NEXORA", "text/html"),
+        ("site/index.html", "accueil Zyveriq", "text/html"),
         ("site/atelier.html", "atelier de création", "text/html"),
         ("site/ville-demo.html", "simulation de ville", "text/html"),
         ("site/documentaire-test.html", "page documentaire", "text/html"),
