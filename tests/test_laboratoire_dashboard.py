@@ -280,6 +280,23 @@ class LocalDashboardTests(unittest.TestCase):
         self.assertEqual(caught.exception.code, 421)
         self.assertIn("Nom d'hôte refusé", caught.exception.read().decode())
 
+    def test_rejects_non_json_post_body(self):
+        req = Request(
+            self.base + "/api/missions",
+            data=b'{"mission":"Test"}',
+            headers={
+                "Authorization": "Bearer " + self.token,
+                "Origin": self.base,
+                "Content-Type": "text/plain",
+            },
+            method="POST",
+        )
+        with self.assertRaises(HTTPError) as caught:
+            urlopen(req, timeout=3)
+        self.assertEqual(caught.exception.code, 400)
+        self.assertIn("application/json obligatoire", caught.exception.read().decode())
+        self.assertEqual(self.queue.list_missions(), [])
+
     def test_rejects_post_without_origin_header(self):
         payload = {"mission": "Test", "agents": ["chercheur"], "max_duration_seconds": 60}
         status, _, body = self.request(
