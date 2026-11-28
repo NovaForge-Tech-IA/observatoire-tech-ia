@@ -1,5 +1,101 @@
 [
   {
+    "id": "20261128T200949-47d9f88e",
+    "date": "2026-11-28T20:09+00:00",
+    "theme": "Technologies d’IA et innovations disruptives dans le gaming",
+    "title": "Technologies d’IA et innovations disruptives dans le gaming : détails insuffisants dans les sources",
+    "summary": "Les résultats récupérés signalent une actualité liée à Technologies d’IA et innovations disruptives dans le gaming, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
+    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
+    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
+    "sources": [
+      {
+        "title": "KONKR Pocket ADVANCE ICE Blue : ce qui change (et ce qui reste identique) avec cette édition limitée",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 28 Nov 2026 17:00:23 +0000",
+        "description": "La GBA Glacier revisitée.",
+        "url": "https://fr.ign.com/ayaneo-konkr-pocket-advance/94322/konkr-pocket-advance-ice-blue-ce-qui-change-et-ce-qui-reste-identique-avec-cette-edition-limitee",
+        "source_type": "media"
+      },
+      {
+        "title": "Perdre ses six étoiles dans GTA 6 est censé être impossible, ce qui n'empêche pas les fans de tout tenter pour y arriver",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 28 Nov 2026 10:57:51 +0000",
+        "description": "Et quand on dit tout.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94323/perdre-ses-six-etoiles-dans-gta-6-est-cense-etre-impossible-ce-qui-nempeche-pas-les-fans-de-tout-ten",
+        "source_type": "media"
+      },
+      {
+        "title": "TRIMUI Brick Hammer Pro U : la console portable Android en série limitée enfin disponible",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 28 Nov 2026 05:11:27 +0000",
+        "description": "Du métal sous Android 15.",
+        "url": "https://fr.ign.com/trimui-brick-hammer-pro-u/94320/trimui-brick-hammer-pro-u-la-console-portable-android-en-serie-limitee-enfin-disponible",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "AI Technologies and Disruptive Innovations in Gaming",
+        "title": "AI Technologies and Disruptive Innovations in Gaming: Insufficient Details in Sources",
+        "summary": "The retrieved results indicate news related to AI Technologies and Disruptive Innovations in Gaming, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or modalities of the announcement. Refer to the original article and the organization’s press release before accepting details.",
+        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
+        "tip": "Read the original article and look for an official press release before sharing the information.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261128T200949-47d9f88e-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnologías de IA e Innovaciones Disruptivas en el Gaming",
+        "title": "Tecnologías de IA e Innovaciones Disruptivas en el Gaming: Detalles Insuficientes en las Fuentes",
+        "summary": "Los resultados recuperados indican noticias relacionadas con Tecnologías de IA e Innovaciones Disruptivas en el Gaming, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
+        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
+        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261128T200949-47d9f88e-es.mp3"
+      },
+      "de": {
+        "theme": "KI-Technologien und disruptive Innovationen im Gaming",
+        "title": "KI-Technologien und disruptive Innovationen im Gaming: Unzureichende Details in den Quellen",
+        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu KI-Technologien und disruptiven Innovationen im Gaming hin, aber die verfügbaren Auszüge wiedergeben hauptsächlich die Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details übernehmen.",
+        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
+        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261128T200949-47d9f88e-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologias de IA e Inovações Disruptivas no Gaming",
+        "title": "Tecnologias de IA e Inovações Disruptivas no Gaming: Detalhes Insuficientes nas Fontes",
+        "summary": "Os resultados recuperados indicam notícias relacionadas a Tecnologias de IA e Inovações Disruptivas no Gaming, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar detalhes.",
+        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
+        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261128T200949-47d9f88e-pt.mp3"
+      },
+      "ar": {
+        "theme": "تكنولوجيا الذكاء الاصطناعي والابتكارات المدمرة في الألعاب",
+        "title": "تكنولوجيا الذكاء الاصطناعي والابتكارات المدمرة في الألعاب: تفاصيل غير كافية في المصادر",
+        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بتكنولوجيا الذكاء الاصطناعي والابتكارات المدمرة في الألعاب، لكن المقتطفات المتاحة تعيد بشكل أساسي العناوين ولا توفر ما يكفي من العناصر لتأكيد النطاق أو الآثار أو أساليب الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل اعتماد التفاصيل.",
+        "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
+        "tip": "اقرأ المقال الأصلي وابحث عن بيان صحفي رسمي قبل مشاركة المعلومات.",
+        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261128T200949-47d9f88e-ar.mp3"
+      },
+      "zh": {
+        "theme": "AI技术与游戏中的颠覆性创新",
+        "title": "AI技术与游戏中的颠覆性创新：来源信息不足",
+        "summary": "检索结果显示与AI技术与游戏中的颠覆性创新相关的新闻，但可用摘录主要复制标题，未提供足够信息来确认公告的范围、影响或方式。在接受细节之前，请参阅原始文章和相关组织的新闻稿。",
+        "verdict": "检索到的摘录不足以确认细节。",
+        "tip": "在分享信息之前，请阅读原始文章并寻找官方新闻稿。",
+        "ai_notice": "文章由groq根据所示来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261128T200949-47d9f88e-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261128T200949-47d9f88e.mp3"
+  },
+  {
     "id": "20261128T094352-7f1e28dc",
     "date": "2026-11-28T09:43+00:00",
     "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
@@ -1713,132 +1809,5 @@
         "audio_url": "audio/20261122T103544-742b732c-zh.mp3"
       }
     }
-  },
-  {
-    "id": "20261122T102204-632c7b13",
-    "date": "2026-11-22T10:22+00:00",
-    "theme": "Path of Exile 2 — lancement complet annoncé le 11 décembre 2026",
-    "title": "Path of Exile 2 : détails insuffisants dans les sources",
-    "summary": "Les résultats récupérés signalent une actualité liée à Path of Exile 2, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
-    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
-    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
-    "sources": [
-      {
-        "title": "Path of Exile 2 : le million de joueurs Steam visé pour la 1.0",
-        "publisher": "games.gg",
-        "domain": "news.google.com",
-        "published": "Fri, 20 Nov 2026 16:24:17 GMT",
-        "description": "Path of Exile 2 : le million de joueurs Steam visé pour la 1.0    games.gg",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOThlZ3BXZlZOcjNMaEd1S0l6R2hMRXNyOUtMMWJPN0lFWjBYblktTllQZUZjdWdjVm5Pa3d5U2V1eHFPdWZkU2Jsd2pxTnktbmVFbkUwY2hsUTdBaG54cUJUM1FHLUlVeGRadVRMVmlGTWZacnVicEtaR0dnanZqYW5GY0hXWVhNVTNTam5RZXE5Q2NQTXlXUVJzdw?oc=5",
-        "source_type": "media"
-      },
-      {
-        "title": "Path of Exile 2 : le studio vise le club du million de joueurs Steam à sa sortie",
-        "publisher": "OMGPU",
-        "domain": "news.google.com",
-        "published": "Thu, 19 Nov 2026 16:14:48 GMT",
-        "description": "Path of Exile 2 : le studio vise le club du million de joueurs Steam à sa sortie    OMGPU",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQTlhdVM4MUh0aG1FTXBhTWl4S0dZdUhlMmFNZjY5NGxQT3B6cFc1SWxfaHg3S1BielNremVmcldYUDdOdklXRDQ4SzFxVDdDV0hzNzlXZFl5ZTY4c0hMb2NUNUZqTDJfYmlWQUhCOWlIYTFpWW5vLWZ0SEphY0w3UXFKWFd0UmRzWDZUM01aSVNVb0d0Y2oxNHQzei1rNVFxMm13?oc=5",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261122T102204-632c7b13.mp3",
-    "translations": {
-      "en": {
-        "theme": "Path of Exile 2 — full launch announced December 11, 2026",
-        "title": "Path of Exile 2: insufficient details in sources",
-        "summary": "The retrieved results report news related to Path of Exile 2, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or details of the announcement. Refer to the original article and the organization’s statement before accepting details.",
-        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
-        "tip": "Read the original article and look for an official statement before sharing the information.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261122T102204-632c7b13-en.mp3"
-      },
-      "es": {
-        "theme": "Path of Exile 2 — lanzamiento completo anunciado el 11 de diciembre de 2026",
-        "title": "Path of Exile 2: detalles insuficientes en las fuentes",
-        "summary": "Los resultados recuperados informan sobre noticias relacionadas con Path of Exile 2, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o los detalles de la anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
-        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
-        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261122T102204-632c7b13-es.mp3"
-      },
-      "de": {
-        "theme": "Path of Exile 2 — vollständige Veröffentlichung angekündigt am 11. Dezember 2026",
-        "title": "Path of Exile 2: unzureichende Details in den Quellen",
-        "summary": "Die abgerufenen Ergebnisse berichten über Nachrichten zu Path of Exile 2, aber die verfügbaren Auszüge wiedergeben hauptsächlich die Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Stellungnahme der Organisation, bevor Sie Details übernehmen.",
-        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
-        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Stellungnahme, bevor Sie die Information teilen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261122T102204-632c7b13-de.mp3"
-      },
-      "pt": {
-        "theme": "Path of Exile 2 — lançamento completo anunciado em 11 de dezembro de 2026",
-        "title": "Path of Exile 2: detalhes insuficientes nas fontes",
-        "summary": "Os resultados recuperados indicam notícias relacionadas ao Path of Exile 2, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou os detalhes da anúncio. Consulte o artigo original e a declaração da organização antes de aceitar detalhes.",
-        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
-        "tip": "Leia o artigo original e procure uma declaração oficial antes de compartilhar a informação.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261122T102204-632c7b13-pt.mp3"
-      },
-      "ar": {
-        "theme": "مسار الهروب 2 — الإطلاق الكامل معلن في 11 ديسمبر 2026",
-        "title": "مسار الهروب 2: تفاصيل غير كافية في المصادر",
-        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بمسار الهروب 2، لكن المقتطفات المتاحة تعيد في الغالب العناوين ولا توفر ما يكفي من المعلومات لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي وبيان المنظمة المعنية قبل اعتماد التفاصيل.",
-        "verdict": "المقتطفات المسترجعة غير كافية لتأكيد التفاصيل.",
-        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
-        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261122T102204-632c7b13-ar.mp3"
-      },
-      "zh": {
-        "theme": "Path of Exile 2 — 2026年12月11日宣布完整发布",
-        "title": "Path of Exile 2：来源信息不足",
-        "summary": "检索到的结果报告了与 Path of Exile 2 相关的新闻，但可用摘录主要复制标题，未提供足够信息来确认公告的范围、影响或细节。在接受细节之前，请参阅原始文章和相关组织的声明。",
-        "verdict": "检索到的摘录不足以确认细节。",
-        "tip": "阅读原始文章并寻找官方声明后再分享信息。",
-        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261122T102204-632c7b13-zh.mp3"
-      }
-    }
-  },
-  {
-    "id": "20261128T183606-1c121d9d",
-    "date": "2026-11-28T18:36+00:00",
-    "theme": "Technologies d'IA et d'accessibilité dans le gaming moderne",
-    "title": "Technologies d'IA et d'accessibilité dans le gaming moderne : détails insuffisants dans les sources",
-    "summary": "Les résultats récupérés signalent une actualité liée à Technologies d'IA et d'accessibilité dans le gaming moderne, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
-    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
-    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
-    "sources": [
-      {
-        "title": "KONKR Pocket ADVANCE ICE Blue : ce qui change (et ce qui reste identique) avec cette édition limitée",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 28 Nov 2026 17:00:23 +0000",
-        "description": "La GBA Glacier revisitée.",
-        "url": "https://fr.ign.com/ayaneo-konkr-pocket-advance/94322/konkr-pocket-advance-ice-blue-ce-qui-change-et-ce-qui-reste-identique-avec-cette-edition-limitee",
-        "source_type": "media"
-      },
-      {
-        "title": "Perdre ses six étoiles dans GTA 6 est censé être impossible, ce qui n'empêche pas les fans de tout tenter pour y arriver",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 28 Nov 2026 10:57:51 +0000",
-        "description": "Et quand on dit tout.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94323/perdre-ses-six-etoiles-dans-gta-6-est-cense-etre-impossible-ce-qui-nempeche-pas-les-fans-de-tout-ten",
-        "source_type": "media"
-      },
-      {
-        "title": "TRIMUI Brick Hammer Pro U : la console portable Android en série limitée enfin disponible",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 28 Nov 2026 05:11:27 +0000",
-        "description": "Du métal sous Android 15.",
-        "url": "https://fr.ign.com/trimui-brick-hammer-pro-u/94320/trimui-brick-hammer-pro-u-la-console-portable-android-en-serie-limitee-enfin-disponible",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261128T183606-1c121d9d.mp3"
   }
 ]
