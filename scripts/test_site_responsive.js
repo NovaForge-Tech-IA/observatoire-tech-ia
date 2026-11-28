@@ -252,6 +252,10 @@ async function inspectPage(browser, route, viewport) {
     const selector = page.locator("#language");
     if (!(await selector.count())) fail("Documentaire : sélecteur de langue absent.");
     else {
+      const portugueseOption = page.locator('#language option[value="pt"]');
+      if (!(await portugueseOption.isDisabled())) {
+        fail("Documentaire : le portugais doit être désactivé tant que sa vidéo et ses sous-titres ne sont pas disponibles.");
+      }
       const frenchBaseline = await page.evaluate(() => ({
         title: document.querySelector("header h1").textContent,
         sections: [...document.querySelectorAll("main > section")].map(section => ({
@@ -265,7 +269,7 @@ async function inspectPage(browser, route, viewport) {
       );
       for (const [language, expected] of [
         ["en", "Sources"], ["es", "Fuentes"], ["de", "Quellen"],
-        ["pt", "Fontes"], ["ar", "المصادر"], ["zh", "来源"],
+        ["ar", "المصادر"], ["zh", "来源"],
       ]) {
         await page.selectOption("#language", language);
         const state = await page.evaluate(() => ({
