@@ -120,6 +120,9 @@ def create_server(port: int = 8765, queue: MissionQueue | None = None, token: st
             return bool(origin) and secrets.compare_digest(origin.rstrip("/"), expected)
 
         def read_json(self):
+            content_type = self.headers.get("Content-Type", "").split(";", 1)[0].strip().lower()
+            if content_type != "application/json":
+                raise ValueError("Type de contenu refusé : application/json obligatoire.")
             size = self.headers.get("Content-Length", "")
             if not size.isdigit() or not 1 <= int(size) <= MAX_BODY_BYTES:
                 raise ValueError("Taille de requête invalide.")
