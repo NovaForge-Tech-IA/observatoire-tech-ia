@@ -1,5 +1,6 @@
 "use strict";
-// nexora-public-v1 était l’ancien cache ; la version 2 force une actualisation complète.\nconst CACHE_NAME = "nexora-public-v2";
+// nexora-public-v1 était l’ancien cache ; la version 2 force une actualisation complète.
+const CACHE_NAME = "nexora-public-v2";
 const CORE_URLS = [
  "./","./index.html","./methode.html","./documentaire-test.html","./offline.html",
  "./manifest.webmanifest","./icon.svg","./logo.svg","./zyveriq.css","./articles.json",
@@ -25,9 +26,11 @@ self.addEventListener("activate",event=>{
 self.addEventListener("fetch",event=>{
  const request=event.request;
  if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) return;
- // Les requêtes Range (lecture audio/vidéo) renvoient souvent HTTP 206 ; Cache API ne peut pas les stocker.\n if (request.headers.has("range")) { event.respondWith(fetch(request)); return; }
+ // Les requêtes Range (lecture audio/vidéo) renvoient souvent HTTP 206 ; Cache API ne peut pas les stocker.
+ if (request.headers.has("range")) { event.respondWith(fetch(request)); return; }
  const url=new URL(request.url),path=url.pathname.toLowerCase();
- // Ne pas mettre en cache les médias lourds ; extensions : ".mp3", ".mp4", ".webm", ".m4a", ".ogg", ".wav".\n if ([".mp3", ".mp4", ".webm", ".m4a", ".ogg", ".wav"].some(ext => path.endsWith(ext))) return;
+ // Ne pas mettre en cache les médias lourds ; extensions : ".mp3", ".mp4", ".webm", ".m4a", ".ogg", ".wav".
+ if ([".mp3", ".mp4", ".webm", ".m4a", ".ogg", ".wav"].some(ext => path.endsWith(ext))) return;
  if(path.includes("/.laboratoire_prive/"))return;
  const freshResource=request.mode === "navigate" ||[".json",".css",".svg",".html",".webmanifest"].some(ext=>path.endsWith(ext));
  if(freshResource){
