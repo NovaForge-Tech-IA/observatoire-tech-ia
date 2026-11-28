@@ -1,5 +1,101 @@
 [
   {
+    "id": "20261128T203252-a3c7ca75",
+    "date": "2026-11-28T20:32+00:00",
+    "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
+    "title": "Gaming et jeux vidéo : détails insuffisants dans les sources",
+    "summary": "Les résultats récupérés signalent une actualité liée à Gaming et jeux vidéo, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
+    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
+    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
+    "sources": [
+      {
+        "title": "KONKR Pocket ADVANCE ICE Blue : ce qui change (et ce qui reste identique) avec cette édition limitée",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 28 Nov 2026 17:00:23 +0000",
+        "description": "La GBA Glacier revisitée.",
+        "url": "https://fr.ign.com/ayaneo-konkr-pocket-advance/94322/konkr-pocket-advance-ice-blue-ce-qui-change-et-ce-qui-reste-identique-avec-cette-edition-limitee",
+        "source_type": "media"
+      },
+      {
+        "title": "Perdre ses six étoiles dans GTA 6 est censé être impossible, ce qui n'empêche pas les fans de tout tenter pour y arriver",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 28 Nov 2026 10:57:51 +0000",
+        "description": "Et quand on dit tout.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94323/perdre-ses-six-etoiles-dans-gta-6-est-cense-etre-impossible-ce-qui-nempeche-pas-les-fans-de-tout-ten",
+        "source_type": "media"
+      },
+      {
+        "title": "TRIMUI Brick Hammer Pro U : la console portable Android en série limitée enfin disponible",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 28 Nov 2026 05:11:27 +0000",
+        "description": "Du métal sous Android 15.",
+        "url": "https://fr.ign.com/trimui-brick-hammer-pro-u/94320/trimui-brick-hammer-pro-u-la-console-portable-android-en-serie-limitee-enfin-disponible",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Gaming and video games — general monitoring (backup research)",
+        "title": "Gaming and video games: insufficient details in sources",
+        "summary": "The retrieved results indicate news related to gaming and video games, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or modalities of the announcement. Refer to the original article and the organization’s press release before accepting details.",
+        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
+        "tip": "Read the original article and look for an official statement before sharing the information.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261128T203252-a3c7ca75-en.mp3"
+      },
+      "es": {
+        "theme": "Gaming y videojuegos — monitoreo general (búsqueda de respaldo)",
+        "title": "Gaming y videojuegos: detalles insuficientes en las fuentes",
+        "summary": "Los resultados recuperados indican noticias relacionadas con gaming y videojuegos, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
+        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
+        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261128T203252-a3c7ca75-es.mp3"
+      },
+      "de": {
+        "theme": "Gaming und Videospiele — allgemeine Überwachung (Backup-Forschung)",
+        "title": "Gaming und Videospiele: unzureichende Details in den Quellen",
+        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten im Zusammenhang mit Gaming und Videospielen hin, aber die verfügbaren Auszüge wiedergeben hauptsächlich die Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details übernehmen.",
+        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
+        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Mitteilung, bevor Sie die Information teilen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261128T203252-a3c7ca75-de.mp3"
+      },
+      "pt": {
+        "theme": "Gaming e videogames — monitoramento geral (pesquisa de backup)",
+        "title": "Gaming e videogames: detalhes insuficientes nas fontes",
+        "summary": "Os resultados recuperados indicam notícias relacionadas a gaming e videogames, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar detalhes.",
+        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
+        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261128T203252-a3c7ca75-pt.mp3"
+      },
+      "ar": {
+        "theme": "العاب الفيديو والـGaming — المراقبة العامة (البحث الاحتياطي)",
+        "title": "العاب الفيديو والـGaming: تفاصيل غير كافية في المصادر",
+        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالعاب الفيديو والـGaming، لكن المقتطفات المتاحة تعيد بشكل أساسي العناوين ولا توفر عناصر كافية لتأكيد نطاق أو تأثير أو نمط الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل اعتماد التفاصيل.",
+        "verdict": "المقتطفات المسترجعة غير كافية لتأكيد التفاصيل.",
+        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
+        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261128T203252-a3c7ca75-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏与电子游戏 — 一般监测（备份研究）",
+        "title": "游戏与电子游戏：来源信息不足",
+        "summary": "检索到的结果显示与游戏与电子游戏相关的新闻，但可用摘录主要复制标题，未提供足够信息来确认公告的范围、影响或方式。在接受细节之前，请参阅原始文章和相关组织的新闻稿。",
+        "verdict": "检索到的摘录不足以确认细节。",
+        "tip": "阅读原始文章并寻找官方声明后再分享信息。",
+        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261128T203252-a3c7ca75-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261128T203252-a3c7ca75.mp3"
+  },
+  {
     "id": "20261128T200949-47d9f88e",
     "date": "2026-11-28T20:09+00:00",
     "theme": "Technologies d’IA et innovations disruptives dans le gaming",
@@ -1722,92 +1818,5 @@
       }
     },
     "audio_url": "audio/20261122T125000-bab5acef.mp3"
-  },
-  {
-    "id": "20261122T103544-742b732c",
-    "date": "2026-11-22T10:35+00:00",
-    "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
-    "title": "GTA 6 : plantages PS5 et PNJ violents signalés",
-    "summary": "Des joueurs de GTA 6 ont rapporté des plantages sur PS5 accompagnés de l’erreur CE‑108255‑1, sans mise à jour officielle de Rockstar. Parallèlement, les PNJ du jeu semblent réagir de façon extrêmement violente, poussant certains joueurs à les éviter. Ces incidents n’ont pas encore été confirmés par les développeurs, et l’origine du bug reste inconnue. Les lecteurs intéressés par le lancement récent de GTA 6 doivent surveiller les futures communiqués de Rockstar.",
-    "verdict": "Incidents signalés sans confirmation officielle",
-    "tip": "Vérifier les mises à jour de Rockstar et les forums officiels pour des éclaircissements.",
-    "sources": [
-      {
-        "title": "Les joueurs de GTA 6 tombent sur des PNJ qui ripostent si violemment qu’il vaut sans doute mieux les laisser tranquilles",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sun, 22 Nov 2026 09:16:56 +0000",
-        "description": "Allons en paix.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94171/les-joueurs-de-gta-6-tombent-sur-des-pnj-qui-ripostent-si-violemment-quil-vaut-sans-doute-mieux-les",
-        "source_type": "media"
-      },
-      {
-        "title": "Des joueurs de GTA 6 signalent des plantages sur PS5 accompagnés de l’erreur CE-108255-1",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 21 Nov 2026 22:30:00 +0000",
-        "description": "Si vous voyez l'erreur CE-108255-1, ne l'approchez pas, et appelez la police.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94168/des-joueurs-de-gta-6-signalent-des-plantages-sur-ps5-accompagnes-de-lerreur-ce-108255-1",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261122T103544-742b732c.mp3",
-    "translations": {
-      "en": {
-        "theme": "Gaming and video games — general monitoring (backup research)",
-        "title": "GTA 6: PS5 crashes and violent NPCs reported",
-        "summary": "Players of GTA 6 have reported crashes on PS5 accompanied by the CE‑108255‑1 error, without an official Rockstar update. Meanwhile, the game's NPCs appear to react extremely violently, prompting some players to avoid them. These incidents have not yet been confirmed by the developers, and the origin of the bug remains unknown. Readers interested in the recent launch of GTA 6 should monitor future Rockstar statements.",
-        "verdict": "Incidents reported without official confirmation",
-        "tip": "Check Rockstar updates and official forums for clarification.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261122T103544-742b732c-en.mp3"
-      },
-      "es": {
-        "theme": "Gaming y videojuegos — monitoreo general (búsqueda de respaldo)",
-        "title": "GTA 6: se reportan fallos en PS5 y NPCs violentos",
-        "summary": "Los jugadores de GTA 6 han informado de caídas en PS5 acompañadas del error CE‑108255‑1, sin una actualización oficial de Rockstar. Mientras tanto, los NPC del juego parecen reaccionar de manera extremadamente violenta, lo que lleva a algunos jugadores a evitarlos. Estos incidentes aún no han sido confirmados por los desarrolladores y la causa del error sigue siendo desconocida. Los lectores interesados en el reciente lanzamiento de GTA 6 deben vigilar los futuros comunicados de Rockstar.",
-        "verdict": "Incidentes reportados sin confirmación oficial",
-        "tip": "Verifica las actualizaciones de Rockstar y los foros oficiales para aclaraciones.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261122T103544-742b732c-es.mp3"
-      },
-      "de": {
-        "theme": "Gaming und Videospiele — allgemeine Überwachung (Backup-Forschung)",
-        "title": "GTA 6: PS5-Abstürze und gewalttätige NPCs gemeldet",
-        "summary": "Spieler von GTA 6 haben Abstürze auf PS5 gemeldet, begleitet von dem Fehler CE‑108255‑1, ohne dass Rockstar offiziell ein Update veröffentlicht hat. Gleichzeitig scheinen die NPCs im Spiel extrem gewalttätig zu reagieren, was einige Spieler dazu veranlasst, sie zu meiden. Diese Vorfälle wurden noch nicht von den Entwicklern bestätigt, und die Ursache des Fehlers ist unbekannt. Leser, die an der jüngsten Veröffentlichung von GTA 6 interessiert sind, sollten zukünftige Mitteilungen von Rockstar beobachten.",
-        "verdict": "Gemeldete Vorfälle ohne offizielle Bestätigung",
-        "tip": "Überprüfen Sie Rockstar‑Updates und offizielle Foren auf Klarstellungen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261122T103544-742b732c-de.mp3"
-      },
-      "pt": {
-        "theme": "Jogos e videogames — monitoramento geral (pesquisa de backup)",
-        "title": "GTA 6: falhas no PS5 e NPCs violentos relatados",
-        "summary": "Jogadores de GTA 6 relataram falhas no PS5 acompanhadas do erro CE‑108255‑1, sem atualização oficial da Rockstar. Enquanto isso, os NPCs do jogo parecem reagir de forma extremamente violenta, levando alguns jogadores a evitá-los. Esses incidentes ainda não foram confirmados pelos desenvolvedores, e a origem do bug permanece desconhecida. Leitores interessados no recente lançamento de GTA 6 devem acompanhar os futuros comunicados da Rockstar.",
-        "verdict": "Incidentes relatados sem confirmação oficial",
-        "tip": "Verifique as atualizações da Rockstar e os fóruns oficiais para esclarecimentos.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261122T103544-742b732c-pt.mp3"
-      },
-      "ar": {
-        "theme": "الألعاب وألعاب الفيديو — المراقبة العامة (البحث الاحتياطي)",
-        "title": "GTA 6: تقارير عن تعطل PS5 وشخصيات غير لاعبة عنيفة",
-        "summary": "أبلغ لاعبو GTA 6 عن تعطل على PS5 مصحوبًا بخطأ CE‑108255‑1، دون تحديث رسمي من Rockstar. في الوقت نفسه، يبدو أن شخصيات غير اللاعبين في اللعبة تتفاعل بشكل عنيف للغاية، مما يدفع بعض اللاعبين إلى تجنبها. لم يتم تأكيد هذه الحوادث بعد من قبل المطورين، ولا تزال أصول الخطأ غير معروفة. يجب على القراء المهتمين بإطلاق GTA 6 الأخير مراقبة البيانات الصحفية المستقبلية من Rockstar.",
-        "verdict": "حوادث مُبلغ عنها دون تأكيد رسمي",
-        "tip": "تحقق من تحديثات Rockstar والمنتديات الرسمية للحصول على توضيحات.",
-        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261122T103544-742b732c-ar.mp3"
-      },
-      "zh": {
-        "theme": "游戏与视频游戏 — 一般监测（备份研究）",
-        "title": "GTA 6：报告PS5崩溃和暴力NPC",
-        "summary": "GTA 6玩家报告了PS5崩溃并伴随CE‑108255‑1错误，Rockstar尚未发布官方更新。与此同时，游戏中的NPC似乎表现出极端暴力行为，导致部分玩家避免与之互动。这些事件尚未得到开发者确认，错误来源仍不明。对GTA 6近期发布感兴趣的读者应关注Rockstar的后续公告。",
-        "verdict": "未得到官方确认的事件报告",
-        "tip": "请检查Rockstar更新和官方论坛以获取澄清。",
-        "ai_notice": "文章使用groq根据所示来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261122T103544-742b732c-zh.mp3"
-      }
-    }
   }
 ]
