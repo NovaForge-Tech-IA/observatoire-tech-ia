@@ -91,7 +91,7 @@ class DecoyHandler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         parsed = urlsplit(self.path)
         path = parsed.path[:160]
-        if self.headers.get("Host") != f"{HOST}:{PORT}":
+        if self.headers.get("Host") != f"{HOST}:{self.server.server_port}":
             self._reply(421, "Hôte refusé", "Cette simulation accepte uniquement son adresse locale officielle.")
             return
         if not _allowed("local-client", time.monotonic()):
@@ -110,7 +110,7 @@ class DecoyHandler(BaseHTTPRequestHandler):
 
     def do_POST(self) -> None:
         # Never read or save the submitted body; never accept credentials.
-        if self.headers.get("Host") != f"{HOST}:{PORT}":
+        if self.headers.get("Host") != f"{HOST}:{self.server.server_port}":
             self._reply(421, "Hôte refusé", "Cette simulation accepte uniquement son adresse locale officielle.")
             return
         _record(urlsplit(self.path).path[:160], "post_rejected")
