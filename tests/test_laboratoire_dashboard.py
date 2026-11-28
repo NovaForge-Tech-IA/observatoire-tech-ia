@@ -270,6 +270,25 @@ class LocalDashboardTests(unittest.TestCase):
                 self.assertEqual(result["score_percent"], 60)
                 self.assertEqual(len(atelier_produits.list_opportunities(Path(folder))), 1)
 
+    def test_rejects_untrusted_host_header_before_serving_local_token(self):
+        req = Request(
+            self.base + "/",
+            headers={"Host": "attacker.example:" + str(self.server.server_port)},
+        )
+        with self.assertRaises(HTTPError) as caught:
+            urlopen(req, timeout=3)
+        self.assertEqual(caught.exception.code, 421)
+        self.assertIn("Nom d'hôte refusé", caught.exception.read().decode())
+
+    def test_rejects_post_without_origin_header(self):
+        payload = {"mission": "Test", "agents": ["chercheur"], "max_duration_seconds": 60}
+        status, _, body = self.request(
+            "/api/missions", method="POST", payload=payload, origin=False
+        )
+        self.assertEqual(status, 403)
+        self.assertIn("Origine refusée", body.decode())
+        self.assertEqual(self.queue.list_missions(), [])
+
     def test_rejects_cross_origin_post(self):
         payload = {"mission": "Test", "agents": ["chercheur"], "max_duration_seconds": 60}
         req = Request(self.base + "/api/missions", data=json.dumps(payload).encode(),
