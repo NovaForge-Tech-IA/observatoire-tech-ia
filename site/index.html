@@ -87,21 +87,93 @@ footer{letter-spacing:.12em;line-height:1.8}
 @media(max-width:600px){.hero{padding:23px 19px}.hero:after{right:-35px;top:5%;opacity:.55}.hero h1{font-size:37px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
-.challenge-section{margin:34px 0 10px}.challenge-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.challenge-card{background:#fff;border:1px solid #e4e0d7;border-radius:12px;padding:16px;display:flex;flex-direction:column;min-height:205px}.challenge-number{font-size:10px;letter-spacing:.12em;color:#55745f;font-weight:800}.challenge-card h3{font:500 18px Georgia,serif;margin:12px 0 7px}.challenge-card p{font-size:12px;line-height:1.65;color:#62695f;flex:1}.challenge-card button,.challenge-footer button{border:1px solid #55745f;background:#f0f4ee;color:#304a36;border-radius:8px;padding:9px 11px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}.challenge-card button[aria-pressed="true"]{background:#dcebdd}.challenge-score{font-size:13px;color:#55745f;white-space:nowrap}.challenge-rank{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0 4px;padding:12px 14px;border:1px solid #dce2d7;border-radius:10px;background:#f5f6f0;font-size:11px;color:#62695f}.challenge-rank strong{font:500 17px Georgia,serif;color:#294b38}.challenge-rank span:last-child{margin-left:auto}.challenge-footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:11px;color:#62695f}.challenge-footer span:first-child{font-weight:800;color:#405e46}.challenge-footer span:nth-child(2){flex:1}.challenge-footer button{padding:6px 9px}.challenge-footer .challenge-import-label{border:1px solid #55745f;background:#f0f4ee;color:#304a36;border-radius:8px;padding:6px 9px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}@media(max-width:700px){.challenge-grid{grid-template-columns:1fr}.challenge-card{min-height:0}}</style>
+.challenge-section{margin:34px 0 10px}.challenge-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.challenge-card{background:#fff;border:1px solid #e4e0d7;border-radius:12px;padding:16px;display:flex;flex-direction:column;min-height:205px}.challenge-number{font-size:10px;letter-spacing:.12em;color:#55745f;font-weight:800}.challenge-card h3{font:500 18px Georgia,serif;margin:12px 0 7px}.challenge-card p{font-size:12px;line-height:1.65;color:#62695f;flex:1}.challenge-card button,.challenge-footer button{border:1px solid #55745f;background:#f0f4ee;color:#304a36;border-radius:8px;padding:9px 11px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}.challenge-card button[aria-pressed="true"]{background:#dcebdd}.challenge-score{font-size:13px;color:#55745f;white-space:nowrap}.challenge-rank{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0 4px;padding:12px 14px;border:1px solid #dce2d7;border-radius:10px;background:#f5f6f0;font-size:11px;color:#62695f}.challenge-rank strong{font:500 17px Georgia,serif;color:#294b38}.challenge-rank span:last-child{margin-left:auto}.challenge-footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:11px;color:#62695f}.challenge-footer span:first-child{font-weight:800;color:#405e46}.challenge-footer span:nth-child(2){flex:1}.challenge-footer button{padding:6px 9px}.challenge-footer .challenge-import-label{border:1px solid #55745f;background:#f0f4ee;color:#304a36;border-radius:8px;padding:6px 9px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}@media(max-width:700px){.challenge-grid{grid-template-columns:1fr}.challenge-card{min-height:0}}
+/* Navigation simplifiée NEXORA : interface sobre, lisible et adaptée au mobile. */
+:root{color-scheme:dark;--bg:#212121;--panel:#2b2b2b;--panel2:#303030;--line:#3a3a3a;--text:#f4f4f4;--muted:#b4b4b4;--cyan:#d7d7d7;--violet:#aaa;--green:#8bc49a}
+body{background:var(--bg);color:var(--text)}
+.shell{grid-template-columns:238px minmax(0,1fr)}
+aside{background:#171717;border-right:1px solid #303030;padding:20px 12px;z-index:5}
+.brand{padding:4px 10px 24px;gap:11px}
+.logo{width:34px;height:34px;border-radius:10px;background:#303030;color:#fff;font-family:inherit;font-size:18px}
+.logo:after{display:none}
+.brand strong{font-family:inherit;font-size:14px;letter-spacing:.08em;color:#fff}
+.brand small{font-size:10px;color:#a6a6a6;letter-spacing:.02em}
+.navlabel{padding:8px 12px;color:#888;font-size:10px}
+.nav{display:flex;flex-direction:column;gap:3px}
+.nav a{padding:11px 12px;border-radius:9px;color:#d1d1d1;font-size:13px;margin:0;gap:12px}
+.nav a:hover,.nav a.active{background:#2b2b2b;color:#fff;box-shadow:none}
+.nav a.active{outline:1px solid #3a3a3a}
+.nav i{font-size:16px;color:#aaa}
+.nav-divider{height:1px;background:#333;margin:12px 8px}
+.sidebottom{display:none}
+main{max-width:1050px;padding:24px clamp(18px,4vw,48px) 55px}
+.topbar{margin-bottom:24px;padding-bottom:14px;border-bottom:1px solid #353535}
+.crumb{color:#aaa}
+.language-label{color:#bbb}
+#language{background:#2b2b2b;color:#eee;border-color:#444}
+.live{background:#26352a;border-color:#3d5a43;color:#b8e3c1}
+.hero{padding:25px 0 28px;border:0;border-bottom:1px solid #383838;border-radius:0;background:transparent;box-shadow:none;margin-bottom:24px}
+.hero:after{display:none}
+.hero .eyebrow{color:#aaa}
+.hero h1{font-family:inherit;font-weight:600;font-size:clamp(28px,4vw,40px);letter-spacing:-.035em;line-height:1.15}
+.hero p{color:#c1c1c1;font-size:14px;line-height:1.7}
+.btn{background:#303030;color:#eee;border:1px solid #484848;border-radius:9px}
+.btn.primary{background:#f2f2f2;color:#202020;border-color:#f2f2f2}
+.btn:hover{box-shadow:none}
+.featuregrid{display:none!important}
+.sectionhead{margin:28px 0 14px}
+.sectionhead h2{font-family:inherit;font-weight:600;font-size:19px;color:#f5f5f5}
+.sectionhead p{color:#aaa}
+.article-tools{background:#292929;border-color:#404040;border-radius:11px}
+.article-tools label{color:#ddd}
+.article-tools input,.article-tools select{background:#353535;color:#f5f5f5;border-color:#505050}
+.article{background:#292929;border:1px solid #3d3d3d;border-radius:12px;box-shadow:none;border-top:1px solid #3d3d3d}
+.article h3{font-family:inherit;font-size:16px;font-weight:600;color:#f4f4f4}
+.article p{color:#c2c2c2}
+.article .meta{color:#bcbcbc}
+.article a{color:#d7d7d7;text-decoration:underline;text-underline-offset:3px}
+.article audio{max-width:100%}
+.feature{background:#292929;border-color:#3d3d3d;box-shadow:none;border-radius:12px}
+.feature h3{font-family:inherit;font-weight:600}
+.feature p{color:#c2c2c2}
+.challenge-card,.challenge-rank{background:#292929;border-color:#3d3d3d;color:#eee}
+.challenge-card p,.challenge-local-note{color:#bbb}
+.challenge-card button,.challenge-footer button,.challenge-import-label{background:#383838;color:#eee;border:1px solid #505050;border-radius:8px}
+.notice{background:#302d25;border-color:#514a39;color:#e3d5b3}
+footer{color:#888}
+@media(max-width:900px){
+ .shell{grid-template-columns:minmax(0,1fr)}
+ aside{position:sticky;top:0;height:auto;padding:10px 14px;background:#171717}
+ .brand{padding:0 4px 8px}
+ .nav{display:flex;flex-direction:row;overflow-x:auto;gap:4px;margin-top:4px;padding-bottom:2px}
+ .nav a{white-space:nowrap;padding:9px 11px;font-size:12px}
+ .nav-divider{width:1px;height:25px;flex:0 0 1px;margin:5px 5px}
+ .navlabel{display:none}
+ main{padding-top:18px}
+}
+@media(max-width:600px){
+ .topbar{align-items:flex-start}
+ .hero{padding:18px 0 22px}
+ .hero h1{font-size:31px}
+ .hero-actions{margin-top:14px}
+ .articlegrid{grid-template-columns:1fr}
+}
+
+</style>
 </head>
 <body>
 <div class="shell">
 <aside>
 <div class="brand"><div class="logo">N</div><div><strong>NEXORA</strong><small>TECHNOLOGIE · IA · JEUX VIDÉO</small></div></div>
 <div class="navlabel" data-i18n="navLabel">LE MÉDIA</div>
-<nav class="nav">
+<nav class="nav" aria-label="Navigation principale">
 <a class="active" href="#accueil"><i>⌂</i><span data-i18n="home">Accueil</span></a>
-<a href="#publications"><i>◉</i><span data-i18n="news">Actualités</span></a>
+<a href="#publications"><i>⌕</i><span data-i18n="news">Actualités</span></a>
 <a href="#documentaires"><i>▶</i><span data-i18n="docs">Documentaires</span></a>
-<a href="./ville-demo.html"><i>▦</i><span data-i18n="simulation">Simulation</span></a>
 <a href="#challenges"><i>★</i><span data-i18n="challengesNav">Défis</span></a>
-<a href="./methode.html"><i>≋</i><span data-i18n="methodology">Méthode</span></a>
+<div class="nav-divider" aria-hidden="true"></div>
 <a href="./atelier.html"><i>✦</i><span data-i18n="atelierNav">Atelier</span></a>
+<a href="./methode.html"><i>≋</i><span data-i18n="methodology">Méthode</span></a>
 <a href="./espace.html"><i>⌘</i><span data-i18n="controlNav">Pilotage</span></a>
 </nav>
 <div class="sidebottom"><b data-i18n="independent">Média indépendant</b><p data-i18n="sideDescription">Des publications consacrées à la technologie, à l’intelligence artificielle et au jeu vidéo.</p></div>
