@@ -1,5 +1,5 @@
 "use strict";
-// nexora-public-v1 était l’ancien cache ; la version Zyveriq ci-dessous force une actualisation complète.\nconst CACHE_NAME = "nexora-public-v1";
+// nexora-public-v1 était l’ancien cache ; la version 2 force une actualisation complète.\nconst CACHE_NAME = "nexora-public-v2";
 const CORE_URLS = [
  "./","./index.html","./methode.html","./documentaire-test.html","./offline.html",
  "./manifest.webmanifest","./icon.svg","./logo.svg","./zyveriq.css","./articles.json",
@@ -18,7 +18,7 @@ self.addEventListener("install",event=>{
 self.addEventListener("activate",event=>{
  event.waitUntil((async()=>{
   const names=await caches.keys();
-  await Promise.all(names.filter(name=>name.startsWith("nexora-public-")||name.startsWith("zyveriq-public-")&&name!==CACHE_NAME).map(name=>caches.delete(name)));
+  await Promise.all(names.filter(name => (name.startsWith("nexora-public-") || name.startsWith("zyveriq-public-")) && name !== CACHE_NAME).map(name=>caches.delete(name)));
   await self.clients.claim();
  })());
 });
