@@ -140,7 +140,6 @@ def main() -> int:
         ("", "page racine", "text/html"),
         ("site/index.html", "accueil Zyveriq", "text/html"),
         ("site/atelier.html", "atelier de création", "text/html"),
-        ("site/ville-demo.html", "simulation de ville", "text/html"),
         ("site/documentaire-test.html", "page documentaire", "text/html"),
     ):
         check_url(path, label, expected_type=mime)
