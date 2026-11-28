@@ -1,5 +1,45 @@
 [
   {
+    "id": "20261128T203531-1ba5b3c9",
+    "date": "2026-11-28T20:35+00:00",
+    "theme": "Innovation et IA dans le gaming et au-delà",
+    "title": "Innovation et IA dans le gaming et au-delà : détails insuffisants dans les sources",
+    "summary": "Les résultats récupérés signalent une actualité liée à Innovation et IA dans le gaming et au-delà, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
+    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
+    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
+    "sources": [
+      {
+        "title": "KONKR Pocket ADVANCE ICE Blue : ce qui change (et ce qui reste identique) avec cette édition limitée",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 28 Nov 2026 17:00:23 +0000",
+        "description": "La GBA Glacier revisitée.",
+        "url": "https://fr.ign.com/ayaneo-konkr-pocket-advance/94322/konkr-pocket-advance-ice-blue-ce-qui-change-et-ce-qui-reste-identique-avec-cette-edition-limitee",
+        "source_type": "media"
+      },
+      {
+        "title": "Perdre ses six étoiles dans GTA 6 est censé être impossible, ce qui n'empêche pas les fans de tout tenter pour y arriver",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 28 Nov 2026 10:57:51 +0000",
+        "description": "Et quand on dit tout.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94323/perdre-ses-six-etoiles-dans-gta-6-est-cense-etre-impossible-ce-qui-nempeche-pas-les-fans-de-tout-ten",
+        "source_type": "media"
+      },
+      {
+        "title": "TRIMUI Brick Hammer Pro U : la console portable Android en série limitée enfin disponible",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 28 Nov 2026 05:11:27 +0000",
+        "description": "Du métal sous Android 15.",
+        "url": "https://fr.ign.com/trimui-brick-hammer-pro-u/94320/trimui-brick-hammer-pro-u-la-console-portable-android-en-serie-limitee-enfin-disponible",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "audio_url": "audio/20261128T203531-1ba5b3c9.mp3"
+  },
+  {
     "id": "20261128T203252-a3c7ca75",
     "date": "2026-11-28T20:32+00:00",
     "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
@@ -1731,92 +1771,5 @@
       }
     },
     "audio_url": "audio/20261122T125109-d0073e4b.mp3"
-  },
-  {
-    "id": "20261122T125000-bab5acef",
-    "date": "2026-11-22T12:50+00:00",
-    "theme": "GTA VI — lancement et premiers retours vérifiés",
-    "title": "GTA VI : premiers plantages et comportements violents signalés sur PS5",
-    "summary": "Depuis son lancement, GTA VI fait l’objet de retours mitigés : certains joueurs sur PS5 rencontrent l’erreur CE‑108255‑1 et des plantages, tandis que d’autres décrivent des PNJ réagissant de façon extrêmement violente. Ces incidents, rapportés par IGN France, restent à confirmer par des tests indépendants, et l’ampleur exacte des dysfonctionnements demeure incertaine. Les joueurs attendent donc des mises à jour de Rockstar pour stabiliser le titre.",
-    "verdict": "Les premières impressions sont mitigées, avec des problèmes techniques signalés mais sans preuve définitive de leur portée.",
-    "tip": "Surveillez les futures mises à jour de Rockstar et les retours de la communauté pour confirmer l’étendue des problèmes.",
-    "sources": [
-      {
-        "title": "Les joueurs de GTA 6 tombent sur des PNJ qui ripostent si violemment qu’il vaut sans doute mieux les laisser tranquilles",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sun, 22 Nov 2026 09:16:56 +0000",
-        "description": "Allons en paix.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94171/les-joueurs-de-gta-6-tombent-sur-des-pnj-qui-ripostent-si-violemment-quil-vaut-sans-doute-mieux-les",
-        "source_type": "media"
-      },
-      {
-        "title": "Des joueurs de GTA 6 signalent des plantages sur PS5 accompagnés de l’erreur CE-108255-1",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 21 Nov 2026 22:30:00 +0000",
-        "description": "Si vous voyez l'erreur CE-108255-1, ne l'approchez pas, et appelez la police.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94168/des-joueurs-de-gta-6-signalent-des-plantages-sur-ps5-accompagnes-de-lerreur-ce-108255-1",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "GTA VI — launch and verified early feedback",
-        "title": "GTA VI: Initial crashes and violent behavior reported on PS5",
-        "summary": "Since its launch, GTA VI has received mixed feedback: some PS5 players encounter the CE‑108255‑1 error and crashes, while others report NPCs reacting with extreme violence. These incidents, reported by IGN France, remain to be confirmed by independent testing, and the exact extent of the malfunctions is uncertain. Players are therefore awaiting Rockstar updates to stabilize the title.",
-        "verdict": "First impressions are mixed, with technical issues reported but no definitive proof of their scope.",
-        "tip": "Keep an eye on future Rockstar updates and community feedback to confirm the extent of the problems.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261122T125000-bab5acef-en.mp3"
-      },
-      "es": {
-        "theme": "GTA VI — lanzamiento y primeros comentarios verificados",
-        "title": "GTA VI: primeros fallos y comportamientos violentos reportados en PS5",
-        "summary": "Desde su lanzamiento, GTA VI ha recibido comentarios mixtos: algunos jugadores de PS5 encuentran el error CE‑108255‑1 y fallos, mientras que otros describen a los NPC reaccionando con violencia extrema. Estos incidentes, reportados por IGN France, aún deben confirmarse mediante pruebas independientes, y la magnitud exacta de los fallos sigue siendo incierta. Los jugadores esperan actualizaciones de Rockstar para estabilizar el título.",
-        "verdict": "Las primeras impresiones son mixtas, con problemas técnicos reportados pero sin prueba definitiva de su alcance.",
-        "tip": "Mantente atento a las futuras actualizaciones de Rockstar y a los comentarios de la comunidad para confirmar la magnitud de los problemas.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261122T125000-bab5acef-es.mp3"
-      },
-      "de": {
-        "theme": "GTA VI — Start und verifizierte erste Rückmeldungen",
-        "title": "GTA VI: Erste Abstürze und gemeldete gewalttätiges Verhalten auf PS5",
-        "summary": "Seit seinem Start erhält GTA VI gemischte Rückmeldungen: Einige PS5-Spieler stoßen auf den Fehler CE‑108255‑1 und Abstürze, während andere berichten, dass NPCs extrem gewalttätig reagieren. Diese Vorfälle, gemeldet von IGN France, müssen noch durch unabhängige Tests bestätigt werden, und das genaue Ausmaß der Fehlfunktionen bleibt ungewiss. Spieler erwarten daher Rockstar-Updates, um das Spiel zu stabilisieren.",
-        "verdict": "Erste Eindrücke sind gemischt, mit gemeldeten technischen Problemen, aber ohne endgültigen Beweis für deren Umfang.",
-        "tip": "Behalte zukünftige Rockstar-Updates und Community-Feedback im Auge, um das Ausmaß der Probleme zu bestätigen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261122T125000-bab5acef-de.mp3"
-      },
-      "pt": {
-        "theme": "GTA VI — lançamento e primeiros retornos verificados",
-        "title": "GTA VI: primeiros travamentos e comportamentos violentos relatados no PS5",
-        "summary": "Desde o seu lançamento, o GTA VI tem recebido feedback misto: alguns jogadores no PS5 encontram o erro CE‑108255‑1 e travamentos, enquanto outros descrevem NPCs reagindo com violência extrema. Esses incidentes, relatados pela IGN France, ainda precisam ser confirmados por testes independentes, e a extensão exata das falhas permanece incerta. Os jogadores aguardam atualizações da Rockstar para estabilizar o título.",
-        "verdict": "As primeiras impressões são mistas, com problemas técnicos relatados, mas sem prova definitiva de sua extensão.",
-        "tip": "Fique atento às futuras atualizações da Rockstar e ao feedback da comunidade para confirmar a extensão dos problemas.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261122T125000-bab5acef-pt.mp3"
-      },
-      "ar": {
-        "theme": "GTA VI — الإطلاق وردود الفعل الأولية المُتحققة",
-        "title": "GTA VI: الانهيارات الأولية والسلوك العنيف المبلغ عنه على PS5",
-        "summary": "منذ إطلاقه، تلقت GTA VI تعليقات مختلطة: يواجه بعض لاعبي PS5 خطأ CE‑108255‑1 وانهيارات، بينما يصف آخرون NPC يتصرفون بعنف شديد. هذه الحوادث، التي أبلغ عنها IGN France، لا تزال بحاجة إلى تأكيد من خلال اختبارات مستقلة، ويظل مدى الخطأ غير مؤكد. ينتظر اللاعبون تحديثات Rockstar لتثبيت اللعبة.",
-        "verdict": "الانطباعات الأولى مختلطة، مع وجود مشاكل تقنية مُبلغ عنها ولكن دون دليل نهائي على نطاقها.",
-        "tip": "تابع تحديثات Rockstar المستقبلية وتعليقات المجتمع لتأكيد مدى المشكلات.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261122T125000-bab5acef-ar.mp3"
-      },
-      "zh": {
-        "theme": "GTA VI — 上线与已验证的初步反馈",
-        "title": "GTA VI：PS5 上的首次崩溃与暴力行为报告",
-        "summary": "自上线以来，GTA VI 收到混合反馈：一些 PS5 玩家遇到 CE‑108255‑1 错误和崩溃，而其他玩家则描述 NPC 以极端暴力方式反应。这些事件由 IGN France 报告，仍需通过独立测试确认，故障的确切范围仍不确定。玩家正在等待 Rockstar 的更新以稳定游戏。",
-        "verdict": "初步印象混合，已报告技术问题，但尚无确凿证据证明其范围。",
-        "tip": "关注 Rockstar 的未来更新和社区反馈，以确认问题的范围。",
-        "ai_notice": "文章使用 groq 根据所列来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261122T125000-bab5acef-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261122T125000-bab5acef.mp3"
   }
 ]
