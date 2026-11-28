@@ -48,7 +48,7 @@ self.addEventListener("fetch", event => {
         const cached = await caches.match(request);
         if (cached) return cached;
         return (await caches.match("./offline.html")) || new Response(
-          "NEXORA est hors ligne. Ouvre une page déjà consultée lorsque la connexion revient.",
+          "Zyveriq est hors ligne. Ouvre une page déjà consultée lorsque la connexion revient.",
           {status: 503, headers: {"Content-Type": "text/plain; charset=utf-8"}}
         );
       }
