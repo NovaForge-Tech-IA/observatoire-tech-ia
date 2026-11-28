@@ -81,3 +81,30 @@ aside{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;back
 .brand-lockup:hover .brand-mark,.brand-lockup:focus-visible .brand-mark{transform:none!important;filter:none!important;opacity:.88}
 .brand-word{transition:opacity .2s ease!important}
 .brand-lockup:hover .brand-word{letter-spacing:inherit!important;transform:none!important;opacity:.88}
+
+
+/* Réglage final des mouvements : visibles, fluides et compatibles tactile. */
+.brand-mark{animation:zy-mark-breathe 5.8s ease-in-out infinite!important;transform-origin:50% 50%;filter:drop-shadow(0 5px 7px rgba(64,93,230,.16))!important;transition:transform .35s ease,filter .35s ease!important}
+@media(hover:hover) and (pointer:fine){
+ .brand-lockup:hover .brand-mark{transform:perspective(500px) rotateY(15deg) rotateX(-8deg) translateY(-2px)!important;filter:drop-shadow(0 9px 10px rgba(64,93,230,.25))!important}
+}
+.zy-reveal{opacity:0;transform:perspective(950px) translateY(28px) rotateX(7deg) scale(.985);transform-origin:50% 0;transition:opacity .7s ease,transform .75s cubic-bezier(.18,.72,.2,1)!important;backface-visibility:hidden}
+.zy-reveal.zy-visible{opacity:1;transform:perspective(950px) translateY(0) rotateX(0) scale(1)}
+.zy-depth{transform:perspective(1000px) rotateX(var(--zy-rx,0deg)) rotateY(var(--zy-ry,0deg)) translateZ(0);transform-style:preserve-3d;transition:transform .32s cubic-bezier(.2,.7,.2,1),box-shadow .32s ease!important}
+.zy-depth:hover{box-shadow:0 18px 38px rgba(25,42,76,.14)!important}
+.zy-depth.zy-tap{transform:perspective(900px) rotateX(2deg) rotateY(-2deg) translateY(-3px) scale(.995);box-shadow:0 15px 28px rgba(25,42,76,.16)!important}
+@keyframes zy-mark-breathe{0%,100%{transform:translateY(0) rotateZ(0)}50%{transform:translateY(-2px) rotateZ(.6deg)}}
+@media(prefers-reduced-motion:reduce){
+ .brand-mark{animation:none!important}
+ .zy-reveal{opacity:1!important;transform:none!important;transition:none!important}
+ .zy-depth,.zy-depth.zy-tap{transform:none!important;transition:none!important}
+}
+.method-page{background:var(--zy-bg)!important;color:var(--zy-ink)!important}
+.method-page main{max-width:980px!important;padding:26px 18px 64px!important}
+.method-page .hero,.method-page .note{background:var(--zy-surface)!important;color:var(--zy-ink)!important;border:1px solid var(--zy-line)!important;box-shadow:var(--zy-shadow)}
+.method-page p,.method-page li{font-size:17px!important;line-height:1.85!important;color:var(--zy-ink)!important;opacity:1!important}
+.method-page .eyebrow{color:var(--zy-muted)!important}
+.method-page h1,.method-page h2{color:var(--zy-ink)!important;line-height:1.25!important}
+.method-page .cards{gap:18px!important}
+.method-page .note{padding:20px!important;border-radius:14px!important}
+@media(prefers-color-scheme:dark){.method-page .hero,.method-page .note{background:var(--zy-surface)!important;color:var(--zy-ink)!important}}
