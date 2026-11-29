@@ -348,3 +348,17 @@ Ce contrôle valide la qualité du commit et son déploiement. Il ne signifie pa
 - La page est disponible en sept langues, mémorise le choix de langue et utilise le RTL en arabe. Elle est ajoutée au cache PWA des pages essentielles.
 - Le centre explique explicitement les limites qui restent réelles : défis et rang local uniquement, laboratoire privé sur ordinateur local, pas d'agents cloud permanents, ville fictive. Il donne accès au guide Linux du laboratoire sans exposer son API locale.
 - Cette modification améliore l'accès et l'auto-diagnostic en un seul ensemble ; elle ne crée pas un hébergement privé, un classement mondial ou un serveur 24 h/24.
+
+
+## Travail en cours — catalogue mondial des langues (29 novembre 2026)
+
+Une branche de travail `feat/zyveriq-world-language-catalog` et la PR brouillon #31 ont été créées. Ce lot n'est pas fusionné et n'est pas encore publié.
+
+- Nouvelle page `site/langues.html` avec recherche et filtres par territoire, langue et statut.
+- Jeu de données `site/data/world-languages.json` dérivé de Unicode CLDR : 257 entrées territoire, 1 630 associations territoire-langue et 798 codes langue distincts. Les 257 entrées comprennent des pays et des territoires ; elles ne doivent pas être présentées comme 257 pays.
+- Noms français ajoutés à partir de `common/main/fr.xml` : 181 noms de territoires localisés et 523 codes langue distincts avec un nom français. Les autres noms utilisent le libellé CLDR anglais comme solution de repli ; ce point reste à améliorer.
+- Provenance, révisions CLDR et licence Unicode indiquées dans le JSON et sur la page.
+- La page est liée depuis la navigation et ajoutée au cache de la PWA.
+- Contrôle structurel effectué via analyse du JSON : parsing valide, 257 codes de territoire uniques, aucun territoire ou langue sans code/nom, aucun pourcentage hors de 0–100, aucun doublon de code territoire.
+- Les workflows GitHub Actions de tests et d'analyse sont lancés sur la PR ; leurs résultats finaux doivent être vérifiés avant toute fusion.
+- Limites restantes : CLDR n'est pas un recensement exhaustif ni une détermination juridique des langues nationales ; un classement séparé des 15 langues les plus parlées en 2026 a été ajouté, avec les estimations de locuteurs totaux (L1 + L2) et la source Ethnologue 2026 relayée par Visual Capitalist ; la traduction française n'est pas complète pour toutes les entrées ; aucun des changements de cette branche n'est en production.
