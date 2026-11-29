@@ -16,6 +16,62 @@ function responseHeaders(origin) {
   return headers;
 }
 
+function jsonError(error, status, headers) {
+  return Response.json({ ok: false, error }, { status, headers });
+}
+
+async function listChallenges(url, env, headers) {
+  const rawLimit = url.searchParams.get("limit");
+  const limit = rawLimit === null ? 20 : Number(rawLimit);
+  if (!Number.isInteger(limit) || limit < 1 || limit > 50) {
+    return jsonError("invalid_limit", 400, headers);
+  }
+
+  const theme = (url.searchParams.get("theme") || "").trim();
+  if (theme.length > 40 || /[\u0000-\u001f]/.test(theme)) {
+    return jsonError("invalid_theme", 400, headers);
+  }
+
+  const now = new Date().toISOString();
+  const conditions = [
+    "status = 'open'",
+    "starts_at <= ?",
+    "ends_at >= ?"
+  ];
+  const values = [now, now];
+  if (theme) {
+    conditions.push("theme = ?");
+    values.push(theme);
+  }
+  values.push(limit);
+
+  try {
+    const result = await env.DB.prepare(
+      `SELECT id, title, description, theme, difficulty, points, starts_at, ends_at
+       FROM challenges
+       WHERE ${conditions.join(" AND ")}
+       ORDER BY starts_at ASC, id ASC
+       LIMIT ?`
+    ).bind(...values).all();
+
+    const items = (result.results || []).map((item) => ({
+      id: item.id,
+      title: item.title,
+      description: item.description,
+      theme: item.theme,
+      difficulty: item.difficulty,
+      points: item.points,
+      starts_at: item.starts_at,
+      ends_at: item.ends_at
+    }));
+
+    return Response.json({ ok: true, count: items.length, items }, { headers });
+  } catch (error) {
+    console.error("Challenge catalogue query failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -33,17 +89,18 @@ export default {
     }
 
     if (request.method !== "GET") {
-      return Response.json({ ok: false, error: "method_not_allowed" }, {
-        status: 405,
-        headers: { ...headers, Allow: "GET, OPTIONS" }
+      return jsonError("method_not_allowed", 405, {
+        ...headers,
+        Allow: "GET, OPTIONS"
       });
     }
 
+    if (url.pathname === "/v1/challenges") {
+      return listChallenges(url, env, headers);
+    }
+
     if (url.pathname !== "/" && url.pathname !== "/health") {
-      return Response.json({ ok: false, error: "not_found" }, {
-        status: 404,
-        headers
-      });
+      return jsonError("not_found", 404, headers);
     }
 
     let database = "unavailable";
@@ -51,7 +108,7 @@ export default {
       await env.DB.prepare("SELECT 1 AS ok").first();
       database = "connected";
     } catch (error) {
-      console.error("D1 health check failed", error);
+      console.error("D1 health check failed");
     }
 
     return Response.json({
@@ -59,7 +116,7 @@ export default {
       service: "Zyveriq API",
       status: "online",
       database,
-      version: "0.1.0"
+      version: "0.2.0"
     }, {
       status: database === "connected" ? 200 : 503,
       headers
