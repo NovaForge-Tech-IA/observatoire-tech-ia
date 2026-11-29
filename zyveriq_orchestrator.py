@@ -6,9 +6,8 @@ aucun accès aux agents externes. Il prépare des tâches structurées et vérif
 from __future__ import annotations
 
 from datetime import UTC, datetime
-from urllib.parse import urlparse
 from typing import Any
-
+from urllib.parse import urlparse
 
 MAX_TEXT = 12_000
 MAX_SOURCES = 20
