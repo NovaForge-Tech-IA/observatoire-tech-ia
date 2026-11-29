@@ -65,7 +65,10 @@ class SpecializedFeedTests(unittest.TestCase):
         for publisher in ("Melvynx", "SystemIA", "MrDreamax", "SONNY COURT",
                           "Ludo Salenne", "Tina Huang", "Benjamin Code", "Kevin Stratvert"):
             self.assertEqual(PUBLISHER_TYPES[publisher.casefold()], "createur")
-        creator_urls = [url for name, url in FEEDS["ai"] if name in {"SystemIA", "MrDreamax", "SONNY COURT"}]
+        creator_urls = [
+            url for name, url in FEEDS["ai"]
+            if name in {"SystemIA", "MrDreamax", "SONNY COURT"}
+        ]
         self.assertEqual(len(creator_urls), 3)
         self.assertTrue(all("channel_id=UC" in url for url in creator_urls))
 
