@@ -1679,7 +1679,63 @@
       }
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261122T151104-0c96991e.mp3"
+    "audio_url": "audio/20261122T151104-0c96991e.mp3",
+    "translations": {
+      "en": {
+        "theme": "Artificial Intelligence News",
+        "title": "OpenAI Strengthens Model Security and Tests GPT‑6 Astra",
+        "summary": "OpenAI unveiled a layered approach to counter adversarial distillation, combining training, guardrails, detection, and sanctions, but its effectiveness remains to be tested in real-world conditions. Meanwhile, the pre‑launch version of GPT‑6 Astra showed, according to internal evaluations, gains in source coverage, citation relevance, and presentation quality for financial research at Hebbia, requiring independent testing. These developments underscore the focus on model robustness and reliability.",
+        "verdict": "The information comes directly from OpenAI statements; no independent evidence is yet available.",
+        "tip": "The results of GPT‑6 Astra stem from internal assessments; overall performance remains to be confirmed by external tests.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261122T151104-0c96991e-en.mp3"
+      },
+      "es": {
+        "theme": "Noticias de Inteligencia Artificial",
+        "title": "OpenAI refuerza la seguridad de los modelos y prueba GPT‑6 Astra",
+        "summary": "OpenAI presentó un enfoque en capas para contrarrestar la destilación adversaria, combinando entrenamiento, salvaguardas, detección y sanciones, pero su eficacia aún debe probarse en condiciones reales. Paralelamente, la versión pre‑lanzamiento de GPT‑6 Astra mostró, según evaluaciones internas, mejoras en la cobertura de fuentes, relevancia de citas y calidad de presentación para la investigación financiera en Hebbia, requiriendo pruebas independientes. Estos desarrollos subrayan la atención a la robustez y fiabilidad de los modelos.",
+        "verdict": "La información proviene directamente de los comunicados de OpenAI; aún no hay evidencia independiente.",
+        "tip": "Los resultados de GPT‑6 Astra provienen de evaluaciones internas; el rendimiento general sigue sin confirmarse mediante pruebas externas.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261122T151104-0c96991e-es.mp3"
+      },
+      "de": {
+        "theme": "Künstliche Intelligenz Nachrichten",
+        "title": "OpenAI stärkt die Sicherheit von Modellen und testet GPT‑6 Astra",
+        "summary": "OpenAI hat einen mehrschichtigen Ansatz zur Bekämpfung von adversarialer Destillation vorgestellt, der Training, Guardrails, Erkennung und Sanktionen kombiniert, dessen Wirksamkeit jedoch noch in realen Bedingungen getestet werden muss. Gleichzeitig zeigte die Vorab-Version von GPT‑6 Astra laut internen Bewertungen Verbesserungen bei der Quellenabdeckung, der Relevanz von Zitaten und der Präsentationsqualität für die Finanzforschung bei Hebbia, was unabhängige Tests erfordert. Diese Entwicklungen unterstreichen die Betonung von Robustheit und Zuverlässigkeit der Modelle.",
+        "verdict": "Die Informationen stammen direkt aus den OpenAI‑Pressemitteilungen; es liegen noch keine unabhängigen Beweise vor.",
+        "tip": "Die Ergebnisse von GPT‑6 Astra stammen aus internen Bewertungen; die Gesamtleistung muss noch durch externe Tests bestätigt werden.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261122T151104-0c96991e-de.mp3"
+      },
+      "pt": {
+        "theme": "Notícias de Inteligência Artificial",
+        "title": "OpenAI reforça a segurança dos modelos e testa GPT‑6 Astra",
+        "summary": "OpenAI revelou uma abordagem em camadas para combater a destilação adversária, combinando treinamento, guardrails, detecção e sanções, mas sua eficácia ainda precisa ser testada em condições reais. Paralelamente, a versão pré-lançamento do GPT‑6 Astra mostrou, segundo avaliações internas, ganhos em cobertura de fontes, relevância de citações e qualidade de apresentação para pesquisa financeira na Hebbia, exigindo testes independentes. Esses desenvolvimentos destacam a atenção à robustez e confiabilidade dos modelos.",
+        "verdict": "As informações vêm diretamente dos comunicados da OpenAI; ainda não há evidências independentes disponíveis.",
+        "tip": "Os resultados do GPT‑6 Astra são provenientes de avaliações internas; o desempenho geral ainda precisa ser confirmado por testes externos.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261122T151104-0c96991e-pt.mp3"
+      },
+      "ar": {
+        "theme": "أخبار الذكاء الاصطناعي",
+        "title": "أوبن إيه آي يعزز أمان النماذج ويختبر GPT‑6 Astra",
+        "summary": "أعلنت أوبن إيه آي عن نهج متعدد الطبقات لمكافحة التقطير العدائي، يجمع بين التدريب، الحواجز، الاكتشاف والعقوبات، لكن فعاليته لا تزال بحاجة إلى اختبار في ظروف واقعية. في الوقت نفسه، أظهرت النسخة قبل الإطلاق من GPT‑6 Astra، وفقًا لتقييمات داخلية، تحسينات في تغطية المصادر، ملاءمة الاقتباسات وجودة العرض للبحوث المالية في هبيبيا، ما يتطلب اختبارات مستقلة. تسلط هذه التطورات الضوء على التركيز على قوة وموثوقية النماذج.",
+        "verdict": "المعلومات تأتي مباشرة من بيانات أوبن إيه آي؛ لا توجد أدلة مستقلة بعد.",
+        "tip": "نتائج GPT‑6 Astra مستمدة من تقييمات داخلية؛ لا تزال الأداء العام بحاجة إلى تأكيد من اختبارات خارجية.",
+        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261122T151104-0c96991e-ar.mp3"
+      },
+      "zh": {
+        "theme": "人工智能新闻",
+        "title": "OpenAI加强模型安全并测试GPT‑6 Astra",
+        "summary": "OpenAI公布了一种分层方法来对抗对抗性蒸馏，结合训练、护栏、检测和制裁，但其有效性仍需在真实条件下测试。与此同时，GPT‑6 Astra的预发布版本据内部评估显示，在源覆盖、引用相关性和财务研究呈现质量方面有所提升，需进行独立测试。这些发展凸显了对模型稳健性和可靠性的关注。",
+        "verdict": "信息直接来自OpenAI的公告；尚无独立证据。",
+        "tip": "GPT‑6 Astra的结果来自内部评估；总体性能仍需外部测试确认。",
+        "ai_notice": "文章使用groq根据所列来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261122T151104-0c96991e-zh.mp3"
+      }
+    }
   },
   {
     "id": "20261122T134028-f6494c0f",
@@ -1797,6 +1853,62 @@
       }
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261122T133939-202ab2c3.mp3"
+    "audio_url": "audio/20261122T133939-202ab2c3.mp3",
+    "translations": {
+      "en": {
+        "theme": "Innovation and AI in gaming and beyond",
+        "title": "Crashes and violent NPCs in GTA 6 on PS5",
+        "summary": "GTA 6 players have reported crashes on PS5 accompanied by the CE‑108255‑1 error, with no official explanation. Some also report that NPCs react too violently, but no confirmed evidence exists. These incidents raise questions about software stability and security, yet the short‑, medium‑ or long‑term impact on the gaming experience remains uncertain.",
+        "verdict": "Incidents reported without official confirmation",
+        "tip": "Monitor Rockstar updates and community feedback for more clarity.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "audio_url": "audio/20261122T133939-202ab2c3-en.mp3"
+      },
+      "es": {
+        "theme": "Innovación e IA en los videojuegos y más allá",
+        "title": "Caídas y NPCs violentos en GTA 6 en PS5",
+        "summary": "Los jugadores de GTA 6 han reportado caídas en PS5 acompañadas del error CE‑108255‑1, sin explicación oficial. Algunos también informan que los NPCs reaccionan de forma demasiado violenta, pero no existe evidencia confirmada. Estos incidentes plantean preguntas sobre la estabilidad del software y la seguridad, aunque el impacto a corto, medio o largo plazo en la experiencia de juego sigue siendo incierto.",
+        "verdict": "Incidentes reportados sin confirmación oficial",
+        "tip": "Supervisa las actualizaciones de Rockstar y los comentarios de la comunidad para mayor claridad.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261122T133939-202ab2c3-es.mp3"
+      },
+      "de": {
+        "theme": "Innovation und KI im Gaming und darüber hinaus",
+        "title": "Abstürze und gewalttätige NPCs in GTA 6 auf PS5",
+        "summary": "GTA 6-Spieler haben Abstürze auf PS5 gemeldet, begleitet von dem Fehler CE‑108255‑1, ohne offizielle Erklärung. Einige berichten auch, dass NPCs zu gewalttätig reagieren, jedoch gibt es keine bestätigten Beweise. Diese Vorfälle werfen Fragen zur Softwarestabilität und Sicherheit auf, während die kurz-, mittel- oder langfristige Auswirkung auf das Spielerlebnis ungewiss bleibt.",
+        "verdict": "Gemeldete Vorfälle ohne offizielle Bestätigung",
+        "tip": "Beobachte Rockstar-Updates und Community-Feedback für mehr Klarheit.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261122T133939-202ab2c3-de.mp3"
+      },
+      "pt": {
+        "theme": "Inovação e IA em jogos e além",
+        "title": "Falhas e NPCs violentos em GTA 6 no PS5",
+        "summary": "Jogadores de GTA 6 relataram falhas no PS5 acompanhadas do erro CE‑108255‑1, sem explicação oficial. Alguns também relatam que os NPCs reagem de forma excessivamente violenta, mas não há evidências confirmadas. Esses incidentes levantam questões sobre a estabilidade do software e a segurança, mas o impacto a curto, médio ou longo prazo na experiência de jogo permanece incerto.",
+        "verdict": "Incidentes relatados sem confirmação oficial",
+        "tip": "Monitore as atualizações da Rockstar e os comentários da comunidade para mais clareza.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261122T133939-202ab2c3-pt.mp3"
+      },
+      "ar": {
+        "theme": "الابتكار والذكاء الاصطناعي في الألعاب وما بعدها",
+        "title": "انهيارات وشخصيات غير قابلة للعب عنيفة في GTA 6 على PS5",
+        "summary": "أبلغ لاعبو GTA 6 عن انهيارات على PS5 مصحوبة بخطأ CE‑108255‑1، دون شرح رسمي. كما يذكر بعضهم أن الشخصيات غير القابلة للعب تتفاعل بشكل عنيف للغاية، لكن لا توجد أدلة مؤكدة. تثير هذه الحوادث تساؤلات حول استقرار البرنامج والأمان، بينما يظل تأثيرها على المدى القصير أو المتوسط أو الطويل على تجربة اللعب غير مؤكد.",
+        "verdict": "حوادث مُبلغ عنها دون تأكيد رسمي",
+        "tip": "راقب تحديثات Rockstar وتعليقات المجتمع لمزيد من الوضوح.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261122T133939-202ab2c3-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏及其他领域的创新与人工智能",
+        "title": "GTA 6在PS5上出现崩溃和暴力NPC",
+        "summary": "GTA 6玩家报告在PS5上出现崩溃，并伴随CE‑108255‑1错误，官方尚未给出解释。一些玩家还报告NPC反应过于暴力，但尚无确凿证据。这些事件引发了关于软件稳定性和安全性的疑问，短期、中期或长期对游戏体验的影响仍不确定。",
+        "verdict": "已报告事件但未得到官方确认",
+        "tip": "关注Rockstar的更新和社区反馈以获取更多信息。",
+        "ai_notice": "本文使用groq根据所列来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261122T133939-202ab2c3-zh.mp3"
+      }
+    }
   }
 ]
