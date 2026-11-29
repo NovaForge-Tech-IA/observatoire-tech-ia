@@ -60,11 +60,14 @@ class SpecializedFeedTests(unittest.TestCase):
     def test_curated_creator_channels_are_configured(self):
         ai_publishers = [publisher for publisher, _ in FEEDS["ai"]]
         programming_publishers = {publisher for publisher, _ in FEEDS["programming"]}
-        self.assertEqual(ai_publishers[:3], ["Melvynx", "Ludo Salenne", "Tina Huang"])
+        self.assertEqual(ai_publishers[0], "Melvynx")
         self.assertTrue({"Benjamin Code", "Kevin Stratvert"}.issubset(programming_publishers))
-        for publisher in ("Melvynx", "Ludo Salenne", "Tina Huang",
-                          "Benjamin Code", "Kevin Stratvert"):
+        for publisher in ("Melvynx", "SystemIA", "MrDreamax", "SONNY COURT",
+                          "Ludo Salenne", "Tina Huang", "Benjamin Code", "Kevin Stratvert"):
             self.assertEqual(PUBLISHER_TYPES[publisher.casefold()], "createur")
+        creator_urls = [url for name, url in FEEDS["ai"] if name in {"SystemIA", "MrDreamax", "SONNY COURT"}]
+        self.assertEqual(len(creator_urls), 3)
+        self.assertTrue(all("channel_id=UC" in url for url in creator_urls))
 
     @patch("sources_specialisees.requests.get")
     def test_programming_theme_prioritizes_creator_feeds(self, mock_get):
