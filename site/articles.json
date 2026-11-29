@@ -1,5 +1,36 @@
 [
   {
+    "id": "20261129T175340-4082e89f",
+    "date": "2026-11-29T17:53+00:00",
+    "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
+    "title": "Gaming et jeux vidéo : détails chiffrés non confirmés",
+    "summary": "Les sources consultées mentionnent Gaming et jeux vidéo, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
+    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
+    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
+    "sources": [
+      {
+        "title": "TRIMUI Brick Hammer Pro U : la console portable Android en série limitée enfin disponible",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 28 Nov 2026 05:11:27 +0000",
+        "description": "Du métal sous Android 15.",
+        "url": "https://fr.ign.com/trimui-brick-hammer-pro-u/94320/trimui-brick-hammer-pro-u-la-console-portable-android-en-serie-limitee-enfin-disponible",
+        "source_type": "media"
+      },
+      {
+        "title": "Black Friday 2026 : nos meilleures offres jeux vidéo, consoles et accessoires gaming",
+        "publisher": "L'Éclaireur Fnac",
+        "domain": "news.google.com",
+        "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "description": "Black Friday 2026 : nos meilleures offres jeux vidéo, consoles et accessoires gaming    L'Éclaireur Fnac",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHYxWkIyazRVWjF6eVZzZVNMeVFuUFdyUll5VFhHLWNCMGxnd3ZQMDFneVdtakFkdU4yZzFVMGRLMW9RRjA3aDlaYzd0NU05dnlPdGVrUjUybVBMaDBkSUVRZ2R2VXFKTkdzQWY1bVJ6U2FOU1hraFd1azI4UU9XMGRnV0pHZFlSWXFUdmNRSmhLRHo1M3ZvOGpuUWJZejFaV3dnNlM1bmRlOERrSm12bXlpQy1fMlhrR3lMS3JRWXZHdldHMjE4?oc=5",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "audio_url": "audio/20261129T175340-4082e89f.mp3"
+  },
+  {
     "id": "20261129T174328-22f4e018",
     "date": "2026-11-29T17:43+00:00",
     "theme": "Sécurité numérique",
@@ -1814,92 +1845,5 @@
       }
     },
     "audio_url": "audio/20261122T134028-f6494c0f.mp3"
-  },
-  {
-    "id": "20261122T133939-202ab2c3",
-    "date": "2026-11-22T13:39+00:00",
-    "theme": "Innovation et IA dans le gaming et au-delà",
-    "title": "Plantages et PNJ violents dans GTA 6 sur PS5",
-    "summary": "Des joueurs de GTA 6 ont signalé des plantages sur PS5 accompagnés de l’erreur CE‑108255‑1, sans explication officielle. Certains rapportent également que les PNJ réagissent de façon trop violente, mais aucune preuve confirmée n’existe. Ces incidents soulèvent des questions de stabilité logicielle et de sécurité, mais l’impact à court, moyen ou long terme sur l’expérience de jeu reste incertain.",
-    "verdict": "Incidents signalés sans confirmation officielle",
-    "tip": "Surveillez les mises à jour de Rockstar et les retours de la communauté pour plus de clarté.",
-    "sources": [
-      {
-        "title": "Des joueurs de GTA 6 signalent des plantages sur PS5 accompagnés de l’erreur CE-108255-1",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 21 Nov 2026 22:30:00 +0000",
-        "description": "Si vous voyez l'erreur CE-108255-1, ne l'approchez pas, et appelez la police.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94168/des-joueurs-de-gta-6-signalent-des-plantages-sur-ps5-accompagnes-de-lerreur-ce-108255-1",
-        "source_type": "media"
-      },
-      {
-        "title": "Les joueurs de GTA 6 tombent sur des PNJ qui ripostent si violemment qu’il vaut sans doute mieux les laisser tranquilles",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sun, 22 Nov 2026 09:16:56 +0000",
-        "description": "Allons en paix.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94171/les-joueurs-de-gta-6-tombent-sur-des-pnj-qui-ripostent-si-violemment-quil-vaut-sans-doute-mieux-les",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261122T133939-202ab2c3.mp3",
-    "translations": {
-      "en": {
-        "theme": "Innovation and AI in gaming and beyond",
-        "title": "Crashes and violent NPCs in GTA 6 on PS5",
-        "summary": "GTA 6 players have reported crashes on PS5 accompanied by the CE‑108255‑1 error, with no official explanation. Some also report that NPCs react too violently, but no confirmed evidence exists. These incidents raise questions about software stability and security, yet the short‑, medium‑ or long‑term impact on the gaming experience remains uncertain.",
-        "verdict": "Incidents reported without official confirmation",
-        "tip": "Monitor Rockstar updates and community feedback for more clarity.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
-        "audio_url": "audio/20261122T133939-202ab2c3-en.mp3"
-      },
-      "es": {
-        "theme": "Innovación e IA en los videojuegos y más allá",
-        "title": "Caídas y NPCs violentos en GTA 6 en PS5",
-        "summary": "Los jugadores de GTA 6 han reportado caídas en PS5 acompañadas del error CE‑108255‑1, sin explicación oficial. Algunos también informan que los NPCs reaccionan de forma demasiado violenta, pero no existe evidencia confirmada. Estos incidentes plantean preguntas sobre la estabilidad del software y la seguridad, aunque el impacto a corto, medio o largo plazo en la experiencia de juego sigue siendo incierto.",
-        "verdict": "Incidentes reportados sin confirmación oficial",
-        "tip": "Supervisa las actualizaciones de Rockstar y los comentarios de la comunidad para mayor claridad.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261122T133939-202ab2c3-es.mp3"
-      },
-      "de": {
-        "theme": "Innovation und KI im Gaming und darüber hinaus",
-        "title": "Abstürze und gewalttätige NPCs in GTA 6 auf PS5",
-        "summary": "GTA 6-Spieler haben Abstürze auf PS5 gemeldet, begleitet von dem Fehler CE‑108255‑1, ohne offizielle Erklärung. Einige berichten auch, dass NPCs zu gewalttätig reagieren, jedoch gibt es keine bestätigten Beweise. Diese Vorfälle werfen Fragen zur Softwarestabilität und Sicherheit auf, während die kurz-, mittel- oder langfristige Auswirkung auf das Spielerlebnis ungewiss bleibt.",
-        "verdict": "Gemeldete Vorfälle ohne offizielle Bestätigung",
-        "tip": "Beobachte Rockstar-Updates und Community-Feedback für mehr Klarheit.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261122T133939-202ab2c3-de.mp3"
-      },
-      "pt": {
-        "theme": "Inovação e IA em jogos e além",
-        "title": "Falhas e NPCs violentos em GTA 6 no PS5",
-        "summary": "Jogadores de GTA 6 relataram falhas no PS5 acompanhadas do erro CE‑108255‑1, sem explicação oficial. Alguns também relatam que os NPCs reagem de forma excessivamente violenta, mas não há evidências confirmadas. Esses incidentes levantam questões sobre a estabilidade do software e a segurança, mas o impacto a curto, médio ou longo prazo na experiência de jogo permanece incerto.",
-        "verdict": "Incidentes relatados sem confirmação oficial",
-        "tip": "Monitore as atualizações da Rockstar e os comentários da comunidade para mais clareza.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261122T133939-202ab2c3-pt.mp3"
-      },
-      "ar": {
-        "theme": "الابتكار والذكاء الاصطناعي في الألعاب وما بعدها",
-        "title": "انهيارات وشخصيات غير قابلة للعب عنيفة في GTA 6 على PS5",
-        "summary": "أبلغ لاعبو GTA 6 عن انهيارات على PS5 مصحوبة بخطأ CE‑108255‑1، دون شرح رسمي. كما يذكر بعضهم أن الشخصيات غير القابلة للعب تتفاعل بشكل عنيف للغاية، لكن لا توجد أدلة مؤكدة. تثير هذه الحوادث تساؤلات حول استقرار البرنامج والأمان، بينما يظل تأثيرها على المدى القصير أو المتوسط أو الطويل على تجربة اللعب غير مؤكد.",
-        "verdict": "حوادث مُبلغ عنها دون تأكيد رسمي",
-        "tip": "راقب تحديثات Rockstar وتعليقات المجتمع لمزيد من الوضوح.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261122T133939-202ab2c3-ar.mp3"
-      },
-      "zh": {
-        "theme": "游戏及其他领域的创新与人工智能",
-        "title": "GTA 6在PS5上出现崩溃和暴力NPC",
-        "summary": "GTA 6玩家报告在PS5上出现崩溃，并伴随CE‑108255‑1错误，官方尚未给出解释。一些玩家还报告NPC反应过于暴力，但尚无确凿证据。这些事件引发了关于软件稳定性和安全性的疑问，短期、中期或长期对游戏体验的影响仍不确定。",
-        "verdict": "已报告事件但未得到官方确认",
-        "tip": "关注Rockstar的更新和社区反馈以获取更多信息。",
-        "ai_notice": "本文使用groq根据所列来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261122T133939-202ab2c3-zh.mp3"
-      }
-    }
   }
 ]
