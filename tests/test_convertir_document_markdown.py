@@ -49,5 +49,66 @@ class DocumentConversionValidationTests(unittest.TestCase):
         self.assertEqual(target.read_text(encoding="utf-8"), "keep this")
 
 
+class DocumentConversionExecutionTests(DocumentConversionValidationTests):
+    def _install_fake_markitdown(self, convert):
+        import sys
+        from types import SimpleNamespace
+        from unittest.mock import patch
+
+        fake_module = SimpleNamespace(
+            MarkItDown=lambda: SimpleNamespace(convert_local=convert)
+        )
+        patcher = patch.dict(sys.modules, {"markitdown": fake_module})
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def test_converts_local_document_and_writes_utf8_markdown(self):
+        source = self.root / "rapport.txt"
+        source.write_text("texte source", encoding="utf-8")
+        self._install_fake_markitdown(
+            lambda path: type("Result", (), {"markdown": "# Résultat é\u00e9"})()
+        )
+
+        target = converter.convert_document(source, self.output)
+
+        self.assertEqual(target.read_text(encoding="utf-8"), "# Résultat é\u00e9")
+        self.assertEqual(target.parent, self.output.resolve())
+
+    def test_rejects_empty_extraction_without_creating_output(self):
+        source = self.root / "rapport.txt"
+        source.write_text("texte source", encoding="utf-8")
+        self._install_fake_markitdown(
+            lambda path: type("Result", (), {"markdown": "  "})()
+        )
+
+        with self.assertRaisesRegex(RuntimeError, "Aucun contenu"):
+            converter.convert_document(source, self.output)
+
+        self.assertFalse((self.output / "rapport.md").exists())
+
+    def test_propagates_converter_failure_without_partial_markdown(self):
+        source = self.root / "rapport.txt"
+        source.write_text("texte source", encoding="utf-8")
+
+        def fail(path):
+            raise RuntimeError("conversion impossible")
+
+        self._install_fake_markitdown(fail)
+        with self.assertRaisesRegex(RuntimeError, "conversion impossible"):
+            converter.convert_document(source, self.output)
+
+        self.assertFalse((self.output / "rapport.md").exists())
+
+    def test_rejects_non_string_markdown_result(self):
+        source = self.root / "rapport.txt"
+        source.write_text("texte source", encoding="utf-8")
+        self._install_fake_markitdown(
+            lambda path: type("Result", (), {"markdown": None})()
+        )
+
+        with self.assertRaisesRegex(RuntimeError, "Aucun contenu"):
+            converter.convert_document(source, self.output)
+
+
 if __name__ == "__main__":
     unittest.main()
