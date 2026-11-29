@@ -1,0 +1,110 @@
+/* Zyveriq — signature visuelle : lumineuse, nette et cohérente */
+:root{
+ color-scheme:light dark;
+ --zy-bg:#f7f8fc;--zy-surface:#ffffff;--zy-surface-2:#eef1f8;--zy-line:#e1e6f0;
+ --zy-ink:#17243a;--zy-muted:#59677d;--zy-accent:#405de6;--zy-accent-hover:#304bd0;
+ --zy-highlight:#ff765f;--zy-shadow:0 12px 34px rgba(27,43,78,.075);
+ font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--zy-bg)!important;color:var(--zy-ink)!important}
+a{color:var(--zy-accent)}
+.brand-lockup{display:inline-flex;align-items:center;gap:12px;color:inherit;text-decoration:none;font-weight:750;letter-spacing:.035em}
+.brand-mark{width:42px;height:42px;display:block;flex:none}
+.brand-word{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:19px;font-weight:780;letter-spacing:-.045em;color:var(--zy-ink)}
+header,aside,.card,.feature,.article,.stat,.challenge-card,section,.sidebottom,.notice,.check,.hero,.top{
+ background:var(--zy-surface)!important;color:var(--zy-ink)!important;border-color:var(--zy-line)!important;
+}
+aside{background:var(--zy-surface)!important}
+p,small,.lead,.muted,.article p,.feature p{color:var(--zy-muted)!important}
+h1,h2,h3{color:var(--zy-ink)!important;letter-spacing:-.025em}
+button,.btn{background:var(--zy-accent)!important;color:#fff!important;border:1px solid var(--zy-accent)!important;border-radius:11px;transition:background .18s ease,transform .18s ease}
+button:hover,.btn:hover{background:var(--zy-accent-hover)!important;transform:translateY(-1px)}
+input,select,textarea{background:var(--zy-surface)!important;color:var(--zy-ink)!important;border:1px solid var(--zy-line)!important;border-radius:10px}
+.article-tools{background:var(--zy-surface-2)!important;border-color:var(--zy-line)!important}
+.article-tools label{color:var(--zy-muted)!important}
+.article{box-shadow:var(--zy-shadow)!important}
+.nav a:hover,.nav a.active{background:var(--zy-surface-2)!important;color:var(--zy-ink)!important}
+.brand strong,.brand-word{color:var(--zy-ink)!important}
+footer{color:var(--zy-muted)!important}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--zy-accent) 48%,transparent);outline-offset:3px}
+@media(prefers-color-scheme:dark){
+ :root{
+  --zy-bg:#171b26;--zy-surface:#202635;--zy-surface-2:#293246;--zy-line:#39445a;
+  --zy-ink:#f2f5fc;--zy-muted:#b8c2d5;--zy-accent:#91a5ff;--zy-accent-hover:#a9b8ff;
+  --zy-highlight:#ff927f;--zy-shadow:0 14px 36px rgba(0,0,0,.2);
+ }
+ body{background:var(--zy-bg)!important;color:var(--zy-ink)!important}
+ a{color:#aab8ff}
+ button,.btn{background:#526bdc!important;color:#fff!important;border-color:#526bdc!important}
+ .nav a{color:var(--zy-muted)!important}
+ .nav a:hover,.nav a.active{background:#303a50!important;color:#fff!important}
+ .live{background:#29364e!important;color:#c5d0ff!important;border-color:#47577a!important}
+ .dot{background:#9eafff!important}
+ .hero{background:linear-gradient(125deg,#263149,#202b40)!important}
+ .feature,.article,.stat,.challenge-card,.sidebottom{background:#222b3c!important}
+ .notice{background:#40352e!important;color:#ffe0c5!important}
+ .article-tools{background:#293246!important}
+ .article-tools label,.article p,.feature p,.lead,p,small{color:var(--zy-muted)!important}
+ .empty{color:var(--zy-muted)!important;border-color:var(--zy-line)!important}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+
+/* Micro-interactions : profondeur légère, sans mouvement agressif */
+.brand-lockup{perspective:700px}
+.brand-mark{transform-style:preserve-3d;animation:zy-mark-float 6.5s ease-in-out infinite;filter:drop-shadow(0 5px 8px rgba(64,93,230,.16));transition:transform .45s cubic-bezier(.2,.8,.2,1),filter .45s ease}
+.brand-lockup:hover .brand-mark,.brand-lockup:focus-visible .brand-mark{transform:rotateY(18deg) rotateX(-9deg) translateY(-2px);filter:drop-shadow(0 9px 13px rgba(64,93,230,.24))}
+.brand-word{transition:letter-spacing .35s ease,transform .35s ease}
+.brand-lockup:hover .brand-word{letter-spacing:-.025em;transform:translateX(2px)}
+.zy-reveal{opacity:0;transform:translateY(13px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.75,.25,1)}
+.zy-reveal.zy-visible{opacity:1;transform:translateY(0)}
+.zy-depth{transform:perspective(900px) rotateX(var(--zy-rx,0deg)) rotateY(var(--zy-ry,0deg)) translateZ(0);transition:transform .28s ease,box-shadow .28s ease}
+.zy-depth:hover{box-shadow:var(--zy-shadow)}
+button,.btn,.nav a,.tile{transition:transform .22s ease,box-shadow .22s ease,background-color .22s ease,border-color .22s ease}
+button:hover,.btn:hover,.tile:hover{transform:translateY(-2px)}
+@keyframes zy-mark-float{0%,100%{transform:translateY(0) rotateZ(0)}50%{transform:translateY(-2px) rotateZ(1.2deg)}}
+@media(hover:none),(pointer:coarse){.zy-depth{transform:none!important}.zy-reveal{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.brand-mark,.zy-reveal,.zy-depth,button,.btn,.nav a,.tile{animation:none!important;transition:none!important;transform:none!important;opacity:1!important}}
+
+
+/* Lisibilité : le contenu reste net, sans texte derrière un flou décoratif. */
+aside{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:var(--zy-surface)!important}
+.feature:after{display:none!important}
+.feature h3,.feature p,.feature .btn{position:relative;z-index:2}
+.feature p{font-size:15px!important;line-height:1.75!important}
+.article p{font-size:15px!important;line-height:1.75!important}
+
+/* Logo calme : aucune oscillation permanente ni rotation 3D. */
+.brand-mark{animation:none!important;transform:none!important;filter:none!important;transition:opacity .2s ease!important}
+.brand-lockup:hover .brand-mark,.brand-lockup:focus-visible .brand-mark{transform:none!important;filter:none!important;opacity:.88}
+.brand-word{transition:opacity .2s ease!important}
+.brand-lockup:hover .brand-word{letter-spacing:inherit!important;transform:none!important;opacity:.88}
+
+
+/* Réglage final des mouvements : visibles, fluides et compatibles tactile. */
+.brand-mark{animation:zy-mark-breathe 5.8s ease-in-out infinite!important;transform-origin:50% 50%;filter:drop-shadow(0 5px 7px rgba(64,93,230,.16))!important;transition:transform .35s ease,filter .35s ease!important}
+@media(hover:hover) and (pointer:fine){
+ .brand-lockup:hover .brand-mark{transform:perspective(500px) rotateY(15deg) rotateX(-8deg) translateY(-2px)!important;filter:drop-shadow(0 9px 10px rgba(64,93,230,.25))!important}
+}
+.zy-reveal{opacity:0;transform:perspective(950px) translateY(28px) rotateX(7deg) scale(.985);transform-origin:50% 0;transition:opacity .7s ease,transform .75s cubic-bezier(.18,.72,.2,1)!important;backface-visibility:hidden}
+.zy-reveal.zy-visible{opacity:1;transform:perspective(950px) translateY(0) rotateX(0) scale(1)}
+.zy-depth{transform:perspective(1000px) rotateX(var(--zy-rx,0deg)) rotateY(var(--zy-ry,0deg)) translateZ(0);transform-style:preserve-3d;transition:transform .32s cubic-bezier(.2,.7,.2,1),box-shadow .32s ease!important}
+.zy-depth:hover{box-shadow:0 18px 38px rgba(25,42,76,.14)!important}
+.zy-depth.zy-tap{transform:perspective(900px) rotateX(2deg) rotateY(-2deg) translateY(-3px) scale(.995);box-shadow:0 15px 28px rgba(25,42,76,.16)!important}
+@keyframes zy-mark-breathe{0%,100%{transform:translateY(0) rotateZ(0)}50%{transform:translateY(-2px) rotateZ(.6deg)}}
+@media(prefers-reduced-motion:reduce){
+ .brand-mark{animation:none!important}
+ .zy-reveal{opacity:1!important;transform:none!important;transition:none!important}
+ .zy-depth,.zy-depth.zy-tap{transform:none!important;transition:none!important}
+}
+.method-page{background:var(--zy-bg)!important;color:var(--zy-ink)!important}
+.method-page main{max-width:980px!important;padding:26px 18px 64px!important}
+.method-page .hero,.method-page .note{background:var(--zy-surface)!important;color:var(--zy-ink)!important;border:1px solid var(--zy-line)!important;box-shadow:var(--zy-shadow)}
+.method-page p,.method-page li{font-size:17px!important;line-height:1.85!important;color:var(--zy-ink)!important;opacity:1!important}
+.method-page .eyebrow{color:var(--zy-muted)!important}
+.method-page h1,.method-page h2{color:var(--zy-ink)!important;line-height:1.25!important}
+.method-page .cards{gap:18px!important}
+.method-page .note{padding:20px!important;border-radius:14px!important}
+@media(prefers-color-scheme:dark){.method-page .hero,.method-page .note{background:var(--zy-surface)!important;color:var(--zy-ink)!important}}

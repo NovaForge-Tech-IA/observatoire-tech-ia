@@ -1,0 +1,102 @@
+name: Usine IA Tech & Gaming 24-7
+
+on:
+  schedule:
+    - cron: '0 9,18 * * *'
+    - cron: '0 14 * * 2'
+  push:
+    branches: [main]
+    paths:
+      - "main.py"
+      - "ai_providers.py"
+      - "sources_specialisees.py"
+      - "agent_gardien.py"
+      - "gouvernement.py"
+      - "healthcheck.py"
+      - "tests/test_gouvernement.py"
+      - "tests/test_healthcheck.py"
+      - "tests/test_main.py"
+      - "tests/test_sources_specialisees.py"
+      - "site/articles.json"
+      - "site/index.html"
+      - "gestionnaire_missions.py"
+      - "orchestrateur.py"
+      - "tests/test_ai_providers.py"
+      - "tests/test_orchestrateur.py"
+      - "tests/test_gestionnaire_missions.py"
+      - "requirements.txt"
+      - ".github/workflows/robot.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication-depot
+  cancel-in-progress: false
+
+jobs:
+  generer-et-publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v6
+      - name: Installer Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Installer les dépendances
+        run: |
+          python -m pip install --disable-pip-version-check --upgrade pip
+          pip install --disable-pip-version-check -r requirements.txt
+      - name: Vérifier la syntaxe et les tests
+        run: |
+          python -m compileall -q .
+          python -m unittest discover -s tests -v
+          python healthcheck.py
+          python -c "import json; json.load(open('themes.json', encoding='utf-8')); json.load(open('site/articles.json', encoding='utf-8')); print('Fichiers JSON valides')"
+      - name: Générer les données de la ville virtuelle
+        run: python gouvernement.py
+      - name: Générer et publier un article sans écraser les changements concurrents
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          HF_API_KEY: ${{ secrets.HF_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          GROQ_MODEL: ${{ vars.GROQ_MODEL || 'openai/gpt-oss-20b' }}
+          HF_MODEL: ${{ vars.HF_MODEL || 'Qwen/Qwen2.5-7B-Instruct' }}
+          AI_PROVIDER_ORDER: ${{ vars.AI_PROVIDER_ORDER || 'groq' }}
+        run: |
+          if [ -z "$GROQ_API_KEY" ] && [ -z "$HF_API_KEY" ] && [ -z "$HF_TOKEN" ]; then
+            echo "::error::Configure au moins un secret IA : GROQ_API_KEY ou HF_API_KEY/HF_TOKEN."
+            exit 1
+          fi
+          git config user.name "Usine IA Tech & Gaming"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            echo "Publication : tentative $attempt/3"
+            git fetch origin main
+            git reset --hard origin/main
+            git clean -fd site/audio
+            mkdir -p site/audio
+            python main.py
+            python healthcheck.py
+            touch journal_conformite_legale.txt
+            for path in site/articles.json site/audio memoire_tech.txt .theme-index journal_conformite_legale.txt; do
+              if [ -e "$path" ]; then git add -A -- "$path"; fi
+            done
+            if git diff --cached --quiet; then
+              echo "Aucun changement à enregistrer."
+              exit 0
+            fi
+            git commit -m "Publication automatique d'un article IA"
+            if git push origin HEAD:main; then
+              echo "Publication enregistrée."
+              exit 0
+            fi
+            echo "::warning::La branche main a changé pendant la publication ; nouvelle tentative sur la dernière version."
+          done
+          echo "::error::Publication impossible après trois tentatives."
+          exit 1
