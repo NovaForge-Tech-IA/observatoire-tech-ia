@@ -1,0 +1,2 @@
+# Dépendances facultatives, à installer dans un environnement isolé.
+markitdown[pdf,docx,pptx,xlsx]
