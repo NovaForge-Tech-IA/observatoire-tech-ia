@@ -1,0 +1,101 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import worker from "../src/index.js";
+
+const ORIGIN = "https://ahmedgeu1277-tech.github.io";
+
+function envWithDatabase(result = { ok: 1 }) {
+  return {
+    DB: {
+      prepare(query) {
+        assert.equal(query, "SELECT 1 AS ok");
+        return {
+          async first() {
+            if (result instanceof Error) throw result;
+            return result;
+          }
+        };
+      }
+    }
+  };
+}
+
+test("health responds with connected database and safe headers", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/health", {
+      headers: { Origin: ORIGIN }
+    }),
+    envWithDatabase()
+  );
+
+  assert.equal(response.status, 200);
+  assert.equal(response.headers.get("Access-Control-Allow-Origin"), ORIGIN);
+  assert.equal(response.headers.get("Cache-Control"), "no-store");
+  assert.equal(response.headers.get("X-Content-Type-Options"), "nosniff");
+  assert.equal(response.headers.get("Referrer-Policy"), "no-referrer");
+  assert.deepEqual(await response.json(), {
+    ok: true,
+    service: "Zyveriq API",
+    status: "online",
+    database: "connected",
+    version: "0.1.0"
+  });
+});
+
+test("health reports database outage without leaking internal error", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/health"),
+    envWithDatabase(new Error("private database detail"))
+  );
+
+  assert.equal(response.status, 503);
+  const body = await response.json();
+  assert.equal(body.ok, false);
+  assert.equal(body.database, "unavailable");
+  assert.equal(JSON.stringify(body).includes("private database detail"), false);
+});
+
+test("unknown routes return JSON 404", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/private"),
+    envWithDatabase()
+  );
+  assert.equal(response.status, 404);
+  assert.deepEqual(await response.json(), { ok: false, error: "not_found" });
+});
+
+test("unsupported methods return 405 and Allow header", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/health", { method: "POST" }),
+    envWithDatabase()
+  );
+  assert.equal(response.status, 405);
+  assert.equal(response.headers.get("Allow"), "GET, OPTIONS");
+  assert.deepEqual(await response.json(), {
+    ok: false,
+    error: "method_not_allowed"
+  });
+});
+
+test("preflight accepts only the configured site origin", async () => {
+  const allowed = await worker.fetch(
+    new Request("https://api.example.test/health", {
+      method: "OPTIONS",
+      headers: { Origin: ORIGIN }
+    }),
+    envWithDatabase()
+  );
+  assert.equal(allowed.status, 204);
+  assert.equal(allowed.headers.get("Access-Control-Allow-Origin"), ORIGIN);
+  assert.equal(allowed.headers.get("Access-Control-Allow-Methods"), "GET, OPTIONS");
+
+  const denied = await worker.fetch(
+    new Request("https://api.example.test/health", {
+      method: "OPTIONS",
+      headers: { Origin: "https://attacker.example" }
+    }),
+    envWithDatabase()
+  );
+  assert.equal(denied.status, 403);
+  assert.equal(denied.headers.get("Access-Control-Allow-Origin"), null);
+});
