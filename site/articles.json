@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261129T094501-959a99e4",
+    "date": "2026-11-29T09:45+00:00",
+    "theme": "Actualités intelligence artificielle",
+    "title": "GPT‑6 et l’IA astronomique : des pistes prometteuses mais non confirmées",
+    "summary": "OpenAI a publié que ses modèles GPT‑6 peuvent concevoir des protéines et a montré des preuves de liaison sur cinq cibles en laboratoire, mais l’étendue de ces résultats reste à valider par des études indépendantes. Parallèlement, deux astronomes amateurs ont utilisé Codex et Astra pour repérer des exoplanètes potentielles dans les données publiques de Kepler et TESS, bien que l’exactitude de ces découvertes dépende de futures vérifications. Ces avancées illustrent la polyvalence croissante des IA, mais soulignent la nécessité de confirmations externes avant de tirer des conclusions définitives.",
+    "verdict": "Les informations proviennent exclusivement des communiqués d’OpenAI ; aucune source indépendante n’a encore confirmé les résultats. Les données restent préliminaires et nécessitent des études supplémentaires.",
+    "tip": "Les lecteurs intéressés par la bioinformatique ou l’astronomie devraient suivre les publications de OpenAI et des revues scientifiques pour les mises à jour.",
+    "sources": [
+      {
+        "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+        "publisher": "OpenAI",
+        "domain": "openai.com",
+        "published": "Tue, 24 Nov 2026 13:00:00 GMT",
+        "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+        "source_type": "source_editeur"
+      },
+      {
+        "title": "Searching for distant planets with Astra",
+        "publisher": "OpenAI",
+        "domain": "openai.com",
+        "published": "Tue, 24 Nov 2026 11:00:00 GMT",
+        "description": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+        "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+        "source_type": "source_editeur"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Artificial Intelligence News",
+        "title": "GPT‑6 and Astronomical AI: Promising Leads but Unconfirmed",
+        "summary": "OpenAI announced that its GPT‑6 models can design proteins and presented binding evidence on five targets in the lab, yet the scope of these results remains to be validated by independent studies. Meanwhile, two amateur astronomers used Codex and Astra to spot potential exoplanets in Kepler and TESS public data, though the accuracy of these findings depends on future verification. These advances illustrate the growing versatility of AI, but underscore the need for external confirmations before drawing definitive conclusions.",
+        "verdict": "The information comes exclusively from OpenAI releases; no independent source has yet confirmed the results. The data remain preliminary and require further study.",
+        "tip": "Readers interested in bioinformatics or astronomy should follow OpenAI publications and scientific journals for updates.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
+        "audio_url": "audio/20261129T094501-959a99e4-en.mp3"
+      },
+      "es": {
+        "theme": "Noticias de Inteligencia Artificial",
+        "title": "GPT‑6 y la IA Astronómica: Pistas Prometedoras pero No Confirmadas",
+        "summary": "OpenAI anunció que sus modelos GPT‑6 pueden diseñar proteínas y mostró evidencia de unión en cinco objetivos en laboratorio, pero el alcance de estos resultados aún debe validarse mediante estudios independientes. Mientras tanto, dos astrónomos aficionados utilizaron Codex y Astra para detectar posibles exoplanetas en los datos públicos de Kepler y TESS, aunque la precisión de estos hallazgos depende de verificaciones futuras. Estos avances ilustran la creciente versatilidad de la IA, pero subrayan la necesidad de confirmaciones externas antes de sacar conclusiones definitivas.",
+        "verdict": "La información proviene exclusivamente de los comunicados de OpenAI; aún no hay ninguna fuente independiente que haya confirmado los resultados. Los datos siguen siendo preliminares y requieren estudios adicionales.",
+        "tip": "Los lectores interesados en bioinformática o astronomía deberían seguir las publicaciones de OpenAI y las revistas científicas para actualizaciones.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261129T094501-959a99e4-es.mp3"
+      },
+      "de": {
+        "theme": "Künstliche Intelligenz Nachrichten",
+        "title": "GPT‑6 und Astronomische KI: Versprechende Ansätze, aber nicht bestätigt",
+        "summary": "OpenAI gab bekannt, dass seine GPT‑6-Modelle Proteine entwerfen können und präsentierte Bindungsnachweise an fünf Zielen im Labor, jedoch muss der Umfang dieser Ergebnisse noch durch unabhängige Studien validiert werden. Inzwischen haben zwei Amateurastronomen Codex und Astra verwendet, um potenzielle Exoplaneten in den öffentlichen Daten von Kepler und TESS zu erkennen, wobei die Genauigkeit dieser Entdeckungen von zukünftigen Verifizierungen abhängt. Diese Fortschritte veranschaulichen die wachsende Vielseitigkeit von KI, betonen jedoch die Notwendigkeit externer Bestätigungen, bevor endgültige Schlussfolgerungen gezogen werden.",
+        "verdict": "Die Informationen stammen ausschließlich aus OpenAI‑Pressemitteilungen; noch keine unabhängige Quelle hat die Ergebnisse bestätigt. Die Daten bleiben vorläufig und erfordern weitere Studien.",
+        "tip": "Leser, die an Bioinformatik oder Astronomie interessiert sind, sollten die Veröffentlichungen von OpenAI und wissenschaftliche Zeitschriften für Updates verfolgen.",
+        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261129T094501-959a99e4-de.mp3"
+      },
+      "pt": {
+        "theme": "Notícias de Inteligência Artificial",
+        "title": "GPT‑6 e IA Astronômica: Caminhos Promissores, mas Não Confirmados",
+        "summary": "OpenAI anunciou que seus modelos GPT‑6 podem projetar proteínas e apresentou evidências de ligação em cinco alvos em laboratório, mas o escopo desses resultados ainda precisa ser validado por estudos independentes. Enquanto isso, dois astrônomos amadores usaram Codex e Astra para identificar potenciais exoplanetas nos dados públicos de Kepler e TESS, embora a precisão dessas descobertas dependa de verificações futuras. Esses avanços ilustram a crescente versatilidade da IA, mas ressaltam a necessidade de confirmações externas antes de tirar conclusões definitivas.",
+        "verdict": "As informações vêm exclusivamente dos comunicados da OpenAI; nenhuma fonte independente confirmou ainda os resultados. Os dados permanecem preliminares e requerem estudos adicionais.",
+        "tip": "Os leitores interessados em bioinformática ou astronomia devem acompanhar as publicações da OpenAI e as revistas científicas para atualizações.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261129T094501-959a99e4-pt.mp3"
+      },
+      "ar": {
+        "theme": "أخبار الذكاء الاصطناعي",
+        "title": "GPT‑6 والذكاء الاصطناعي الفلكي: مسارات واعدة ولكن غير مؤكدة",
+        "summary": "أعلنت OpenAI أن نماذج GPT‑6 لديها القدرة على تصميم البروتينات وأظهرت أدلة على الربط على خمسة أهداف في المختبر، لكن نطاق هذه النتائج لا يزال بحاجة إلى التحقق من خلال دراسات مستقلة. في الوقت نفسه، استخدم اثنان من علماء الفلك الهواة Codex وAstra لتحديد كواكب خارجية محتملة في بيانات Kepler وTESS العامة، مع أن دقة هذه الاكتشافات تعتمد على التحقق المستقبلي. تُظهر هذه التقدمات تنوع الذكاء الاصطناعي المتزايد، لكنها تؤكد الحاجة إلى تأكيدات خارجية قبل استنتاج استنتاجات نهائية.",
+        "verdict": "المعلومات تأتي حصراً من بيانات OpenAI؛ لم تؤكد أي مصدر مستقل النتائج بعد. تبقى البيانات أولية وتحتاج إلى دراسات إضافية.",
+        "tip": "يجب على القراء المهتمين بعلوم المعلومات الحيوية أو الفلك متابعة منشورات OpenAI والمجلات العلمية للحصول على التحديثات.",
+        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261129T094501-959a99e4-ar.mp3"
+      },
+      "zh": {
+        "theme": "人工智能新闻",
+        "title": "GPT‑6 与天文 AI：有前景但未确认的线索",
+        "summary": "OpenAI 宣布其 GPT‑6 模型能够设计蛋白质，并在实验室展示了对五个靶点的结合证据，但这些结果的范围仍需通过独立研究验证。与此同时，两位业余天文学家使用 Codex 和 Astra 在 Kepler 与 TESS 的公开数据中寻找潜在的系外行星，然而这些发现的准确性取决于未来的验证。 这些进展展示了 AI 的日益多功能性，但强调在得出最终结论前需要外部确认。",
+        "verdict": "信息仅来自 OpenAI 的公告；尚未有独立来源确认结果。数据仍属初步，需进一步研究。",
+        "tip": "对生物信息学或天文学感兴趣的读者应关注 OpenAI 的出版物和科学期刊的更新。",
+        "ai_notice": "本文使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261129T094501-959a99e4-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261129T094501-959a99e4.mp3"
+  },
+  {
     "id": "20261128T210042-58e7949d",
     "date": "2026-11-28T21:00+00:00",
     "theme": "AI-Driven Innovations in Gaming and Tech Events",
@@ -1693,36 +1780,5 @@
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
     "audio_url": "audio/20261122T130527-9db21728.mp3"
-  },
-  {
-    "id": "20261122T125837-e7ee0192",
-    "date": "2026-11-22T12:58+00:00",
-    "theme": "Technologies d’IA et innovations disruptives dans le gaming",
-    "title": "GTA 6 sur PS5 : plantages et PNJ violents signalés",
-    "summary": "Des joueurs de GTA 6 ont rapporté des plantages sur PS5 accompagnés de l’erreur CE‑108255‑1, tandis que d’autres affirment que les PNJ réagissent de façon extrêmement violente. Ces incidents n’ont pas encore été confirmés par Rockstar ou par des sources indépendantes, laissant les utilisateurs dans l’incertitude quant à la stabilité du jeu et à la réalité de ces comportements.",
-    "verdict": "Les informations proviennent uniquement de rapports d’IGN France ; aucune confirmation officielle n’a été publiée à ce jour.",
-    "tip": "Surveillez les mises à jour officielles de Rockstar et les retours de la communauté pour savoir si ces problèmes sont résolus.",
-    "sources": [
-      {
-        "title": "Les joueurs de GTA 6 tombent sur des PNJ qui ripostent si violemment qu’il vaut sans doute mieux les laisser tranquilles",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sun, 22 Nov 2026 09:16:56 +0000",
-        "description": "Allons en paix.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94171/les-joueurs-de-gta-6-tombent-sur-des-pnj-qui-ripostent-si-violemment-quil-vaut-sans-doute-mieux-les",
-        "source_type": "media"
-      },
-      {
-        "title": "Des joueurs de GTA 6 signalent des plantages sur PS5 accompagnés de l’erreur CE-108255-1",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 21 Nov 2026 22:30:00 +0000",
-        "description": "Si vous voyez l'erreur CE-108255-1, ne l'approchez pas, et appelez la police.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94168/des-joueurs-de-gta-6-signalent-des-plantages-sur-ps5-accompagnes-de-lerreur-ce-108255-1",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261122T125837-e7ee0192.mp3"
   }
 ]
