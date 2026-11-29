@@ -134,3 +134,16 @@ Une tâche n'est terminée que si :
 - aucune publication ou mise en production non autorisée n'a été effectuée.
 
 À la fin de chaque PR, fournir un résumé en français : « fait », « testé », « non fait », « blocages », « action requise du propriétaire ».
+
+## 11. Outils IA externes et intégrations
+
+Avant d'intégrer ou d'exécuter un outil externe, lire `docs/INTEGRATION_OUTILS_IA.md`.
+
+- Distinguer les deux projets OpenClaude : `marionantes/open-claude` pour l'orchestration/routines et `mheels/openclaude` pour une CLI d'agent de programmation multi-fournisseurs. Ne pas les confondre.
+- Évaluer OpenMAIC comme prototype de classe interactive multi-agents ; auditer les licences des composants embarqués avant toute redistribution.
+- Academic Research Skills est sous CC BY-NC 4.0 : ne pas copier ni intégrer son matériel dans une fonctionnalité destinée à un usage commercial. Concevoir une méthodologie indépendante si nécessaire.
+- MiniMind (Apache-2.0) reste un laboratoire de recherche/entraînement séparé ; ne pas le présenter comme un modèle de production sans évaluations.
+- Vérifier les versions, licences, dépendances, coûts, exigences matérielles et conditions d'utilisation à chaque mise à jour ; les informations de ce document peuvent devenir obsolètes.
+- Aucun outil externe ne reçoit par défaut accès aux secrets, données privées, comptes de production ou droits de fusion/déploiement.
+- Tester d'abord dans un environnement isolé avec données synthétiques, permissions minimales, réseau limité et arrêt d'urgence.
+- Les agents peuvent proposer des changements et ouvrir des PR, mais ne peuvent pas fusionner, déployer, dépenser de l'argent ou publier publiquement sans validation explicite.
