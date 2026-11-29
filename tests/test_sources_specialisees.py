@@ -1,7 +1,7 @@
 import unittest
 from unittest.mock import patch
 
-from sources_specialisees import FEEDS, PUBLISHER_TYPES, fetch_specialized_sources, parse_feed
+from sources_specialisees import FEEDS, fetch_specialized_sources, parse_feed, PUBLISHER_TYPES
 
 
 class SpecializedFeedTests(unittest.TestCase):
