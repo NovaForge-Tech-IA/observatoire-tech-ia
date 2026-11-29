@@ -95,7 +95,6 @@ Pour chaque affirmation importante :
 - Licence Academic Research Skills : https://github.com/Imbad0202/academic-research-skills/blob/main/LICENSE
 - MiniMind : https://github.com/jingyaogong/minimind
 - Chaîne Melvynx : https://www.youtube.com/@melvynxdev
-- Vidéo Melvynx « Comment rendre Claude capable de TOUT faire » : https://www.youtube.com/watch?v= (URL vidéo à confirmer depuis la chaîne avant archivage définitif)
 - Synthèse publique Melvynx du 27 novembre 2026 : https://postsingularityinstitute.org/fr/syntheses/UC5HDIVwuqoIuKKw-WbQ4CvA_dsYmqMGbDW0/
 
 ## Limites de cette étude
