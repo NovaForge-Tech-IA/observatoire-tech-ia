@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Convertit un document local en Markdown pour le laboratoire Zyveriq.
 
 Ce script n'expose aucun serveur et n'envoie pas les fichiers vers une API.
@@ -29,7 +28,6 @@ def convert_document(source: Path, output_dir: Path) -> Path:
     if source.stat().st_size == 0:
         raise ValueError("Le fichier est vide.")
 
-    # Import tardif : les dépendances facultatives ne sont requises qu'à l'usage.
     try:
         from markitdown import MarkItDown
     except ImportError as exc:
@@ -43,9 +41,10 @@ def convert_document(source: Path, output_dir: Path) -> Path:
     target = (output_root / f"{source.stem}.md").resolve()
     if target.parent != output_root:
         raise ValueError("Chemin de sortie invalide.")
+    if target.exists():
+        raise FileExistsError("Un fichier de sortie portant ce nom existe déjà.")
 
     converter = MarkItDown()
-    # convert_local limite l'entrée à un fichier local : aucune URL distante.
     result = converter.convert_local(str(source))
     markdown = getattr(result, "markdown", None)
     if not isinstance(markdown, str) or not markdown.strip():
@@ -69,7 +68,7 @@ def main() -> int:
     args = parser.parse_args()
     try:
         destination = convert_document(args.fichier, args.sortie)
-    except Exception as exc:
+    except (OSError, ValueError, RuntimeError) as exc:
         print(f"Échec de conversion : {exc}", file=sys.stderr)
         return 1
     print(f"Document converti : {destination}")
