@@ -1,0 +1,43 @@
+name: Veille publique des tendances sociales et technologiques
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: veille-publique
+  cancel-in-progress: true
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v6
+      - name: Installer Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - name: Installer les dépendances
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Vérifier les tests de veille et mémoire
+        run: python -m unittest discover -s tests -p 'test_memoire_et_veille.py' -v
+      - name: Collecter les tendances publiques
+        run: python veille_tendances.py
+      - name: Conserver le rapport agrégé
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zyveriq-veille-tendances
+          path: veille_tendances.json
+          if-no-files-found: warn
+          retention-days: 14

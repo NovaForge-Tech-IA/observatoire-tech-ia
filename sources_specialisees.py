@@ -21,6 +21,7 @@ PUBLISHER_TYPES = {
     "ign france": "media",
     "ign": "media",
     "gamespot": "media",
+    "melvynx": "createur",
 }
 FEEDS = {
     "ai": [
@@ -30,6 +31,7 @@ FEEDS = {
         ("Hugging Face", "https://huggingface.co/blog/feed.xml"),
         ("arXiv Intelligence artificielle", "https://rss.arxiv.org/rss/cs.AI"),
         ("arXiv Machine Learning", "https://rss.arxiv.org/rss/cs.LG"),
+        ("Melvynx", "https://www.youtube.com/feeds/videos.xml?channel_id=UC5HDIVwuqoIuKKw-WbQ4CvA"),
     ],
     "gaming": [
         ("IGN France", "https://fr.ign.com/feed.xml"),

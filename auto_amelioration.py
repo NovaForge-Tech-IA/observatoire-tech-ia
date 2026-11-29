@@ -12,6 +12,8 @@ import sys
 from datetime import UTC, datetime
 from pathlib import Path
 
+from memoire_erreurs import load_memory, record_failures
+
 ROOT = Path(__file__).resolve().parent
 ALLOWED_CHECKS = {
     "python_tests": [sys.executable, "-m", "unittest", "discover", "-s", "tests"],
@@ -93,7 +95,16 @@ def build_improvement_report(results: list[dict]) -> dict:
 
 def run_cycle() -> dict:
     results = [run_check(name) for name in ALLOWED_CHECKS]
-    return build_improvement_report(results)
+    report = build_improvement_report(results)
+    updated = record_failures(results)
+    report["incident_memory"] = {
+        "file": "data/memoire_erreurs.jsonl",
+        "new_or_updated_incidents": len(updated),
+        "known_incidents": len(load_memory()),
+        "stores_command_output": False,
+        "stores_secrets_or_personal_data": False,
+    }
+    return report
 
 
 def main() -> int:
