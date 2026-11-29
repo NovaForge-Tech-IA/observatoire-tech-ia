@@ -198,7 +198,7 @@ html{scroll-behavior:smooth;scroll-padding-top:18px}
 <a href="#challenges"><i>★</i><span data-i18n="challengesNav">Défis</span></a>
 <div class="nav-divider" aria-hidden="true"></div>
 <a href="./atelier.html"><i>✦</i><span data-i18n="atelierNav">Atelier</span></a>
-<a href="./editeur.html"><i>▣</i><span>Éditeur visuel</span></a>
+<a href="./editeur.html"><i>▣</i><span data-i18n="editorNav">Éditeur visuel</span></a>
 <a href="./methode.html"><i>≋</i><span data-i18n="methodology">Méthode</span></a>
 <a href="./espace.html"><i>⌘</i><span data-i18n="controlNav">Pilotage</span></a>
 </nav>
@@ -253,7 +253,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
  const translations = {
   fr: {
    pageTitle:"Zyveriq — Tech, IA & Gaming",pageDescription:"Actualités publiques sur la technologie, l’intelligence artificielle et les jeux vidéo, avec articles et documentaires sourcés.",crumb:"Zyveriq / MÉDIA PUBLIC", languageLabel:"Langue", live:"PUBLICATIONS AUTOMATISÉES",
-   navLabel:"LE MÉDIA",home:"Accueil",news:"Actualités",docs:"Documentaires",challengesNav:"Défis",methodology:"Méthode",atelierNav:"Atelier",controlNav:"Pilotage",independent:"Média indépendant",
+   navLabel:"LE MÉDIA",home:"Accueil",news:"Actualités",docs:"Documentaires",challengesNav:"Défis",methodology:"Méthode",atelierNav:"Atelier",controlNav:"Pilotage",editorNav:"Éditeur visuel",independent:"Média indépendant",
    sideDescription:"Des publications consacrées à la technologie, à l’intelligence artificielle et au jeu vidéo.",
    eyebrow:"TECHNOLOGIE · IA · JEUX VIDÉO",heroTitle:"Comprendre ce qui change.<br>Distinguer l’essentiel.",
    heroDescription:"Un média indépendant qui suit l’actualité technologique, l’intelligence artificielle, le gaming, le matériel et la cybersécurité. Les publications présentent leurs sources afin de permettre aux lecteurs de vérifier les informations.",
@@ -268,7 +268,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
   },
   en: {
    pageTitle:"Zyveriq — Tech, AI & Gaming",pageDescription:"Public technology, artificial intelligence and gaming news, with sourced articles and documentaries.",crumb:"Zyveriq / PUBLIC MEDIA", languageLabel:"Language", live:"AUTOMATED PUBLICATIONS",
-   navLabel:"THE MEDIA",home:"Home",news:"News",docs:"Documentaries",challengesNav:"Challenges",methodology:"Our method",atelierNav:"Workshop",controlNav:"Control centre",independent:"Independent media",
+   navLabel:"THE MEDIA",home:"Home",news:"News",docs:"Documentaries",challengesNav:"Challenges",methodology:"Our method",atelierNav:"Workshop",controlNav:"Control centre",editorNav:"Visual editor",independent:"Independent media",
    sideDescription:"Publications covering technology, artificial intelligence and video games.",
    eyebrow:"TECHNOLOGY · AI · GAMING",heroTitle:"Understand what is changing.<br>Focus on what matters.",
    heroDescription:"An independent publication covering technology, artificial intelligence, gaming, hardware and cybersecurity. Articles include sources so readers can verify the information.",
@@ -282,7 +282,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    footer:"Zyveriq · INDEPENDENT TECH, AI AND GAMING MEDIA"
   },
   es: {
-   pageTitle:"Zyveriq — Tecnología, IA & Gaming",pageDescription:"Noticias públicas sobre tecnología, inteligencia artificial y videojuegos, con artículos y documentales con fuentes.",crumb:"Zyveriq / MEDIO PÚBLICO",languageLabel:"Idioma",live:"PUBLICACIONES AUTOMÁTICAS",navLabel:"EL MEDIO",home:"Inicio",news:"Noticias",docs:"Documentales",challengesNav:"Retos",methodology:"Método",atelierNav:"Taller",controlNav:"Panel de control",independent:"Medio independiente",
+   pageTitle:"Zyveriq — Tecnología, IA & Gaming",pageDescription:"Noticias públicas sobre tecnología, inteligencia artificial y videojuegos, con artículos y documentales con fuentes.",crumb:"Zyveriq / MEDIO PÚBLICO",languageLabel:"Idioma",live:"PUBLICACIONES AUTOMÁTICAS",navLabel:"EL MEDIO",home:"Inicio",news:"Noticias",docs:"Documentales",challengesNav:"Retos",methodology:"Método",atelierNav:"Taller",controlNav:"Panel de control",editorNav:"Editor visual",independent:"Medio independiente",
    sideDescription:"Publicaciones sobre tecnología, inteligencia artificial y videojuegos.",eyebrow:"TECNOLOGÍA · IA · VIDEOJUEGOS",
    heroTitle:"Comprender lo que cambia.<br>Distinguir lo esencial.",heroDescription:"Un medio independiente sobre tecnología, inteligencia artificial, videojuegos, hardware y ciberseguridad. Los artículos incluyen fuentes para que los lectores puedan verificar la información.",
    readNews:"Leer las noticias →",watchDocs:"Ver documentales",sourceTitle:"Información acompañada de sus fuentes",sourceDescription:"Los artículos se preparan a partir de fuentes públicas. Las afirmaciones inciertas deben comprobarse en las publicaciones originales.",
@@ -292,7 +292,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    footer:"Zyveriq · MEDIO INDEPENDIENTE DE TECNOLOGÍA, IA Y VIDEOJUEGOS"
   },
   de: {
-   pageTitle:"Zyveriq — Tech, KI & Gaming",pageDescription:"Öffentliche Nachrichten über Technik, künstliche Intelligenz und Gaming mit belegten Artikeln und Dokumentationen.",crumb:"Zyveriq / ÖFFENTLICHES MEDIUM",languageLabel:"Sprache",live:"AUTOMATISCHE VERÖFFENTLICHUNGEN",navLabel:"DAS MEDIUM",home:"Startseite",news:"Nachrichten",docs:"Dokumentationen",challengesNav:"Herausforderungen",methodology:"Methode",atelierNav:"Werkstatt",controlNav:"Kontrollzentrum",independent:"Unabhängiges Medium",
+   pageTitle:"Zyveriq — Tech, KI & Gaming",pageDescription:"Öffentliche Nachrichten über Technik, künstliche Intelligenz und Gaming mit belegten Artikeln und Dokumentationen.",crumb:"Zyveriq / ÖFFENTLICHES MEDIUM",languageLabel:"Sprache",live:"AUTOMATISCHE VERÖFFENTLICHUNGEN",navLabel:"DAS MEDIUM",home:"Startseite",news:"Nachrichten",docs:"Dokumentationen",challengesNav:"Herausforderungen",methodology:"Methode",atelierNav:"Werkstatt",controlNav:"Kontrollzentrum",editorNav:"Visueller Editor",independent:"Unabhängiges Medium",
    sideDescription:"Beiträge über Technologie, künstliche Intelligenz und Videospiele.",eyebrow:"TECHNOLOGIE · KI · GAMING",
    heroTitle:"Verstehen, was sich verändert.<br>Das Wesentliche erkennen.",heroDescription:"Ein unabhängiges Medium zu Technologie, künstlicher Intelligenz, Gaming, Hardware und Cybersicherheit. Beiträge enthalten Quellen, damit Leser die Informationen überprüfen können.",
    readNews:"Nachrichten lesen →",watchDocs:"Dokumentationen ansehen",sourceTitle:"Informationen mit Quellen",sourceDescription:"Artikel werden anhand öffentlicher Quellen erstellt. Unsichere Aussagen sollten anhand der Originalveröffentlichungen überprüft werden.",
@@ -302,7 +302,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    footer:"Zyveriq · UNABHÄNGIGES MEDIUM FÜR TECH, KI UND GAMING"
   },
   pt: {
-   pageTitle:"Zyveriq — Tech, IA & Gaming",pageDescription:"Notícias públicas sobre tecnologia, inteligência artificial e jogos, com artigos e documentários com fontes.",crumb:"Zyveriq / MÍDIA PÚBLICA",languageLabel:"Idioma",live:"PUBLICAÇÕES AUTOMÁTICAS",navLabel:"A MÍDIA",home:"Início",news:"Notícias",docs:"Documentários",challengesNav:"Desafios",methodology:"Método",atelierNav:"Oficina",controlNav:"Painel de controlo",independent:"Mídia independente",
+   pageTitle:"Zyveriq — Tech, IA & Gaming",pageDescription:"Notícias públicas sobre tecnologia, inteligência artificial e jogos, com artigos e documentários com fontes.",crumb:"Zyveriq / MÍDIA PÚBLICA",languageLabel:"Idioma",live:"PUBLICAÇÕES AUTOMÁTICAS",navLabel:"A MÍDIA",home:"Início",news:"Notícias",docs:"Documentários",challengesNav:"Desafios",methodology:"Método",atelierNav:"Oficina",controlNav:"Painel de controlo",editorNav:"Editor visual",independent:"Mídia independente",
    sideDescription:"Publicações sobre tecnologia, inteligência artificial e jogos.",eyebrow:"TECNOLOGIA · IA · JOGOS",
    heroTitle:"Entenda o que está mudando.<br>Veja o que realmente importa.",heroDescription:"Uma publicação independente sobre tecnologia, inteligência artificial, jogos, hardware e cibersegurança. Os artigos apresentam fontes para que os leitores possam verificar as informações.",
    readNews:"Ler notícias →",watchDocs:"Ver documentários",sourceTitle:"Informações acompanhadas de fontes",sourceDescription:"Os artigos são preparados a partir de fontes públicas. Afirmações incertas devem ser verificadas nas publicações originais.",
@@ -312,7 +312,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    footer:"Zyveriq · MÍDIA INDEPENDENTE DE TECNOLOGIA, IA E JOGOS"
   },
   ar: {
-   pageTitle:"Zyveriq — التقنية والذكاء الاصطناعي والألعاب",pageDescription:"أخبار عامة عن التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو مع مقالات وأفلام وثائقية موثقة.",crumb:"Zyveriq / الإعلام العام",languageLabel:"اللغة",live:"منشورات آلية",navLabel:"الإعلام",home:"الرئيسية",news:"الأخبار",docs:"أفلام وثائقية",challengesNav:"التحديات",methodology:"المنهجية",atelierNav:"ورشة الإنشاء",controlNav:"لوحة التحكم",independent:"إعلام مستقل",
+   pageTitle:"Zyveriq — التقنية والذكاء الاصطناعي والألعاب",pageDescription:"أخبار عامة عن التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو مع مقالات وأفلام وثائقية موثقة.",crumb:"Zyveriq / الإعلام العام",languageLabel:"اللغة",live:"منشورات آلية",navLabel:"الإعلام",home:"الرئيسية",news:"الأخبار",docs:"أفلام وثائقية",challengesNav:"التحديات",methodology:"المنهجية",atelierNav:"ورشة الإنشاء",controlNav:"لوحة التحكم",editorNav:"المحرر المرئي",independent:"إعلام مستقل",
    sideDescription:"منشورات حول التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو.",eyebrow:"التكنولوجيا · الذكاء الاصطناعي · الألعاب",
    heroTitle:"افهم ما يتغير.<br>وركّز على الأهم.",heroDescription:"منصة إعلامية مستقلة تتابع التكنولوجيا والذكاء الاصطناعي والألعاب والأجهزة والأمن السيبراني. تتضمن المقالات مصادر للتحقق من المعلومات.",
    readNews:"اقرأ الأخبار ←",watchDocs:"شاهد الأفلام الوثائقية",sourceTitle:"معلومات مدعومة بمصادرها",sourceDescription:"تُعد المقالات بالاعتماد على مصادر عامة. ينبغي التحقق من الادعاءات غير المؤكدة بالرجوع إلى المنشورات الأصلية.",
@@ -322,7 +322,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    footer:"Zyveriq · إعلام مستقل للتكنولوجيا والذكاء الاصطناعي والألعاب"
   },
   zh: {
-   pageTitle:"Zyveriq — 科技、人工智能与游戏",pageDescription:"提供科技、人工智能和电子游戏公共新闻，以及附有来源的文章和纪录片。",crumb:"Zyveriq / 公共媒体",languageLabel:"语言",live:"自动发布",navLabel:"媒体",home:"首页",news:"新闻",docs:"纪录片",challengesNav:"挑战",methodology:"编辑方法",atelierNav:"创作工坊",controlNav:"控制中心",independent:"独立媒体",
+   pageTitle:"Zyveriq — 科技、人工智能与游戏",pageDescription:"提供科技、人工智能和电子游戏公共新闻，以及附有来源的文章和纪录片。",crumb:"Zyveriq / 公共媒体",languageLabel:"语言",live:"自动发布",navLabel:"媒体",home:"首页",news:"新闻",docs:"纪录片",challengesNav:"挑战",methodology:"编辑方法",atelierNav:"创作工坊",controlNav:"控制中心",editorNav:"可视化编辑器",independent:"独立媒体",
    sideDescription:"关注科技、人工智能和电子游戏的出版内容。",eyebrow:"科技 · 人工智能 · 游戏",
    heroTitle:"理解正在发生的变化。<br>关注真正重要的内容。",heroDescription:"独立关注科技、人工智能、游戏、硬件和网络安全的媒体。文章提供来源，方便读者核实信息。",
    readNews:"阅读新闻 →",watchDocs:"观看纪录片",sourceTitle:"提供来源的信息",sourceDescription:"文章依据公开来源编写。不确定的信息应谨慎看待，并通过原始出版物核实。",
