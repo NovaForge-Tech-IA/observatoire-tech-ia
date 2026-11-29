@@ -3,7 +3,7 @@ import tempfile
 import unittest
 
 from outils.convertir_document_markdown import (
-    MAX_BYTES, convert_document,
+    convert_document, MAX_BYTES,
 )
 
 
