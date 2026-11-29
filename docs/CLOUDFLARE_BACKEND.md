@@ -47,3 +47,18 @@ npx wrangler d1 migrations apply zyveriq-main --remote --config wrangler.jsonc
 ```
 
 The current live Worker was created through the Cloudflare API. Git-based deployment is not yet configured; do not assume commits automatically deploy it.
+
+
+## Authentication foundation (PR #32 — not deployed)
+
+The development branch adds a fail-closed RS256 JWT verifier and a read-only `GET /v1/me` identity probe. It is not active in production until the pull request is reviewed, merged, and the Worker is deliberately deployed.
+
+The verifier expects these non-secret Worker variables from a real identity provider:
+
+- `AUTH_ISSUER`: exact issuer URL from the provider's token metadata.
+- `AUTH_AUDIENCE`: audience value expected by this application.
+- `AUTH_JWKS_URL`: HTTPS URL returning the provider's JSON Web Key Set.
+
+Do not guess these values or set them to example URLs. Choose and configure an identity provider first, then verify its actual token format and JWKS metadata. No provider has been selected yet. If configuration is missing, the protected endpoint fails closed; this does not create accounts or enable sign-up.
+
+Before production authentication, still required: provider selection and account recovery policy, email verification/age-appropriate onboarding, local account mapping, session lifecycle, rate limiting, abuse controls, data retention/deletion rules, and end-to-end browser tests. Never store provider secrets in Git or frontend JavaScript.
