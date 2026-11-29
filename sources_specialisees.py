@@ -22,16 +22,26 @@ PUBLISHER_TYPES = {
     "ign": "media",
     "gamespot": "media",
     "melvynx": "createur",
+    "ludo salenne": "createur",
+    "tina huang": "createur",
+    "kevin stratvert": "createur",
+    "benjamin code": "createur",
 }
 FEEDS = {
     "ai": [
+        ("Melvynx", "https://www.youtube.com/feeds/videos.xml?channel_id=UC5HDIVwuqoIuKKw-WbQ4CvA"),
+        ("Ludo Salenne", "https://www.youtube.com/feeds/videos.xml?channel_id=UCnnYqSNKKygemgmxC9PyLTw"),
+        ("Tina Huang", "https://www.youtube.com/feeds/videos.xml?channel_id=UC2UXDak6o7rBm23k3Vv5dww"),
         ("OpenAI", "https://openai.com/news/rss.xml"),
         ("Google DeepMind", "https://deepmind.google/blog/rss.xml"),
         ("Google Research", "https://research.google/blog/rss/"),
         ("Hugging Face", "https://huggingface.co/blog/feed.xml"),
         ("arXiv Intelligence artificielle", "https://rss.arxiv.org/rss/cs.AI"),
         ("arXiv Machine Learning", "https://rss.arxiv.org/rss/cs.LG"),
-        ("Melvynx", "https://www.youtube.com/feeds/videos.xml?channel_id=UC5HDIVwuqoIuKKw-WbQ4CvA"),
+    ],
+    "programming": [
+        ("Benjamin Code", "https://www.youtube.com/feeds/videos.xml?channel_id=UCLOAPb7ATQUs_nDs9ViLcMw"),
+        ("Kevin Stratvert", "https://www.youtube.com/feeds/videos.xml?channel_id=UCfJT_eYDTmDE-ovKaxVE1ig"),
     ],
     "gaming": [
         ("IGN France", "https://fr.ign.com/feed.xml"),
@@ -101,6 +111,8 @@ def fetch_specialized_sources(theme_name, limit=5):
         keywords = ("gta", "grand theft auto", "rockstar")
     elif any(word in theme for word in ("gaming", "jeux vidéo", "jeu vidéo")):
         feeds = FEEDS["gaming"]
+    elif any(word in theme for word in ("programmation", "développement", "coding", "code", "logiciel", "site web", "application")):
+        feeds = FEEDS["programming"] + FEEDS["ai"]
     elif any(word in theme for word in ("intelligence artificielle", "ia", "machine learning")):
         feeds = FEEDS["ai"]
     else:
