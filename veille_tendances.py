@@ -7,7 +7,6 @@ par sujet et par jour. Les flux éditoriaux servent de contexte vérifiable.
 from __future__ import annotations
 
 import json
-import re
 from collections import Counter
 from datetime import UTC, datetime
 from pathlib import Path
