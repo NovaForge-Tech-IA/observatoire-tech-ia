@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import worker from "../src/index.js";
 
 const ORIGIN = "https://ahmedgeu1277-tech.github.io";
+const LOCAL_TEST_ORIGIN = "http://127.0.0.1:4173";
 
 function envWithDatabase(result = { ok: 1 }) {
   return {
@@ -88,6 +89,16 @@ test("preflight accepts only the configured site origin", async () => {
   assert.equal(allowed.status, 204);
   assert.equal(allowed.headers.get("Access-Control-Allow-Origin"), ORIGIN);
   assert.equal(allowed.headers.get("Access-Control-Allow-Methods"), "GET, OPTIONS");
+
+  const local = await worker.fetch(
+    new Request("https://api.example.test/health", {
+      method: "OPTIONS",
+      headers: { Origin: LOCAL_TEST_ORIGIN }
+    }),
+    envWithDatabase()
+  );
+  assert.equal(local.status, 204);
+  assert.equal(local.headers.get("Access-Control-Allow-Origin"), LOCAL_TEST_ORIGIN);
 
   const denied = await worker.fetch(
     new Request("https://api.example.test/health", {
