@@ -64,7 +64,6 @@ def collect_social_counts(session=requests) -> tuple[dict, list[str]]:
                 totals[topic] += _count_mastodon(tag, session=session)
             except (requests.RequestException, ValueError, TypeError):
                 errors.append(f"mastodon:{tag}")
-            # Bluesky recherche par mots-clés, pas par profil ou compte.
             if tag in {"intelligenceartificielle", "gaming", "gamedev", "technology"}:
                 try:
                     totals[topic] += _count_bluesky(tag, session=session)
@@ -76,12 +75,19 @@ def collect_social_counts(session=requests) -> tuple[dict, list[str]]:
 def build_report(social_counts: dict, editorial_sources: list[dict],
                  errors: list[str] | None = None, now: datetime | None = None) -> dict:
     now = now or datetime.now(UTC)
-    topics = []
-    for topic, count in sorted(social_counts.items(), key=lambda pair: (-pair[1], pair[0])):
-        if not isinstance(count, int) or isinstance(count, bool) or count < 0:
-            continue
-        topics.append({"topic": str(topic)[:80], "public_post_count_sample": min(count, 100000),
-                       "interpretation": "volume indicatif sur un échantillon limité"})
+    valid_counts = [
+        (topic, count)
+        for topic, count in social_counts.items()
+        if isinstance(count, int) and not isinstance(count, bool) and count >= 0
+    ]
+    topics = [
+        {
+            "topic": str(topic)[:80],
+            "public_post_count_sample": min(count, 100000),
+            "interpretation": "volume indicatif sur un échantillon limité",
+        }
+        for topic, count in sorted(valid_counts, key=lambda pair: (-pair[1], str(pair[0])))
+    ]
     sources = []
     seen = set()
     for item in editorial_sources:
@@ -104,7 +110,7 @@ def build_report(social_counts: dict, editorial_sources: list[dict],
         "collection_errors": sorted(set(errors or [])),
         "privacy": {
             "stores_posts": False,
-            "stores_usernames": False,
+            "stores_account_ids": False,
             "stores_profile_urls": False,
             "individual_profiling": False,
         },
@@ -122,7 +128,7 @@ def run(output: Path | str = "veille_tendances.json", session=requests) -> dict:
     for theme in ("intelligence artificielle", "gaming", "moteur de jeu"):
         try:
             sources.extend(fetch_specialized_sources(theme, limit=8))
-        except Exception as exc:  # panne isolée d'un flux, sans arrêter la veille entière
+        except (requests.RequestException, ValueError, TypeError, OSError) as exc:
             errors.append(f"rss:{theme}:{type(exc).__name__}")
     report = build_report(counts, sources, errors)
     Path(output).write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n",
