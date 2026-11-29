@@ -13476,5 +13476,103 @@
   ],
   "localized_names_source": "Unicode CLDR common/main/fr.xml",
   "localized_names_revision": "ef41c00bcb62eaa25d522f78a792d2ab4f2fd235",
-  "localized_names_locale": "fr"
+  "localized_names_locale": "fr",
+  "most_spoken_worldwide_2026": [
+    {
+      "rank": 1,
+      "code": "en",
+      "name_fr": "Anglais",
+      "speakers_millions": 1490
+    },
+    {
+      "rank": 2,
+      "code": "zh",
+      "name_fr": "Chinois mandarin",
+      "speakers_millions": 1180
+    },
+    {
+      "rank": 3,
+      "code": "hi",
+      "name_fr": "Hindi",
+      "speakers_millions": 611
+    },
+    {
+      "rank": 4,
+      "code": "es",
+      "name_fr": "Espagnol",
+      "speakers_millions": 561
+    },
+    {
+      "rank": 5,
+      "code": "arb",
+      "name_fr": "Arabe standard",
+      "speakers_millions": 335
+    },
+    {
+      "rank": 6,
+      "code": "fr",
+      "name_fr": "Français",
+      "speakers_millions": 334
+    },
+    {
+      "rank": 7,
+      "code": "bn",
+      "name_fr": "Bengali",
+      "speakers_millions": 274
+    },
+    {
+      "rank": 8,
+      "code": "pt",
+      "name_fr": "Portugais",
+      "speakers_millions": 269
+    },
+    {
+      "rank": 9,
+      "code": "id",
+      "name_fr": "Indonésien",
+      "speakers_millions": 255
+    },
+    {
+      "rank": 10,
+      "code": "ur",
+      "name_fr": "Ourdou",
+      "speakers_millions": 246
+    },
+    {
+      "rank": 11,
+      "code": "ru",
+      "name_fr": "Russe",
+      "speakers_millions": 210
+    },
+    {
+      "rank": 12,
+      "code": "de",
+      "name_fr": "Allemand standard",
+      "speakers_millions": 133
+    },
+    {
+      "rank": 13,
+      "code": "ja",
+      "name_fr": "Japonais",
+      "speakers_millions": 126
+    },
+    {
+      "rank": 14,
+      "code": "pcm",
+      "name_fr": "Pidgin nigérian",
+      "speakers_millions": 121
+    },
+    {
+      "rank": 15,
+      "code": "arz",
+      "name_fr": "Arabe égyptien",
+      "speakers_millions": 118
+    }
+  ],
+  "most_spoken_worldwide_source": {
+    "edition": "Ethnologue 2026",
+    "source_url": "https://www.visualcapitalist.com/ranked-the-worlds-most-spoken-languages-in-2026/",
+    "methodology": "Total estimé de locuteurs de première et seconde langue, arrondi en millions. Les langues individuelles sont classées séparément; les macrolangues ne sont pas regroupées.",
+    "accessed": "2026-11-29"
+  }
 }
