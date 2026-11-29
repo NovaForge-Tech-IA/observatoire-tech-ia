@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f8fc">
+<meta name="description" content="Consultez les langues officielles et les langues utilisées dans les pays et territoires, à partir des données Unicode CLDR.">
+<link rel="stylesheet" href="./zyveriq.css">
+<title>Langues du monde — Zyveriq</title>
+<style>
+.world-wrap{max-width:1120px;margin:0 auto;padding:24px}
+.world-head{display:flex;gap:16px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.world-head h1{margin:.2em 0}.world-muted{color:var(--zy-muted)}
+.world-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:22px 0}
+.world-controls label{display:grid;gap:6px;font-weight:650}
+.world-controls input,.world-controls select{width:100%;padding:12px;border:1px solid var(--zy-line);border-radius:12px;background:var(--zy-surface);color:var(--zy-ink);font:inherit}
+.world-summary{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.world-pill{border:1px solid var(--zy-line);border-radius:999px;padding:7px 11px;background:var(--zy-surface)}
+.world-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px}
+.world-card{background:var(--zy-surface);border:1px solid var(--zy-line);border-radius:16px;padding:16px;min-width:0}
+.world-card h2{font-size:1.12rem;margin:0 0 8px}
+.world-lang{display:flex;gap:8px;align-items:flex-start;justify-content:space-between;padding:8px 0;border-top:1px solid var(--zy-line)}
+.world-lang small{display:block;color:var(--zy-muted)}
+.world-status{font-size:.78rem;border:1px solid var(--zy-line);border-radius:999px;padding:3px 7px;white-space:nowrap}
+.world-empty{padding:24px;text-align:center;border:1px dashed var(--zy-line);border-radius:14px}
+.world-foot{margin:28px 0 8px;padding:16px;border:1px solid var(--zy-line);border-radius:14px;font-size:.92rem}
+@media(max-width:600px){.world-wrap{padding:14px}.world-card{padding:14px}}
+</style>
+</head>
+<body>
+<main class="world-wrap">
+<div class="world-head">
+<div><a href="./index.html">← Zyveriq</a><p class="world-muted">CATALOGUE INTERNATIONAL</p><h1>Langues du monde</h1><p class="world-muted">Recherche les langues recensées pour chaque pays ou territoire.</p></div>
+<div class="world-pill" id="world-count" role="status">Chargement des données…</div>
+</div>
+<div class="world-controls">
+<label for="world-search">Recherche<input id="world-search" type="search" placeholder="Pays, territoire ou langue…" autocomplete="off"></label>
+<label for="world-country">Pays ou territoire<select id="world-country"><option value="">Tous</option></select></label>
+<label for="world-language">Langue<select id="world-language"><option value="">Toutes</option></select></label>
+<label for="world-status-filter">Statut<select id="world-status-filter"><option value="">Tous les statuts</option><option value="official">Officiel</option><option value="official_regional">Officiel régional</option><option value="not-listed-as-official">Statut officiel non indiqué</option></select></label>
+</div>
+<div class="world-summary"><span class="world-pill" id="world-result-count">0 résultat</span><span class="world-pill">Source : Unicode CLDR</span><span class="world-pill">Données : 29 novembre 2026</span></div>
+<div class="world-list" id="world-list" aria-live="polite"></div>
+<div class="world-foot"><strong>À savoir :</strong> CLDR fournit des données linguistiques pour des territoires. Une entrée peut être un pays ou un territoire ; cette page ne décide pas du statut de souveraineté. Les pourcentages ne sont affichés que lorsque la source les fournit. « Statut officiel non indiqué » ne signifie pas que la langue n'a aucun statut officiel. Le catalogue n'indique pas que l'interface Zyveriq est traduite dans toutes ces langues : l'interface prend actuellement en charge sept langues.</div>
+<p class="world-muted">Source : <a href="https://github.com/unicode-org/cldr" rel="noopener noreferrer">Unicode CLDR</a> · <a href="https://www.unicode.org/license.txt" rel="noopener noreferrer">Licence Unicode</a> · Révision : 6eb247fa4dfd</p>
+</main>
+<script>
+(async()=>{
+ const $=id=>document.getElementById(id);
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+ const labels={official:"Officiel",official_regional:"Officiel régional","not-listed-as-official":"Statut officiel non indiqué"};
+ try{
+  const response=await fetch("./data/world-languages.json",{cache:"no-cache"});
+  if(!response.ok)throw new Error("HTTP "+response.status);
+  const data=await response.json(),items=data.territories||[];
+  const countries=$("world-country"),languages=$("world-language");
+  items.forEach(item=>{const o=document.createElement("option");o.value=item.code;o.textContent=item.name+" ("+item.code+")";countries.append(o);});
+  const allLangs=new Map();items.forEach(item=>item.languages.forEach(l=>allLangs.set(l.code,l.name)));
+  [...allLangs].sort((a,b)=>a[1].localeCompare(b[1],"fr")).forEach(([code,name])=>{const o=document.createElement("option");o.value=code;o.textContent=name+" ("+code+")";languages.append(o);});
+  $("world-count").textContent=items.length+" pays et territoires recensés";
+  function render(){
+   const q=$("world-search").value.trim().toLocaleLowerCase("fr"),country=countries.value,language=languages.value,status=$("world-status-filter").value;
+   const filtered=items.filter(item=>(!country||item.code===country)&&item.languages.some(l=>(!language||l.code===language)&&(!status||l.official_status===status)&&(!q||item.name.toLocaleLowerCase("fr").includes(q)||item.code.toLowerCase().includes(q)||l.name.toLocaleLowerCase("fr").includes(q)||l.code.toLowerCase().includes(q))));
+   $("world-result-count").textContent=filtered.length+" résultat(s)";
+   $("world-list").innerHTML=filtered.length?filtered.map(item=>'<article class="world-card"><h2>'+esc(item.name)+' <span class="world-muted">('+esc(item.code)+')</span></h2>'+item.languages.filter(l=>(!language||l.code===language)&&(!status||l.official_status===status)&&(!q||item.name.toLocaleLowerCase("fr").includes(q)||item.code.toLowerCase().includes(q)||l.name.toLocaleLowerCase("fr").includes(q)||l.code.toLowerCase().includes(q))).sort((a,b)=>(b.population_percent??-1)-(a.population_percent??-1)).map(l=>'<div class="world-lang"><div><strong>'+esc(l.name)+'</strong><small>'+esc(l.code)+(l.population_percent===null?"":" · "+esc(l.population_percent)+" %")+'</small></div><span class="world-status">'+esc(labels[l.official_status]||l.official_status)+'</span></div>').join("")+'</article>').join(""):'<div class="world-empty">Aucun résultat. Modifie les filtres.</div>';
+  }
+  ["world-search","world-country","world-language","world-status-filter"].forEach(id=>$(id).addEventListener(id==="world-search"?"input":"change",render));
+  render();
+ }catch(error){$("world-list").innerHTML='<div class="world-empty">Impossible de charger le catalogue. Réessaie plus tard.</div>';$("world-count").textContent="Données indisponibles";console.error(error);}
+})();
+</script>
+</body></html>
