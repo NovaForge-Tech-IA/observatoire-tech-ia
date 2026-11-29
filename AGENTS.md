@@ -134,3 +134,6 @@ Une tâche n'est terminée que si :
 - aucune publication ou mise en production non autorisée n'a été effectuée.
 
 À la fin de chaque PR, fournir un résumé en français : « fait », « testé », « non fait », « blocages », « action requise du propriétaire ».
+## 16. Mémoire d'incidents et veille publique
+
+Lire `docs/MEMOIRE_ERREURS_ET_VEILLE.md` avant de modifier les collecteurs ou l'auto-évaluation. Ne jamais journaliser les sorties brutes des commandes, secrets, données personnelles, pseudonymes ou textes de posts sociaux. La mémoire d'incidents doit rester dédupliquée et limitée aux métadonnées de contrôles. La veille sociale est agrégée, bornée, en lecture seule et ne doit jamais déclencher une publication automatique. Vérifier les sources primaires, les règles d'accès et les quotas des plateformes ; traiter les échantillons comme non représentatifs.
