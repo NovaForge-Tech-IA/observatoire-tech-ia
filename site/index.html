@@ -184,6 +184,7 @@ html{scroll-behavior:smooth;scroll-padding-top:18px}
  :root{color-scheme:dark;--bg:#171b26;--panel:#202635;--panel2:#293246;--line:#39445a;--text:#f2f5fc;--muted:#b8c2d5;--cyan:#aab8ff;--violet:#b8aaff;--green:#9dc9b0}
 }
 
+.install-app[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -205,7 +206,7 @@ html{scroll-behavior:smooth;scroll-padding-top:18px}
 <div class="sidebottom"><b data-i18n="independent">Média indépendant</b><p data-i18n="sideDescription">Des publications consacrées à la technologie, à l’intelligence artificielle et au jeu vidéo.</p></div>
 </aside>
 <main id="accueil">
-<div class="topbar"><div class="crumb" data-i18n="crumb">Zyveriq / MÉDIA PUBLIC</div><div class="top-actions"><label class="language-label" for="language" data-i18n="languageLabel">Langue</label><select id="language" aria-label="Language"><option value="fr">Français</option><option value="en">English</option><option value="es">Español</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ar">العربية</option><option value="zh">中文</option></select><div class="live"><span class="dot"></span><span data-i18n="live">PUBLICATIONS AUTOMATISÉES</span></div></div></div>
+<div class="topbar"><div class="crumb" data-i18n="crumb">Zyveriq / MÉDIA PUBLIC</div><div class="top-actions"><button class="btn install-app" id="install-app" type="button" data-i18n="installApp" hidden>Installer l’application</button><label class="language-label" for="language" data-i18n="languageLabel">Langue</label><select id="language" aria-label="Language"><option value="fr">Français</option><option value="en">English</option><option value="es">Español</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ar">العربية</option><option value="zh">中文</option></select><div class="live"><span class="dot"></span><span data-i18n="live">PUBLICATIONS AUTOMATISÉES</span></div></div></div>
 <section class="hero"><div><div class="eyebrow" data-i18n="eyebrow">TECHNOLOGIE · IA · JEUX VIDÉO</div><h1 data-i18n="heroTitle">Comprendre ce qui change.<br>Distinguer l’essentiel.</h1><p data-i18n="heroDescription">Un média indépendant qui suit l’actualité technologique, l’intelligence artificielle, le gaming, le matériel et la cybersécurité. Les publications présentent leurs sources afin de permettre aux lecteurs de vérifier les informations.</p></div><div class="hero-actions"><a class="btn primary" href="#publications" data-i18n="readNews">Lire les actualités →</a><a class="btn" href="#documentaires" data-i18n="watchDocs">Voir les documentaires</a></div></section>
 <section class="featuregrid" style="margin:24px 0">
 <article class="feature"><div class="eyebrow" data-i18n="news">ACTUALITÉS</div><h3 data-i18n="sourceTitle">Des informations accompagnées de leurs sources</h3><p data-i18n="sourceDescription">Les articles sont préparés à partir de sources publiques. Les éléments incertains doivent être considérés avec prudence et vérifiés auprès des publications originales.</p></article>
@@ -264,7 +265,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    latestNews:"Dernières actualités",publishedArticles:"Articles publiés par Zyveriq.",searchLabel:"Rechercher",filterLabel:"Catégorie",filterAll:"Toutes",filterTech:"Technologie",filterAi:"Intelligence artificielle",filterGaming:"Jeux vidéo",filterSecurity:"Cybersécurité",noResults:"Aucun article ne correspond à cette recherche.",documentaries:"Documentaires",
    availableEditions:"Éditions audio et vidéo disponibles.",latestEdition:"DERNIÈRE ÉDITION",
    notice:"⚠️ Certains textes et narrations sont préparés avec l’aide de l’intelligence artificielle. Ils peuvent contenir des erreurs : les sources originales restent la référence. Les fonctions non publiées ne sont pas présentées ici comme des services disponibles.",
-   footer:"Zyveriq · MÉDIA INDÉPENDANT SUR LA TECH, L’IA ET LE JEU VIDÉO"
+   footer:"Zyveriq · MÉDIA INDÉPENDANT SUR LA TECH, L’IA ET LE JEU VIDÉO",installApp:"Installer l’application"
   },
   en: {
    pageTitle:"Zyveriq — Tech, AI & Gaming",pageDescription:"Public technology, artificial intelligence and gaming news, with sourced articles and documentaries.",crumb:"Zyveriq / PUBLIC MEDIA", languageLabel:"Language", live:"AUTOMATED PUBLICATIONS",
@@ -279,7 +280,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    latestNews:"Latest news",publishedArticles:"Articles published by Zyveriq.",searchLabel:"Search",filterLabel:"Category",filterAll:"All",filterTech:"Technology",filterAi:"Artificial intelligence",filterGaming:"Gaming",filterSecurity:"Cybersecurity",noResults:"No articles match this search.",documentaries:"Documentaries",
    availableEditions:"Available audio and video editions.",latestEdition:"LATEST EDITION",
    notice:"⚠️ Some texts and narration are prepared with the help of AI and may contain errors. Original sources remain the reference. Unpublished features are not presented as available services.",
-   footer:"Zyveriq · INDEPENDENT TECH, AI AND GAMING MEDIA"
+   footer:"Zyveriq · INDEPENDENT TECH, AI AND GAMING MEDIA",installApp:"Install app"
   },
   es: {
    pageTitle:"Zyveriq — Tecnología, IA & Gaming",pageDescription:"Noticias públicas sobre tecnología, inteligencia artificial y videojuegos, con artículos y documentales con fuentes.",crumb:"Zyveriq / MEDIO PÚBLICO",languageLabel:"Idioma",live:"PUBLICACIONES AUTOMÁTICAS",navLabel:"EL MEDIO",home:"Inicio",news:"Noticias",docs:"Documentales",challengesNav:"Retos",methodology:"Método",atelierNav:"Taller",controlNav:"Panel de control",editorNav:"Editor visual",independent:"Medio independiente",
@@ -289,7 +290,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    audioVideo:"AUDIO Y VÍDEO",formatsTitle:"Formatos para profundizar",formatsDescription:"Algunos informes están disponibles como narración de audio y documentales en vídeo.",
    latestNews:"Últimas noticias",publishedArticles:"Artículos publicados por Zyveriq.",searchLabel:"Buscar",filterLabel:"Categoría",filterAll:"Todas",filterTech:"Tecnología",filterAi:"Inteligencia artificial",filterGaming:"Videojuegos",filterSecurity:"Ciberseguridad",noResults:"Ningún artículo coincide con esta búsqueda.",documentaries:"Documentales",availableEditions:"Ediciones de audio y vídeo disponibles.",latestEdition:"ÚLTIMA EDICIÓN",
    notice:"⚠️ Algunos textos y narraciones se preparan con ayuda de IA y pueden contener errores. Las fuentes originales siguen siendo la referencia.",
-   footer:"Zyveriq · MEDIO INDEPENDIENTE DE TECNOLOGÍA, IA Y VIDEOJUEGOS"
+   footer:"Zyveriq · MEDIO INDEPENDIENTE DE TECNOLOGÍA, IA Y VIDEOJUEGOS",installApp:"Instalar la aplicación"
   },
   de: {
    pageTitle:"Zyveriq — Tech, KI & Gaming",pageDescription:"Öffentliche Nachrichten über Technik, künstliche Intelligenz und Gaming mit belegten Artikeln und Dokumentationen.",crumb:"Zyveriq / ÖFFENTLICHES MEDIUM",languageLabel:"Sprache",live:"AUTOMATISCHE VERÖFFENTLICHUNGEN",navLabel:"DAS MEDIUM",home:"Startseite",news:"Nachrichten",docs:"Dokumentationen",challengesNav:"Herausforderungen",methodology:"Methode",atelierNav:"Werkstatt",controlNav:"Kontrollzentrum",editorNav:"Visueller Editor",independent:"Unabhängiges Medium",
@@ -299,7 +300,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    audioVideo:"AUDIO UND VIDEO",formatsTitle:"Formate für vertiefende Einblicke",formatsDescription:"Einige Beiträge sind als Audiobeitrag und Videodokumentation verfügbar.",
    latestNews:"Neueste Nachrichten",publishedArticles:"Von Zyveriq veröffentlichte Artikel.",searchLabel:"Suchen",filterLabel:"Kategorie",filterAll:"Alle",filterTech:"Technologie",filterAi:"Künstliche Intelligenz",filterGaming:"Gaming",filterSecurity:"Cybersicherheit",noResults:"Keine Artikel entsprechen dieser Suche.",documentaries:"Dokumentationen",availableEditions:"Verfügbare Audio- und Videoausgaben.",latestEdition:"NEUESTE AUSGABE",
    notice:"⚠️ Einige Texte und Erzählungen werden mit KI erstellt und können Fehler enthalten. Maßgeblich bleiben die Originalquellen.",
-   footer:"Zyveriq · UNABHÄNGIGES MEDIUM FÜR TECH, KI UND GAMING"
+   footer:"Zyveriq · UNABHÄNGIGES MEDIUM FÜR TECH, KI UND GAMING",installApp:"App installieren"
   },
   pt: {
    pageTitle:"Zyveriq — Tech, IA & Gaming",pageDescription:"Notícias públicas sobre tecnologia, inteligência artificial e jogos, com artigos e documentários com fontes.",crumb:"Zyveriq / MÍDIA PÚBLICA",languageLabel:"Idioma",live:"PUBLICAÇÕES AUTOMÁTICAS",navLabel:"A MÍDIA",home:"Início",news:"Notícias",docs:"Documentários",challengesNav:"Desafios",methodology:"Método",atelierNav:"Oficina",controlNav:"Painel de controlo",editorNav:"Editor visual",independent:"Mídia independente",
@@ -309,7 +310,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    audioVideo:"ÁUDIO E VÍDEO",formatsTitle:"Formatos para aprofundar",formatsDescription:"Alguns relatórios estão disponíveis em narração de áudio e documentários em vídeo.",
    latestNews:"Últimas notícias",publishedArticles:"Artigos publicados pela Zyveriq.",searchLabel:"Pesquisar",filterLabel:"Categoria",filterAll:"Todas",filterTech:"Tecnologia",filterAi:"Inteligência artificial",filterGaming:"Jogos",filterSecurity:"Cibersegurança",noResults:"Nenhum artigo corresponde a esta pesquisa.",documentaries:"Documentários",availableEditions:"Edições de áudio e vídeo disponíveis.",latestEdition:"EDIÇÃO MAIS RECENTE",
    notice:"⚠️ Alguns textos e narrações são preparados com ajuda de IA e podem conter erros. As fontes originais continuam sendo a referência.",
-   footer:"Zyveriq · MÍDIA INDEPENDENTE DE TECNOLOGIA, IA E JOGOS"
+   footer:"Zyveriq · MÍDIA INDEPENDENTE DE TECNOLOGIA, IA E JOGOS",installApp:"Instalar aplicação"
   },
   ar: {
    pageTitle:"Zyveriq — التقنية والذكاء الاصطناعي والألعاب",pageDescription:"أخبار عامة عن التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو مع مقالات وأفلام وثائقية موثقة.",crumb:"Zyveriq / الإعلام العام",languageLabel:"اللغة",live:"منشورات آلية",navLabel:"الإعلام",home:"الرئيسية",news:"الأخبار",docs:"أفلام وثائقية",challengesNav:"التحديات",methodology:"المنهجية",atelierNav:"ورشة الإنشاء",controlNav:"لوحة التحكم",editorNav:"المحرر المرئي",independent:"إعلام مستقل",
@@ -319,7 +320,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    audioVideo:"الصوت والفيديو",formatsTitle:"طرق متعددة للتعمق",formatsDescription:"تتوفر بعض التقارير بصيغة تعليق صوتي وأفلام وثائقية مصورة.",
    latestNews:"آخر الأخبار",publishedArticles:"مقالات Zyveriq المنشورة.",searchLabel:"بحث",filterLabel:"الفئة",filterAll:"الكل",filterTech:"التكنولوجيا",filterAi:"الذكاء الاصطناعي",filterGaming:"الألعاب",filterSecurity:"الأمن السيبراني",noResults:"لا توجد مقالات تطابق هذا البحث.",documentaries:"أفلام وثائقية",availableEditions:"إصدارات صوتية ومرئية متاحة.",latestEdition:"أحدث إصدار",
    notice:"⚠️ تُعد بعض النصوص والتعليقات الصوتية بمساعدة الذكاء الاصطناعي وقد تتضمن أخطاء. تظل المصادر الأصلية هي المرجع.",
-   footer:"Zyveriq · إعلام مستقل للتكنولوجيا والذكاء الاصطناعي والألعاب"
+   footer:"Zyveriq · إعلام مستقل للتكنولوجيا والذكاء الاصطناعي والألعاب",installApp:"تثبيت التطبيق"
   },
   zh: {
    pageTitle:"Zyveriq — 科技、人工智能与游戏",pageDescription:"提供科技、人工智能和电子游戏公共新闻，以及附有来源的文章和纪录片。",crumb:"Zyveriq / 公共媒体",languageLabel:"语言",live:"自动发布",navLabel:"媒体",home:"首页",news:"新闻",docs:"纪录片",challengesNav:"挑战",methodology:"编辑方法",atelierNav:"创作工坊",controlNav:"控制中心",editorNav:"可视化编辑器",independent:"独立媒体",
@@ -329,7 +330,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    audioVideo:"音频与视频",formatsTitle:"深入了解的更多形式",formatsDescription:"部分专题提供音频讲述和视频纪录片。",
    latestNews:"最新新闻",publishedArticles:"Zyveriq 发布的文章。",searchLabel:"搜索",filterLabel:"类别",filterAll:"全部",filterTech:"科技",filterAi:"人工智能",filterGaming:"游戏",filterSecurity:"网络安全",noResults:"没有符合此搜索的文章。",documentaries:"纪录片",availableEditions:"可观看的音频和视频版本。",latestEdition:"最新版本",
    notice:"⚠️ 部分文本和旁白由人工智能辅助制作，可能存在错误。原始来源仍是核实依据。",
-   footer:"Zyveriq · 独立科技、人工智能与游戏媒体"
+   footer:"Zyveriq · 独立科技、人工智能与游戏媒体",installApp:"安装应用"
   }
  };
  const articleUi = {
@@ -439,6 +440,49 @@ const selector=document.getElementById("language");
  selector.addEventListener("change",()=>setLanguage(selector.value));
  // Respect an explicit previous choice; otherwise use the visitor's browser language.
  setLanguage(saved&&translations[saved]?saved:detectBrowserLanguage());
+})();
+</script>
+
+
+<script>
+/* Installation PWA : invite les navigateurs compatibles sans bloquer la consultation du site. */
+(()=> {
+ const button=document.getElementById("install-app");
+ if(!button) return;
+ const standalone=()=>window.matchMedia("(display-mode: standalone)").matches||window.navigator.standalone===true;
+ if(standalone()) return;
+ const appleTouch=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!window.MSStream;
+ let installPrompt=null;
+ if(appleTouch){
+  button.hidden=false;
+  button.addEventListener("click",()=>{
+   const lang=document.documentElement.lang||"fr";
+   const help={
+    fr:"Sur iPhone ou iPad : appuie sur Partager, puis « Sur l’écran d’accueil ».",
+    en:"On iPhone or iPad: tap Share, then “Add to Home Screen”.",
+    es:"En iPhone o iPad: toca Compartir y luego «Añadir a pantalla de inicio».",
+    de:"Auf iPhone oder iPad: Teilen antippen und dann „Zum Home-Bildschirm“ wählen.",
+    pt:"No iPhone ou iPad: toque em Partilhar e depois em «Adicionar ao ecrã principal».",
+    ar:"على iPhone أو iPad: اضغط على مشاركة، ثم «إضافة إلى الشاشة الرئيسية».",
+    zh:"在 iPhone 或 iPad 上：点按“分享”，然后选择“添加到主屏幕”。"
+   };
+   window.alert(help[lang]||help.fr);
+  });
+ } else {
+  window.addEventListener("beforeinstallprompt",event=>{
+   event.preventDefault();
+   installPrompt=event;
+   button.hidden=false;
+  });
+  button.addEventListener("click",async()=>{
+   if(!installPrompt) return;
+   installPrompt.prompt();
+   try{await installPrompt.userChoice;}catch(_){}
+   installPrompt=null;
+   button.hidden=true;
+  });
+ }
+ window.addEventListener("appinstalled",()=>{button.hidden=true;installPrompt=null;});
 })();
 </script>
 

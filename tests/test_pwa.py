@@ -15,6 +15,26 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertEqual(manifest["display"], "standalone")
         self.assertTrue((SITE / manifest["icons"][0]["src"]).is_file())
 
+    def test_manifest_declares_installable_icon_sizes(self):
+        manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
+        sizes = {size for icon in manifest["icons"] for size in icon["sizes"].split()}
+        self.assertIn("192x192", sizes)
+        self.assertIn("512x512", sizes)
+        for icon in manifest["icons"]:
+            self.assertTrue((SITE / icon["src"]).is_file())
+
+    def test_homepage_offers_multilingual_pwa_install(self):
+        html = (SITE / "index.html").read_text(encoding="utf-8")
+        self.assertIn('id="install-app"', html)
+        self.assertIn('data-i18n="installApp"', html)
+        self.assertIn('beforeinstallprompt', html)
+        self.assertIn('appinstalled', html)
+        for label in ("Installer l’application", "Install app", "Instalar la aplicación",
+                      "App installieren", "Instalar aplicação", "تثبيت التطبيق", "安装应用"):
+            self.assertIn(label, html)
+        self.assertIn("Sur l’écran d’accueil", html)
+        self.assertIn(".install-app[hidden]{display:none!important}", html)
+
     def test_homepage_registers_service_worker_and_manifest(self):
         html = (SITE / "index.html").read_text(encoding="utf-8")
         self.assertIn('rel="manifest" href="./manifest.webmanifest"', html)
