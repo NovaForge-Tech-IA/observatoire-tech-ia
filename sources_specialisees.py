@@ -1,4 +1,4 @@
-""""Collecte prudente de flux éditeurs, recherche et médias spécialisés."""
+"""Collecte prudente de flux éditeurs, recherche et médias spécialisés."""
 import html
 import re
 from urllib.parse import urlparse
@@ -58,7 +58,7 @@ FEEDS = {
 
 def _clean(value):
     value = re.sub(r"<[^>]+>", " ", value or "")
-    return html.unescape(re.sub(r"\\s+", " ", value)).strip()
+    return html.unescape(re.sub(r"\s+", " ", value)).strip()
 
 def _text(element, names):
     for name in names:
