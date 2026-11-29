@@ -39,6 +39,12 @@
 <label for="world-language">Langue<select id="world-language"><option value="">Toutes</option></select></label>
 <label for="world-status-filter">Statut<select id="world-status-filter"><option value="">Tous les statuts</option><option value="official">Officiel</option><option value="official_regional">Officiel régional</option><option value="not-listed-as-official">Statut officiel non indiqué</option></select></label>
 </div>
+<section class="world-foot" aria-labelledby="world-top-title">
+<h2 id="world-top-title">Les 15 langues les plus parlées au monde</h2>
+<p class="world-muted">Classement 2026 par nombre total estimé de locuteurs (langue maternelle + seconde langue). Les chiffres sont arrondis et ne mesurent pas le statut officiel d'une langue dans un pays.</p>
+<ol id="world-top-list" class="world-list"></ol>
+<p class="world-muted">Source : <a href="https://www.visualcapitalist.com/ranked-the-worlds-most-spoken-languages-in-2026/" rel="noopener noreferrer">Visual Capitalist, données Ethnologue 2026</a>. Les variétés de chinois et d'arabe sont présentées séparément selon la méthode de classement de la source.</p>
+</section>
 <div class="world-summary"><span class="world-pill" id="world-result-count">0 résultat</span><span class="world-pill">Source : Unicode CLDR</span><span class="world-pill">Données : 29 novembre 2026</span></div>
 <div class="world-list" id="world-list" aria-live="polite"></div>
 <div class="world-foot"><strong>À savoir :</strong> CLDR fournit des données linguistiques pour des territoires. Une entrée peut être un pays ou un territoire ; cette page ne décide pas du statut de souveraineté. Les pourcentages ne sont affichés que lorsque la source les fournit. « Statut officiel non indiqué » ne signifie pas que la langue n'a aucun statut officiel. Le catalogue n'indique pas que l'interface Zyveriq est traduite dans toutes ces langues : l'interface prend actuellement en charge sept langues.</div>
@@ -53,6 +59,8 @@
   const response=await fetch("./data/world-languages.json",{cache:"no-cache"});
   if(!response.ok)throw new Error("HTTP "+response.status);
   const data=await response.json(),items=data.territories||[];
+  const ranking=data.most_spoken_worldwide_2026||[];
+  $("world-top-list").innerHTML=ranking.map(item=>'<li class="world-card"><strong>#'+esc(item.rank)+' · '+esc(item.name_fr)+'</strong><p>'+esc(item.speakers_millions.toLocaleString("fr-FR"))+' millions de locuteurs</p></li>').join("");
   const countries=$("world-country"),languages=$("world-language");
   items.forEach(item=>{const o=document.createElement("option");o.value=item.code;o.textContent=(item.name_fr||item.name)+" ("+item.code+")";countries.append(o);});
   const allLangs=new Map();items.forEach(item=>item.languages.forEach(l=>allLangs.set(l.code,l.name_fr||l.name)));
