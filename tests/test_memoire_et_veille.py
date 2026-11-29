@@ -42,7 +42,7 @@ class SocialTrendReportTests(unittest.TestCase):
             now=datetime(2026, 11, 29, tzinfo=UTC),
         )
         self.assertEqual(report["topics"][0]["topic"], "jeux vidéo")
-        self.assertFalse(report["privacy"]["stores_usernames"])
+        self.assertFalse(report["privacy"]["stores_account_ids"])
         self.assertFalse(report["privacy"]["stores_posts"])
         serialized = json.dumps(report, ensure_ascii=False)
         self.assertNotIn("username", serialized.lower())
