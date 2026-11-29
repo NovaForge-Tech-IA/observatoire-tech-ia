@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "policy": {
+    "default_provider": "groq",
+    "allow_secret_values_in_repository": false,
+    "allow_browser_exposed_server_secrets": false,
+    "require_https_for_remote_endpoints": true,
+    "require_explicit_external_account_authorization": true
+  },
+  "providers": {
+    "ai": [
+      {"id":"groq","status":"adapter-present","secret_env":"GROQ_API_KEY"},
+      {"id":"huggingface","status":"adapter-present","secret_env":"HF_API_KEY"},
+      {"id":"freellmapi","status":"adapter-present-server-not-installed","secret_env":"FREELLMAPI_API_KEY"},
+      {"id":"ollama","status":"planned-not-integrated","secret_env":null},
+      {"id":"openai-compatible","status":"planned-not-integrated","secret_env":null}
+    ],
+    "hosting": [
+      {"id":"github-pages","status":"in-use","secret_env":null},
+      {"id":"cloudflare-workers","status":"health-endpoint-only","secret_env":"CLOUDFLARE_API_TOKEN"},
+      {"id":"cloudflare-d1","status":"database-and-schema-present","secret_env":null}
+    ],
+    "identity": [
+      {"id":"firebase-auth","status":"not-connected","secret_env":null},
+      {"id":"supabase-auth","status":"alternative-not-selected","secret_env":null}
+    ],
+    "database": [
+      {"id":"cloudflare-d1","status":"schema-present-business-api-incomplete","secret_env":null},
+      {"id":"firebase-firestore","status":"alternative-not-selected","secret_env":null},
+      {"id":"supabase-postgres","status":"alternative-not-selected","secret_env":null}
+    ],
+    "storage": [
+      {"id":"box","status":"connected-for-project-documents","secret_env":null},
+      {"id":"cloudflare-r2","status":"not-connected","secret_env":"R2_ACCESS_KEY_ID"},
+      {"id":"google-drive","status":"not-connected","secret_env":null},
+      {"id":"microsoft-onedrive","status":"not-connected","secret_env":null}
+    ],
+    "email": [
+      {"id":"cloudflare-email-routing","status":"not-verified-for-transactional-sending","secret_env":null},
+      {"id":"resend","status":"not-connected","secret_env":"RESEND_API_KEY"},
+      {"id":"brevo","status":"not-connected","secret_env":"BREVO_API_KEY"}
+    ],
+    "discovery": [
+      {"id":"rss","status":"connectors-present","secret_env":null},
+      {"id":"youtube-rss","status":"connector-in-repository-verify-channel-ids","secret_env":null},
+      {"id":"mastodon","status":"connector-present","secret_env":null},
+      {"id":"bluesky","status":"connector-present","secret_env":null}
+    ]
+  }
+}
