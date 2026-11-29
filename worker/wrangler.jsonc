@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "zyveriq-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-29",
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true,
+      "invocation_logs": true
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "zyveriq-main",
+      "database_id": "b11a746c-626a-4389-ae31-4d53d4de8cd9",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
