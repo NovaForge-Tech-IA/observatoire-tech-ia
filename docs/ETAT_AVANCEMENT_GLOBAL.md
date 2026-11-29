@@ -389,3 +389,16 @@ Cette section complète les audits précédents ; elle ne remplace pas un audit 
 5. Compléter progressivement les traductions d'archives sans inventer de traduction lorsqu'un fournisseur est indisponible.
 
 Aucun nouveau pourcentage global n'est attribué ici : les changements fusionnés et les contrôles CI ne prouvent pas à eux seuls que les fonctions utilisateur sont toutes opérationnelles. Le projet n'est pas déclaré terminé.
+
+
+## Vérification de mise en production Cloudflare — 29 novembre 2026
+
+- Le Worker `zyveriq-api` a été déployé en version `0.2.0`, avec 100 % du trafic sur la nouvelle version.
+- Le point d'entrée actif conserve la liaison D1 `DB` vers `zyveriq-main` et expose `GET /health` ainsi que `GET /v1/challenges` en lecture seule.
+- La base D1 de production répond à `SELECT 1`. Les huit tables du schéma initial sont présentes.
+- Les six défis publics attendus sont présents et ouverts. La migration de seed était déjà appliquée : elle n'a pas été rejouée.
+- Le masquage des paramètres d'URL dans l'observabilité Cloudflare est activé (`redact_query_string=true`).
+- La page d'accueil contient déjà un composant qui charge le catalogue public depuis le Worker. Les soumissions, comptes, points et classements mondiaux restent désactivés.
+- La vérification de l'état du déploiement, des paramètres et de D1 a réussi via l'API Cloudflare. Le test HTTP direct depuis l'environnement de travail n'a pas pu atteindre le domaine workers.dev (requêtes sortantes bloquées avant le Worker) ; un contrôle depuis un navigateur normal reste donc à faire.
+
+Cette mise en production améliore la disponibilité du catalogue public, mais ne rend pas les autres fonctions de compte et de communauté opérationnelles et ne modifie pas le score historique de 65,70 / 100 sans audit complet.
