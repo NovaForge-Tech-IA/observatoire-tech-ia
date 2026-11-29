@@ -73,5 +73,37 @@ class AIProviderTests(unittest.TestCase):
         self.assertEqual(provider, "groq")
 
 
+    @patch("requests.post")
+    @patch.dict(os.environ, {
+        "AI_PROVIDER_ORDER": "freellmapi",
+        "FREELLMAPI_API_KEY": "test-router-key",
+        "FREELLMAPI_BASE_URL": "http://127.0.0.1:3001/v1",
+        "FREELLMAPI_MODEL": "auto",
+    }, clear=False)
+    def test_freellmapi_provider_uses_openai_compatible_endpoint(self, mock_post):
+        response = mock_post.return_value
+        response.json.return_value = {
+            "choices": [{"message": {"content": "réponse locale"}}]
+        }
+        generated, provider = generate_text([{"role": "user", "content": "test"}])
+        self.assertEqual(generated, "réponse locale")
+        self.assertEqual(provider, "freellmapi")
+        self.assertEqual(mock_post.call_args.args[0],
+                         "http://127.0.0.1:3001/v1/chat/completions")
+        self.assertEqual(mock_post.call_args.kwargs["headers"]["Authorization"],
+                         "Bearer test-router-key")
+
+    @patch.dict(os.environ, {
+        "AI_PROVIDER_ORDER": "freellmapi",
+        "FREELLMAPI_API_KEY": "",
+        "GROQ_API_KEY": "",
+        "HF_API_KEY": "",
+        "HF_TOKEN": "",
+    }, clear=False)
+    def test_freellmapi_without_key_fails_closed(self):
+        with self.assertRaisesRegex(RuntimeError, "Aucun fournisseur IA"):
+            generate_text([{"role": "user", "content": "test"}])
+
+
 if __name__ == "__main__":
     unittest.main()
