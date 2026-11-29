@@ -76,7 +76,7 @@ def account_email_fingerprint(email: str, server_secret: str) -> str:
 
 
 def is_sanction_active(sanction: Sanction, at: datetime | None = None) -> bool:
-    moment = at or datetime.now(timezone.utc)
+    moment = at or datetime.now(UTC)
     if moment.tzinfo is None:
         raise ValueError("at doit inclure un fuseau horaire")
     return moment >= sanction.starts_at and (
