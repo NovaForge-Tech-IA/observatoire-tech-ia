@@ -16,13 +16,14 @@ def generate_text(messages, max_tokens=1200, temperature=0.25, json_mode=False, 
     failures = []
     groq_key = os.getenv("GROQ_API_KEY")
     hf_key = os.getenv("HF_API_KEY") or os.getenv("HF_TOKEN")
+    freellmapi_key = os.getenv("FREELLMAPI_API_KEY")
     order = (os.getenv("AI_PROVIDER_ORDER") or "groq,huggingface").split(",")
 
     providers = list(dict.fromkeys(item.strip().lower() for item in order if item.strip()))
-    allowed_providers = {"groq", "huggingface", "hf"}
+    allowed_providers = {"groq", "huggingface", "hf", "freellmapi"}
     unknown = sorted(set(providers) - allowed_providers)
     if unknown or not providers:
-        raise ValueError("AI_PROVIDER_ORDER doit contenir groq et/ou huggingface, séparés par des virgules.")
+        raise ValueError("AI_PROVIDER_ORDER doit contenir groq, huggingface et/ou freellmapi, séparés par des virgules.")
     provider_timeout = max(0.1, timeout / len(providers))
     for provider in providers:
         try:
@@ -44,6 +45,35 @@ def generate_text(messages, max_tokens=1200, temperature=0.25, json_mode=False, 
                 if content.strip():
                     print("INFO : génération IA via Groq.")
                     return content, "groq"
+                raise RuntimeError("réponse vide")
+
+            if provider == "freellmapi" and freellmapi_key:
+                # FreeLLMAPI expose une API compatible OpenAI. Le serveur local
+                # doit être installé et démarré par le propriétaire du projet.
+                base_url = (os.getenv("FREELLMAPI_BASE_URL") or "http://127.0.0.1:3001/v1").rstrip("/")
+                if not base_url.startswith(("http://127.0.0.1", "http://localhost", "https://")):
+                    raise ValueError("FREELLMAPI_BASE_URL doit utiliser HTTPS ou une adresse locale.")
+                import requests
+                response = requests.post(
+                    base_url + "/chat/completions",
+                    headers={"Authorization": f"Bearer {freellmapi_key}", "Content-Type": "application/json"},
+                    json={
+                        "model": os.getenv("FREELLMAPI_MODEL") or "auto",
+                        "messages": messages,
+                        "temperature": temperature,
+                        "max_tokens": max_tokens,
+                        **({"response_format": {"type": "json_object"}} if json_mode else {}),
+                    },
+                    timeout=provider_timeout,
+                )
+                response.raise_for_status()
+                payload = response.json()
+                content = payload["choices"][0]["message"].get("content") or ""
+                if isinstance(content, list):
+                    content = "".join(part.get("text", "") for part in content if isinstance(part, dict))
+                if isinstance(content, str) and content.strip():
+                    print("INFO : génération IA via FreeLLMAPI.")
+                    return content, "freellmapi"
                 raise RuntimeError("réponse vide")
 
             if provider in ("huggingface", "hf") and hf_key:
