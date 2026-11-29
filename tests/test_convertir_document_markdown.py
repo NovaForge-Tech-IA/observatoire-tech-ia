@@ -22,21 +22,21 @@ class DocumentConversionValidationTests(unittest.TestCase):
         source = self.root / "payload.exe"
         source.write_bytes(b"not a document")
         with self.assertRaisesRegex(ValueError, "Format non autorisé"):
-            convert_document(source, self.output)
+            converter.convert_document(source, self.output)
         self.assertFalse(self.output.exists())
 
     def test_rejects_empty_file(self):
         source = self.root / "empty.pdf"
         source.write_bytes(b"")
         with self.assertRaisesRegex(ValueError, "vide"):
-            convert_document(source, self.output)
+            converter.convert_document(source, self.output)
 
     def test_rejects_oversized_file(self):
         source = self.root / "large.pdf"
         with source.open("wb") as handle:
             handle.truncate(converter.MAX_BYTES + 1)
         with self.assertRaisesRegex(ValueError, "20 Mio"):
-            convert_document(source, self.output)
+            converter.convert_document(source, self.output)
 
     def test_refuses_to_overwrite_existing_markdown(self):
         source = self.root / "report.txt"
@@ -45,7 +45,7 @@ class DocumentConversionValidationTests(unittest.TestCase):
         target = self.output / "report.md"
         target.write_text("keep this", encoding="utf-8")
         with self.assertRaises(FileExistsError):
-            convert_document(source, self.output)
+            converter.convert_document(source, self.output)
         self.assertEqual(target.read_text(encoding="utf-8"), "keep this")
 
 
