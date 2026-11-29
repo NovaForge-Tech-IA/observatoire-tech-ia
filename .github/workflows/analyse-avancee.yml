@@ -374,3 +374,20 @@ jobs:
         env:
           NODE_PATH: /tmp/pw/node_modules
         run: node scripts/test_site_responsive.js
+
+
+  worker-auth:
+    name: Tests du Worker et de l'authentification
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+      - name: Tester la vérification des jetons
+        run: node --test worker/tests/*.test.mjs
+      - name: Vérifier la syntaxe du Worker
+        run: |
+          node --check worker/src/index.js
+          node --check worker/src/auth.js
