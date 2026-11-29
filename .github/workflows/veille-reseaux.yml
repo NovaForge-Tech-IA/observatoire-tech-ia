@@ -30,7 +30,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
       - name: Vérifier les tests de veille et mémoire
-        run: python -m unittest tests.test_memoire_et_veille -v
+        run: python -m unittest discover -s tests -p 'test_memoire_et_veille.py' -v
       - name: Collecter les tendances publiques
         run: python veille_tendances.py
       - name: Conserver le rapport agrégé
