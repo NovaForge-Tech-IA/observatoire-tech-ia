@@ -22,6 +22,9 @@ PUBLISHER_TYPES = {
     "ign": "media",
     "gamespot": "media",
     "melvynx": "createur",
+    "systemia": "createur",
+    "mrdreamax": "createur",
+    "sonny court": "createur",
     "ludo salenne": "createur",
     "tina huang": "createur",
     "kevin stratvert": "createur",
@@ -30,6 +33,9 @@ PUBLISHER_TYPES = {
 FEEDS = {
     "ai": [
         ("Melvynx", "https://www.youtube.com/feeds/videos.xml?channel_id=UC5HDIVwuqoIuKKw-WbQ4CvA"),
+        ("SystemIA", "https://www.youtube.com/feeds/videos.xml?channel_id=UCrZVdVCZVtUQbktjafza9Wg"),
+        ("MrDreamax", "https://www.youtube.com/feeds/videos.xml?channel_id=UCI1RDyLli3t2bmHlgYSJ_aw"),
+        ("SONNY COURT", "https://www.youtube.com/feeds/videos.xml?channel_id=UCvlY7lI2l-kxr3SdvJuggpQ"),
         ("Ludo Salenne", "https://www.youtube.com/feeds/videos.xml?channel_id=UCnnYqSNKKygemgmxC9PyLTw"),
         ("Tina Huang", "https://www.youtube.com/feeds/videos.xml?channel_id=UC2UXDak6o7rBm23k3Vv5dww"),
         ("OpenAI", "https://openai.com/news/rss.xml"),
