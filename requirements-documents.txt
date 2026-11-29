@@ -1,0 +1,4 @@
+# Optional local document-ingestion dependencies for Zyveriq.
+# Install only in a dedicated virtual environment when document conversion is needed.
+# No hosted Microsoft/Azure service is required for these local converters.
+markitdown[pdf,docx,pptx,xlsx]
