@@ -1,16 +1,14 @@
-from pathlib import Path
+import pathlib
 import tempfile
 import unittest
 
-from outils.convertir_document_markdown import (
-    convert_document, MAX_BYTES,
-)
+import outils.convertir_document_markdown as converter
 
 
 class DocumentConversionValidationTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
-        self.root = Path(self.temp.name)
+        self.root = pathlib.Path(self.temp.name)
         self.output = self.root / "output"
 
     def tearDown(self):
@@ -18,7 +16,7 @@ class DocumentConversionValidationTests(unittest.TestCase):
 
     def test_rejects_missing_file(self):
         with self.assertRaises(FileNotFoundError):
-            convert_document(self.root / "missing.pdf", self.output)
+            converter.convert_document(self.root / "missing.pdf", self.output)
 
     def test_rejects_unknown_extension_before_importing_converter(self):
         source = self.root / "payload.exe"
@@ -36,7 +34,7 @@ class DocumentConversionValidationTests(unittest.TestCase):
     def test_rejects_oversized_file(self):
         source = self.root / "large.pdf"
         with source.open("wb") as handle:
-            handle.truncate(MAX_BYTES + 1)
+            handle.truncate(converter.MAX_BYTES + 1)
         with self.assertRaisesRegex(ValueError, "20 Mio"):
             convert_document(source, self.output)
 
