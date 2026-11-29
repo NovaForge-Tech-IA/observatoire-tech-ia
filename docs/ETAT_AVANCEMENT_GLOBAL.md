@@ -348,3 +348,44 @@ Ce contrôle valide la qualité du commit et son déploiement. Il ne signifie pa
 - La page est disponible en sept langues, mémorise le choix de langue et utilise le RTL en arabe. Elle est ajoutée au cache PWA des pages essentielles.
 - Le centre explique explicitement les limites qui restent réelles : défis et rang local uniquement, laboratoire privé sur ordinateur local, pas d'agents cloud permanents, ville fictive. Il donne accès au guide Linux du laboratoire sans exposer son API locale.
 - Cette modification améliore l'accès et l'auto-diagnostic en un seul ensemble ; elle ne crée pas un hébergement privé, un classement mondial ou un serveur 24 h/24.
+
+
+## Mise à jour vérifiée — 29 novembre 2026
+
+Cette section complète les audits précédents ; elle ne remplace pas un audit fonctionnel complet.
+
+### Changements intégrés dans `main`
+
+- **Veille éditoriale (#35) :** mémoire minimisée des incidents et connecteurs de veille de sources publiques RSS, Mastodon et Bluesky. Pas de collecte de messages privés ni de profilage.
+- **Orchestration (#37) :** routeur local déterministe pour briefs de recherche, plans de cours et contrôle qualité. Ce composant n'est pas une équipe d'agents autonomes en continu.
+- **Fournisseur IA (#38) :** adaptateur Python FreeLLMAPI compatible avec l'API OpenAI. Le serveur FreeLLMAPI n'est pas installé ni démarré ; cet adaptateur n'est donc pas un fournisseur actif.
+- **Conversion documentaire (#44) :** convertisseur local basé sur MarkItDown avec tests de validation. Les tests de conversion réelle de tous les formats avec le paquet installé restent à compléter.
+- **Ville virtuelle (#45 et #46) :** prototype isométrique local à quatre quartiers, indicateurs synthétiques, décisions de simulation, stockage navigateur et accès depuis le centre de pilotage. Il s'agit d'une simulation, pas d'une ville réelle connectée.
+- **Catalogue de fournisseurs (#50) :** registre JSON et documentation des états d'intégration. Les statuts distinguent explicitement code présent, service connecté et service déployé.
+- **Veille de créateurs (#47) :** flux RSS publics de créateurs tech et programmation ajoutés au collecteur. Le connecteur ne récupère pas de messages privés, commentaires ni profils d'utilisateurs.
+
+### État des dépendances — ne pas confondre code et service actif
+
+| Élément | État vérifié |
+|---|---|
+| GitHub Pages | Site statique public existant |
+| Cloudflare Worker `zyveriq-api` | Endpoint de santé uniquement dans le code versionné |
+| Cloudflare D1 `zyveriq-main` | Base et schéma présents ; API métier incomplète |
+| Groq | Adaptateur présent ; l'utilisation dépend du secret et du quota GitHub Actions |
+| Hugging Face | Adaptateur présent ; disponibilité gratuite non garantie |
+| FreeLLMAPI | Adaptateur présent ; serveur non installé |
+| Box | Connecté pour les documents de pilotage du projet, pas comme stockage applicatif du site |
+| Authentification publique | Non opérationnelle |
+| E-mail transactionnel | Aucun fournisseur d'envoi vérifié et connecté |
+| Classement mondial | Non disponible ; progression des défis locale |
+| Applications App Store / Google Play / Windows Store | Aucun paquet natif publié |
+
+### Prochaines priorités techniques
+
+1. Auditer le frontend et corriger les défauts reproductibles sur mobile/tablette avant d'ajouter des effets visuels.
+2. Tester réellement le convertisseur documentaire sur des fichiers représentatifs et vérifier les limites mémoire/temps.
+3. Compléter les tests d'intégration du Worker et de D1 avant d'implémenter des comptes ou des données communautaires.
+4. Mettre en place les protections serveur nécessaires avant toute inscription publique : validation, limitation de débit, récupération/suppression de compte, signalement et modération.
+5. Compléter progressivement les traductions d'archives sans inventer de traduction lorsqu'un fournisseur est indisponible.
+
+Aucun nouveau pourcentage global n'est attribué ici : les changements fusionnés et les contrôles CI ne prouvent pas à eux seuls que les fonctions utilisateur sont toutes opérationnelles. Le projet n'est pas déclaré terminé.
