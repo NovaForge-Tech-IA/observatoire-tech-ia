@@ -10,13 +10,15 @@
 
 ## Health check
 
-Open `/health`. A successful response reports `status: online` and `database: connected`.
+Open `/health`. The Worker performs a read-only `SELECT 1` against D1 and returns JSON with the service and database status. The public HTTP response still needs a browser-side check after deployment.
+
+## Database state
+
+The initial schema in `worker/migrations/0001_initial_schema.sql` has been created in the live D1 database. Verified tables: `users`, `clubs`, `club_members`, `challenges`, `challenge_submissions`, `points_ledger`, `sanctions`, and `moderation_reports`. No user records have been created. The SQL migration file is retained as the reproducible schema definition; the tables were applied through the Cloudflare D1 API.
 
 ## Important current limits
 
-This is only the first backend foundation. It currently exposes a read-only health endpoint. It does not yet provide account creation, login, clubs, challenges, points, leaderboards, messaging, moderation actions, or file uploads.
-
-The initial SQL schema is in `worker/migrations/0001_initial_schema.sql`. It is a proposed data model and must be applied as a reviewed migration before application features use it.
+This is only the first backend foundation. The live Worker currently exposes a read-only health endpoint. It does not yet provide account creation, login, clubs, challenges, points, leaderboards, messaging, moderation actions, or file uploads. Creating database tables does not make these application features operational.
 
 ## Security requirements before enabling user features
 
@@ -38,7 +40,7 @@ The Worker source and D1 binding are described in `worker/wrangler.jsonc`. Deplo
 npx wrangler deploy --config wrangler.jsonc
 ```
 
-Apply the initial migration only after review:
+For future schema changes, add a numbered SQL migration and apply it only after review:
 
 ```sh
 npx wrangler d1 migrations apply zyveriq-main --remote --config wrangler.jsonc
