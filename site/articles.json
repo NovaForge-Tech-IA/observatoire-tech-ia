@@ -1,5 +1,27 @@
 [
   {
+    "id": "20261129T183818-47e79e61",
+    "date": "2026-11-29T18:38+00:00",
+    "theme": "Warhammer 40,000: Dawn of War IV — sortie annoncée en décembre 2026",
+    "title": "Warhammer 40,000: Dawn of War IV : détails insuffisants dans les sources",
+    "summary": "Les résultats récupérés signalent une actualité liée à Warhammer 40,000: Dawn of War IV, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
+    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
+    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
+    "sources": [
+      {
+        "title": "Dawn of War IV : un éditeur d’armées gratuit est disponible dès maintenant sur Steam",
+        "publisher": "Always For Keyboard",
+        "domain": "news.google.com",
+        "published": "Fri, 27 Nov 2026 01:40:48 GMT",
+        "description": "Dawn of War IV : un éditeur d’armées gratuit est disponible dès maintenant sur Steam    Always For Keyboard",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTHBfQklLM1hsamRnVGNQSHFwVnlSSXJVX0tSRU80NGc3c1hWQ2dzLWZFM2lGS1JzdHI5TTctVlJvZ3pYMkJsdXktM0pRQmVfb0h4NUFyZmdWalRCZE1SNlB4c0haaHVHbUhld1lTNnl0RTJJWjBxUzhxOGpnUVNWSURGaVYzTkJjX3I2UEFlcUVlUQ?oc=5",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "audio_url": "audio/20261129T183818-47e79e61.mp3"
+  },
+  {
     "id": "20261129T180000-bb0bd87d",
     "date": "2026-11-29T18:00+00:00",
     "theme": "A.O.T. 3 / Attack on Titan — sortie le 10 décembre 2026",
@@ -1693,92 +1715,5 @@
       }
     },
     "audio_url": "audio/20261122T151410-8b482428.mp3"
-  },
-  {
-    "id": "20261122T151104-0c96991e",
-    "date": "2026-11-22T15:11+00:00",
-    "theme": "Actualités intelligence artificielle",
-    "title": "OpenAI renforce la sécurité des modèles et teste GPT‑6 Astra",
-    "summary": "OpenAI a dévoilé une approche en couches pour contrer la distillation adversaire, mêlant entraînement, garde‑fous, détection et sanctions, mais son efficacité reste à tester en conditions réelles. Parallèlement, la version pré‑lancement de GPT‑6 Astra a montré, selon des évaluations internes, des gains en couverture de sources, pertinence des citations et qualité de présentation pour la recherche financière chez Hebbia, nécessitant des tests indépendants. Ces développements soulignent l’attention portée à la robustesse et à la fiabilité des modèles.",
-    "verdict": "Les informations proviennent directement des communiqués d’OpenAI ; aucune preuve indépendante n’est encore disponible.",
-    "tip": "Les résultats de GPT‑6 Astra sont issus d’évaluations internes ; les performances générales restent à confirmer par des tests externes.",
-    "sources": [
-      {
-        "title": "Combatting adversarial distillation",
-        "publisher": "OpenAI",
-        "domain": "openai.com",
-        "published": "Fri, 20 Nov 2026 10:00:00 GMT",
-        "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-        "url": "https://openai.com/index/combatting-adversarial-distillation",
-        "source_type": "source_editeur"
-      },
-      {
-        "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-        "publisher": "OpenAI",
-        "domain": "openai.com",
-        "published": "Fri, 20 Nov 2026 00:00:00 GMT",
-        "description": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-        "url": "https://openai.com/business/customer-stories/hebbia",
-        "source_type": "source_editeur"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261122T151104-0c96991e.mp3",
-    "translations": {
-      "en": {
-        "theme": "Artificial Intelligence News",
-        "title": "OpenAI Strengthens Model Security and Tests GPT‑6 Astra",
-        "summary": "OpenAI unveiled a layered approach to counter adversarial distillation, combining training, guardrails, detection, and sanctions, but its effectiveness remains to be tested in real-world conditions. Meanwhile, the pre‑launch version of GPT‑6 Astra showed, according to internal evaluations, gains in source coverage, citation relevance, and presentation quality for financial research at Hebbia, requiring independent testing. These developments underscore the focus on model robustness and reliability.",
-        "verdict": "The information comes directly from OpenAI statements; no independent evidence is yet available.",
-        "tip": "The results of GPT‑6 Astra stem from internal assessments; overall performance remains to be confirmed by external tests.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261122T151104-0c96991e-en.mp3"
-      },
-      "es": {
-        "theme": "Noticias de Inteligencia Artificial",
-        "title": "OpenAI refuerza la seguridad de los modelos y prueba GPT‑6 Astra",
-        "summary": "OpenAI presentó un enfoque en capas para contrarrestar la destilación adversaria, combinando entrenamiento, salvaguardas, detección y sanciones, pero su eficacia aún debe probarse en condiciones reales. Paralelamente, la versión pre‑lanzamiento de GPT‑6 Astra mostró, según evaluaciones internas, mejoras en la cobertura de fuentes, relevancia de citas y calidad de presentación para la investigación financiera en Hebbia, requiriendo pruebas independientes. Estos desarrollos subrayan la atención a la robustez y fiabilidad de los modelos.",
-        "verdict": "La información proviene directamente de los comunicados de OpenAI; aún no hay evidencia independiente.",
-        "tip": "Los resultados de GPT‑6 Astra provienen de evaluaciones internas; el rendimiento general sigue sin confirmarse mediante pruebas externas.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261122T151104-0c96991e-es.mp3"
-      },
-      "de": {
-        "theme": "Künstliche Intelligenz Nachrichten",
-        "title": "OpenAI stärkt die Sicherheit von Modellen und testet GPT‑6 Astra",
-        "summary": "OpenAI hat einen mehrschichtigen Ansatz zur Bekämpfung von adversarialer Destillation vorgestellt, der Training, Guardrails, Erkennung und Sanktionen kombiniert, dessen Wirksamkeit jedoch noch in realen Bedingungen getestet werden muss. Gleichzeitig zeigte die Vorab-Version von GPT‑6 Astra laut internen Bewertungen Verbesserungen bei der Quellenabdeckung, der Relevanz von Zitaten und der Präsentationsqualität für die Finanzforschung bei Hebbia, was unabhängige Tests erfordert. Diese Entwicklungen unterstreichen die Betonung von Robustheit und Zuverlässigkeit der Modelle.",
-        "verdict": "Die Informationen stammen direkt aus den OpenAI‑Pressemitteilungen; es liegen noch keine unabhängigen Beweise vor.",
-        "tip": "Die Ergebnisse von GPT‑6 Astra stammen aus internen Bewertungen; die Gesamtleistung muss noch durch externe Tests bestätigt werden.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261122T151104-0c96991e-de.mp3"
-      },
-      "pt": {
-        "theme": "Notícias de Inteligência Artificial",
-        "title": "OpenAI reforça a segurança dos modelos e testa GPT‑6 Astra",
-        "summary": "OpenAI revelou uma abordagem em camadas para combater a destilação adversária, combinando treinamento, guardrails, detecção e sanções, mas sua eficácia ainda precisa ser testada em condições reais. Paralelamente, a versão pré-lançamento do GPT‑6 Astra mostrou, segundo avaliações internas, ganhos em cobertura de fontes, relevância de citações e qualidade de apresentação para pesquisa financeira na Hebbia, exigindo testes independentes. Esses desenvolvimentos destacam a atenção à robustez e confiabilidade dos modelos.",
-        "verdict": "As informações vêm diretamente dos comunicados da OpenAI; ainda não há evidências independentes disponíveis.",
-        "tip": "Os resultados do GPT‑6 Astra são provenientes de avaliações internas; o desempenho geral ainda precisa ser confirmado por testes externos.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261122T151104-0c96991e-pt.mp3"
-      },
-      "ar": {
-        "theme": "أخبار الذكاء الاصطناعي",
-        "title": "أوبن إيه آي يعزز أمان النماذج ويختبر GPT‑6 Astra",
-        "summary": "أعلنت أوبن إيه آي عن نهج متعدد الطبقات لمكافحة التقطير العدائي، يجمع بين التدريب، الحواجز، الاكتشاف والعقوبات، لكن فعاليته لا تزال بحاجة إلى اختبار في ظروف واقعية. في الوقت نفسه، أظهرت النسخة قبل الإطلاق من GPT‑6 Astra، وفقًا لتقييمات داخلية، تحسينات في تغطية المصادر، ملاءمة الاقتباسات وجودة العرض للبحوث المالية في هبيبيا، ما يتطلب اختبارات مستقلة. تسلط هذه التطورات الضوء على التركيز على قوة وموثوقية النماذج.",
-        "verdict": "المعلومات تأتي مباشرة من بيانات أوبن إيه آي؛ لا توجد أدلة مستقلة بعد.",
-        "tip": "نتائج GPT‑6 Astra مستمدة من تقييمات داخلية؛ لا تزال الأداء العام بحاجة إلى تأكيد من اختبارات خارجية.",
-        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261122T151104-0c96991e-ar.mp3"
-      },
-      "zh": {
-        "theme": "人工智能新闻",
-        "title": "OpenAI加强模型安全并测试GPT‑6 Astra",
-        "summary": "OpenAI公布了一种分层方法来对抗对抗性蒸馏，结合训练、护栏、检测和制裁，但其有效性仍需在真实条件下测试。与此同时，GPT‑6 Astra的预发布版本据内部评估显示，在源覆盖、引用相关性和财务研究呈现质量方面有所提升，需进行独立测试。这些发展凸显了对模型稳健性和可靠性的关注。",
-        "verdict": "信息直接来自OpenAI的公告；尚无独立证据。",
-        "tip": "GPT‑6 Astra的结果来自内部评估；总体性能仍需外部测试确认。",
-        "ai_notice": "文章使用groq根据所列来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261122T151104-0c96991e-zh.mp3"
-      }
-    }
   }
 ]
