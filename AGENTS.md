@@ -134,3 +134,6 @@ Une tâche n'est terminée que si :
 - aucune publication ou mise en production non autorisée n'a été effectuée.
 
 À la fin de chaque PR, fournir un résumé en français : « fait », « testé », « non fait », « blocages », « action requise du propriétaire ».
+## 15. Apprentissage, veille publique et stratégie produit
+
+Avant tout chantier lié à l'amélioration continue, aux erreurs récurrentes, à la veille des réseaux sociaux, à la croissance, à la persuasion, à la gamification ou à la ville virtuelle, lire `docs/PRINCIPES_SYSTEMIQUES_ET_APPRENTISSAGE.md`. Les erreurs reproductibles doivent être documentées avec cause racine et test de non-régression, sans secrets ni données personnelles. La veille sociale doit utiliser des sources publiques et des accès autorisés, respecter les conditions des plateformes et les droits d'auteur, vérifier les informations et ne jamais profiler des personnes ou des mineurs. Les choix de croissance et d'interface doivent rester transparents, non manipulateurs et adaptés aux mineurs. Les simulations inspirées du Jeu de la vie sont des modèles abstraits, pas des prédictions de personnes réelles.
