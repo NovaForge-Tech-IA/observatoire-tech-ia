@@ -1,6 +1,6 @@
+from pathlib import Path
 import tempfile
 import unittest
-from pathlib import Path
 
 from outils.convertir_document_markdown import (
     MAX_BYTES, convert_document,
