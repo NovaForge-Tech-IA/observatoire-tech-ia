@@ -6,11 +6,11 @@ et les empreintes HMAC calculées uniquement côté serveur avec un secret priv�
 """
 from __future__ import annotations
 
-from dataclasses import dataclass
-from datetime import datetime, timedelta, timezone
 import hashlib
 import hmac
 import re
+from dataclasses import dataclass
+from datetime import UTC, datetime, timedelta
 from typing import Literal
 
 BanKind = Literal["warning", "temporary", "permanent"]
@@ -36,7 +36,7 @@ def create_sanction(
     """Construit une sanction datée; une sanction permanente exige une décision humaine."""
     if not re.fullmatch(r"[a-z][a-z0-9_]{1,63}", reason_code):
         raise ValueError("reason_code invalide")
-    start = now or datetime.now(timezone.utc)
+    start = now or datetime.now(UTC)
     if start.tzinfo is None:
         raise ValueError("now doit inclure un fuseau horaire")
     if permanent:
