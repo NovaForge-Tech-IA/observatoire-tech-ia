@@ -35,7 +35,6 @@ export default {
     if (request.method !== "GET") {
       return Response.json({ ok: false, error: "method_not_allowed" }, {
         status: 405,
-        headers,
         headers: { ...headers, Allow: "GET, OPTIONS" }
       });
     }
