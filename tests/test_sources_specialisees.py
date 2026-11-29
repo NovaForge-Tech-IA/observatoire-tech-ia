@@ -1,3 +1,4 @@
+# ruff: noqa: I001  # Import layout kept explicit for the unit-test patch target.
 import unittest
 from unittest.mock import patch
 
