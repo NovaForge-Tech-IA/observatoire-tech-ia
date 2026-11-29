@@ -1,43 +1,43 @@
 {
-  "created_at": "2026-11-29T10:57:25.739107+00:00",
-  "expires_at": "2026-12-29T10:57:25.739107+00:00",
-  "audio_file": "documentaire-test-20261129T105725Z.mp3",
-  "video_file": "documentaire-test-20261129T105725Z.mp4",
-  "archive_file": "documentaire-test-20261129T105725Z.md",
+  "created_at": "2026-11-29T18:20:04.690303+00:00",
+  "expires_at": "2026-12-29T18:20:04.690303+00:00",
+  "audio_file": "documentaire-test-20261129T182004Z.mp3",
+  "video_file": "documentaire-test-20261129T182004Z.mp4",
+  "archive_file": "documentaire-test-20261129T182004Z.md",
   "title": "Les actualités Tech & Gaming : quatre dossiers à vérifier",
   "retention_days": 30,
   "translations": {
     "en": {
       "name": "English",
-      "audio": "documentaire-en-20261129T105725Z.mp3",
-      "video": "documentaire-en-20261129T105725Z.mp4",
-      "subtitles": "documentaire-en-20261129T105725Z.vtt",
+      "audio": "documentaire-en-20261129T182004Z.mp3",
+      "video": "documentaire-en-20261129T182004Z.mp4",
+      "subtitles": "documentaire-en-20261129T182004Z.vtt",
       "text": {
-        "title": "Tech & Gaming News: Four Stories to Verify",
-        "intro": "This documentary compiles four recent stories already published by the Observatory. The summaries, verdicts, and tips are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain noted.",
+        "title": "Tech & Gaming News: Four Cases to Verify",
+        "intro": "This documentary compiles four recent cases already published by the Observatory. The summaries, verdicts and tips are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain noted.",
         "chapters": [
           {
-            "title": "GPT‑6 and Astronomical AI: Promising Leads but Unconfirmed",
-            "summary": "OpenAI announced that its GPT‑6 models can design proteins and showed binding evidence on five targets in the lab, but the extent of these results remains to be validated by independent studies. Meanwhile, two amateur astronomers used Codex and Astra to spot potential exoplanets in public Kepler and TESS data, though the accuracy of these discoveries depends on future verification. These advances illustrate the growing versatility of AI, but underscore the need for external confirmations before drawing definitive conclusions.",
-            "verdict": "The information comes exclusively from OpenAI press releases; no independent source has yet confirmed the results. The data remain preliminary and require further study.",
-            "tip": "Readers interested in bioinformatics or astronomy should follow OpenAI publications and scientific journals for updates."
+            "title": "A.O.T. 3 / Attack on Titan: Unconfirmed Numerical Details",
+            "summary": "The consulted sources mention A.O.T. 3 / Attack on Titan, but they do not provide enough information to confirm the advanced numerical characteristics. Performance, compatibility and technical specifications should be verified in the official datasheets.",
+            "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
+            "tip": "Consult official announcements and technical sheets before adopting precise figures."
           },
           {
-            "title": "AI-Driven Innovations in Gaming and Tech Events: Insufficient Details in Sources",
-            "summary": "The retrieved results indicate news related to AI-Driven Innovations in Gaming and Tech Events, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or details of the announcement. Refer to the original article and the concerned organization’s press release before accepting details.",
-            "verdict": "The retrieved excerpts are insufficient to confirm details.",
+            "title": "Gaming and Video Games: Unconfirmed Numerical Details",
+            "summary": "The consulted sources mention Gaming and video games, but they do not provide enough information to confirm the advanced numerical characteristics. Performance, compatibility and technical specifications should be verified in the official datasheets.",
+            "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
+            "tip": "Consult official announcements and technical sheets before adopting precise figures."
+          },
+          {
+            "title": "Digital Security: Insufficient Details in Sources",
+            "summary": "The retrieved results indicate news related to Digital Security, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects or modalities of the announcement. Consult the original article and the concerned organization’s press release before adopting details.",
+            "verdict": "The retrieved excerpts are insufficient to confirm the details.",
             "tip": "Read the original article and look for an official press release before sharing the information."
           },
           {
-            "title": "Innovation and AI in Gaming and Beyond: Insufficient Details in Sources",
-            "summary": "The retrieved results indicate news related to Innovation and AI in Gaming and Beyond, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or details of the announcement. Refer to the original article and the concerned organization’s press release before accepting details.",
-            "verdict": "The retrieved excerpts are insufficient to confirm details.",
-            "tip": "Read the original article and look for an official press release before sharing the information."
-          },
-          {
-            "title": "Gaming and Video Games: Insufficient Details in Sources",
-            "summary": "The retrieved results indicate news related to Gaming and Video Games, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or details of the announcement. Refer to the original article and the concerned organization’s press release before accepting details.",
-            "verdict": "The retrieved excerpts are insufficient to confirm details.",
+            "title": "Hardware and Smartphones: Insufficient Details in Sources",
+            "summary": "The retrieved results indicate news related to Hardware and smartphones, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects or modalities of the announcement. Consult the original article and the concerned organization’s press release before adopting details.",
+            "verdict": "The retrieved excerpts are insufficient to confirm the details.",
             "tip": "Read the original article and look for an official press release before sharing the information."
           }
         ]
@@ -45,34 +45,34 @@
     },
     "es": {
       "name": "Español",
-      "audio": "documentaire-es-20261129T105725Z.mp3",
-      "video": "documentaire-es-20261129T105725Z.mp4",
-      "subtitles": "documentaire-es-20261129T105725Z.vtt",
+      "audio": "documentaire-es-20261129T182004Z.mp3",
+      "video": "documentaire-es-20261129T182004Z.mp4",
+      "subtitles": "documentaire-es-20261129T182004Z.vtt",
       "text": {
         "title": "Noticias de Tecnología y Juegos: cuatro dossiers a verificar",
         "intro": "Este documental compila cuatro dossiers recientes ya publicados por el Observatorio. Los resúmenes, veredictos y consejos se repiten sin añadir nuevos hechos. Los enlaces permiten consultar las fuentes originales y las incertidumbres siguen señaladas.",
         "chapters": [
           {
-            "title": "GPT‑6 y la IA astronómica: pistas prometedoras pero no confirmadas",
-            "summary": "OpenAI ha publicado que sus modelos GPT‑6 pueden diseñar proteínas y mostró pruebas de unión en cinco objetivos en laboratorio, pero la extensión de estos resultados sigue siendo válida por estudios independientes. Paralelamente, dos astrónomos aficionados usaron Codex y Astra para detectar exoplanetas potenciales en los datos públicos de Kepler y TESS, aunque la exactitud de estos hallazgos depende de verificaciones futuras. Estos avances ilustran la creciente versatilidad de las IA, pero subrayan la necesidad de confirmaciones externas antes de sacar conclusiones definitivas.",
-            "verdict": "La información proviene exclusivamente de comunicados de OpenAI; ninguna fuente independiente ha confirmado aún los resultados. Los datos siguen siendo preliminares y requieren estudios adicionales.",
-            "tip": "Los lectores interesados en bioinformática o astronomía deberían seguir las publicaciones de OpenAI y revistas científicas para actualizaciones."
+            "title": "A.O.T. 3 / Attack on Titan: detalles numéricos no confirmados",
+            "summary": "Las fuentes consultadas mencionan A.O.T. 3 / Attack on Titan, pero no proporcionan suficientes elementos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
+            "verdict": "Los números y características detalladas no están establecidos por las fuentes consultadas.",
+            "tip": "Consultar los anuncios y fichas técnicas oficiales antes de retener cifras precisas."
           },
           {
-            "title": "Innovaciones impulsadas por IA en eventos de juegos y tecnología: detalles insuficientes en las fuentes",
-            "summary": "Los resultados recuperados indican una noticia relacionada con Innovaciones impulsadas por IA en eventos de juegos y tecnología, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización correspondiente antes de retener detalles.",
+            "title": "Gaming y videojuegos: detalles numéricos no confirmados",
+            "summary": "Las fuentes consultadas mencionan Gaming y videojuegos, pero no proporcionan suficientes elementos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
+            "verdict": "Los números y características detalladas no están establecidos por las fuentes consultadas.",
+            "tip": "Consultar los anuncios y fichas técnicas oficiales antes de retener cifras precisas."
+          },
+          {
+            "title": "Seguridad digital: detalles insuficientes en las fuentes",
+            "summary": "Los resultados recuperados indican una noticia relacionada con Seguridad digital, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización correspondiente antes de retener detalles.",
             "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
             "tip": "Leer el artículo original y buscar un comunicado oficial antes de compartir la información."
           },
           {
-            "title": "Innovación e IA en los juegos y más allá: detalles insuficientes en las fuentes",
-            "summary": "Los resultados recuperados indican una noticia relacionada con Innovación e IA en los juegos y más allá, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización correspondiente antes de retener detalles.",
-            "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
-            "tip": "Leer el artículo original y buscar un comunicado oficial antes de compartir la información."
-          },
-          {
-            "title": "Juegos y videojuegos: detalles insuficientes en las fuentes",
-            "summary": "Los resultados recuperados indican una noticia relacionada con Juegos y videojuegos, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización correspondiente antes de retener detalles.",
+            "title": "Hardware y smartphones: detalles insuficientes en las fuentes",
+            "summary": "Los resultados recuperados indican una noticia relacionada con Hardware y smartphones, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización correspondiente antes de retener detalles.",
             "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
             "tip": "Leer el artículo original y buscar un comunicado oficial antes de compartir la información."
           }
@@ -81,70 +81,106 @@
     },
     "de": {
       "name": "Deutsch",
-      "audio": "documentaire-de-20261129T105725Z.mp3",
-      "video": "documentaire-de-20261129T105725Z.mp4",
-      "subtitles": "documentaire-de-20261129T105725Z.vtt",
+      "audio": "documentaire-de-20261129T182004Z.mp3",
+      "video": "documentaire-de-20261129T182004Z.mp4",
+      "subtitles": "documentaire-de-20261129T182004Z.vtt",
       "text": {
         "title": "Tech & Gaming Nachrichten: vier zu prüfende Fälle",
-        "intro": "Dieses Dokument fasst vier kürzlich veröffentlichte Fälle des Observatoriums zusammen. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten wiedergegeben. Die Links ermöglichen die Konsultation der Originalquellen, und Unsicherheiten bleiben gekennzeichnet.",
+        "intro": "Dieses Dokument sammelt vier kürzlich veröffentlichte Fälle des Observatoriums. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten übernommen. Die Links ermöglichen die Originalquellen zu prüfen und Unsicherheiten bleiben angegeben.",
         "chapters": [
           {
-            "title": "GPT‑6 und die astronomische KI: vielversprechende, aber nicht bestätigte Ansätze",
-            "summary": "OpenAI hat angekündigt, dass seine GPT‑6‑Modelle Proteine entwerfen können und hat Beweise für Bindungen an fünf Ziele im Labor gezeigt, jedoch muss die Tragweite dieser Ergebnisse durch unabhängige Studien bestätigt werden. Gleichzeitig haben zwei Amateurastronomen Codex und Astra verwendet, um potenzielle Exoplaneten in den öffentlichen Kepler- und TESS-Daten zu identifizieren, wobei die Genauigkeit dieser Entdeckungen von zukünftigen Verifizierungen abhängt. Diese Fortschritte verdeutlichen die wachsende Vielseitigkeit von KI, betonen jedoch die Notwendigkeit externer Bestätigungen, bevor endgültige Schlussfolgerungen gezogen werden.",
-            "verdict": "Die Informationen stammen ausschließlich aus OpenAI‑Pressemitteilungen; keine unabhängige Quelle hat die Ergebnisse bisher bestätigt. Die Daten bleiben vorläufig und erfordern weitere Studien.",
-            "tip": "Leser, die an Bioinformatik oder Astronomie interessiert sind, sollten die Veröffentlichungen von OpenAI und wissenschaftliche Zeitschriften für Updates verfolgen."
+            "title": "A.O.T. 3 / Attack on Titan: nicht bestätigte Zahlen",
+            "summary": "Die konsultierten Quellen erwähnen A.O.T. 3 / Attack on Titan, liefern jedoch nicht genügend Informationen, um die angegebenen Zahlen zu bestätigen. Die Leistung, Kompatibilität und technischen Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
+            "verdict": "Die detaillierten Zahlen und Merkmale sind in den konsultierten Quellen nicht belegt.",
+            "tip": "Überprüfen Sie die offiziellen Ankündigungen und technischen Datenblätter, bevor Sie genaue Zahlen festhalten."
           },
           {
-            "title": "AI-Driven Innovations in Gaming and Tech Events: unzureichende Details in den Quellen",
-            "summary": "Die gesammelten Ergebnisse deuten auf eine Meldung zu AI-Driven Innovations in Gaming and Tech Events hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um Umfang, Auswirkungen oder Modalitäten der Ankündigung zu bestätigen. Bitte lesen Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details festhalten.",
-            "verdict": "Die gesammelten Auszüge reichen nicht aus, um die Details zu bestätigen.",
+            "title": "Gaming und Videospiele: nicht bestätigte Zahlen",
+            "summary": "Die konsultierten Quellen erwähnen Gaming und Videospiele, liefern jedoch nicht genügend Informationen, um die angegebenen Zahlen zu bestätigen. Die Leistung, Kompatibilität und technischen Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
+            "verdict": "Die detaillierten Zahlen und Merkmale sind in den konsultierten Quellen nicht belegt.",
+            "tip": "Überprüfen Sie die offiziellen Ankündigungen und technischen Datenblätter, bevor Sie genaue Zahlen festhalten."
+          },
+          {
+            "title": "Digitale Sicherheit: unzureichende Quellen",
+            "summary": "Die erhaltenen Ergebnisse deuten auf eine Nachricht zur digitalen Sicherheit hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um Umfang, Auswirkungen oder Modalitäten der Ankündigung zu bestätigen. Lesen Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details festhalten.",
+            "verdict": "Die erhaltenen Auszüge reichen nicht aus, um Details zu bestätigen.",
             "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen."
           },
           {
-            "title": "Innovation und KI im Gaming und darüber hinaus: unzureichende Details in den Quellen",
-            "summary": "Die gesammelten Ergebnisse deuten auf eine Meldung zu Innovation und KI im Gaming und darüber hinaus hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um Umfang, Auswirkungen oder Modalitäten der Ankündigung zu bestätigen. Bitte lesen Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details festhalten.",
-            "verdict": "Die gesammelten Auszüge reichen nicht aus, um die Details zu bestätigen.",
+            "title": "Hardware und Smartphones: unzureichende Quellen",
+            "summary": "Die erhaltenen Ergebnisse deuten auf eine Nachricht zu Hardware und Smartphones hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um Umfang, Auswirkungen oder Modalitäten der Ankündigung zu bestätigen. Lesen Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details festhalten.",
+            "verdict": "Die erhaltenen Auszüge reichen nicht aus, um Details zu bestätigen.",
             "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen."
+          }
+        ]
+      }
+    },
+    "pt": {
+      "name": "Português",
+      "audio": "documentaire-pt-20261129T182004Z.mp3",
+      "video": "documentaire-pt-20261129T182004Z.mp4",
+      "subtitles": "documentaire-pt-20261129T182004Z.vtt",
+      "text": {
+        "title": "Notícias de Tech & Gaming: quatro arquivos a verificar",
+        "intro": "Este documentário compila quatro arquivos recentes já publicados pelo Observatório. Os resumos, veredictos e conselhos são reproduzidos sem adicionar novos fatos. Os links permitem consultar as fontes originais e as incertezas permanecem sinalizadas.",
+        "chapters": [
+          {
+            "title": "A.O.T. 3 / Attack on Titan: detalhes numéricos não confirmados",
+            "summary": "As fontes consultadas mencionam A.O.T. 3 / Attack on Titan, mas não fornecem elementos suficientes para confirmar as características numéricas avançadas. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nas fichas oficiais.",
+            "verdict": "Os números e características detalhadas não são estabelecidos pelas fontes consultadas.",
+            "tip": "Consultar os anúncios e fichas técnicas oficiais antes de fixar números precisos."
           },
           {
-            "title": "Gaming und Videospiele: unzureichende Details in den Quellen",
-            "summary": "Die gesammelten Ergebnisse deuten auf eine Meldung zu Gaming und Videospielen hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um Umfang, Auswirkungen oder Modalitäten der Ankündigung zu bestätigen. Bitte lesen Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details festhalten.",
-            "verdict": "Die gesammelten Auszüge reichen nicht aus, um die Details zu bestätigen.",
-            "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen."
+            "title": "Gaming e videogames: detalhes numéricos não confirmados",
+            "summary": "As fontes consultadas mencionam Gaming e videogames, mas não fornecem elementos suficientes para confirmar as características numéricas avançadas. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nas fichas oficiais.",
+            "verdict": "Os números e características detalhadas não são estabelecidos pelas fontes consultadas.",
+            "tip": "Consultar os anúncios e fichas técnicas oficiais antes de fixar números precisos."
+          },
+          {
+            "title": "Segurança digital: detalhes insuficientes nas fontes",
+            "summary": "Os resultados recuperados indicam uma notícia relacionada à Segurança digital, mas os trechos disponíveis retomam principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização responsável antes de fixar detalhes.",
+            "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
+            "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação."
+          },
+          {
+            "title": "Hardware e smartphones: detalhes insuficientes nas fontes",
+            "summary": "Os resultados recuperados indicam uma notícia relacionada a Hardware e smartphones, mas os trechos disponíveis retomam principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização responsável antes de fixar detalhes.",
+            "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
+            "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação."
           }
         ]
       }
     },
     "ar": {
       "name": "العربية",
-      "audio": "documentaire-ar-20261129T105725Z.mp3",
-      "video": "documentaire-ar-20261129T105725Z.mp4",
-      "subtitles": "documentaire-ar-20261129T105725Z.vtt",
+      "audio": "documentaire-ar-20261129T182004Z.mp3",
+      "video": "documentaire-ar-20261129T182004Z.mp4",
+      "subtitles": "documentaire-ar-20261129T182004Z.vtt",
       "text": {
         "title": "أخبار التقنية والألعاب: أربعة ملفات للتحقق",
         "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقب. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل عدم اليقين موضحة.",
         "chapters": [
           {
-            "title": "GPT‑6 والذكاء الاصطناعي الفلكي: مسارات واعدة ولكن غير مؤكدة",
-            "summary": "أعلنت OpenAI أن نماذج GPT‑6 قادرة على تصميم البروتينات وأظهرت أدلة على الارتباط بخمسة أهداف في المختبر، لكن مدى هذه النتائج لا يزال بحاجة إلى التحقق من دراسات مستقلة. في الوقت نفسه، استخدم اثنان من علماء الفلك الهواة Codex وAstra لتحديد كواكب خارجية محتملة في بيانات Kepler وTESS العامة، على الرغم من أن دقة هذه الاكتشافات تعتمد على التحقق المستقبلي. تُظهر هذه التقدمات تنوع الذكاء الاصطناعي المتزايد، لكنها تؤكد الحاجة إلى تأكيدات خارجية قبل استنتاجات نهائية.",
-            "verdict": "المعلومات تأتي حصراً من بيانات OpenAI؛ لم تؤكد أي مصدر مستقل النتائج بعد. البيانات ما زالت أولية وتحتاج إلى دراسات إضافية.",
-            "tip": "يجب على القرّاء المهتمين بالبيولوجيا الحاسوبية أو الفلك متابعة منشورات OpenAI والمجلات العلمية للحصول على التحديثات."
+            "title": "A.O.T. 3 / Attack on Titan: تفاصيل رقمية غير مؤكدة",
+            "summary": "المصادر التي تم الاطلاع عليها تشير إلى A.O.T. 3 / Attack on Titan، لكنها لا توفر ما يكفي من العناصر لتأكيد الخصائص الرقمية المقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الأوراق الرسمية.",
+            "verdict": "الأرقام والخصائص المفصلة غير مثبتة من قبل المصادر التي تم الاطلاع عليها.",
+            "tip": "راجع الإعلانات والأوراق التقنية الرسمية قبل اعتماد أرقام دقيقة."
           },
           {
-            "title": "الابتكارات المدفوعة بالذكاء الاصطناعي في الألعاب والفعاليات التقنية: تفاصيل غير كافية في المصادر",
-            "summary": "تشير النتائج المسترجعة إلى أخبار مرتبطة بالابتكارات المدفوعة بالذكاء الاصطناعي في الألعاب والفعاليات التقنية، لكن المقتطفات المتاحة تتضمن في الغالب العناوين ولا توفر عناصر كافية لتأكيد النطاق أو الآثار أو تفاصيل الإعلان. يُرجى مراجعة المقال الأصلي والبيان الرسمي للمنظمة المعنية قبل اعتماد التفاصيل.",
+            "title": "الألعاب والبرامج: تفاصيل رقمية غير مؤكدة",
+            "summary": "المصادر التي تم الاطلاع عليها تشير إلى الألعاب والبرامج، لكنها لا توفر ما يكفي من العناصر لتأكيد الخصائص الرقمية المقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الأوراق الرسمية.",
+            "verdict": "الأرقام والخصائص المفصلة غير مثبتة من قبل المصادر التي تم الاطلاع عليها.",
+            "tip": "راجع الإعلانات والأوراق التقنية الرسمية قبل اعتماد أرقام دقيقة."
+          },
+          {
+            "title": "الأمان الرقمي: تفاصيل غير كافية في المصادر",
+            "summary": "النتائج التي تم استرجاعها تشير إلى خبر متعلق بالأمان الرقمي، لكن المقتطفات المتاحة تتضمن في الغالب العناوين ولا توفر ما يكفي من العناصر لتأكيد النطاق أو التأثيرات أو أساليب الإعلان. راجع المقال الأصلي والبيان الرسمي للمنظمة المعنية قبل اعتماد التفاصيل.",
             "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
             "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات."
           },
           {
-            "title": "الابتكار والذكاء الاصطناعي في الألعاب وما وراءها: تفاصيل غير كافية في المصادر",
-            "summary": "تشير النتائج المسترجعة إلى أخبار مرتبطة بالابتكار والذكاء الاصطناعي في الألعاب وما وراءها، لكن المقتطفات المتاحة تتضمن في الغالب العناوين ولا توفر عناصر كافية لتأكيد النطاق أو الآثار أو تفاصيل الإعلان. يُرجى مراجعة المقال الأصلي والبيان الرسمي للمنظمة المعنية قبل اعتماد التفاصيل.",
-            "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
-            "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات."
-          },
-          {
-            "title": "الألعاب والفيديو: تفاصيل غير كافية في المصادر",
-            "summary": "تشير النتائج المسترجعة إلى أخبار مرتبطة بالألعاب والفيديو، لكن المقتطفات المتاحة تتضمن في الغالب العناوين ولا توفر عناصر كافية لتأكيد النطاق أو الآثار أو تفاصيل الإعلان. يُرجى مراجعة المقال الأصلي والبيان الرسمي للمنظمة المعنية قبل اعتماد التفاصيل.",
+            "title": "الأجهزة والهواتف الذكية: تفاصيل غير كافية في المصادر",
+            "summary": "النتائج التي تم استرجاعها تشير إلى خبر متعلق بالأجهزة والهواتف الذكية، لكن المقتطفات المتاحة تتضمن في الغالب العناوين ولا توفر ما يكفي من العناصر لتأكيد النطاق أو التأثيرات أو أساليب الإعلان. راجع المقال الأصلي والبيان الرسمي للمنظمة المعنية قبل اعتماد التفاصيل.",
             "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
             "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات."
           }
@@ -153,36 +189,36 @@
     },
     "zh": {
       "name": "中文",
-      "audio": "documentaire-zh-20261129T105725Z.mp3",
-      "video": "documentaire-zh-20261129T105725Z.mp4",
-      "subtitles": "documentaire-zh-20261129T105725Z.vtt",
+      "audio": "documentaire-zh-20261129T182004Z.mp3",
+      "video": "documentaire-zh-20261129T182004Z.mp4",
+      "subtitles": "documentaire-zh-20261129T182004Z.vtt",
       "text": {
         "title": "科技与游戏新闻：四个待核实的专题",
-        "intro": "本纪录片汇总了四个已由观察站发布的近期专题。摘要、结论和建议均按原文复述，不添加新事实。链接可供查阅原始来源，未确定信息仍以不确定标注。",
+        "intro": "本纪录片汇总了四个已由观察站发布的近期专题。摘要、结论和建议均按原样呈现，不添加新事实。链接可供查阅原始来源，未确定信息仍以不确定标注。",
         "chapters": [
           {
-            "title": "GPT‑6与天体物理学：有前景但未确认的路径",
-            "summary": "OpenAI 宣称其 GPT‑6 模型能够设计蛋白质，并在实验室中展示了对五个靶点的结合证据，但这些结果的范围仍需通过独立研究验证。与此同时，两位业余天文学家使用 Codex 和 Astra 在 Kepler 与 TESS 的公开数据中寻找潜在系外行星，尽管这些发现的准确性取决于未来的验证。这些进展展示了 AI 的日益多功能性，但也强调在得出最终结论前需要外部确认。",
-            "verdict": "信息仅来自 OpenAI 的公告；尚未有独立来源确认结果。数据仍属初步，需进一步研究。",
-            "tip": "对生物信息学或天文学感兴趣的读者应关注 OpenAI 的发布及科学期刊的更新。"
+            "title": "A.O.T. 3 / Attack on Titan：未确认的数值细节",
+            "summary": "所查资料提及 A.O.T. 3 / Attack on Titan，但未提供足够信息以确认所述数值特征。性能、兼容性及技术规格需在官方资料中核实。",
+            "verdict": "所述数值与特征未被所查资料确立。",
+            "tip": "在确定具体数值前，请先查阅官方公告与技术规格表。"
           },
           {
-            "title": "AI驱动的游戏与技术活动创新：来源信息不足",
-            "summary": "检索结果显示与 AI 驱动的游戏与技术活动创新相关的新闻，但可用摘录主要为标题，缺乏足够信息来确认公告的范围、影响或细节。请在引用前查阅原始文章和相关组织的正式通告。",
-            "verdict": "检索摘录不足以确认细节。",
-            "tip": "阅读原文并寻找官方通告后再分享信息。"
+            "title": "游戏与电子游戏：未确认的数值细节",
+            "summary": "所查资料提及游戏与电子游戏，但未提供足够信息以确认所述数值特征。性能、兼容性及技术规格需在官方资料中核实。",
+            "verdict": "所述数值与特征未被所查资料确立。",
+            "tip": "在确定具体数值前，请先查阅官方公告与技术规格表。"
           },
           {
-            "title": "游戏与更广领域的创新与 AI：来源信息不足",
-            "summary": "检索结果显示与游戏与更广领域的创新与 AI 相关的新闻，但可用摘录主要为标题，缺乏足够信息来确认公告的范围、影响或细节。请在引用前查阅原始文章和相关组织的正式通告。",
+            "title": "数字安全：来源信息不足",
+            "summary": "检索结果显示与数字安全相关的新闻，但可用摘录主要为标题，未提供足够信息以确认公告的范围、影响或实施方式。请在引用前查阅原始文章与相关组织的官方通告。",
             "verdict": "检索摘录不足以确认细节。",
-            "tip": "阅读原文并寻找官方通告后再分享信息。"
+            "tip": "阅读原始文章并寻找官方通告后再分享信息。"
           },
           {
-            "title": "游戏与电子游戏：来源信息不足",
-            "summary": "检索结果显示与游戏与电子游戏相关的新闻，但可用摘录主要为标题，缺乏足够信息来确认公告的范围、影响或细节。请在引用前查阅原始文章和相关组织的正式通告。",
+            "title": "硬件与智能手机：来源信息不足",
+            "summary": "检索结果显示与硬件与智能手机相关的新闻，但可用摘录主要为标题，未提供足够信息以确认公告的范围、影响或实施方式。请在引用前查阅原始文章与相关组织的官方通告。",
             "verdict": "检索摘录不足以确认细节。",
-            "tip": "阅读原文并寻找官方通告后再分享信息。"
+            "tip": "阅读原始文章并寻找官方通告后再分享信息。"
           }
         ]
       }
