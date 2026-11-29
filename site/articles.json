@@ -1,5 +1,54 @@
 [
   {
+    "id": "20261129T143801-4d060050",
+    "date": "2026-11-29T14:38+00:00",
+    "theme": "Matériel et smartphones",
+    "title": "Matériel et smartphones : détails insuffisants dans les sources",
+    "summary": "Les résultats récupérés signalent une actualité liée à Matériel et smartphones, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
+    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
+    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
+    "sources": [
+      {
+        "title": "Quand la technologie s'inspire des atomes: l'informatique quantique prend forme",
+        "publisher": "Orange Actualités",
+        "domain": "news.google.com",
+        "published": "Wed, 25 Nov 2026 12:16:28 GMT",
+        "description": "Quand la technologie s'inspire des atomes: l'informatique quantique prend forme    Orange Actualités",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS0lwS1pZSEJVYnJZVUowWTBIbkFLUWpTNV8xTUpwMHl6cG9abnl6cFl6Y0lHSUhIUHJsc2FOUkZIaWI0LVZDUHpmTHRIRGNaRWZwYmhrQVlILTIxYnFEblNOcnpFRERUNkhSRFZodzh0VTVlajU2VDVQLVFnOGdGV202c0doUjRITjYwUUY0OWdUWE9IdGQ5OWhmQ1U5anI2RHItUEFmM1FVNlE2cTdvVWQxYmtUQUNnaUM3ZEExQXVtbGdLbXlrSFJ3?oc=5",
+        "source_type": "media"
+      },
+      {
+        "title": "Samsung Recompose : changer l'angle des photos avec l'IA",
+        "publisher": "KarloBag.eu",
+        "domain": "news.google.com",
+        "published": "Sat, 28 Nov 2026 09:27:42 GMT",
+        "description": "Samsung Recompose : changer l'angle des photos avec l'IA    KarloBag.eu",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObHZOempqclpKR1cwUW9NVWV4Mi1zX0hhVzJxeXlzM2o4eTE1Njh5RVQ1Rl9VMHFzOUVaaFZScUZMRktaSi1Xa0RyQUdrWTJVSnZzUkpjdlctR3c5ZDZQaXVZa19hTUplX3NSRmR3S2hhVE0xcEZjcVEtUWJFS3FKb0pmdTNGZmJIdGxQTzV1SlJvZFNUWFBobVVVVkJGWXNHaVBfTmpybmRlQXVTWjNzQnduQVNLN1hkY0pCRlJZcw?oc=5",
+        "source_type": "media"
+      },
+      {
+        "title": "Les meilleures offres des avant-premières du Black Friday",
+        "publisher": "L'Éclaireur Fnac",
+        "domain": "news.google.com",
+        "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+        "description": "Les meilleures offres des avant-premières du Black Friday    L'Éclaireur Fnac",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbmdXdFBKc2txM0tueFRqOUs0Q09yMG1XRTJuaExLYUV4d1RHN2hrNUMwYmI4ZmdhRUNyRElSbkRWX2s5SV9LUDRfRUdzNnlsUFRZR2plaFZ0bDBvM1BrLXBXQjg1YzBYQXUwT04ybk5EZVdCWGl5WGlZRzNPZmR0enFyTzhSQnQzQzJRdkFVd2NLRlJ5VGoyeGJ0eWtFRFQ4M2NwQWV4QQ?oc=5",
+        "source_type": "media"
+      },
+      {
+        "title": "Black Friday Fnac et Darty : voici les meilleures offres tech à ne pas manquer",
+        "publisher": "Numerama",
+        "domain": "news.google.com",
+        "published": "Fri, 27 Nov 2026 10:02:40 GMT",
+        "description": "Black Friday Fnac et Darty : voici les meilleures offres tech à ne pas manquer    Numerama",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWDBkUlhfempJd3NTS0pwT1hJU1pidzJvaGl2RGxUNGxNMXpCWnlIa1hDMjRfOGhqbFQyR0hVRTdSYWg3Zl9TRjh0RUd6NW51TXZfYk9GblowSkV4QWtKRWk3bUZiMk5EWlV2QS1PV3J4NTBQTmg3bEtfbnZzNjRCQVlGOGVCLXI5WGNEUTBxZjkyVFAxMzM2OUd4SXdxUXpNZzYwWnFOM0xPQ012UzBSQ0dBbVAySFN5cXpv?oc=5",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "audio_url": "audio/20261129T143801-4d060050.mp3"
+  },
+  {
     "id": "20261129T141601-ac9e35c1",
     "date": "2026-11-29T14:16+00:00",
     "theme": "Moteurs et logiciels de création de jeux",
@@ -1359,37 +1408,6 @@
       }
     },
     "audio_url": "audio/20261122T173056-8fc87db7.mp3"
-  },
-  {
-    "id": "20261122T172321-48a6ffeb",
-    "date": "2026-11-22T17:23+00:00",
-    "theme": "Matériel et smartphones",
-    "title": "Matériel et smartphones : détails insuffisants dans les sources",
-    "summary": "Les résultats récupérés signalent une actualité liée à Matériel et smartphones, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
-    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
-    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
-    "sources": [
-      {
-        "title": "Les TOPS du NPU décryptés : pourquoi cette mesure IA est trompeuse",
-        "publisher": "Android MT",
-        "domain": "news.google.com",
-        "published": "Tue, 17 Nov 2026 18:36:53 GMT",
-        "description": "Les TOPS du NPU décryptés : pourquoi cette mesure IA est trompeuse    Android MT",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZC16b2lGRzYxSkR0TmVTSkhNZFpJSUVfZkJOTTJVVjRjdlhTLWxTLTFXM0tJNm5ZcXZSSW5VRDkyZnpjbGxoa0lVQmJ2MllmcDVzNWRzZjhIZENaNUhsRlpXQnNtZW9JaEhMZ2EyZXI5clhKOXNaZDVxM0F1UkF6VldPUXhUV2w4RDVqOU50UTEzRFB6MUpNZWk0cWdfSHJLek5XcldVZ3VkS2c2VHpNWVlYWUJqWVVpNF9DUQ?oc=5",
-        "source_type": "media"
-      },
-      {
-        "title": "Depuis la sortie de l’iPhone 18 Pro, cet iPhone 17 a atteint un prix record sur ce site",
-        "publisher": "Le Parisien",
-        "domain": "news.google.com",
-        "published": "Fri, 20 Nov 2026 06:00:00 GMT",
-        "description": "Depuis la sortie de l’iPhone 18 Pro, cet iPhone 17 a atteint un prix record sur ce site    Le Parisien",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPZ042R3UzeGhxdWZoM0NQeHg4NXlrUDR3SXRPNk5WSF9mOXB2WVpGOTBpZVJ6UWR2QnFra1h0TE14N1YwR09nSWFWOVJydENJYjc2RDdiZmJfdHJTcE4wNElGVnBVNXZaLWFCeExKaC1icVhhcHF0WTgyVHFERVVteUxVZE5qckJfQ0k5b1BlT0pPVU1ocThRcDdlUEhWOG1qTzRrYXl0aUNjQ3d2N1pReEVHeWIzRmpyMTVWM3BpUFMta1haSm5pZ2dvLV9sWFN3Qzg4Ri1BTC13VUcxWTgxYm5mSzFDaGV0enNoYnBmWDNjZThuQ1dUbHB5SU9iay1RQWJ3VnlyNDZwaV81Rjc3QjJINjF5aTh4UFE?oc=5",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261122T172321-48a6ffeb.mp3"
   },
   {
     "id": "20261122T164902-69bcb1d3",
