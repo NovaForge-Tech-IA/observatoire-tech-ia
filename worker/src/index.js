@@ -1,5 +1,6 @@
 const ALLOWED_ORIGINS = new Set([
-  "https://ahmedgeu1277-tech.github.io"
+  "https://ahmedgeu1277-tech.github.io",
+  "http://127.0.0.1:4173"
 ]);
 
 function responseHeaders(origin) {
