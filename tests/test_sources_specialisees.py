@@ -1,7 +1,8 @@
+# ruff: noqa: I001  # Import layout kept explicit for the unit-test patch target.
 import unittest
 from unittest.mock import patch
 
-from sources_specialisees import FEEDS, fetch_specialized_sources, parse_feed
+from sources_specialisees import FEEDS, fetch_specialized_sources, parse_feed, PUBLISHER_TYPES
 
 
 class SpecializedFeedTests(unittest.TestCase):
@@ -55,6 +56,33 @@ class SpecializedFeedTests(unittest.TestCase):
         self.assertTrue(result)
         self.assertTrue(all("gta" in (item["title"] + item["description"]).lower() or
                             "rockstar" in (item["title"] + item["description"]).lower() for item in result))
+
+
+    def test_curated_creator_channels_are_configured(self):
+        ai_publishers = [publisher for publisher, _ in FEEDS["ai"]]
+        programming_publishers = {publisher for publisher, _ in FEEDS["programming"]}
+        self.assertEqual(ai_publishers[0], "Melvynx")
+        self.assertTrue({"Benjamin Code", "Kevin Stratvert"}.issubset(programming_publishers))
+        for publisher in ("Melvynx", "SystemIA", "MrDreamax", "SONNY COURT",
+                          "Ludo Salenne", "Tina Huang", "Benjamin Code", "Kevin Stratvert"):
+            self.assertEqual(PUBLISHER_TYPES[publisher.casefold()], "createur")
+        creator_urls = [
+            url for name, url in FEEDS["ai"]
+            if name in {"SystemIA", "MrDreamax", "SONNY COURT"}
+        ]
+        self.assertEqual(len(creator_urls), 3)
+        self.assertTrue(all("channel_id=UC" in url for url in creator_urls))
+
+    @patch("sources_specialisees.requests.get")
+    def test_programming_theme_prioritizes_creator_feeds(self, mock_get):
+        class Response:
+            content = b"""<rss><channel><item><title>Coding tutorial</title><link>https://example.org/coding</link><description>Code and programming.</description></item></channel></rss>"""
+            def raise_for_status(self):
+                pass
+        mock_get.return_value = Response()
+        result = fetch_specialized_sources("Programmation et développement", limit=10)
+        self.assertTrue(result)
+        self.assertEqual(result[0]["publisher"], "Benjamin Code")
 
 if __name__ == "__main__":
     unittest.main()
