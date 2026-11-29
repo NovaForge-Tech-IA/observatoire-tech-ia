@@ -1,4 +1,4 @@
-# NEXORA — Tech, IA & Gaming
+# ZYVERIQ — Tech, IA & Gaming
 
 Média indépendant consacré à l'actualité de la technologie, de l'intelligence artificielle et du gaming.
 
@@ -17,7 +17,6 @@ La page [Centre de pilotage](https://ahmedgeu1277-tech.github.io/observatoire-te
 - Collecte planifiée de sources publiques et génération d'articles assistée par IA.
 - Narration audio lorsque le fournisseur vocal est disponible.
 - Génération de documentaires vidéo à partir de contenus éditoriaux.
-- Démonstration publique d'une ville fictive : quatre quartiers, vue WebGL 3D légère avec repli isométrique 2D, et indicateurs synthétiques sans exposition des données internes.
 - Application web installable (PWA) : pages essentielles et catalogue d'articles mis en cache pour consultation hors ligne après une première visite. Les gros fichiers audio/vidéo ne sont volontairement pas mis en cache afin de préserver le stockage des téléphones et tablettes.
 - Recherche textuelle et filtres par thème sur les articles ; six défis éducatifs avec progression et rang personnel enregistrés localement. La progression peut être exportée/importée en JSON versionné pour la sauvegarder ou la transférer ; il n'existe pas encore de classement mondial.
 - Tableau de bord privé local avec file de missions, portefeuille R&D et feuille de route persistante de sept chantiers avec priorités, statuts et échéances modifiables, conservée hors du dépôt public.
