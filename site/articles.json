@@ -1,5 +1,36 @@
 [
   {
+    "id": "20261129T141601-ac9e35c1",
+    "date": "2026-11-29T14:16+00:00",
+    "theme": "Moteurs et logiciels de création de jeux",
+    "title": "Unity publie guide vidéo et ebook sur le ROAS, mais efficacité non vérifiée",
+    "summary": "Unity a lancé une série vidéo et un ebook détaillant la mise en place de campagnes publicitaires et l’analyse du ROAS, tout en soulignant que la fragmentation des données empêche de voir l’ensemble du parcours joueur. Les solutions proposées, comme Unity Vector et l’intégration MMP/GA/IAP, semblent prometteuses, mais aucune donnée d’usage concrète n’a encore été publiée pour confirmer leur efficacité. Les lecteurs intéressés par l’acquisition et la monétisation de jeux devront donc attendre des retours d’expérience réels.",
+    "verdict": "Les sources consultées ne confirment pas l’efficacité réelle des outils Unity pour le ROAS, faute de données d’usage publiées.",
+    "tip": "Surveillez les futures études de cas ou rapports d’utilisateurs pour évaluer l’impact réel de ces solutions.",
+    "sources": [
+      {
+        "title": "From first campaign to ROAS: your step-by-step guide to user acquisition with Unity Ads",
+        "publisher": "Unity",
+        "domain": "unity.com",
+        "published": "Fri, 27 Nov 2026 00:00:00 GMT",
+        "description": "Step-by-step guide to user acquisition (UA) with Unity Ads: set up a campaign, build playable ads, and analyze ROAS in a free video series and ebook.",
+        "url": "https://unity.com/from-first-campaign-to-roas-your-step-by-step-guide-to-user-acquisition-with-unity-ads",
+        "source_type": "source_editeur"
+      },
+      {
+        "title": "Is your data telling you the whole story?",
+        "publisher": "Unity",
+        "domain": "unity.com",
+        "published": "Tue, 24 Nov 2026 00:00:00 GMT",
+        "description": "Data fragmentation hides the full player picture. See what it costs UA and monetization teams and which MMP, GA and IAP signals to connect to Unity Vector.",
+        "url": "https://unity.com/blog/data-fragmentation-ua-monetization-unity-vector",
+        "source_type": "source_editeur"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "audio_url": "audio/20261129T141601-ac9e35c1.mp3"
+  },
+  {
     "id": "20261129T132907-2c74c89f",
     "date": "2026-11-29T13:29+00:00",
     "theme": "Gaming et jeux vidéo",
@@ -1749,36 +1780,5 @@
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
     "audio_url": "audio/20261122T133939-202ab2c3.mp3"
-  },
-  {
-    "id": "20261122T130527-9db21728",
-    "date": "2026-11-22T13:05+00:00",
-    "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
-    "title": "Gaming et jeux vidéo : détails chiffrés non confirmés",
-    "summary": "Les sources consultées mentionnent Gaming et jeux vidéo, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
-    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
-    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
-    "sources": [
-      {
-        "title": "Les joueurs de GTA 6 tombent sur des PNJ qui ripostent si violemment qu’il vaut sans doute mieux les laisser tranquilles",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sun, 22 Nov 2026 09:16:56 +0000",
-        "description": "Allons en paix.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94171/les-joueurs-de-gta-6-tombent-sur-des-pnj-qui-ripostent-si-violemment-quil-vaut-sans-doute-mieux-les",
-        "source_type": "media"
-      },
-      {
-        "title": "Des joueurs de GTA 6 signalent des plantages sur PS5 accompagnés de l’erreur CE-108255-1",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 21 Nov 2026 22:30:00 +0000",
-        "description": "Si vous voyez l'erreur CE-108255-1, ne l'approchez pas, et appelez la police.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94168/des-joueurs-de-gta-6-signalent-des-plantages-sur-ps5-accompagnes-de-lerreur-ce-108255-1",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261122T130527-9db21728.mp3"
   }
 ]
