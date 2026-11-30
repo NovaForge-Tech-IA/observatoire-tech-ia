@@ -152,8 +152,8 @@
     if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;}
   }
   function draw(time){
-    if(!visible||canvas.hidden)return;
     frameId=0;
+    if(!visible||canvas.hidden)return;
     if(time-lastFrame<33){frameId=requestAnimationFrame(draw);return;}
     const delta=lastFrame?Math.min((time-lastFrame)/1000,0.06):0;
     lastFrame=time;
@@ -184,6 +184,14 @@
   }
   button3d.addEventListener("click",()=>setView("3d"));
   button2d.addEventListener("click",()=>setView("2d"));
+  canvas.tabIndex=0;
+  canvas.addEventListener("keydown",event=>{
+    if(event.key==="ArrowLeft"||event.key==="ArrowRight"){
+      event.preventDefault();
+      angle+=(event.key==="ArrowLeft"?-1:1)*0.12;
+      if(!frameId&&!canvas.hidden)frameId=requestAnimationFrame(draw);
+    }
+  });
   canvas.addEventListener("pointerdown",event=>{dragging=true;lastX=event.clientX;canvas.setPointerCapture(event.pointerId);});
   canvas.addEventListener("pointermove",event=>{if(!dragging)return;angle+=(event.clientX-lastX)*0.008;lastX=event.clientX;});
   function endDrag(){dragging=false;}
@@ -196,14 +204,16 @@
     if(!visible&&frameId){cancelAnimationFrame(frameId);frameId=0;}
   });
   if("ResizeObserver" in window)new ResizeObserver(()=>{if(!canvas.hidden)resize();}).observe(canvas);
-  window.addEventListener("languagechange",()=>{button3d.textContent=t("three");button2d.textContent=t("two");canvas.setAttribute("aria-label",t("canvas"));});
-  const languageObserver=new MutationObserver(()=>{button3d.textContent=t("three");button2d.textContent=t("two");canvas.setAttribute("aria-label",t("canvas"));});
+  const refreshLanguage=()=>{
+    button3d.textContent=t("three");
+    button2d.textContent=t("two");
+    canvas.setAttribute("aria-label",t("canvas"));
+    if(!button3d.disabled)status.textContent=canvas.hidden?t("twoActive"):t("ready");
+  };
+  window.addEventListener("languagechange",refreshLanguage);
+  const languageObserver=new MutationObserver(refreshLanguage);
   languageObserver.observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
-  canvas.hidden=true;
-  svg.hidden=false;
-  button3d.setAttribute("aria-pressed","false");
-  button2d.setAttribute("aria-pressed","true");
-  status.textContent=t("twoActive");
   button3d.disabled=false;
   button2d.disabled=false;
+  setView("3d");
 })();
