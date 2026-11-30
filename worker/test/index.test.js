@@ -39,7 +39,7 @@ test("health responds with connected database and safe headers", async () => {
     service: "Zyveriq API",
     status: "online",
     database: "connected",
-    version: "0.2.0"
+    version: "0.3.0"
   });
 });
 
