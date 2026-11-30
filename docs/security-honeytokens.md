@@ -15,7 +15,7 @@ Le Worker écrit un événement `security_alert` dans D1 (`audit_events`) avec :
 - une empreinte HMAC-SHA-256 calculée à partir de `CF-Connecting-IP` ;
 - un horodatage UTC.
 
-Aucune adresse IP brute n'est enregistrée. Le journal reste silencieux côté réponse HTTP.
+Aucune adresse IP brute n'est enregistrée. Le journal reste silencieux côté réponse HTTP. Une même empreinte HMAC sur un même chemin est limitée à une écriture par minute pour réduire le risque d'épuisement de D1.
 Si `FEEDBACK_HASH_SECRET` est absent, l'accès reste bloqué mais l'événement ne peut pas être corrélé et n'est donc pas écrit.
 
 ## En-têtes et CSP
