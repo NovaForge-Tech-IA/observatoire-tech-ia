@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261130T102421-d87f7137",
+    "date": "2026-11-30T10:24+00:00",
+    "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
+    "title": "Red Dead Redemption 2 voit un pic de joueurs pendant l’attente de GTA 6",
+    "summary": "Sur Steam, Red Dead Redemption 2 a récemment enregistré un nouveau pic de joueurs, signe d’une forte demande pour les titres Rockstar alors que GTA 6 n’est pas encore disponible sur PC. Le pic reste de courte durée, les données de suivi étant encore limitées. Le buzz autour de la musique de Carly Rae Jepsen dans GTA 6 a généré des réactions positives, mais son influence réelle sur les ventes ou l’engagement reste à confirmer.",
+    "verdict": "Les sources consultées indiquent un pic de joueurs pour Red Dead Redemption 2 et un buzz musical autour de GTA 6, sans preuve d’impact commercial concret.",
+    "tip": "Surveillez les prochaines publications de Steam et les analyses de Rockstar pour savoir si le pic se maintient et si le contenu musical influence réellement les ventes.",
+    "sources": [
+      {
+        "title": "En attendant le portage officiel de GTA 6 sur PC, Red Dead Redemption 2 atteint un nouveau pic de joueurs sur Steam",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 30 Nov 2026 09:26:12 +0000",
+        "description": "On se remet en selle.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94331/en-attendant-le-portage-officiel-de-gta-6-sur-pc-red-dead-redemption-2-atteint-un-nouveau-pic-de-jou",
+        "source_type": "media"
+      },
+      {
+        "title": "« Je vais devenir une joueuse sur le tard ! » — Carly Rae Jepsen réagit après le buzz de son morceau « Run Away With Me » dans GTA 6",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 30 Nov 2026 08:59:28 +0000",
+        "description": "On ne s'est toujours pas remis de la séquence.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94327/je-vais-devenir-une-joueuse-sur-le-tard--carly-rae-jepsen-reagit-apres-le-buzz-de-son-morceau-run-aw",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Gaming and video games — general monitoring (backup research)",
+        "title": "Red Dead Redemption 2 sees a player spike while waiting for GTA 6",
+        "summary": "On Steam, Red Dead Redemption 2 recently recorded a new player peak, indicating strong demand for Rockstar titles while GTA 6 is not yet available on PC. The peak is short‑lived, with tracking data still limited. The buzz around Carly Rae Jepsen’s music in GTA 6 generated positive reactions, but its real influence on sales or engagement remains to be confirmed.",
+        "verdict": "Sources consulted indicate a player spike for Red Dead Redemption 2 and musical buzz around GTA 6, with no concrete evidence of commercial impact.",
+        "tip": "Watch upcoming Steam releases and Rockstar analyses to see if the spike holds and whether the musical content truly affects sales.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
+        "audio_url": "audio/20261130T102421-d87f7137-en.mp3"
+      },
+      "es": {
+        "theme": "Gaming y videojuegos — monitoreo general (búsqueda de respaldo)",
+        "title": "Red Dead Redemption 2 registra un pico de jugadores mientras esperan GTA 6",
+        "summary": "En Steam, Red Dead Redemption 2 registró recientemente un nuevo pico de jugadores, señal de una fuerte demanda por los títulos de Rockstar mientras GTA 6 aún no está disponible en PC. El pico es de corta duración, con datos de seguimiento aún limitados. El rumor sobre la música de Carly Rae Jepsen en GTA 6 generó reacciones positivas, pero su influencia real en ventas o compromiso sigue por confirmarse.",
+        "verdict": "Las fuentes consultadas indican un pico de jugadores para Red Dead Redemption 2 y un rumor musical alrededor de GTA 6, sin evidencia concreta de impacto comercial.",
+        "tip": "Supervisa las próximas publicaciones de Steam y los análisis de Rockstar para saber si el pico se mantiene y si el contenido musical influye realmente en las ventas.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261130T102421-d87f7137-es.mp3"
+      },
+      "de": {
+        "theme": "Gaming und Videospiele — allgemeine Überwachung (Backup-Forschung)",
+        "title": "Red Dead Redemption 2 verzeichnet einen Spieleranstieg während der Wartezeit auf GTA 6",
+        "summary": "Auf Steam hat Red Dead Redemption 2 kürzlich einen neuen Spieleranstieg verzeichnet, was auf eine starke Nachfrage nach Rockstar-Titeln hinweist, während GTA 6 noch nicht für PC verfügbar ist. Der Anstieg ist kurzlebig, die Tracking-Daten sind noch begrenzt. Der Hype um Carly Rae Jepsens Musik in GTA 6 sorgte für positive Reaktionen, aber ihr tatsächlicher Einfluss auf Verkäufe oder Engagement ist noch zu bestätigen.",
+        "verdict": "Die konsultierten Quellen zeigen einen Spieleranstieg für Red Dead Redemption 2 und einen musikalischen Hype um GTA 6, ohne konkrete Beweise für einen kommerziellen Einfluss.",
+        "tip": "Beobachte die kommenden Steam-Veröffentlichungen und Rockstar-Analysen, um zu sehen, ob der Anstieg anhält und ob der musikalische Inhalt tatsächlich die Verkäufe beeinflusst.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261130T102421-d87f7137-de.mp3"
+      },
+      "pt": {
+        "theme": "Jogos e videogames — monitoramento geral (pesquisa de backup)",
+        "title": "Red Dead Redemption 2 registra pico de jogadores enquanto aguardam GTA 6",
+        "summary": "No Steam, Red Dead Redemption 2 registrou recentemente um novo pico de jogadores, sinalizando forte demanda por títulos da Rockstar enquanto GTA 6 ainda não está disponível para PC. O pico é de curta duração, com dados de rastreamento ainda limitados. O burburinho em torno da música de Carly Rae Jepsen em GTA 6 gerou reações positivas, mas sua real influência nas vendas ou engajamento permanece a ser confirmada.",
+        "verdict": "As fontes consultadas indicam um pico de jogadores para Red Dead Redemption 2 e um burburinho musical em torno de GTA 6, sem evidência concreta de impacto comercial.",
+        "tip": "Acompanhe as próximas publicações do Steam e análises da Rockstar para saber se o pico se mantém e se o conteúdo musical realmente influencia as vendas.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261130T102421-d87f7137-pt.mp3"
+      },
+      "ar": {
+        "theme": "الألعاب وألعاب الفيديو — المراقبة العامة (البحث الاحتياطي)",
+        "title": "رِيد دِد رِيدمبشن 2 يلاحظ ارتفاعًا في اللاعبين أثناء انتظار GTA 6",
+        "summary": "على Steam، سجل رِيد دِد رِيدمبشن 2 مؤخرًا ارتفاعًا جديدًا في اللاعبين، مما يشير إلى طلب قوي على عناوين Rockstar بينما لا يزال GTA 6 غير متاح على PC. الارتفاع قصير الأمد، مع بيانات تتبع محدودة حتى الآن. أثار الضجة حول موسيقى Carly Rae Jepsen في GTA 6 ردود فعل إيجابية، لكن تأثيرها الحقيقي على المبيعات أو التفاعل ما زال بحاجة إلى تأكيد.",
+        "verdict": "المصادر التي تم استشارتها تشير إلى ارتفاع اللاعبين في رِيد دِد رِيدمبشن 2 وضجة موسيقية حول GTA 6، دون دليل ملموس على تأثير تجاري.",
+        "tip": "راقب منشورات Steam القادمة وتحليلات Rockstar لمعرفة ما إذا كان الارتفاع مستمرًا وما إذا كان المحتوى الموسيقي يؤثر فعليًا على المبيعات.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261130T102421-d87f7137-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏与视频游戏——一般监测（备份研究）",
+        "title": "Red Dead Redemption 2 在等待 GTA 6 时出现玩家峰值",
+        "summary": "在 Steam 上，Red Dead Redemption 2 最近记录了新的玩家峰值，表明对 Rockstar 标题的强劲需求，而 GTA 6 仍未在 PC 上发布。峰值持续时间短，跟踪数据仍有限。关于 Carly Rae Jepsen 在 GTA 6 中的音乐的热议产生了积极反应，但其对销售或参与度的实际影响仍需确认。",
+        "verdict": "所咨询的来源显示 Red Dead Redemption 2 出现玩家峰值，GTA 6 周围出现音乐热议，但没有具体证据表明商业影响。",
+        "tip": "关注即将发布的 Steam 内容和 Rockstar 的分析，以了解峰值是否持续以及音乐内容是否真正影响销售。",
+        "ai_notice": "文章使用 groq 根据所述来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261130T102421-d87f7137-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261130T102421-d87f7137.mp3"
+  },
+  {
     "id": "20261130T101018-6f1c2cf4",
     "date": "2026-11-30T10:10+00:00",
     "theme": "Technologies d’IA et innovations disruptives dans le gaming",
@@ -1630,92 +1717,5 @@
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
     "audio_url": "audio/20261123T172941-000293a5.mp3"
-  },
-  {
-    "id": "20261122T214906-6d7186d0",
-    "date": "2026-11-22T21:49+00:00",
-    "theme": "GTA VI — lancement et premiers retours vérifiés",
-    "title": "GTA VI : plantages PS5 et PNJ violents signalés",
-    "summary": "Depuis son lancement, GTA VI fait l’objet de retours mitigés. Des joueurs sur PS5 rapportent des plantages accompagnés de l’erreur CE‑108255‑1, tandis que d’autres constatent que certains PNJ réagissent de façon extrêmement violente, incitant à les éviter. Ces incidents soulignent un problème technique non résolu et un déséquilibre potentiel du gameplay. Les développeurs n’ont pas encore publié de mise à jour officielle, laissant les joueurs dans l’incertitude quant à la résolution de ces bugs.",
-    "verdict": "Les retours indiquent des problèmes techniques et de gameplay, mais aucune confirmation officielle n’a été donnée pour une correction imminente.",
-    "tip": "Surveillez les mises à jour de Rockstar et les communiqués officiels pour connaître les correctifs à venir.",
-    "sources": [
-      {
-        "title": "Des joueurs de GTA 6 signalent des plantages sur PS5 accompagnés de l’erreur CE-108255-1",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 21 Nov 2026 22:30:00 +0000",
-        "description": "Si vous voyez l'erreur CE-108255-1, ne l'approchez pas, et appelez la police.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94168/des-joueurs-de-gta-6-signalent-des-plantages-sur-ps5-accompagnes-de-lerreur-ce-108255-1",
-        "source_type": "media"
-      },
-      {
-        "title": "Les joueurs de GTA 6 réagissent après que des boutiques exclusives ont accueilli les acheteurs de l’édition non Ultimate avec des portes fermées",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 21 Nov 2026 21:27:24 +0000",
-        "description": "Trop select.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94167/les-joueurs-de-gta-6-reagissent-apres-que-des-boutiques-exclusives-ont-accueilli-les-acheteurs-de-le",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "GTA VI — launch and verified early feedback",
-        "title": "GTA VI: PS5 crashes and violent NPCs reported",
-        "summary": "Since its launch, GTA VI has received mixed feedback. PS5 players report crashes accompanied by the CE‑108255‑1 error, while others note that some NPCs react extremely violently, prompting avoidance. These incidents highlight an unresolved technical issue and a potential gameplay imbalance. Developers have not yet released an official update, leaving players uncertain about bug resolution.",
-        "verdict": "The feedback indicates technical and gameplay problems, but no official confirmation has been given for an imminent fix.",
-        "tip": "Watch for Rockstar updates and official statements to learn about upcoming fixes.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
-        "audio_url": "audio/20261122T214906-6d7186d0-en.mp3"
-      },
-      "es": {
-        "theme": "GTA VI — lanzamiento y primeros comentarios verificados",
-        "title": "GTA VI: caídas en PS5 y NPCs violentos reportados",
-        "summary": "Desde su lanzamiento, GTA VI ha recibido comentarios mixtos. Los jugadores de PS5 informan caídas acompañadas del error CE‑108255‑1, mientras que otros notan que algunos NPCs reaccionan de manera extremadamente violenta, lo que sugiere evitarlos. Estos incidentes resaltan un problema técnico no resuelto y un posible desequilibrio en el juego. Los desarrolladores aún no han publicado una actualización oficial, dejando a los jugadores en incertidumbre sobre la resolución de los errores.",
-        "verdict": "Los comentarios indican problemas técnicos y de juego, pero no se ha dado confirmación oficial de una corrección inminente.",
-        "tip": "Mantente atento a las actualizaciones de Rockstar y a los comunicados oficiales para conocer las correcciones próximas.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261122T214906-6d7186d0-es.mp3"
-      },
-      "de": {
-        "theme": "GTA VI — Start und verifizierte erste Rückmeldungen",
-        "title": "GTA VI: PS5-Abstürze und gewalttätige NPCs gemeldet",
-        "summary": "Seit seinem Start erhält GTA VI gemischte Rückmeldungen. PS5-Spieler berichten von Abstürzen begleitet von dem Fehler CE‑108255‑1, während andere feststellen, dass einige NPCs extrem gewalttätig reagieren, was zu einer Vermeidung führt. Diese Vorfälle weisen auf ein ungelöstes technisches Problem und ein potenzielles Ungleichgewicht im Gameplay hin. Die Entwickler haben noch keine offizielle Aktualisierung veröffentlicht, sodass die Spieler unsicher sind, ob die Fehler behoben werden.",
-        "verdict": "Die Rückmeldungen deuten auf technische und spielerische Probleme hin, jedoch wurde noch keine offizielle Bestätigung für eine baldige Korrektur gegeben.",
-        "tip": "Behalte Rockstar-Updates und offizielle Mitteilungen im Auge, um kommende Korrekturen zu erfahren.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261122T214906-6d7186d0-de.mp3"
-      },
-      "pt": {
-        "theme": "GTA VI — lançamento e primeiros retornos verificados",
-        "title": "GTA VI: falhas no PS5 e NPCs violentos relatados",
-        "summary": "Desde o seu lançamento, GTA VI tem recebido feedback misto. Jogadores no PS5 relatam falhas acompanhadas do erro CE‑108255‑1, enquanto outros observam que alguns NPCs reagem de forma extremamente violenta, sugerindo evitá-los. Esses incidentes destacam um problema técnico não resolvido e um possível desequilíbrio no gameplay. Os desenvolvedores ainda não lançaram uma atualização oficial, deixando os jogadores na incerteza quanto à resolução desses bugs.",
-        "verdict": "Os retornos indicam problemas técnicos e de gameplay, mas nenhuma confirmação oficial foi dada para uma correção iminente.",
-        "tip": "Acompanhe as atualizações da Rockstar e os comunicados oficiais para saber sobre correções futuras.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261122T214906-6d7186d0-pt.mp3"
-      },
-      "ar": {
-        "theme": "GTA VI — الإطلاق وردود الفعل الأولية المُتحققة",
-        "title": "GTA VI: تعطل PS5 وشخصيات غير لاعب عنيفة مُبلغ عنها",
-        "summary": "منذ إطلاقه، تلقت GTA VI تعليقات مختلطة. يشتكي لاعبو PS5 من تعطل مع خطأ CE‑108255‑1، بينما يلاحظ آخرون أن بعض الشخصيات غير اللاعب تتصرف بعنف شديد، مما يدفعهم لتجنبها. تُبرز هذه الحوادث مشكلة تقنية غير محلولة وتوازنًا محتملًا غير متوازن في طريقة اللعب. لم يُنشر مطورو اللعبة بعد تحديثًا رسميًا، مما يترك اللاعبين في حالة عدم يقين بشأن حل هذه الأخطاء.",
-        "verdict": "تشير الردود إلى مشاكل تقنية ولعب، لكن لم يتم تأكيد أي إصلاح رسمي على الأرجح قريبًا.",
-        "tip": "تابع تحديثات Rockstar والبيانات الرسمية لمعرفة التصحيحات القادمة.",
-        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261122T214906-6d7186d0-ar.mp3"
-      },
-      "zh": {
-        "theme": "GTA VI — 上线与已验证的早期反馈",
-        "title": "GTA VI：PS5 崩溃与暴力 NPC 报告",
-        "summary": "自上线以来，GTA VI 收到混合反馈。PS5 玩家报告伴随 CE‑108255‑1 错误的崩溃，而其他玩家则注意到某些 NPC 行为极度暴力，建议避免。 这些事件凸显了未解决的技术问题和潜在的游戏平衡失衡。开发者尚未发布官方更新，玩家对错误修复仍不确定。",
-        "verdict": "反馈表明存在技术和游戏玩法问题，但尚未得到官方确认即将修复。",
-        "tip": "关注 Rockstar 的更新和官方公告，以了解即将到来的修复。",
-        "ai_notice": "文章使用 groq 根据所列来源撰写。请查看链接获取完整背景。",
-        "audio_url": "audio/20261122T214906-6d7186d0-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261122T214906-6d7186d0.mp3"
   }
 ]
