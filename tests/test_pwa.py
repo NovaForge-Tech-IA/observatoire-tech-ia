@@ -17,7 +17,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v7"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v8"', worker)
 
     def test_manifest_is_valid_and_scoped_to_site(self):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
@@ -60,7 +60,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('new URL(request.url).origin !== self.location.origin', worker)
         self.assertIn('request.mode === "navigate"', worker)
         self.assertIn('caches.match("./offline.html")', worker)
-        self.assertIn('nexora-public-v1', worker)
+        self.assertIn('name.startsWith("nexora-public-")', worker)
         self.assertIn('"./articles.json"', worker)
         self.assertIn('"./atelier.html"', worker)
         self.assertIn('".mp3", ".mp4", ".webm", ".m4a", ".ogg", ".wav"', worker)
