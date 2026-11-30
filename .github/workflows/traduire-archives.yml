@@ -38,6 +38,7 @@ jobs:
           AI_PROVIDER_ORDER: groq
         run: |
           python -m unittest discover -s tests -p 'test_article_translation_backfill.py' -v
+          python -m unittest discover -s tests -p 'test_translation_quality.py' -v
           python traduire_archives.py
       - name: Publier les traductions disponibles
         run: |
