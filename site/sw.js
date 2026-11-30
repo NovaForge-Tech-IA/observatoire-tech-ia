@@ -1,5 +1,5 @@
 "use strict";
-// Zyveriq v8 : changement de logo et actualisation des ressources de marque.
+// Zyveriq v8 : actualisation du cache pour le nouveau logo et son icône.
 const CACHE_NAME = "zyveriq-public-v8";
 const CORE_URLS = [
  "./","./index.html","./methode.html","./documentaire-test.html","./offline.html",
@@ -18,24 +18,43 @@ self.addEventListener("install",event=>{
 });
 self.addEventListener("activate",event=>{
  event.waitUntil((async()=>{
-  const keys=await caches.keys();
-  await Promise.all(keys.filter(key=>key.startsWith("zyveriq-public-")&&key!==CACHE_NAME).map(key=>caches.delete(key)));
+  const names=await caches.keys();
+  await Promise.all(names.filter(name => (name.startsWith("nexora-public-") || name.startsWith("zyveriq-public-")) && name !== CACHE_NAME).map(name=>caches.delete(name)));
   await self.clients.claim();
  })());
 });
 self.addEventListener("fetch",event=>{
  const request=event.request;
- if(request.method!=="GET")return;
- const url=new URL(request.url);
- if(url.origin!==self.location.origin)return;
+ if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) return;
+ // Les requêtes Range (lecture audio/vidéo) renvoient souvent HTTP 206 ; Cache API ne peut pas les stocker.
+ if (request.headers.has("range")) { event.respondWith(fetch(request)); return; }
+ const url=new URL(request.url),path=url.pathname.toLowerCase();
+ // Ne pas mettre en cache les médias lourds ; extensions : ".mp3", ".mp4", ".webm", ".m4a", ".ogg", ".wav".
+ if ([".mp3", ".mp4", ".webm", ".m4a", ".ogg", ".wav"].some(ext => path.endsWith(ext))) return;
+ if(path.includes("/.laboratoire_prive/"))return;
+ const freshResource=request.mode === "navigate" ||[".json",".css",".svg",".html",".webmanifest"].some(ext=>path.endsWith(ext));
+ if(freshResource){
+  event.respondWith((async()=>{
+   try{
+    const response=await fetch(request,{cache:"no-store"});
+    if(response.ok)(await caches.open(CACHE_NAME)).put(request,response.clone());
+    return response;
+   }catch(_){
+    return (await caches.match(request)) || (await caches.match("./offline.html")) ||new Response("Zyveriq est hors ligne.",{status:503,headers:{"Content-Type":"text/plain; charset=utf-8"}});
+   }
+  })());
+  return;
+ }
  event.respondWith((async()=>{
-  const cache=await caches.open(CACHE_NAME);
-  const cached=await cache.match(request);
-  if(cached)return cached;
+  const cached=await caches.match(request);
+  if(cached){
+   event.waitUntil(fetch(request).then(async response=>{if(response.ok)(await caches.open(CACHE_NAME)).put(request,response.clone());}).catch(()=>{}));
+   return cached;
+  }
   try{
    const response=await fetch(request);
-   if(response.ok&&request.destination!=="document")cache.put(request,response.clone()).catch(()=>{});
+   if(response.ok)(await caches.open(CACHE_NAME)).put(request,response.clone());
    return response;
-  }catch(error){return cached||Response.error();}
+  }catch(_){return new Response("",{status:504,statusText:"Offline"});}
  })());
 });
