@@ -1,5 +1,83 @@
 [
   {
+    "id": "20261130T100137-c7ef27ce",
+    "date": "2026-11-30T10:01+00:00",
+    "theme": "Technologies d'IA et d'accessibilité dans le gaming moderne",
+    "title": "Red Dead Redemption 2 en hausse, mais l’accessibilité reste incertaine",
+    "summary": "Red Dead Redemption 2 a atteint un nouveau pic de joueurs sur Steam, selon IGN France, alors que les fans attendent encore le portage officiel de GTA 6. Cette popularité croissante soulève des questions sur l’accessibilité, mais aucune donnée précise n’est disponible sur les adaptations technologiques ou les initiatives d’inclusion dans ces titres. Les lecteurs intéressés par l’IA et l’accessibilité dans le gaming resteront donc sans réponse claire sur les mesures prises par les développeurs.",
+    "verdict": "Les sources consultées ici ne documentent pas de données précises sur l’accessibilité dans Red Dead Redemption 2 ; cela ne signifie pas qu’aucune initiative n’existe, mais elle n’est pas confirmée.",
+    "tip": "Vérifiez les communiqués officiels des éditeurs pour des informations détaillées sur les adaptations d’IA et les options d’accessibilité.",
+    "sources": [
+      {
+        "title": "En attendant le portage officiel de GTA 6 sur PC, Red Dead Redemption 2 atteint un nouveau pic de joueurs sur Steam",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 30 Nov 2026 09:26:12 +0000",
+        "description": "On se remet en selle.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94331/en-attendant-le-portage-officiel-de-gta-6-sur-pc-red-dead-redemption-2-atteint-un-nouveau-pic-de-jou",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "AI and Accessibility Technologies in Modern Gaming",
+        "title": "Red Dead Redemption 2 on the Rise, but Accessibility Remains Uncertain",
+        "summary": "Red Dead Redemption 2 has reached a new peak of players on Steam, according to IGN France, while fans still await the official port of GTA 6. This growing popularity raises questions about accessibility, but no precise data is available on technological adaptations or inclusion initiatives in these titles. Readers interested in AI and accessibility in gaming will therefore remain without a clear answer on the measures taken by developers.",
+        "verdict": "The sources consulted here do not document precise data on accessibility in Red Dead Redemption 2; this does not mean that no initiative exists, but it is not confirmed.",
+        "tip": "Check the publishers’ official statements for detailed information on AI adaptations and accessibility options.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for the full context.",
+        "audio_url": "audio/20261130T100137-c7ef27ce-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnologías de IA y accesibilidad en el gaming moderno",
+        "title": "Red Dead Redemption 2 en aumento, pero la accesibilidad sigue incierta",
+        "summary": "Red Dead Redemption 2 ha alcanzado un nuevo pico de jugadores en Steam, según IGN France, mientras los fans aún esperan el port oficial de GTA 6. Esta creciente popularidad plantea preguntas sobre la accesibilidad, pero no hay datos precisos disponibles sobre adaptaciones tecnológicas o iniciativas de inclusión en estos títulos. Los lectores interesados en IA y accesibilidad en el gaming permanecerán sin una respuesta clara sobre las medidas tomadas por los desarrolladores.",
+        "verdict": "Las fuentes consultadas aquí no documentan datos precisos sobre la accesibilidad en Red Dead Redemption 2; esto no significa que no exista ninguna iniciativa, pero no está confirmada.",
+        "tip": "Verifique los comunicados oficiales de los editores para obtener información detallada sobre las adaptaciones de IA y las opciones de accesibilidad.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261130T100137-c7ef27ce-es.mp3"
+      },
+      "de": {
+        "theme": "KI- und Barrierefreiheitstechnologien im modernen Gaming",
+        "title": "Red Dead Redemption 2 steigt, aber Barrierefreiheit bleibt unsicher",
+        "summary": "Red Dead Redemption 2 hat laut IGN France einen neuen Spielerhöchststand auf Steam erreicht, während Fans noch auf die offizielle Portierung von GTA 6 warten. Diese wachsende Popularität wirft Fragen zur Barrierefreiheit auf, jedoch liegen keine genauen Daten zu technologischen Anpassungen oder Inklusionsinitiativen in diesen Titeln vor. Leser, die sich für KI und Barrierefreiheit im Gaming interessieren, werden daher keine klare Antwort auf die von Entwicklern ergriffenen Maßnahmen erhalten.",
+        "verdict": "Die hier konsultierten Quellen dokumentieren keine genauen Daten zur Barrierefreiheit in Red Dead Redemption 2; das bedeutet nicht, dass keine Initiative existiert, aber sie ist nicht bestätigt.",
+        "tip": "Überprüfen Sie die offiziellen Mitteilungen der Publisher für detaillierte Informationen zu KI-Anpassungen und Barrierefreiheitsoptionen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Bitte prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261130T100137-c7ef27ce-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologias de IA e acessibilidade no gaming moderno",
+        "title": "Red Dead Redemption 2 em alta, mas a acessibilidade permanece incerta",
+        "summary": "Red Dead Redemption 2 atingiu um novo pico de jogadores no Steam, segundo IGN France, enquanto os fãs ainda aguardam o port oficial de GTA 6. Essa popularidade crescente levanta questões sobre acessibilidade, mas não há dados precisos disponíveis sobre adaptações tecnológicas ou iniciativas de inclusão nesses títulos. Os leitores interessados em IA e acessibilidade no gaming permanecerão sem uma resposta clara sobre as medidas tomadas pelos desenvolvedores.",
+        "verdict": "As fontes consultadas aqui não documentam dados precisos sobre acessibilidade em Red Dead Redemption 2; isso não significa que nenhuma iniciativa exista, mas não está confirmada.",
+        "tip": "Verifique os comunicados oficiais dos editores para informações detalhadas sobre adaptações de IA e opções de acessibilidade.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261130T100137-c7ef27ce-pt.mp3"
+      },
+      "ar": {
+        "theme": "تكنولوجيات الذكاء الاصطناعي وإمكانية الوصول في الألعاب الحديثة",
+        "title": "Red Dead Redemption 2 في ارتفاع، لكن إمكانية الوصول لا تزال غير مؤكدة",
+        "summary": "حصل Red Dead Redemption 2 على قمة جديدة من اللاعبين على Steam، وفقًا لـ IGN France، بينما لا يزال المعجبون ينتظرون النسخة الرسمية من GTA 6. هذه الشعبية المتزايدة تثير أسئلة حول إمكانية الوصول، لكن لا توجد بيانات دقيقة متاحة حول التكيّفات التكنولوجية أو مبادرات الشمول في هذه العناوين. سيظل القرّاء المهتمون بالذكاء الاصطناعي وإمكانية الوصول في الألعاب دون إجابة واضحة حول التدابير التي يتخذها المطورون.",
+        "verdict": "المصادر التي تم استشارتها هنا لا توثق بيانات دقيقة حول إمكانية الوصول في Red Dead Redemption 2؛ هذا لا يعني عدم وجود مبادرة، لكنها غير مؤكدة.",
+        "tip": "تحقق من البيانات الرسمية للناشرين للحصول على معلومات مفصلة حول التكيّفات الذكاء الاصطناعي وخيارات إمكانية الوصول.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261130T100137-c7ef27ce-ar.mp3"
+      },
+      "zh": {
+        "theme": "现代游戏中的AI与无障碍技术",
+        "title": "Red Dead Redemption 2 上升，但无障碍仍不确定",
+        "summary": "根据IGN France的报道，Red Dead Redemption 2在Steam上达到了新的玩家峰值，而粉丝们仍在等待GTA 6的官方移植。这种日益增长的受欢迎程度引发了关于无障碍的问题，但关于这些标题的技术适配或包容性举措没有精确数据。对AI和游戏无障碍感兴趣的读者将无法获得开发者采取的措施的明确答案。",
+        "verdict": "此处参考的来源未记录Red Dead Redemption 2中无障碍的精确数据；这并不意味着没有任何举措，但尚未得到确认。",
+        "tip": "请查看发行商的官方公告，以获取有关AI适配和无障碍选项的详细信息。",
+        "ai_notice": "文章在groq的帮助下根据所示来源撰写。请参阅链接以获取完整背景。",
+        "audio_url": "audio/20261130T100137-c7ef27ce-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261130T100137-c7ef27ce.mp3"
+  },
+  {
     "id": "20261130T094618-6da6f644",
     "date": "2026-11-30T09:46+00:00",
     "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
@@ -1565,54 +1643,5 @@
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
     "audio_url": "audio/20261122T180134-0b1098e4.mp3"
-  },
-  {
-    "id": "20261122T174844-d41dc65c",
-    "date": "2026-11-22T17:48+00:00",
-    "theme": "GTA VI — lancement et premiers retours vérifiés",
-    "title": "GTA VI : plantages et PNJ violents sur PS5, boutiques exclusives contestées",
-    "summary": "Depuis le lancement de GTA VI, plusieurs joueurs ont signalé des plantages fréquents sur PS5, notamment l’erreur CE‑108255‑1, ainsi que des PNJ qui réagissent de façon violente. Ces incidents sont rapportés par IGN France, mais aucune confirmation officielle de Rockstar n’a encore été publiée. Par ailleurs, des boutiques exclusives ont refusé l’accès aux acheteurs de l’édition non‑Ultimate, créant une perception d’injustice parmi la communauté. Les causes exactes et les mesures correctives restent inconnues.",
-    "verdict": "Les informations proviennent uniquement de rapports IGN France ; aucune source officielle n’a confirmé les problèmes ni la politique des boutiques.",
-    "tip": "Surveillez les mises à jour de Rockstar et les communiqués officiels pour connaître les corrections prévues et les éventuelles modifications de la politique de distribution.",
-    "sources": [
-      {
-        "title": "On a fait le test du jeu dans le jeu : Time Jackers Rewind, un peu cher mais ça offre un accès à GTA 6",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sun, 22 Nov 2026 16:20:29 +0000",
-        "description": "A 80€ ça fait cher la pépite indé. À 80 euros pour une heure de jeu, ça fait quand même un peu cher pour une petite pépite indépendante. Heureusement, le jeu offre également un accès à GTA VI. Comme quoi, il y a encore des développeurs qui savent faire des cadeaux.",
-        "url": "https://fr.ign.com/time-jackers-rewind/94172/on-a-fait-le-test-du-jeu-dans-le-jeu-time-jackers-rewind-un-peu-cher-mais-ca-offre-un-acces-a-gta-6",
-        "source_type": "media"
-      },
-      {
-        "title": "Les joueurs de GTA 6 tombent sur des PNJ qui ripostent si violemment qu’il vaut sans doute mieux les laisser tranquilles",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sun, 22 Nov 2026 09:16:56 +0000",
-        "description": "Allons en paix.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94171/les-joueurs-de-gta-6-tombent-sur-des-pnj-qui-ripostent-si-violemment-quil-vaut-sans-doute-mieux-les",
-        "source_type": "media"
-      },
-      {
-        "title": "Des joueurs de GTA 6 signalent des plantages sur PS5 accompagnés de l’erreur CE-108255-1",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 21 Nov 2026 22:30:00 +0000",
-        "description": "Si vous voyez l'erreur CE-108255-1, ne l'approchez pas, et appelez la police.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94168/des-joueurs-de-gta-6-signalent-des-plantages-sur-ps5-accompagnes-de-lerreur-ce-108255-1",
-        "source_type": "media"
-      },
-      {
-        "title": "Les joueurs de GTA 6 réagissent après que des boutiques exclusives ont accueilli les acheteurs de l’édition non Ultimate avec des portes fermées",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 21 Nov 2026 21:27:24 +0000",
-        "description": "Trop select.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94167/les-joueurs-de-gta-6-reagissent-apres-que-des-boutiques-exclusives-ont-accueilli-les-acheteurs-de-le",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261122T174844-d41dc65c.mp3"
   }
 ]
