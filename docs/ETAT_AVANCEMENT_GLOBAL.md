@@ -402,3 +402,13 @@ Aucun nouveau pourcentage global n'est attribué ici : les changements fusionné
 - La vérification de l'état du déploiement, des paramètres et de D1 a réussi via l'API Cloudflare. Le test HTTP direct depuis l'environnement de travail n'a pas pu atteindre le domaine workers.dev (requêtes sortantes bloquées avant le Worker) ; un contrôle depuis un navigateur normal reste donc à faire.
 
 Cette mise en production améliore la disponibilité du catalogue public, mais ne rend pas les autres fonctions de compte et de communauté opérationnelles et ne modifie pas le score historique de 65,70 / 100 sans audit complet.
+
+
+## Mise à jour vérifiée — 30 novembre 2026
+
+- **Catalogue public des défis (#59) :** filtre par thème ajouté, libellés du filtre et option « tous les thèmes » traduits dans les sept langues de l'interface. Le chargement est limité à huit secondes et la structure des réponses est validée avant affichage. Les tests automatiques et l'analyse avancée ont réussi avant la fusion dans `main`.
+- **Ville virtuelle :** le projet conserve exclusivement sa vue isométrique 2D et sa simulation locale. Une proposition de rendu WebGL 3D (#60) a été fermée sans fusion à la demande du propriétaire du projet ; aucun code de cette proposition n'est intégré à `main`.
+- **Limites inchangées :** le catalogue des défis est en lecture seule. Les soumissions publiques, les récompenses serveur, le classement mondial et les comptes ne sont pas encore opérationnels.
+- **Validation :** la fusion de #59 confirme les contrôles CI associés à cette modification, pas une validation physique sur tous les appareils ni un test HTTP manuel du Worker depuis un navigateur externe.
+
+Aucun nouveau score global n'est attribué : une seule amélioration fonctionnelle ciblée ne justifie pas de recalculer l'audit complet.
