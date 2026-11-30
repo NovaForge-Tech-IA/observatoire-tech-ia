@@ -83,6 +83,22 @@ class ArticleValidationTests(unittest.TestCase):
         self.assertEqual(main.classify_news_source("fr.ign.com"), "media")
 
 
+    def test_article_sources_must_link_to_original_publication(self):
+        main.verifier_sources_article([{"url": "https://fr.ign.com/article"}])
+
+    def test_article_rejects_google_news_aggregator_link(self):
+        with self.assertRaisesRegex(ValueError, "agrégateur"):
+            main.verifier_sources_article([{"url": "https://news.google.com/rss/articles/example"}])
+
+    def test_article_rejects_invalid_source_url(self):
+        with self.assertRaisesRegex(ValueError, "invalide"):
+            main.verifier_sources_article([{"url": "http://example.com/article"}])
+
+    def test_article_rejects_empty_source_list(self):
+        with self.assertRaisesRegex(ValueError, "aucune source"):
+            main.verifier_sources_article([])
+
+
     def setUp(self):
         self.theme = {"name": "Test"}
         self.sources = [

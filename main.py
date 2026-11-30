@@ -60,6 +60,27 @@ OFFICIAL_ANNOUNCEMENT_VERBS = (
     r"|announced|confirmed|revealed|declared|published|released)"
 )
 SOURCE_RESEARCH_DOMAINS = {"arxiv.org"}
+AGGREGATOR_DOMAINS = {
+    "news.google.com", "news.bing.com", "bing.com",
+    "news.yahoo.com", "yahoo.com",
+}
+
+
+def verifier_sources_article(selected_sources):
+    """Refuse les pages d'agrégateurs : l'article doit renvoyer vers la publication d'origine."""
+    if not isinstance(selected_sources, list) or not selected_sources:
+        raise ValueError("Publication bloquée : aucune source directe exploitable.")
+    for source in selected_sources:
+        url = source.get("url", "") if isinstance(source, dict) else ""
+        parsed = urlparse(url)
+        host = (parsed.hostname or "").lower().removeprefix("www.")
+        if parsed.scheme != "https" or not host:
+            raise ValueError("Publication bloquée : lien de source invalide.")
+        if any(host == domain or host.endswith("." + domain) for domain in AGGREGATOR_DOMAINS):
+            raise ValueError(
+                "Publication bloquée : un lien d'agrégateur a été sélectionné. "
+                "La publication d'origine doit être retrouvée avant diffusion."
+            )
 RELEASE_UNCERTAINTY_RE = re.compile(
     r"\b(?:dates?\s+(?:de\s+)?sortie|date\s+officielle|calendrier\s+(?:de\s+)?lancement|disponibilit[ée])"
     r".{0,90}\b(?:incertain(?:e|es|s)?|à confirmer|a confirmer|non confirm[ée]s?|reste(?:nt)? à confirmer)\b"
@@ -545,6 +566,7 @@ Sources :
             used_sources.append(sources[index])
     if not used_sources:
         raise ValueError("Aucune source valide sélectionnée. Aucun article publié.")
+    verifier_sources_article(used_sources)
     checked_text = {"title": title, "summary": summary, "verdict": verdict, "tip": tip}
     verifier_dates_incertaines(checked_text, used_sources)
     verifier_attributions_officielles(checked_text, used_sources)
