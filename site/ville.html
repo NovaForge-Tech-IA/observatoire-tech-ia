@@ -22,6 +22,8 @@ h1{font-size:clamp(32px,5vw,52px);line-height:1.04;letter-spacing:-.05em;margin:
 .panel h2{font-size:16px;margin:0 0 12px}
 .cityview{min-height:430px;overflow:hidden;position:relative;background:linear-gradient(145deg,#dcebe4,#eaf1ed 55%,#dce7e1);border-radius:13px;border:1px solid #d5e1da}
 .cityview svg{width:100%;height:auto;display:block;min-height:390px}
+.cityview canvas{width:100%;height:auto;display:block;min-height:390px;aspect-ratio:760/500;touch-action:pan-y;background:linear-gradient(145deg,#dcebe4,#eaf1ed 55%,#dce7e1)}
+.view-switch{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 12px}.view-switch button[aria-pressed=true]{background:#174d3b;outline:2px solid #9bc6ad;outline-offset:2px}.view-switch p{margin:0;color:var(--muted);font-size:11px}
 .district{cursor:pointer;outline:none}.district:focus .district-top,.district:hover .district-top{stroke:#173f34;stroke-width:4}
 .district[aria-pressed=true] .district-top{stroke:#1d6b51;stroke-width:4}
 .legend{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0 0;color:var(--muted);font-size:11px}
@@ -37,8 +39,8 @@ button:disabled{opacity:.5;cursor:not-allowed}
 .progressline{height:8px;border-radius:10px;background:#e6ede8;overflow:hidden;margin-top:12px}.progressline span{display:block;height:100%;width:0;background:linear-gradient(90deg,#4c9a73,#78b7a2);transition:width .25s}
 .small{font-size:11px;color:var(--muted);line-height:1.6}.eventlog{max-height:150px;overflow:auto;padding-left:18px;color:var(--muted);font-size:11px}
 footer{text-align:center;padding:25px;color:var(--muted);font-size:11px}
-@media(max-width:850px){.layout{grid-template-columns:1fr}.cityview{min-height:300px}.cityview svg{min-height:300px}}
-@media(max-width:520px){main{margin-top:18px}.panel{padding:12px}.cityview svg{min-height:240px}.controls{grid-template-columns:1fr}.metrics{gap:7px}.metric strong{font-size:20px}}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.cityview{min-height:300px}.cityview svg,.cityview canvas{min-height:300px}}
+@media(max-width:520px){main{margin-top:18px}.panel{padding:12px}.cityview svg,.cityview canvas{min-height:240px}.controls{grid-template-columns:1fr}.metrics{gap:7px}.metric strong{font-size:20px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
@@ -52,7 +54,8 @@ footer{text-align:center;padding:25px;color:var(--muted);font-size:11px}
 <div class="notice" id="notice">Prototype local : les habitants, statistiques et décisions sont simulés dans ce navigateur. Il n'y a pas encore de ville multijoueur, de comptes, de serveur partagé ni de sauvegarde cloud.</div>
 <div class="layout">
 <section class="panel"><h2 id="map-title">Vue de la ville · sélectionne un quartier</h2>
-<div class="cityview">
+<div class="view-switch" aria-label="Mode d'affichage"><button type="button" id="city-view-3d" aria-pressed="false">Vue 3D</button><button type="button" id="city-view-2d" class="secondary" aria-pressed="true">Vue 2D</button><p id="city-view-status" role="status" aria-live="polite">Vue 2D isométrique active.</p></div>
+<div class="cityview"><canvas id="city-3d" width="760" height="500" hidden aria-label="Ville virtuelle en trois dimensions, vue isométrique"></canvas>
 <svg viewBox="0 0 760 500" role="img" aria-labelledby="map-title map-desc">
 <desc id="map-desc">Maquette isométrique de quatre quartiers avec routes, bâtiments et espaces verts.</desc>
 <defs>
@@ -144,5 +147,6 @@ document.getElementById("transit").addEventListener("click",()=>{state.transit++
 load();let stored="fr";try{stored=localStorage.getItem("zyveriq-city-language")||"fr"}catch(_){}document.getElementById("language").value=T[stored]?stored:"fr";applyLanguage(document.getElementById("language").value);document.getElementById("language").addEventListener("change",e=>applyLanguage(e.target.value));
 </script>
 <script>if("serviceWorker"in navigator&&location.protocol==="https:"){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js",{scope:"./"}).catch(()=>{}),{once:true});}</script>
+<script src="./ville-3d.js" defer></script>
 <script src="./zyveriq-motion.js" defer></script>
 </body></html>
