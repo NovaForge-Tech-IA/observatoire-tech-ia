@@ -31,4 +31,5 @@ $("add-image").addEventListener("click",()=>{if(blocks.length>=20){$("status").t
 $("export").addEventListener("click",()=>{const blob=new Blob([html()],{type:"text/html;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download=(($("site-title").value||"mon-site").normalize("NFKD").replace(/[^a-zA-Z0-9_-]+/g,"-").replace(/^-|-$/g,"").slice(0,40)||"mon-site")+".html";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);$("status").textContent="Page HTML exportée. Ouvre-la avec ton navigateur.";});
 $("reset").addEventListener("click",()=>{if(!confirm("Effacer le brouillon local ?"))return;localStorage.removeItem(key);fields.forEach(id=>$(id).value=$(id).defaultValue);blocks=[];renderBlocks();update();});
 try{const saved=JSON.parse(localStorage.getItem(key)||"null");if(saved&&saved.fields){fields.forEach(id=>{if(typeof saved.fields[id]==="string")$(id).value=saved.fields[id];});blocks=Array.isArray(saved.blocks)?saved.blocks.filter(b=>b&&["text","image"].includes(b.type)).slice(0,20):[];}}catch(_){}renderBlocks();update();
-</script></body></html>
+</script><script src="./navigation.js" defer></script>
+</body></html>

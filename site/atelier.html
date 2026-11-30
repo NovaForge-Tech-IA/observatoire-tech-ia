@@ -119,4 +119,5 @@ function applyLanguage(code){const lang=TEXT[code]?code:"fr",t=TEXT[lang],select
 try{applyLanguage(localStorage.getItem("nexora-language")||"fr");}catch(_){applyLanguage("fr");}
 language.addEventListener("change",()=>applyLanguage(language.value));
 document.getElementById("generate").addEventListener("click",()=>{const t=TEXT[language.value]||TEXT.fr,name=document.getElementById("project-name").value.trim(),kind=template.value;if(!/^[A-Za-z][A-Za-z0-9_-]{1,49}$/.test(name)){status.textContent=t.invalid;return;}try{const files=Object.entries(TEMPLATES[kind]).map(([path,content])=>[name+"/"+path,content.replaceAll("__NAME__",name)]);const bytes=makeZip(files);window.__nexoraLastZipBytes=Array.from(bytes.slice(0,4));window.__nexoraLastZipData=Array.from(bytes);window.__nexoraLastFiles=files.map(item=>item[0]);const blob=new Blob([bytes],{type:"application/zip"}),url=URL.createObjectURL(blob),link=document.createElement("a");link.href=url;link.download=name+".zip";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);status.textContent=t.ready+files.length+t.files;}catch(error){status.textContent=t.failed;}});
-</script><script src="./atelier-pro.js" defer></script></body></html>
+</script><script src="./atelier-pro.js" defer></script><script src="./navigation.js" defer></script>
+</body></html>
