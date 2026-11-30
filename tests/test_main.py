@@ -546,6 +546,10 @@ class ArticleTranslationTests(unittest.TestCase):
         self.assertEqual(source["sources"][0]["title"], "Source originale")
         self.assertEqual(generate.call_args.kwargs["max_tokens"], 2600)
         self.assertTrue(generate.call_args.kwargs["json_mode"])
+        prompt = generate.call_args.args[0][1]["content"]
+        self.assertIn("six champs éditoriaux", prompt)
+        for field in main.ARTICLE_TRANSLATION_FIELDS:
+            self.assertIn(field, prompt)
 
     @patch("main.generate_text", return_value=("not valid JSON", "groq"))
     def test_invalid_translation_is_optional_and_returns_empty(self, _generate):
