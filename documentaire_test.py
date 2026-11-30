@@ -57,7 +57,7 @@ def charger_dossiers():
 
 def decouper_texte_narration(text, max_chars=2800):
     """Découpe la narration en segments courts sans couper les mots."""
-    words = re.findall(r"\\S+", text)
+    words = re.findall(r"\S+", text)
     chunks, current = [], ""
     for word in words:
         candidate = f"{current} {word}".strip()
@@ -109,7 +109,7 @@ async def generer_audio_par_segments(text, output_path, voice="fr-FR-RemyMultili
 
         concat_file = temp / "concat.txt"
         concat_file.write_text(
-            "".join(f"file '{part.as_posix()}'\\n" for part in parts),
+            "".join(f"file '{part.as_posix()}'\n" for part in parts),
             encoding="utf-8",
         )
         result = subprocess.run(
