@@ -7,6 +7,7 @@ import subprocess
 from pathlib import Path
 
 from ai_providers import generate_text
+from tts_utils import generer_audio_par_segments
 from video_documentaire import generer_video
 
 LANGUAGES = {
@@ -89,15 +90,13 @@ def generer_variantes_multilingues(title: str, intro: str, dossiers: list[dict],
             vtt_name = f"documentaire-{code}-{stamp}.vtt"
             audio_path, video_path = audio_dir / audio_name, video_dir / video_name
 
-            async def speak(parts=spoken_parts, voice=config["voice"], target=audio_path):
-                import edge_tts
-                text = " ".join(parts)
-                await asyncio.wait_for(
-                    edge_tts.Communicate(text[:24000], voice, rate="-5%").save(str(target)),
-                    timeout=240,
+            asyncio.run(
+                generer_audio_par_segments(
+                    " ".join(spoken_parts)[:24000],
+                    audio_path,
+                    voice=config["voice"],
                 )
-
-            asyncio.run(speak())
+            )
             if not audio_path.is_file() or audio_path.stat().st_size < 1000:
                 raise RuntimeError("Fichier audio traduit absent ou incomplet.")
             generer_video(audio_path, slides, video_path)
