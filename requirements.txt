@@ -1,7 +1,7 @@
 groq>=1.0.0
 requests>=2.31.0
 edge-tts>=7.0.0
-huggingface_hub>=0.30.0
+huggingface_hub>=2.4.0
 defusedxml>=0.7.1
 Pillow>=10.0.0
 lingua-language-detector>=2.1.1
