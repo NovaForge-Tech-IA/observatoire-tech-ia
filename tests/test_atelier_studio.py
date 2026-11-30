@@ -24,9 +24,9 @@ class AtelierStudioTests(unittest.TestCase):
     def test_free_tool_catalogue_uses_official_https_destinations(self):
         html = (SITE / "atelier.html").read_text(encoding="utf-8")
         for host in ("cline.bot", "aider.chat", "all-hands.dev",
-                     "codeassist.google", "godotengine.org", "blender.org",
-                     "penpot.app", "gimp.org", "kdenlive.org",
-                     "audacityteam.org", "pages.github.com",
+                     "codeassist.google", "godotengine.org", "www.blender.org",
+                     "penpot.app", "www.gimp.org", "kdenlive.org",
+                     "www.audacityteam.org", "pages.github.com",
                      "developers.cloudflare.com", "playwright.dev"):
             self.assertIn("https://" + host, html)
         self.assertIn("rel=" + '"noopener noreferrer"', html)
