@@ -104,14 +104,17 @@ async function feedback(request, env, headers) {
   try {
     const now=new Date().toISOString();
     if (message) {
-      const recent=await env.DB.prepare("SELECT COUNT(*) AS count FROM feedback_comments WHERE ip_hash = ? AND created_at >= datetime('now','-10 minutes')").bind(ipHash).first();
+      const recent=await env.DB.prepare("SELECT COUNT(*) AS count FROM feedback_comments WHERE ip_hash = ? AND created_at >= strftime('%Y-%m-%dT%H:%M:%fZ','now','-10 minutes')").bind(ipHash).first();
       if (Number(recent?.count||0)>0) return jsonError("rate_limited",429,headers);
-      const id=crypto.randomUUID();
-      await env.DB.prepare("INSERT INTO feedback_comments (id,pseudonym,message,ip_hash,status,created_at) VALUES (?,?,?,?, 'pending', ?)").bind(id,pseudonym||"Visiteur",message,ipHash,now).run();
     }
     if (rating!==null) {
-      const recentRating=await env.DB.prepare("SELECT COUNT(*) AS count FROM feedback_ratings WHERE ip_hash = ? AND created_at >= datetime('now','-1 day')").bind(ipHash).first();
+      const recentRating=await env.DB.prepare("SELECT COUNT(*) AS count FROM feedback_ratings WHERE ip_hash = ? AND created_at >= strftime('%Y-%m-%dT%H:%M:%fZ','now','-1 day')").bind(ipHash).first();
       if (Number(recentRating?.count||0)>0) return jsonError("rating_already_sent",429,headers);
+    }
+    if (message) {
+      await env.DB.prepare("INSERT INTO feedback_comments (id,pseudonym,message,ip_hash,status,created_at) VALUES (?,?,?,?, 'pending', ?)").bind(crypto.randomUUID(),pseudonym||"Visiteur",message,ipHash,now).run();
+    }
+    if (rating!==null) {
       await env.DB.prepare("INSERT INTO feedback_ratings (id,rating,ip_hash,created_at) VALUES (?,?,?,?)").bind(crypto.randomUUID(),rating,ipHash,now).run();
     }
     return Response.json({ok:true,accepted:true,moderation:message?"pending":"none"},{status:202,headers});
