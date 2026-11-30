@@ -121,7 +121,7 @@ jobs:
             const browser = await chromium.launch({ headless: true });
             const page = await browser.newPage();
             const failures = [];
-            page.on('pageerror', error => failures.push('Erreur JavaScript: ' + error.message));
+            page.on('pageerror', error => failures.push('Erreur JavaScript: ' + (error.stack || error.message)));
 
             for (const file of files) {
               const route = '/' + file.split(path.sep).join('/');
