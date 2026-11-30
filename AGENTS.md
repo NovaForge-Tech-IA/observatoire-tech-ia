@@ -17,7 +17,7 @@ Langue de communication avec le propriétaire du projet : français simple, phra
 - Il existe des défis et une progression locale sur l'appareil. Il n'existe pas encore de classement mondial synchronisé.
 - L'éditeur visuel est local au navigateur : il ne publie pas les créations sur un compte distant.
 - L'atelier public produit des squelettes de projets téléchargeables ; ce n'est pas un IDE complet et il n'exécute pas le code.
-- Un Worker Cloudflare nommé `zyveriq-api` et une base D1 `zyveriq-main` existent. Le code Worker versionné dans `worker/src/index.js` expose actuellement seulement un contrôle de santé en lecture seule. Les tables D1 existent, mais cela ne fournit pas à lui seul l'inscription, la connexion ou les fonctions communautaires.
+- Un Worker Cloudflare nommé `zyveriq-api` et une base D1 `zyveriq-main` existent. Le Worker `0.2.0` déployé expose `GET /health` et `GET /v1/challenges` en lecture seule. Le catalogue public ne reçoit aucune soumission et n'accorde aucun point. Les tables D1 existent, mais cela ne fournit pas à lui seul l'inscription, la connexion ou les fonctions communautaires.
 - Le Worker n'est pas automatiquement déployé par les commits GitHub à ce stade. Ne suppose jamais qu'un changement du dossier `worker/` est en production.
 - Des workflows GitHub Actions exécutent les tests et contrôles qualité. Ils ne constituent pas un serveur permanent 24 h/24.
 - Le README et `docs/ETAT_AVANCEMENT_GLOBAL.md` sont des sources de vérité à consulter et à mettre à jour quand l'état réel change.
