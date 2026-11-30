@@ -7,6 +7,18 @@ SITE = ROOT / "site"
 
 
 class ProgressiveWebAppTests(unittest.TestCase):
+    def test_virtual_city_is_not_part_of_the_public_product(self):
+        home = (SITE / "index.html").read_text(encoding="utf-8")
+        dashboard = (SITE / "espace.html").read_text(encoding="utf-8")
+        worker = (SITE / "sw.js").read_text(encoding="utf-8")
+        self.assertFalse((SITE / "ville.html").exists())
+        self.assertNotIn("./ville.html", home)
+        self.assertNotIn("cityNav", home)
+        self.assertNotIn("./ville.html", dashboard)
+        self.assertNotIn("Ville virtuelle", dashboard)
+        self.assertNotIn("./ville.html", worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v7"', worker)
+
     def test_manifest_is_valid_and_scoped_to_site(self):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
         self.assertEqual(manifest["start_url"], "./")
