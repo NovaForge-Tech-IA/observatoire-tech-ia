@@ -2,11 +2,11 @@
 from __future__ import annotations
 
 import argparse
-from collections import Counter
-from datetime import datetime, timezone
-from pathlib import Path
 import re
 import sys
+from collections import Counter
+from datetime import UTC, datetime
+from pathlib import Path
 
 SKIP_DIRS = {".git", ".venv", "venv", "__pycache__", "node_modules", ".tox"}
 SECRET_PATTERNS = [
@@ -60,7 +60,7 @@ def make_report(root: Path) -> str:
         "# Rapport ForgeKit",
         "",
         f"- Dossier audité : {root.resolve()}",
-        f"- Date UTC : {datetime.now(timezone.utc).isoformat()}",
+        f"- Date UTC : {datetime.now(UTC).isoformat()}",
         f"- Fichiers : {data['file_count']}",
         f"- Taille totale : {data['total_bytes']} octets",
         "",
