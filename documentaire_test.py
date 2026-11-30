@@ -4,7 +4,6 @@ import html
 import json
 import re
 import shutil
-import subprocess
 import tempfile
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
@@ -73,6 +72,7 @@ def decouper_texte_narration(text, max_chars=2800):
 
 async def generer_audio_par_segments(text, output_path, voice="fr-FR-RemyMultilingualNeural"):
     """Génère plusieurs petits MP3 puis les assemble, pour limiter les timeouts TTS."""
+    import aiohttp
     import edge_tts
 
     chunks = decouper_texte_narration(text)
@@ -97,7 +97,7 @@ async def generer_audio_par_segments(text, output_path, voice="fr-FR-RemyMultili
                         last_error = None
                         break
                     last_error = RuntimeError("Segment audio vide ou trop petit.")
-                except Exception as exc:
+                except (asyncio.TimeoutError, OSError, RuntimeError, aiohttp.ClientError) as exc:
                     last_error = exc
                     if attempt == 0:
                         await asyncio.sleep(2)
@@ -112,19 +112,22 @@ async def generer_audio_par_segments(text, output_path, voice="fr-FR-RemyMultili
             "".join(f"file '{part.as_posix()}'\n" for part in parts),
             encoding="utf-8",
         )
-        result = subprocess.run(
-            [
-                "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
-                "-f", "concat", "-safe", "0", "-i", str(concat_file),
-                "-c", "copy", str(output_path),
-            ],
-            capture_output=True,
-            text=True,
-            timeout=120,
-            check=False,
+        process = await asyncio.create_subprocess_exec(
+            "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
+            "-f", "concat", "-safe", "0", "-i", str(concat_file),
+            "-c", "copy", str(output_path),
+            stdout=asyncio.subprocess.PIPE,
+            stderr=asyncio.subprocess.PIPE,
         )
-        if result.returncode != 0:
-            raise RuntimeError("Assemblage des segments audio impossible : " + result.stderr[-500:])
+        try:
+            _stdout, stderr = await asyncio.wait_for(process.communicate(), timeout=120)
+        except asyncio.TimeoutError as exc:
+            process.kill()
+            await process.wait()
+            raise RuntimeError("Assemblage audio interrompu après 120 secondes.") from exc
+        if process.returncode != 0:
+            detail = stderr.decode("utf-8", errors="replace")[-500:]
+            raise RuntimeError("Assemblage des segments audio impossible : " + detail)
     if not output_path.is_file() or output_path.stat().st_size < 1000:
         raise RuntimeError("Le fichier audio final n'a pas été créé correctement.")
 
