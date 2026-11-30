@@ -1,5 +1,101 @@
 [
   {
+    "id": "20261130T185634-ad974848",
+    "date": "2026-11-30T18:56+00:00",
+    "theme": "Actualités intelligence artificielle",
+    "title": "Actualités intelligence artificielle : détails insuffisants dans les sources",
+    "summary": "Les résultats récupérés signalent une actualité liée à Actualités intelligence artificielle, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
+    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
+    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
+    "sources": [
+      {
+        "title": "ManyChat vient de se faire cloner, et le clone est gratuit",
+        "publisher": "Melvynx",
+        "domain": "www.youtube.com",
+        "published": "2026-11-30T18:11:37+00:00",
+        "description": "",
+        "url": "https://www.youtube.com/shorts/DZR2nm8T0kQ",
+        "source_type": "createur"
+      },
+      {
+        "title": "Claude vient de tuer les note takers de Google Meet",
+        "publisher": "Melvynx",
+        "domain": "www.youtube.com",
+        "published": "2026-11-30T11:04:49+00:00",
+        "description": "",
+        "url": "https://www.youtube.com/shorts/dC_0aHGwhnE",
+        "source_type": "createur"
+      },
+      {
+        "title": "4 trucs à construire avec Claude ce week-end",
+        "publisher": "Melvynx",
+        "domain": "www.youtube.com",
+        "published": "2026-11-30T07:10:45+00:00",
+        "description": "",
+        "url": "https://www.youtube.com/shorts/xw5EGu5ATg4",
+        "source_type": "createur"
+      },
+      {
+        "title": "Un seul dev donne 72 agents gratuits à Claude Code",
+        "publisher": "Melvynx",
+        "domain": "www.youtube.com",
+        "published": "2026-11-29T18:04:33+00:00",
+        "description": "",
+        "url": "https://www.youtube.com/shorts/CdzKD9v5ysk",
+        "source_type": "createur"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Artificial Intelligence News",
+        "title": "Artificial Intelligence News: Insufficient Details in Sources",
+        "summary": "The retrieved results indicate a news item related to Artificial Intelligence News, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or modalities of the announcement. Refer to the original article and the organization’s press release before accepting details.",
+        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
+        "tip": "Read the original article and look for an official statement before sharing the information.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261130T185634-ad974848-en.mp3"
+      },
+      "es": {
+        "theme": "Noticias de Inteligencia Artificial",
+        "title": "Noticias de Inteligencia Artificial: Detalles insuficientes en las fuentes",
+        "summary": "Los resultados recuperados indican una noticia relacionada con Noticias de Inteligencia Artificial, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
+        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
+        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261130T185634-ad974848-es.mp3"
+      },
+      "de": {
+        "theme": "Künstliche Intelligenz Nachrichten",
+        "title": "Künstliche Intelligenz Nachrichten: Unzureichende Details in den Quellen",
+        "summary": "Die abgerufenen Ergebnisse deuten auf eine Nachricht im Zusammenhang mit Künstliche Intelligenz Nachrichten hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details übernehmen.",
+        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
+        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Mitteilung, bevor Sie die Information teilen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261130T185634-ad974848-de.mp3"
+      },
+      "pt": {
+        "theme": "Notícias de Inteligência Artificial",
+        "title": "Notícias de Inteligência Artificial: Detalhes Insuficientes nas Fontes",
+        "summary": "Os resultados recuperados indicam uma notícia relacionada a Notícias de Inteligência Artificial, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar detalhes.",
+        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
+        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261130T185634-ad974848-pt.mp3"
+      },
+      "ar": {
+        "theme": "أخبار الذكاء الاصطناعي",
+        "title": "أخبار الذكاء الاصطناعي: تفاصيل غير كافية في المصادر",
+        "summary": "تشير النتائج المسترجعة إلى خبر متعلق بأخبار الذكاء الاصطناعي، لكن المقتطفات المتاحة تعيد في الغالب العناوين ولا توفر عناصر كافية لتأكيد النطاق أو الآثار أو أساليب الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل اعتماد التفاصيل.",
+        "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
+        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
+        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261130T185634-ad974848-ar.mp3"
+      }
+    },
+    "audio_url": "audio/20261130T185634-ad974848.mp3"
+  },
+  {
     "id": "20261130T160729-85c8b4ff",
     "date": "2026-11-30T16:07+00:00",
     "theme": "Technologies et innovations transformatrices du gaming",
@@ -1818,36 +1914,5 @@
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
     "audio_url": "audio/20261124T184753-b282b416.mp3"
-  },
-  {
-    "id": "20261124T145039-d31bf4bc",
-    "date": "2026-11-24T14:50+00:00",
-    "theme": "GTA VI — lancement et premiers retours vérifiés",
-    "title": "GTA VI : détails chiffrés non confirmés",
-    "summary": "Les sources consultées mentionnent GTA VI, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
-    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
-    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
-    "sources": [
-      {
-        "title": "Les joueurs de GTA 6 ont le seum parce que le nouveau train peut être arrêté, contrairement à celui de GTA 5",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 24 Nov 2026 10:17:02 +0000",
-        "description": "Ça se tient.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94213/les-joueurs-de-gta-6-ont-le-seum-parce-que-le-nouveau-train-peut-etre-arrete-contrairement-a-celui-d",
-        "source_type": "media"
-      },
-      {
-        "title": "Des joueurs ont découvert un bug permettant d'atteindre les 60 fps sur GTA 6",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 24 Nov 2026 09:44:12 +0000",
-        "description": "Mais ce bug ne fait que confirmer la limite de 30 fps imposée par Rockstar.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94211/des-joueurs-ont-decouvert-un-bug-permettant-datteindre-les-60-fps-sur-gta-6",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261124T145039-d31bf4bc.mp3"
   }
 ]
