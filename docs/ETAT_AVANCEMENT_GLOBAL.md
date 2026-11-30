@@ -411,3 +411,12 @@ Cette mise en production améliore la disponibilité du catalogue public, mais n
 - Si WebGL est indisponible ou si le contexte est perdu, la page revient à la carte 2D. Le script est ajouté au cache essentiel de la PWA pour la consultation hors ligne après installation/mise à jour du service worker.
 - Des tests statiques couvrent la présence des vues, les contrôles clavier/tactiles, le repli, la préférence de réduction des mouvements et le cache hors ligne.
 - Cette ville reste une simulation fictive locale : pas de multijoueur, de données municipales réelles, de comptes, de serveur partagé ni de synchronisation cloud. La validation sur appareils physiques et le test réel du rendu WebGL restent nécessaires ; aucun nouveau score global n'est attribué avant les contrôles CI.
+
+## Audit du catalogue multilingue — 30 novembre 2026
+
+- Le catalogue contient 30 articles.
+- Vérification des sept champs de traduction attendus (thème, titre, résumé, verdict, conseil, note IA et fichier audio) pour chacune des six langues secondaires : anglais, espagnol, allemand, portugais, arabe et chinois.
+- 10 articles sur 30 disposent de tous les champs dans les six langues ; 20 articles restent incomplets.
+- Les six langues ont actuellement le même nombre d'articles entièrement traduits : 10 sur 30 chacune.
+- Ce contrôle porte sur la présence des champs et des fichiers référencés, pas sur une relecture humaine de la qualité linguistique ni sur la lecture réelle de chaque audio.
+- Le rattrapage automatique reste plafonné à cinq articles par exécution, deux fois par jour, et dépend des quotas disponibles chez Groq. Aucun nouveau contenu traduit n'a été généré pendant cet audit.
