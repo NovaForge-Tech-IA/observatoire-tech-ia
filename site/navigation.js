@@ -70,7 +70,7 @@
     });
   };
   const pageLink = () => {
-    const path = location.pathname.replace(/\\/$/, "");
+    const path = location.pathname.replace(/\/$/, "");
     if (path.endsWith("/atelier.html")) return links[3];
     if (path.endsWith("/espace.html")) return links[4];
     if (!onHome) return null;
