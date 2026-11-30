@@ -44,3 +44,11 @@ class InteractiveCityRendererTests(unittest.TestCase):
     def test_pwa_precaches_the_city_renderer_for_offline_use(self):
         service_worker = (ROOT / "site" / "sw.js").read_text(encoding="utf-8")
         self.assertIn('"./ville-3d.js"', service_worker)
+
+    def test_frame_scheduler_queues_animation_without_recursive_calls(self):
+        script = (ROOT / "site" / "ville-3d.js").read_text(encoding="utf-8")
+        start = script.index("function scheduleDraw()")
+        end = script.index("function draw(", start)
+        scheduler = script[start:end]
+        self.assertIn("requestAnimationFrame(draw)", scheduler)
+        self.assertNotIn("scheduleDraw();", scheduler)
