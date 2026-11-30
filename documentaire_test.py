@@ -8,8 +8,8 @@ from pathlib import Path
 
 from agent_gardien import verifier_conformite_legale
 from traduire_documentaire import generer_variantes_multilingues
-from video_documentaire import generer_video
 from tts_utils import generer_audio_par_segments
+from video_documentaire import generer_video
 
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / "site"
