@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f1f0e9">
+<meta name="description" content="Objectifs réels de Zyveriq : livrables, état vérifié et fonctions encore à construire.">
+<title>Zyveriq — Objectifs concrets</title>
+<link rel="stylesheet" href="./zyveriq.css">
+<style>
+:root{color-scheme:light;--ink:#243128;--muted:#667168;--line:#e0e4db;--green:#294b38;--paper:#f3f3ec}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,sans-serif}
+header{background:#263f30;color:#fff;padding:15px max(18px,calc((100% - 1040px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header a{color:#fff;text-decoration:none;font-weight:850;letter-spacing:.12em}
+main{width:min(1040px,calc(100% - 28px));margin:30px auto 70px}
+.eyebrow{font-size:11px;font-weight:850;letter-spacing:.15em;color:#54765c}
+h1{font:500 clamp(32px,6vw,52px)/1.08 Georgia,serif;margin:8px 0 12px}
+.lead{max-width:780px;color:var(--muted);line-height:1.8}
+.note{background:#f7f2e7;border:1px solid #e9dec6;border-radius:10px;padding:13px 15px;color:#6e5d3b;font-size:13px;margin:20px 0}
+.summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}
+.metric,.goal{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.metric strong{display:block;font:500 27px Georgia,serif}.metric span{font-size:12px;color:var(--muted)}
+.goals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.goal{display:flex;flex-direction:column;min-height:180px}
+.goal-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.goal-number{font-size:10px;font-weight:850;letter-spacing:.12em;color:#71806f}
+.badge{font-size:10px;font-weight:800;border-radius:20px;padding:5px 9px;background:#edf2e9;color:#456b4c;white-space:nowrap}
+.badge.progress{background:#fff1d9;color:#805b20}.badge.partial{background:#e9eef8;color:#405b8b}.badge.planned{background:#eee;color:#666}
+.goal h2{font:500 20px/1.25 Georgia,serif;margin:13px 0 7px}
+.goal p{font-size:12px;color:var(--muted);margin:0 0 12px;line-height:1.7;flex:1}
+.deliverable{border-top:1px solid #edf0e9;padding-top:10px;font-size:11px;color:#405e46}
+footer{text-align:center;color:#7a8278;font-size:11px;padding:20px}
+@media(max-width:650px){.goals{grid-template-columns:1fr}.summary{grid-template-columns:1fr}.goal{min-height:0}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><a class="brand-lockup" href="./index.html" aria-label="Zyveriq — accueil"><img class="brand-mark" src="./logo.svg" alt=""><span class="brand-word">ZYVERIQ</span></a><label for="language" id="language-label">Langue <select id="language" aria-label="Language"><option value="fr">Français</option><option value="en">English</option><option value="es">Español</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ar">العربية</option><option value="zh">中文</option></select></label></header>
+<main>
+<div class="eyebrow" id="eyebrow">FEUILLE DE ROUTE PUBLIQUE</div>
+<h1 id="title">Des objectifs concrets. Des résultats vérifiables.</h1>
+<p class="lead" id="lead">Cette page distingue ce qui fonctionne déjà, ce qui est partiellement disponible et ce qui reste à construire. Un objectif n'est marqué terminé que lorsqu'un livrable existe et que ses contrôles passent.</p>
+<div class="note" id="note">État récapitulé le 30 novembre 2026 à partir du dépôt et des contrôles connus. Les fonctions annoncées comme prévues ne sont pas présentées comme disponibles. La progression personnelle et les classements restent locaux tant qu'un service sécurisé n'est pas déployé.</div>
+<div class="summary" aria-label="Résumé"><div class="metric"><strong id="done-count">1</strong><span id="done-label">Objectif terminé</span></div><div class="metric"><strong id="partial-count">3</strong><span id="partial-label">Objectifs partiels ou en cours</span></div><div class="metric"><strong id="planned-count">6</strong><span id="planned-label">Objectifs à construire</span></div></div>
+<section class="goals" id="goals" aria-label="Objectifs Zyveriq"></section>
+</main>
+<footer id="footer">Zyveriq · État public des livrables, pas une promesse de disponibilité.</footer>
+<script>
+"use strict";
+const copy={
+fr:{eyebrow:"FEUILLE DE ROUTE PUBLIQUE",title:"Des objectifs concrets. Des résultats vérifiables.",lead:"Cette page distingue ce qui fonctionne déjà, ce qui est partiellement disponible et ce qui reste à construire. Un objectif n'est marqué terminé que lorsqu'un livrable existe et que ses contrôles passent.",note:"État récapitulé le 30 novembre 2026 à partir du dépôt et des contrôles connus. Les fonctions annoncées comme prévues ne sont pas présentées comme disponibles. La progression personnelle et les classements restent locaux tant qu'un service sécurisé n'est pas déployé.",done:"Objectif terminé",partial:"Objectifs partiels ou en cours",planned:"Objectifs à construire",doneStatus:"Terminé",progress:"En cours",partialStatus:"Partiel",plannedStatus:"À construire",footer:"Zyveriq · État public des livrables, pas une promesse de disponibilité.",items:[
+["Stabiliser le site","Les pages principales, les liens internes et la navigation persistante ont été contrôlés. Les workflows de tests et de publication ont réussi sur les dernières exécutions connues.","Livrable : site public et navigation responsive."],
+["Traduire et contrôler les contenus","Le contrôle détecte les textes manifestement dans la mauvaise langue et les champs manquants. Les archives restent incomplètes : environ 12 articles sur 30 par langue ont été signalés comme complets au dernier relevé. La grammaire et le sens ne sont pas certifiés.","À faire : compléter les traductions, vérifier le sens et la grammaire, puis générer les médias manquants."],
+["Améliorer articles et documentaires","Le contrôle des sources d'origine est ajouté pour les nouveaux articles. Les références audio archivées ont un test d'intégrité. La génération de narration longue a encore rencontré un délai dépassé.","À faire : découper la narration, contrôler les sous-titres et vérifier chaque version avant publication."],
+["Créer des comptes sécurisés","Aucun système d'inscription, de connexion ou de session utilisateur n'est actuellement activé sur le site public.","Livrable attendu : authentification sécurisée, sessions et protections adaptées."],
+["Récupérer un compte","La récupération de mot de passe n'est pas disponible puisqu'aucun système de comptes n'est déployé.","Livrable attendu : procédure de récupération vérifiée, sans exposer les comptes."],
+["Créer des profils","Les préférences et la progression ne sont pas encore enregistrées dans un profil en ligne. Les défis personnels restent stockés sur l'appareil.","Livrable attendu : profil minimal, consentement et paramètres de confidentialité."],
+["Défis et progression","Six défis éducatifs sont présents. Le catalogue public est consultable en lecture seule ; les points et la progression personnelle sont enregistrés localement.","À faire : sauvegarde serveur uniquement après authentification et contrôles anti-abus."],
+["Classement mondial","Aucun classement mondial fiable n'est activé. Les points locaux ne constituent pas un classement partagé.","Livrable attendu : calcul côté serveur, anti-triche et règles publiques."],
+["Clubs et communauté","Les espaces de clubs, les messages et les interactions publiques ne sont pas activés. Ils exigent modération et protections adaptées aux mineurs.","Livrable attendu : signalement, modération, limites et règles de sécurité avant ouverture."],
+["Applications et distribution","Le site peut être installé comme application web (PWA). Aucune publication vérifiée sur Google Play, App Store ou Microsoft Store n'est annoncée.","À faire : tester les paquets et respecter les règles et frais éventuels de chaque boutique."]
+]},
+en:{eyebrow:"PUBLIC ROADMAP",title:"Concrete goals. Verifiable results.",lead:"This page separates what already works, what is partly available, and what remains to be built. An objective is marked complete only when a deliverable exists and its checks pass.",note:"Status summarized on 30 November 2026 from the repository and known checks. Planned features are not presented as available. Personal progress and rankings remain local until a secure service is deployed.",done:"Completed objective",partial:"Partial or in progress",planned:"Objectives to build",doneStatus:"Complete",progress:"In progress",partialStatus:"Partial",plannedStatus:"Planned",footer:"Zyveriq · Public delivery status, not a promise of availability.",items:[
+["Stabilize the website","Main pages, internal links and persistent navigation have been checked. The latest known test and deployment workflows succeeded.","Deliverable: public site and responsive navigation."],
+["Translate and check content","The gate detects obvious wrong-language text and missing fields. Archives remain incomplete: about 12 of 30 articles per language were marked complete in the last snapshot. Grammar and meaning are not certified.","Next: complete translations, review meaning and grammar, then generate missing media."],
+["Improve articles and documentaries","Original-source checks are in place for new articles. Archived audio references have an integrity test. Long narration generation has still hit a timeout.","Next: split narration, check subtitles and verify each version before publishing."],
+["Create secure accounts","No public signup, login or user session system is currently enabled.","Deliverable: secure authentication, sessions and protections."],
+["Recover an account","Password recovery is unavailable because no account system is deployed.","Deliverable: tested recovery without exposing accounts."],
+["Create profiles","Preferences and progress are not yet stored in online profiles. Personal challenges remain on-device.","Deliverable: minimal profile, consent and privacy settings."],
+["Challenges and progress","Six educational challenges are present. The public catalogue is read-only; personal points and progress are stored locally.","Next: server-side saving only after authentication and abuse controls."],
+["Global leaderboard","No reliable global leaderboard is enabled. Local points are not a shared ranking.","Deliverable: server-side scoring, anti-cheat and public rules."],
+["Clubs and community","Clubs, messaging and public interactions are not enabled. They require moderation and protections for minors.","Deliverable: reporting, moderation, limits and safety rules before launch."],
+["Apps and distribution","The website can be installed as a web app (PWA). No verified release on Google Play, the App Store or Microsoft Store is claimed.","Next: test packages and follow each store's rules and possible fees."]
+]},
+es:{eyebrow:"HOJA DE RUTA PÚBLICA",title:"Objetivos concretos. Resultados verificables.",lead:"Esta página distingue lo que ya funciona, lo parcialmente disponible y lo que queda por construir. Un objetivo solo se marca como terminado cuando existe un resultado y sus pruebas pasan.",note:"Estado resumido el 30 de noviembre de 2026 según el repositorio y las comprobaciones conocidas. Las funciones previstas no se presentan como disponibles. El progreso personal y las clasificaciones siguen siendo locales hasta desplegar un servicio seguro.",done:"Objetivo terminado",partial:"Objetivos parciales o en curso",planned:"Objetivos por construir",doneStatus:"Terminado",progress:"En curso",partialStatus:"Parcial",plannedStatus:"Pendiente",footer:"Zyveriq · Estado público de entregas, no una promesa de disponibilidad.",items:[
+["Estabilizar el sitio","Se comprobaron las páginas principales, los enlaces internos y la navegación persistente. Las últimas pruebas y despliegues conocidos finalizaron correctamente.","Resultado: sitio público y navegación adaptable."],
+["Traducir y revisar contenidos","El control detecta textos claramente en otro idioma y campos vacíos. El archivo sigue incompleto: alrededor de 12 de 30 artículos por idioma estaban completos en el último recuento. No se certifican gramática ni significado.","Siguiente: completar traducciones, revisar significado y gramática y generar medios."],
+["Mejorar artículos y documentales","Se comprueban las fuentes originales de nuevos artículos. Las referencias de audio archivadas tienen una prueba de integridad. La narración larga aún ha superado el tiempo límite.","Siguiente: dividir narraciones, revisar subtítulos y verificar cada versión."],
+["Crear cuentas seguras","No hay registro, inicio de sesión ni sesiones de usuario activados públicamente.","Resultado: autenticación y sesiones seguras."],
+["Recuperar una cuenta","La recuperación de contraseña no está disponible porque no hay cuentas desplegadas.","Resultado: recuperación probada y segura."],
+["Crear perfiles","Las preferencias y el progreso aún no se guardan en perfiles en línea. Los retos personales permanecen en el dispositivo.","Resultado: perfil mínimo y ajustes de privacidad."],
+["Retos y progreso","Hay seis retos educativos. El catálogo público es de solo lectura; los puntos personales se guardan localmente.","Siguiente: guardado en servidor tras autenticación."],
+["Clasificación mundial","No existe una clasificación mundial fiable activa.","Resultado: puntuación en servidor y controles antitrampas."],
+["Clubes y comunidad","Los clubes, mensajes e interacciones públicas no están activados. Requieren moderación y protección de menores.","Resultado: denuncias, moderación y reglas de seguridad."],
+["Aplicaciones y distribución","El sitio puede instalarse como PWA. No se afirma que esté publicado en las tiendas.","Siguiente: probar paquetes y cumplir las normas de cada tienda."]
+]},
+de:{eyebrow:"ÖFFENTLICHE ROADMAP",title:"Konkrete Ziele. Überprüfbare Ergebnisse.",lead:"Diese Seite unterscheidet funktionierende, teilweise verfügbare und noch zu entwickelnde Funktionen. Ein Ziel gilt erst als abgeschlossen, wenn ein Ergebnis vorliegt und die Tests bestanden sind.",note:"Stand: 30. November 2026, basierend auf Repository und bekannten Prüfungen. Geplante Funktionen werden nicht als verfügbar dargestellt. Persönlicher Fortschritt und Ranglisten bleiben lokal, bis ein sicherer Dienst bereitsteht.",done:"Abgeschlossenes Ziel",partial:"Teilweise oder in Arbeit",planned:"Noch zu entwickeln",doneStatus:"Fertig",progress:"In Arbeit",partialStatus:"Teilweise",plannedStatus:"Geplant",footer:"Zyveriq · Öffentlicher Lieferstatus, keine Verfügbarkeitsgarantie.",items:[
+["Website stabilisieren","Hauptseiten, interne Links und dauerhafte Navigation wurden geprüft. Die zuletzt bekannten Test- und Deployment-Workflows waren erfolgreich.","Ergebnis: öffentliche Website und responsive Navigation."],
+["Inhalte übersetzen und prüfen","Die Prüfung erkennt offensichtliche falsche Sprachen und fehlende Felder. Das Archiv ist unvollständig: zuletzt waren etwa 12 von 30 Artikeln je Sprache vollständig. Grammatik und Bedeutung sind nicht zertifiziert.","Als Nächstes: Übersetzungen vervollständigen, Bedeutung und Grammatik prüfen und Medien erzeugen."],
+["Artikel und Dokumentationen verbessern","Quellenprüfungen für neue Artikel und Integritätstests für Audioverweise sind vorhanden. Lange Sprachgenerierung hat weiterhin Zeitüberschreitungen.","Als Nächstes: Sprachtext aufteilen, Untertitel prüfen und jede Version testen."],
+["Sichere Konten erstellen","Öffentliche Registrierung, Anmeldung und Benutzersitzungen sind nicht aktiviert.","Ergebnis: sichere Authentifizierung und Sitzungen."],
+["Konto wiederherstellen","Passwortwiederherstellung ist nicht verfügbar, da kein Kontosystem bereitgestellt ist.","Ergebnis: getesteter sicherer Wiederherstellungsprozess."],
+["Profile erstellen","Einstellungen und Fortschritt werden noch nicht in Online-Profilen gespeichert. Persönliche Aufgaben bleiben lokal.","Ergebnis: minimales Profil und Datenschutzeinstellungen."],
+["Aufgaben und Fortschritt","Sechs Lernaufgaben sind vorhanden. Der öffentliche Katalog ist schreibgeschützt; persönliche Punkte werden lokal gespeichert.","Als Nächstes: Serverspeicherung erst nach Authentifizierung."],
+["Globale Rangliste","Es gibt keine zuverlässige globale Rangliste.","Ergebnis: serverseitige Wertung und Anti-Cheat."],
+["Clubs und Community","Clubs, Nachrichten und öffentliche Interaktionen sind nicht aktiviert. Moderation und Jugendschutz sind erforderlich.","Ergebnis: Meldungen, Moderation und Sicherheitsregeln."],
+["Apps und Veröffentlichung","Die Website kann als PWA installiert werden. Eine Veröffentlichung in App-Stores wird nicht behauptet.","Als Nächstes: Pakete testen und Store-Regeln beachten."]
+]},
+pt:{eyebrow:"ROTEIRO PÚBLICO",title:"Objetivos concretos. Resultados verificáveis.",lead:"Esta página separa o que já funciona, o que está parcialmente disponível e o que ainda precisa de ser construído. Um objetivo só é concluído quando existe uma entrega e os testes passam.",note:"Estado resumido em 30 de novembro de 2026 com base no repositório e nas verificações conhecidas. Funcionalidades planeadas não são apresentadas como disponíveis. O progresso pessoal e as classificações permanecem locais até existir um serviço seguro.",done:"Objetivo concluído",partial:"Parcial ou em curso",planned:"Por construir",doneStatus:"Concluído",progress:"Em curso",partialStatus:"Parcial",plannedStatus:"Planeado",footer:"Zyveriq · Estado público das entregas, não uma promessa de disponibilidade.",items:[
+["Estabilizar o site","As páginas principais, ligações internas e navegação persistente foram verificadas. Os últimos testes e deploys conhecidos passaram.","Entrega: site público e navegação adaptável."],
+["Traduzir e verificar conteúdos","A validação deteta idioma claramente incorreto e campos em falta. O arquivo está incompleto: cerca de 12 de 30 artigos por idioma estavam completos na última análise. Gramática e significado não estão certificados.","Próximo: completar traduções, rever significado e gramática e gerar os conteúdos multimédia."],
+["Melhorar artigos e documentários","Há verificação das fontes originais para novos artigos e teste de integridade das referências de áudio. A narração longa ainda excedeu o tempo limite.","Próximo: dividir a narração, verificar legendas e testar cada versão."],
+["Criar contas seguras","Não existe registo, início de sessão ou sessão de utilizador ativados publicamente.","Entrega: autenticação e sessões seguras."],
+["Recuperar uma conta","A recuperação de palavra-passe não está disponível porque não existe sistema de contas publicado.","Entrega: recuperação segura e testada."],
+["Criar perfis","Preferências e progresso ainda não são guardados em perfis online. Os desafios pessoais ficam no dispositivo.","Entrega: perfil mínimo e controlos de privacidade."],
+["Desafios e progresso","Existem seis desafios educativos. O catálogo público é só de leitura; pontos pessoais são guardados localmente.","Próximo: guardar no servidor após autenticação."],
+["Classificação mundial","Não existe uma classificação mundial fiável ativa.","Entrega: pontuação no servidor e proteção contra batota."],
+["Clubes e comunidade","Clubes, mensagens e interações públicas não estão ativos. Exigem moderação e proteção de menores.","Entrega: denúncias, moderação e regras de segurança."],
+["Aplicações e distribuição","O site pode ser instalado como PWA. Não se afirma que esteja publicado nas lojas.","Próximo: testar pacotes e cumprir as regras das lojas."]
+]},
+ar:{eyebrow:"خارطة طريق عامة",title:"أهداف واضحة ونتائج قابلة للتحقق.",lead:"توضح هذه الصفحة ما يعمل بالفعل وما هو متاح جزئياً وما لا يزال قيد التطوير. لا يُعد الهدف مكتملاً إلا عند وجود نتيجة واجتياز الاختبارات.",note:"ملخص الحالة في 30 نوفمبر 2026 وفق المستودع والفحوص المعروفة. لا تُعرض الميزات المخطط لها على أنها متاحة. يبقى التقدم الشخصي والترتيب محليين حتى نشر خدمة آمنة.",done:"هدف مكتمل",partial:"جزئي أو قيد التنفيذ",planned:"أهداف قيد التخطيط",doneStatus:"مكتمل",progress:"قيد التنفيذ",partialStatus:"جزئي",plannedStatus:"مخطط",footer:"Zyveriq · حالة الإنجاز العامة وليست ضماناً للتوفر.",items:[
+["استقرار الموقع","تم فحص الصفحات الرئيسية والروابط الداخلية والتنقل الثابت. نجحت أحدث اختبارات النشر المعروفة.","النتيجة: موقع عام وتنقل متجاوب."],
+["ترجمة المحتوى ومراجعته","يكشف الفحص اللغة الخاطئة بوضوح والحقول الناقصة. الأرشيف غير مكتمل: نحو 12 من 30 مقالاً لكل لغة كانت مكتملة في آخر مراجعة. لم يتم اعتماد القواعد أو المعنى.","التالي: إكمال الترجمات ومراجعة المعنى والقواعد وإنشاء الوسائط الناقصة."],
+["تحسين المقالات والوثائقيات","توجد مراجعة للمصادر الأصلية للمقالات الجديدة واختبار لسلامة مراجع الصوت. لا تزال عملية السرد الطويل تتجاوز المهلة أحياناً.","التالي: تقسيم السرد وفحص الترجمة النصية واختبار كل نسخة."],
+["إنشاء حسابات آمنة","لم يتم تفعيل التسجيل أو تسجيل الدخول أو جلسات المستخدمين للعامة.","النتيجة: مصادقة وجلسات آمنة."],
+["استعادة الحساب","استعادة كلمة المرور غير متاحة لعدم نشر نظام حسابات.","النتيجة: استعادة آمنة ومختبرة."],
+["إنشاء ملفات شخصية","لا تُحفظ التفضيلات والتقدم في ملفات عبر الإنترنت بعد. تبقى التحديات الشخصية على الجهاز.","النتيجة: ملف شخصي بسيط وإعدادات خصوصية."],
+["التحديات والتقدم","توجد ستة تحديات تعليمية. الكتالوج العام للقراءة فقط والنقاط الشخصية محفوظة محلياً.","التالي: الحفظ على الخادم بعد المصادقة."],
+["الترتيب العالمي","لا يوجد ترتيب عالمي موثوق ومفعّل.","النتيجة: احتساب على الخادم ومكافحة الغش."],
+["الأندية والمجتمع","الأندية والرسائل والتفاعلات العامة غير مفعّلة. تتطلب الإشراف وحماية القاصرين.","النتيجة: الإبلاغ والإشراف وقواعد السلامة."],
+["التطبيقات والنشر","يمكن تثبيت الموقع كتطبيق ويب تقدمي. لا ندعي نشره في متاجر التطبيقات.","التالي: اختبار الحزم والالتزام بقواعد المتاجر."]
+]},
+zh:{eyebrow:"公开路线图",title:"明确目标，可验证的成果。",lead:"本页区分已运行、部分可用和仍需开发的功能。只有在交付物存在且检查通过后，目标才会标记为完成。",note:"状态汇总日期：2026年11月30日，依据代码仓库和已知检查结果。计划中的功能不会被描述为已上线。安全服务部署前，个人进度和排名仅保存在本地。",done:"已完成目标",partial:"部分完成或进行中",planned:"待开发目标",doneStatus:"已完成",progress:"进行中",partialStatus:"部分完成",plannedStatus:"计划中",footer:"Zyveriq · 公开交付状态，不代表功能保证可用。",items:[
+["稳定网站","已检查主要页面、内部链接和固定导航。最近已知的测试与部署工作流成功。","交付物：公开网站和响应式导航。"],
+["翻译并检查内容","检查器可发现明显的语言错误和缺失字段。档案仍不完整：上次统计每种语言约有30篇中的12篇完整。语法和语义尚未认证。","下一步：补齐翻译、检查语义和语法，并生成缺失媒体。"],
+["改进文章和纪录片","新文章已有原始来源检查，归档音频引用已有完整性测试。长篇语音生成仍发生超时。","下一步：分段生成旁白、检查字幕并逐个验证版本。"],
+["创建安全账户","公开网站尚未启用注册、登录或用户会话。","交付物：安全认证和会话管理。"],
+["账户恢复","由于尚未部署账户系统，密码恢复不可用。","交付物：经过测试的安全恢复流程。"],
+["创建个人资料","偏好和进度尚未保存在在线个人资料中。个人挑战仍保存在本机。","交付物：最小化个人资料和隐私设置。"],
+["挑战和进度","已有六项教育挑战。公开目录仅可读取；个人积分保存在本地。","下一步：完成身份验证后再启用服务器保存。"],
+["全球排行榜","尚未启用可靠的全球排行榜。","交付物：服务器端计分和反作弊机制。"],
+["俱乐部和社区","俱乐部、消息和公开互动尚未启用，需要审核和未成年人保护。","交付物：举报、审核和安全规则。"],
+["应用和分发","网站可安装为渐进式 Web 应用（PWA）。尚未声称已发布到应用商店。","下一步：测试安装包并遵守各商店规则。"]
+]}
+};
+function render(lang){
+ const t=copy[lang]||copy.fr;document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";
+ for(const id of ["eyebrow","title","lead","note","footer"])document.getElementById(id).textContent=t[id];
+ document.getElementById("done-label").textContent=t.done;document.getElementById("partial-label").textContent=t.partial;document.getElementById("planned-label").textContent=t.planned;
+ document.getElementById("goals").replaceChildren();
+ const states=[t.doneStatus,t.progress,t.progress,t.plannedStatus,t.plannedStatus,t.plannedStatus,t.partialStatus,t.plannedStatus,t.plannedStatus,t.partialStatus];
+ const classes=["","progress","progress","planned","planned","planned","partial","planned","planned","partial"];
+ t.items.forEach((item,i)=>{const card=document.createElement("article");card.className="goal";const top=document.createElement("div");top.className="goal-top";const n=document.createElement("span");n.className="goal-number";n.textContent=String(i+1).padStart(2,"0")+" / 10";const badge=document.createElement("span");badge.className="badge "+classes[i];badge.textContent=states[i];top.append(n,badge);const h=document.createElement("h2");h.textContent=item[0];const p=document.createElement("p");p.textContent=item[1];const d=document.createElement("div");d.className="deliverable";d.textContent=item[2];card.append(top,h,p,d);document.getElementById("goals").append(card);});
+}
+const language=document.getElementById("language");try{const saved=localStorage.getItem("zyveriq-language");if(saved&&copy[saved])language.value=saved;}catch(_){}
+render(language.value);language.addEventListener("change",()=>{try{localStorage.setItem("zyveriq-language",language.value);}catch(_){}render(language.value);});
+</script>
+<script src="./navigation.js" defer></script>
+</body></html>
