@@ -47,11 +47,13 @@ def check(root: Path) -> list[tuple[str, str, int]]:
             content = path.read_text(encoding="utf-8")
         except (UnicodeDecodeError, OSError):
             continue
+        honeytoken_reported = False
         for number, line in enumerate(content.splitlines(), start=1):
             if "TODO" in line or "FIXME" in line:
                 findings.append((str(path), "TODO/FIXME à examiner", number))
-            if HONEYTOKEN_MARKER in line:
+            if HONEYTOKEN_MARKER in line and not honeytoken_reported:
                 findings.append((str(path), "Honeytoken détecté — leurre volontaire à tracer", number))
+                honeytoken_reported = True
             if any(pattern.search(line) for pattern in SECRET_PATTERNS):
                 findings.append((str(path), "Motif ressemblant à un secret — vérifier", number))
     return findings
