@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /docs/
+Disallow: /worker/
+Sitemap: https://novaforge-tech-ia.github.io/observatoire-tech-ia/sitemap.xml
