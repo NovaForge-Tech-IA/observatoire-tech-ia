@@ -233,6 +233,19 @@ async function inspectPage(browser, route, viewport) {
       }
       await page.selectOption("#language", "fr");
     }
+    const publicThemeFilter = page.locator("#public-challenge-theme");
+    if (await publicThemeFilter.count() !== 1) {
+      fail("Défis publics : filtre par thème absent.");
+    } else {
+      await page.selectOption("#language", "en");
+      if ((await page.locator("#public-challenge-theme-label").textContent()) !== "Filter by theme") {
+        fail("Défis publics : le filtre ne suit pas la langue anglaise.");
+      }
+      await page.selectOption("#language", "fr");
+      if ((await page.locator("#public-challenge-theme-label").textContent()) !== "Filtrer par thème") {
+        fail("Défis publics : le filtre ne revient pas au français.");
+      }
+    }
     const audioControls = await page.locator("audio").evaluateAll(nodes =>
       nodes.every(node => node.controls)
     );
