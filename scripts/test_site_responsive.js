@@ -6,7 +6,7 @@
 const { chromium } = require("playwright");
 
 const BASE = process.env.SITE_BASE_URL || "http://127.0.0.1:4173";
-const PAGES = ["/site/index.html", "/site/documentaire-test.html", "/site/methode.html", "/site/atelier.html"];
+const PAGES = ["/site/index.html", "/site/documentaire-test.html", "/site/methode.html", "/site/atelier.html", "/site/ville.html"];
 const failures = [];
 
 function fail(message) { failures.push(message); }
@@ -62,6 +62,43 @@ async function inspectPage(browser, route, viewport) {
       layout.document + "px de contenu). Éléments : " + JSON.stringify(layout.offenders));
   }
   if (!layout.title.trim()) fail(route + " : titre de page absent.");
+
+  if (route === "/site/ville.html") {
+    const view3d = page.locator("#city-view-3d");
+    const view2d = page.locator("#city-view-2d");
+    const canvas = page.locator("#city-3d");
+    const map = page.locator(".cityview > svg");
+    if (await view3d.count() !== 1 || await view2d.count() !== 1 || await canvas.count() !== 1) {
+      fail("Ville : commandes 2D/3D ou canvas WebGL absents.");
+    } else if (await view3d.isDisabled()) {
+      if (!(await map.isVisible())) fail("Ville : la carte 2D de secours n'est pas visible sans WebGL.");
+      if (!(await page.locator("#city-view-status").textContent()).toLowerCase().includes("3d")) {
+        fail("Ville : le message de repli WebGL est absent.");
+      }
+    } else {
+      await view3d.click();
+      if (!(await canvas.isVisible())) fail("Ville : la vue WebGL ne s'affiche pas après sélection.");
+      const size = await canvas.evaluate(node => ({width:node.width,height:node.height}));
+      if (size.width < 1 || size.height < 1) fail("Ville : le canvas WebGL n'a pas de dimensions.");
+      await view2d.click();
+      if (!(await map.isVisible()) || await canvas.isVisible()) fail("Ville : le retour à la carte 2D échoue.");
+      await view3d.click();
+      if (!(await canvas.isVisible())) fail("Ville : le retour à la vue 3D échoue.");
+      await canvas.focus();
+      await page.keyboard.press("ArrowLeft");
+    }
+    await page.selectOption("#language", "ar");
+    if (await page.locator("html").getAttribute("dir") !== "rtl") {
+      fail("Ville : le sens RTL arabe n'est pas activé.");
+    }
+    if ((await view3d.textContent()).trim() !== "عرض ثلاثي الأبعاد") {
+      fail("Ville : le libellé de la vue 3D n'est pas traduit en arabe.");
+    }
+    await page.selectOption("#language", "fr");
+    if ((await view3d.textContent()).trim() !== "Vue 3D") {
+      fail("Ville : le retour au libellé français échoue.");
+    }
+  }
 
   if (route === "/site/methode.html") {
     const selector = page.locator("#language");
