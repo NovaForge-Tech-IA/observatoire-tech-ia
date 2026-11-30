@@ -22,7 +22,7 @@ h1{font-size:clamp(32px,5vw,52px);line-height:1.04;letter-spacing:-.05em;margin:
 .panel h2{font-size:16px;margin:0 0 12px}
 .cityview{min-height:430px;overflow:hidden;position:relative;background:linear-gradient(145deg,#dcebe4,#eaf1ed 55%,#dce7e1);border-radius:13px;border:1px solid #d5e1da}
 .cityview svg{width:100%;height:auto;display:block;min-height:390px}
-.cityview canvas{width:100%;height:auto;display:block;min-height:390px;aspect-ratio:760/500;touch-action:pan-y;background:linear-gradient(145deg,#dcebe4,#eaf1ed 55%,#dce7e1)}
+.cityview canvas{width:100%;height:auto;display:block;min-height:390px;aspect-ratio:760/500;touch-action:pan-y;background:linear-gradient(145deg,#dcebe4,#eaf1ed 55%,#dce7e1)}.cityview canvas:focus-visible{outline:3px solid #276c54;outline-offset:-4px}
 .view-switch{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 12px}.view-switch button[aria-pressed=true]{background:#174d3b;outline:2px solid #9bc6ad;outline-offset:2px}.view-switch p{margin:0;color:var(--muted);font-size:11px}
 .district{cursor:pointer;outline:none}.district:focus .district-top,.district:hover .district-top{stroke:#173f34;stroke-width:4}
 .district[aria-pressed=true] .district-top{stroke:#1d6b51;stroke-width:4}
@@ -55,7 +55,7 @@ footer{text-align:center;padding:25px;color:var(--muted);font-size:11px}
 <div class="layout">
 <section class="panel"><h2 id="map-title">Vue de la ville · sélectionne un quartier</h2>
 <div class="view-switch" aria-label="Mode d'affichage"><button type="button" id="city-view-3d" aria-pressed="false">Vue 3D</button><button type="button" id="city-view-2d" class="secondary" aria-pressed="true">Vue 2D</button><p id="city-view-status" role="status" aria-live="polite">Vue 2D isométrique active.</p></div>
-<div class="cityview"><canvas id="city-3d" width="760" height="500" hidden aria-label="Ville virtuelle en trois dimensions, vue isométrique"></canvas>
+<div class="cityview"><canvas id="city-3d" width="760" height="500" hidden tabindex="0" aria-label="Ville virtuelle en trois dimensions, vue isométrique"></canvas>
 <svg viewBox="0 0 760 500" role="img" aria-labelledby="map-title map-desc">
 <desc id="map-desc">Maquette isométrique de quatre quartiers avec routes, bâtiments et espaces verts.</desc>
 <defs>
