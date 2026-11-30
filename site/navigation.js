@@ -11,7 +11,7 @@
     zh: ["首页", "新闻", "挑战", "工作室", "控制台"]
   };
   const lang = (document.documentElement.lang || "fr").slice(0, 2);
-  const words = labels[lang] || labels.fr;
+  let words = labels[lang] || labels.fr;
   const onHome = /(?:^|\/)index\.html$/.test(location.pathname) || location.pathname.endsWith("/");
   const targets = [
     onHome ? "#accueil" : "./index.html#accueil",
@@ -57,4 +57,17 @@
   `;
   document.head.append(style);
   document.body.append(nav);
+  const refreshLanguage = () => {
+    const nextLang = (document.documentElement.lang || "fr").slice(0, 2);
+    words = labels[nextLang] || labels.fr;
+    nav.setAttribute("aria-label", nextLang === "en" ? "Main navigation" : "Navigation principale");
+    nav.querySelectorAll("a span").forEach((span, index) => {
+      span.textContent = words[index];
+    });
+  };
+  new MutationObserver(refreshLanguage).observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["lang"]
+  });
+  document.getElementById("language")?.addEventListener("change", refreshLanguage);
 })();
