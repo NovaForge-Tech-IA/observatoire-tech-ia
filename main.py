@@ -566,6 +566,7 @@ Sources :
             used_sources.append(sources[index])
     if not used_sources:
         raise ValueError("Aucune source valide sélectionnée. Aucun article publié.")
+    verifier_sources_article(used_sources)
     checked_text = {"title": title, "summary": summary, "verdict": verdict, "tip": tip}
     verifier_dates_incertaines(checked_text, used_sources)
     verifier_attributions_officielles(checked_text, used_sources)
