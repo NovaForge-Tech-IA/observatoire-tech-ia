@@ -60,6 +60,47 @@
   `;
   document.head.append(style);
   document.body.append(nav);
+
+  // La surbrillance suit le bouton choisi et la section réellement affichée.
+  const links = Array.from(nav.querySelectorAll("a"));
+  const setActive = (activeLink) => {
+    links.forEach((link) => {
+      if (link === activeLink) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    });
+  };
+  const linkForCurrentLocation = () => {
+    const path = location.pathname;
+    if (path.endsWith("/atelier.html")) return links[3];
+    if (path.endsWith("/espace.html")) return links[4];
+    if (location.hash === "#publications") return links[1];
+    if (location.hash === "#challenges") return links[2];
+    return links[0];
+  };
+  links.forEach((link) => {
+    link.addEventListener("click", () => setActive(link));
+  });
+  window.addEventListener("hashchange", () => setActive(linkForCurrentLocation()));
+  window.addEventListener("popstate", () => setActive(linkForCurrentLocation()));
+
+  // Sur l'accueil, la case active change aussi quand on fait défiler la page.
+  if (onHome && "IntersectionObserver" in window) {
+    const sections = [
+      ["accueil", links[0]],
+      ["publications", links[1]],
+      ["challenges", links[2]]
+    ].map(([id, link]) => ({ element: document.getElementById(id), link }))
+      .filter((item) => item.element);
+    const observer = new IntersectionObserver((entries) => {
+      const visible = entries.filter((entry) => entry.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+      if (visible) {
+        const match = sections.find((item) => item.element === visible.target);
+        if (match) setActive(match.link);
+      }
+    }, { rootMargin: "-18% 0px -62% 0px", threshold: [0, 0.15, 0.4] });
+    sections.forEach((item) => observer.observe(item.element));
+  }
   const refreshLanguage = () => {
     const nextLang = (document.documentElement.lang || "fr").slice(0, 2);
     words = labels[nextLang] || labels.fr;
