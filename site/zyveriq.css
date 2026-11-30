@@ -128,3 +128,8 @@ aside{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;back
 .feedback-comment time{float:right;font-size:10px;color:var(--muted)}
 .feedback-comment p{margin:9px 0 0;font-size:13px;line-height:1.7;color:var(--text);overflow-wrap:anywhere}
 @media(max-width:650px){.feedback-section{padding:16px}.feedback-comments{grid-template-columns:1fr}}
+
+
+/* Statut transparent du site en développement. */
+.alpha-badge{display:inline-flex;align-items:center;padding:7px 10px;border:1px solid #d8c99f;border-radius:999px;background:#f7f1df;color:#725d2e;font-size:10px;font-weight:800;letter-spacing:.04em;white-space:nowrap}
+@media(max-width:600px){.alpha-badge{font-size:9px;padding:6px 8px}}
