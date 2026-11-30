@@ -1,5 +1,101 @@
 [
   {
+    "id": "20261130T101018-6f1c2cf4",
+    "date": "2026-11-30T10:10+00:00",
+    "theme": "Technologies d’IA et innovations disruptives dans le gaming",
+    "title": "Red Dead sur Steam et l’ombre de GTA 6",
+    "summary": "Sur Steam, Red Dead Redemption 2 a récemment franchi un nouveau pic de joueurs, signe d’une demande toujours forte pour les titres Rockstar sur PC, même si GTA 6 n’est pas encore porté. Cette dynamique pourrait influencer la stratégie de Rockstar, mais aucune donnée officielle ne confirme un portage imminent. Parallèlement, Ken Christiansen a dévoilé un concept artistique pour un jeu de combat Disney inspiré de Super Smash Bros Ultimate, alors que le dernier film Disney, Hexed, a mal performé au box‑office, laissant planer des doutes sur la viabilité commerciale de projets similaires.",
+    "verdict": "Les données montrent une forte activité PC autour de Rockstar, mais l’impact sur la stratégie future reste incertain. Le concept artistique de Christiansen indique un intérêt continu pour les franchises Disney, bien que le succès commercial récent soit mitigé.",
+    "tip": "Surveillez les annonces officielles de Rockstar et Disney pour confirmer toute évolution concernant GTA 6 sur PC ou un nouveau jeu de combat.",
+    "sources": [
+      {
+        "title": "En attendant le portage officiel de GTA 6 sur PC, Red Dead Redemption 2 atteint un nouveau pic de joueurs sur Steam",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 30 Nov 2026 09:26:12 +0000",
+        "description": "On se remet en selle.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94331/en-attendant-le-portage-officiel-de-gta-6-sur-pc-red-dead-redemption-2-atteint-un-nouveau-pic-de-jou",
+        "source_type": "media"
+      },
+      {
+        "title": "Ken Christiansen's Concept Art for Disney's Smash Bros.-Like Fighting Game",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 30 Nov 2026 08:40:33 +0000",
+        "description": "",
+        "url": "https://fr.ign.com/super-smash-bros-ultimate/94329/ken-christiansens-concept-art-for-disneys-smash-bros-like-fighting-game",
+        "source_type": "media"
+      },
+      {
+        "title": "Hexed, le dernier Disney, se plante au box office avec 57 millions de dollars à sa sortie",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 30 Nov 2026 08:40:33 +0000",
+        "description": "En manque de magie.",
+        "url": "https://fr.ign.com/hexed/94328/hexed-le-dernier-disney-se-plante-au-box-office-avec-57-millions-de-dollars-a-sa-sortie",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "AI technologies and disruptive innovations in gaming",
+        "title": "Red Dead on Steam and the shadow of GTA 6",
+        "summary": "On Steam, Red Dead Redemption 2 has recently hit a new peak in players, indicating a continued strong demand for Rockstar titles on PC, even though GTA 6 has not yet been ported. This dynamic could influence Rockstar’s strategy, but no official data confirms an imminent port. Meanwhile, Ken Christiansen unveiled an artistic concept for a Disney fighting game inspired by Super Smash Bros Ultimate, while Disney’s latest film, Hexed, performed poorly at the box office, raising doubts about the commercial viability of similar projects.",
+        "verdict": "The data shows strong PC activity around Rockstar, but the impact on future strategy remains uncertain. Christiansen’s artistic concept indicates ongoing interest in Disney franchises, though recent commercial success is mixed.",
+        "tip": "Watch for official announcements from Rockstar and Disney to confirm any developments regarding GTA 6 on PC or a new fighting game.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "audio_url": "audio/20261130T101018-6f1c2cf4-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnologías de IA e innovaciones disruptivas en el gaming",
+        "title": "Red Dead en Steam y la sombra de GTA 6",
+        "summary": "En Steam, Red Dead Redemption 2 ha alcanzado recientemente un nuevo pico de jugadores, lo que indica una demanda continua y fuerte por los títulos de Rockstar en PC, aunque GTA 6 aún no se ha portado. Esta dinámica podría influir en la estrategia de Rockstar, pero no hay datos oficiales que confirmen un porteo inminente. Mientras tanto, Ken Christiansen presentó un concepto artístico para un juego de lucha Disney inspirado en Super Smash Bros Ultimate, mientras que la última película de Disney, Hexed, tuvo un desempeño pobre en taquilla, lo que genera dudas sobre la viabilidad comercial de proyectos similares.",
+        "verdict": "Los datos muestran una fuerte actividad en PC alrededor de Rockstar, pero el impacto en la estrategia futura sigue siendo incierto. El concepto artístico de Christiansen indica un interés continuo en las franquicias de Disney, aunque el éxito comercial reciente es mixto.",
+        "tip": "Observa los anuncios oficiales de Rockstar y Disney para confirmar cualquier evolución respecto a GTA 6 en PC o un nuevo juego de lucha.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261130T101018-6f1c2cf4-es.mp3"
+      },
+      "de": {
+        "theme": "KI-Technologien und disruptive Innovationen im Gaming",
+        "title": "Red Dead auf Steam und der Schatten von GTA 6",
+        "summary": "Auf Steam hat Red Dead Redemption 2 kürzlich einen neuen Spielerrekord erreicht, was auf eine weiterhin starke Nachfrage nach Rockstar-Titeln für PC hinweist, obwohl GTA 6 noch nicht portiert wurde. Diese Dynamik könnte Rockstars Strategie beeinflussen, jedoch bestätigen keine offiziellen Daten einen bevorstehenden Port. Gleichzeitig präsentierte Ken Christiansen ein künstlerisches Konzept für ein Disney-Kampfspiel, inspiriert von Super Smash Bros Ultimate, während der letzte Disney-Film, Hexed, am Kinobox schlecht abgeschnitten hat, was Zweifel an der kommerziellen Machbarkeit ähnlicher Projekte aufkommen lässt.",
+        "verdict": "Die Daten zeigen eine starke PC-Aktivität rund um Rockstar, aber die Auswirkungen auf die zukünftige Strategie bleiben unsicher. Christiansens künstlerisches Konzept deutet auf ein fortgesetztes Interesse an Disney-Franchises hin, obwohl der jüngste kommerzielle Erfolg gemischt ist.",
+        "tip": "Behalte offizielle Ankündigungen von Rockstar und Disney im Auge, um Entwicklungen bezüglich GTA 6 für PC oder eines neuen Kampfspiels zu bestätigen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261130T101018-6f1c2cf4-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologias de IA e inovações disruptivas no gaming",
+        "title": "Red Dead na Steam e a sombra de GTA 6",
+        "summary": "Na Steam, Red Dead Redemption 2 recentemente atingiu um novo pico de jogadores, sinalizando uma demanda contínua e forte por títulos da Rockstar no PC, mesmo que GTA 6 ainda não tenha sido portado. Essa dinâmica pode influenciar a estratégia da Rockstar, mas nenhum dado oficial confirma um portamento iminente. Enquanto isso, Ken Christiansen revelou um conceito artístico para um jogo de luta Disney inspirado em Super Smash Bros Ultimate, enquanto o último filme da Disney, Hexed, teve desempenho ruim nas bilheterias, levantando dúvidas sobre a viabilidade comercial de projetos semelhantes.",
+        "verdict": "Os dados mostram forte atividade no PC em torno da Rockstar, mas o impacto na estratégia futura permanece incerto. O conceito artístico de Christiansen indica interesse contínuo nas franquias da Disney, embora o sucesso comercial recente seja misto.",
+        "tip": "Acompanhe os anúncios oficiais da Rockstar e da Disney para confirmar qualquer evolução em relação ao GTA 6 no PC ou a um novo jogo de luta.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261130T101018-6f1c2cf4-pt.mp3"
+      },
+      "ar": {
+        "theme": "تكنولوجيا الذكاء الاصطناعي والابتكارات المدمرة في الألعاب",
+        "title": "ريد ديد على ستيم وظل GTA 6",
+        "summary": "على ستيم، تجاوز ريد ديد ريدمبشن 2 مؤخرًا قمة جديدة في اللاعبين، ما يشير إلى طلب قوي مستمر على عناوين روكستار على الكمبيوتر الشخصي، حتى مع عدم نقل GTA 6 بعد. قد تؤثر هذه الديناميكية على استراتيجية روكستار، لكن لا توجد بيانات رسمية تؤكد نقلًا عاجلاً. في الوقت نفسه، كشف كين كريستيانسن عن مفهوم فني للعبة قتال ديزني مستوحاة من سوبر سمش بروس ألتيميت، بينما فشل أحدث فيلم ديزني، هكسيد، في شباك التذاكر، مما يثير الشكوك حول الجدوى التجارية لمشاريع مماثلة.",
+        "verdict": "البيانات تُظهر نشاطًا قويًا على الكمبيوتر الشخصي حول روكستار، لكن تأثير ذلك على الاستراتيجية المستقبلية لا يزال غير مؤكد. يشير المفهوم الفني لكريستيانسن إلى اهتمام مستمر بامتيازات ديزني، على الرغم من نجاح تجاري حديث مختلط.",
+        "tip": "راقب الإعلانات الرسمية من روكستار وديزني لتأكيد أي تطورات بخصوص GTA 6 على الكمبيوتر الشخصي أو لعبة قتال جديدة.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261130T101018-6f1c2cf4-ar.mp3"
+      },
+      "zh": {
+        "theme": "人工智能技术与游戏领域的颠覆性创新",
+        "title": "Steam 上的《荒野大镖客》与《GTA 6》的阴影",
+        "summary": "在 Steam 上，《荒野大镖客：救赎 2》最近突破了玩家峰值，表明对 Rockstar 在 PC 上的标题持续需求强劲，尽管《GTA 6》尚未移植。此动态可能影响 Rockstar 的战略，但暂无官方数据确认即将移植。同时，Ken Christiansen 展示了一个受《超级马里奥兄弟终极》启发的迪士尼格斗游戏艺术概念，而迪士尼最新电影《Hexed》票房表现不佳，令类似项目的商业可行性存疑。",
+        "verdict": "数据表明 PC 端围绕 Rockstar 的活跃度很高，但对未来战略的影响仍不确定。Christiansen 的艺术概念显示对迪士尼系列的持续兴趣，尽管近期商业成功褒贬不一。",
+        "tip": "关注 Rockstar 与迪士尼的官方公告，以确认关于 GTA 6 在 PC 上或新格斗游戏的任何进展。",
+        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261130T101018-6f1c2cf4-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261130T101018-6f1c2cf4.mp3"
+  },
+  {
     "id": "20261130T100137-c7ef27ce",
     "date": "2026-11-30T10:01+00:00",
     "theme": "Technologies d'IA et d'accessibilité dans le gaming moderne",
@@ -1621,27 +1717,5 @@
       }
     },
     "audio_url": "audio/20261122T214906-6d7186d0.mp3"
-  },
-  {
-    "id": "20261122T180134-0b1098e4",
-    "date": "2026-11-22T18:01+00:00",
-    "theme": "Call of Duty: Modern Warfare 4 — suivi après lancement (23 octobre 2026)",
-    "title": "Call of Duty: Modern Warfare 4 : détails chiffrés non confirmés",
-    "summary": "Les sources consultées mentionnent Call of Duty: Modern Warfare 4, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
-    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
-    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
-    "sources": [
-      {
-        "title": "[TEST] Call of Duty 23: Modern Warfare 4 conclut en beauté la nouvelle quadrilogie",
-        "publisher": "nofrag.com",
-        "domain": "nofrag.com",
-        "published": "Tue, 17 Nov 2026 17:15:00 GMT",
-        "description": "Après un Black Ops 7 très fainéant l’année dernière par Treyarch, le nouveau Call of Duty était attendu au tournant. Mais les connaisseurs le savent, quand ...",
-        "url": "https://nofrag.com/test-call-of-duty-23-modern-warfare-4-conclut-en-beaute-la-nouvelle-quadrilogie/",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261122T180134-0b1098e4.mp3"
   }
 ]
