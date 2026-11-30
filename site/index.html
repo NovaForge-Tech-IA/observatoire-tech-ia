@@ -90,7 +90,7 @@ footer{letter-spacing:.12em;line-height:1.8}
 @media(max-width:600px){.hero{padding:23px 19px}.hero:after{right:-35px;top:5%;opacity:.55}.hero h1{font-size:37px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
-.challenge-section{margin:34px 0 10px}.challenge-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.challenge-card{background:#fff;border:1px solid #e4e0d7;border-radius:12px;padding:16px;display:flex;flex-direction:column;min-height:205px}.challenge-number{font-size:10px;letter-spacing:.12em;color:#55745f;font-weight:800}.challenge-card h3{font:500 18px Georgia,serif;margin:12px 0 7px}.challenge-card p{font-size:12px;line-height:1.65;color:#62695f;flex:1}.challenge-card button,.challenge-footer button{border:1px solid #55745f;background:#f0f4ee;color:#304a36;border-radius:8px;padding:9px 11px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}.challenge-card button[aria-pressed="true"]{background:#dcebdd}.challenge-score{font-size:13px;color:#55745f;white-space:nowrap}.challenge-rank{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0 4px;padding:12px 14px;border:1px solid #dce2d7;border-radius:10px;background:#f5f6f0;font-size:11px;color:#62695f}.challenge-rank strong{font:500 17px Georgia,serif;color:#294b38}.challenge-rank span:last-child{margin-left:auto}.challenge-footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:11px;color:#62695f}.challenge-footer span:first-child{font-weight:800;color:#405e46}.challenge-footer span:nth-child(2){flex:1}.challenge-footer button{padding:6px 9px}.challenge-footer .challenge-import-label{border:1px solid #55745f;background:#f0f4ee;color:#304a36;border-radius:8px;padding:6px 9px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}@media(max-width:700px){.challenge-grid{grid-template-columns:1fr}.challenge-card{min-height:0}}
+.challenge-section{margin:34px 0 10px}.public-challenge-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0}.public-challenge-toolbar label{font-size:12px;color:var(--muted,#b4b4b4)}.public-challenge-toolbar select{max-width:100%;min-width:180px;padding:8px 10px;border:1px solid #555;border-radius:8px;background:#303030;color:#f4f4f4;font:inherit;font-size:12px}.public-challenge-toolbar select:focus-visible{outline:2px solid #9bc6ad;outline-offset:2px}.challenge-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.challenge-card{background:#fff;border:1px solid #e4e0d7;border-radius:12px;padding:16px;display:flex;flex-direction:column;min-height:205px}.challenge-number{font-size:10px;letter-spacing:.12em;color:#55745f;font-weight:800}.challenge-card h3{font:500 18px Georgia,serif;margin:12px 0 7px}.challenge-card p{font-size:12px;line-height:1.65;color:#62695f;flex:1}.challenge-card button,.challenge-footer button{border:1px solid #55745f;background:#f0f4ee;color:#304a36;border-radius:8px;padding:9px 11px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}.challenge-card button[aria-pressed="true"]{background:#dcebdd}.challenge-score{font-size:13px;color:#55745f;white-space:nowrap}.challenge-rank{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0 4px;padding:12px 14px;border:1px solid #dce2d7;border-radius:10px;background:#f5f6f0;font-size:11px;color:#62695f}.challenge-rank strong{font:500 17px Georgia,serif;color:#294b38}.challenge-rank span:last-child{margin-left:auto}.challenge-footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:11px;color:#62695f}.challenge-footer span:first-child{font-weight:800;color:#405e46}.challenge-footer span:nth-child(2){flex:1}.challenge-footer button{padding:6px 9px}.challenge-footer .challenge-import-label{border:1px solid #55745f;background:#f0f4ee;color:#304a36;border-radius:8px;padding:6px 9px;font:inherit;font-size:11px;font-weight:700;cursor:pointer}@media(max-width:700px){.challenge-grid{grid-template-columns:1fr}.challenge-card{min-height:0}}
 /* Navigation simplifiée Zyveriq : interface sobre, lisible et adaptée au mobile. */
 :root{color-scheme:dark;--bg:#212121;--panel:#2b2b2b;--panel2:#303030;--line:#3a3a3a;--text:#f4f4f4;--muted:#b4b4b4;--cyan:#d7d7d7;--violet:#aaa;--green:#8bc49a}
 body{background:var(--bg);color:var(--text)}
@@ -235,6 +235,7 @@ html{scroll-behavior:smooth;scroll-padding-top:18px}
 
 <section id="public-challenge-catalog" class="challenge-section" aria-labelledby="public-challenge-title">
  <div class="sectionhead"><div><h2 id="public-challenge-title">Défis publics Zyveriq</h2><p id="public-challenge-description">Catalogue partagé, chargé depuis l’API publique.</p></div><button type="button" class="btn" id="public-challenge-refresh">Actualiser</button></div>
+ <div class="public-challenge-toolbar"><label for="public-challenge-theme" id="public-challenge-theme-label">Filtrer par thème</label><select id="public-challenge-theme"><option value="">Tous les thèmes</option></select></div>
  <p id="public-challenge-status" class="notice" role="status" aria-live="polite">Chargement des défis publics…</p>
  <div id="public-challenge-items" class="challenge-grid"></div>
 </section>
@@ -531,14 +532,17 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || ["localho
  const status=document.getElementById("public-challenge-status");
  const box=document.getElementById("public-challenge-items");
  const button=document.getElementById("public-challenge-refresh");
+ const themeSelect=document.getElementById("public-challenge-theme");
+ const themeLabel=document.getElementById("public-challenge-theme-label");
+ let allItems=[];
  const labels={
-  fr:{loading:"Chargement des défis publics…",error:"Catalogue indisponible. Réessaie plus tard.",empty:"Aucun défi public ouvert pour le moment.",refresh:"Actualiser",points:"points",available:"Défi public · lecture seule",lang:"Les descriptions du catalogue sont actuellement en français."},
-  en:{loading:"Loading public challenges…",error:"Catalogue unavailable. Try again later.",empty:"No public challenges are currently open.",refresh:"Refresh",points:"points",available:"Public challenge · read-only",lang:"Challenge descriptions are currently available in French."},
-  es:{loading:"Cargando retos públicos…",error:"Catálogo no disponible. Inténtalo más tarde.",empty:"No hay retos públicos abiertos.",refresh:"Actualizar",points:"puntos",available:"Reto público · solo lectura",lang:"Las descripciones están disponibles actualmente en francés."},
-  de:{loading:"Öffentliche Aufgaben werden geladen…",error:"Katalog nicht verfügbar. Bitte später erneut versuchen.",empty:"Derzeit sind keine öffentlichen Aufgaben offen.",refresh:"Aktualisieren",points:"Punkte",available:"Öffentliche Aufgabe · schreibgeschützt",lang:"Die Aufgabenbeschreibungen sind derzeit auf Französisch."},
-  pt:{loading:"A carregar desafios públicos…",error:"Catálogo indisponível. Tenta novamente mais tarde.",empty:"Não há desafios públicos abertos.",refresh:"Atualizar",points:"pontos",available:"Desafio público · apenas leitura",lang:"As descrições estão atualmente disponíveis em francês."},
-  ar:{loading:"جارٍ تحميل التحديات العامة…",error:"الكتالوج غير متاح. حاول لاحقاً.",empty:"لا توجد تحديات عامة مفتوحة حالياً.",refresh:"تحديث",points:"نقاط",available:"تحدٍ عام · للقراءة فقط",lang:"أوصاف التحديات متاحة حالياً بالفرنسية."},
-  zh:{loading:"正在加载公开挑战…",error:"目录暂不可用，请稍后重试。",empty:"目前没有开放的公开挑战。",refresh:"刷新",points:"积分",available:"公开挑战 · 只读",lang:"挑战说明目前仅提供法语版本。"}
+  fr:{loading:"Chargement des défis publics…",error:"Catalogue indisponible. Réessaie plus tard.",empty:"Aucun défi public ouvert pour le moment.",refresh:"Actualiser",points:"points",available:"Défi public · lecture seule",lang:"Les descriptions du catalogue sont actuellement en français.",filter:"Filtrer par thème",all:"Tous les thèmes",count:"{visible} / {total} défis publics"},
+  en:{loading:"Loading public challenges…",error:"Catalogue unavailable. Try again later.",empty:"No public challenges are currently open.",refresh:"Refresh",points:"points",available:"Public challenge · read-only",lang:"Challenge descriptions are currently available in French.",filter:"Filter by theme",all:"All themes",count:"{visible} / {total} public challenges"},
+  es:{loading:"Cargando retos públicos…",error:"Catálogo no disponible. Inténtalo más tarde.",empty:"No hay retos públicos abiertos.",refresh:"Actualizar",points:"puntos",available:"Reto público · solo lectura",lang:"Las descripciones están disponibles actualmente en francés.",filter:"Filtrar por tema",all:"Todos los temas",count:"{visible} / {total} retos públicos"},
+  de:{loading:"Öffentliche Aufgaben werden geladen…",error:"Katalog nicht verfügbar. Bitte später erneut versuchen.",empty:"Derzeit sind keine öffentlichen Aufgaben offen.",refresh:"Aktualisieren",points:"Punkte",available:"Öffentliche Aufgabe · schreibgeschützt",lang:"Die Aufgabenbeschreibungen sind derzeit auf Französisch.",filter:"Nach Thema filtern",all:"Alle Themen",count:"{visible} / {total} öffentliche Aufgaben"},
+  pt:{loading:"A carregar desafios públicos…",error:"Catálogo indisponível. Tenta novamente mais tarde.",empty:"Não há desafios públicos abertos.",refresh:"Atualizar",points:"pontos",available:"Desafio público · apenas leitura",lang:"As descrições estão atualmente disponíveis em francês.",filter:"Filtrar por tema",all:"Todos os temas",count:"{visible} / {total} desafios públicos"},
+  ar:{loading:"جارٍ تحميل التحديات العامة…",error:"الكتالوج غير متاح. حاول لاحقاً.",empty:"لا توجد تحديات عامة مفتوحة حالياً.",refresh:"تحديث",points:"نقاط",available:"تحدٍ عام · للقراءة فقط",lang:"أوصاف التحديات متاحة حالياً بالفرنسية.",filter:"تصفية حسب الموضوع",all:"جميع الموضوعات",count:"{visible} من {total} تحديات عامة"},
+  zh:{loading:"正在加载公开挑战…",error:"目录暂不可用，请稍后重试。",empty:"目前没有开放的公开挑战。",refresh:"刷新",points:"积分",available:"公开挑战 · 只读",lang:"挑战说明目前仅提供法语版本。",filter:"按主题筛选",all:"所有主题",count:"{visible} / {total} 个公开挑战"}
  };
  const language=()=>labels[document.documentElement.lang]||labels.fr;
  function render(items){
@@ -554,17 +558,40 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || ["localho
   }
   if(!items.length){const empty=document.createElement("p");empty.className="empty";empty.textContent=language().empty;box.append(empty);}
  }
+ function updateThemeOptions(items){
+  const selected=themeSelect.value;
+  const themes=[...new Set(items.map(item=>typeof item.theme==="string"?item.theme.trim():"").filter(Boolean))].sort((a,b)=>a.localeCompare(b));
+  themeSelect.replaceChildren();
+  const all=document.createElement("option");all.value="";all.textContent=language().all;themeSelect.append(all);
+  for(const theme of themes){const option=document.createElement("option");option.value=theme;option.textContent=theme;themeSelect.append(option);}
+  if(themes.includes(selected))themeSelect.value=selected;
+  themeLabel.textContent=language().filter;
+ }
+ function applyTheme(){
+  const selected=themeSelect.value;
+  const items=selected?allItems.filter(item=>item.theme===selected):allItems;
+  render(items);
+  status.textContent=language().count.replace("{visible}",items.length).replace("{total}",allItems.length)+". "+language().lang;
+ }
  async function load(){
-  button.disabled=true;status.textContent=language().loading;
+  button.disabled=true;themeSelect.disabled=true;status.textContent=language().loading;
   try{
-   const response=await fetch(endpoint,{headers:{Accept:"application/json"},cache:"no-store"});
+   const response=await fetch(endpoint,{headers:{Accept:"application/json"},cache:"no-store",signal:AbortSignal.timeout(8000)});
    if(!response.ok)throw new Error("HTTP "+response.status);
    const payload=await response.json();
-   if(!payload||payload.ok!==true||!Array.isArray(payload.items))throw new Error("Invalid API response");
-   render(payload.items);status.textContent=payload.count+" défi(s) public(s). "+language().lang;
-  }catch(error){box.replaceChildren();status.textContent=language().error;}
-  finally{button.disabled=false;}
+   if(!payload||payload.ok!==true||!Array.isArray(payload.items)||payload.items.length>50)throw new Error("Invalid API response");
+   allItems=payload.items.filter(item=>item&&typeof item.id==="string"&&typeof item.title==="string"&&typeof item.description==="string"&&typeof item.theme==="string");
+   updateThemeOptions(allItems);applyTheme();
+  }catch(error){allItems=[];box.replaceChildren();status.textContent=language().error;}
+  finally{button.disabled=false;themeSelect.disabled=false;}
  }
+ themeSelect.addEventListener("change",applyTheme);
+ const languageObserver=new MutationObserver(()=>{
+  button.textContent=language().refresh;
+  updateThemeOptions(allItems);
+  if(!button.disabled)applyTheme();
+ });
+ languageObserver.observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
  button.textContent=language().refresh;button.addEventListener("click",load);load();
 })();
 </script>
