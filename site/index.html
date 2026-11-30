@@ -586,6 +586,12 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || ["localho
   finally{button.disabled=false;themeSelect.disabled=false;}
  }
  themeSelect.addEventListener("change",applyTheme);
+ const languageObserver=new MutationObserver(()=>{
+  button.textContent=language().refresh;
+  updateThemeOptions(allItems);
+  if(!button.disabled)applyTheme();
+ });
+ languageObserver.observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
  button.textContent=language().refresh;button.addEventListener("click",load);load();
 })();
 </script>
