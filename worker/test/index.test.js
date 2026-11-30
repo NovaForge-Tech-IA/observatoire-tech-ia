@@ -236,7 +236,7 @@ test("honeytrap blocks access and stores only an HMAC fingerprint and path", asy
   assert.equal(values[1], "/.env");
   assert.match(values[2], /^[a-f0-9]{64}$/);
   assert.notEqual(values[2], "192.0.2.123");
-  assert.equal(values[3], values[3]);
+  assert.equal(Number.isNaN(Date.parse(values[3])), false);
   assert.equal(runs, 1);
   assert.equal(response.headers.get("X-Frame-Options"), "DENY");
   assert.match(response.headers.get("Content-Security-Policy") || "", /frame-ancestors 'none'/);
