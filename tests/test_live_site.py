@@ -92,3 +92,14 @@ class PublicChallengeRegressionTests(unittest.TestCase):
         self.assertIn('["title","summary","verdict","tip","audio_url"]', self.html)
         self.assertIn('coverageLabel:', self.html)
 
+
+    def test_article_and_documentary_fetches_have_a_finite_timeout(self):
+        self.assertIn(
+            'fetch("./articles.json",{cache:"no-store",signal:AbortSignal.timeout(10000)})',
+            self.html,
+        )
+        self.assertIn(
+            'fetch("./documentaire-test.json",{cache:"no-store",signal:AbortSignal.timeout(10000)})',
+            self.html,
+        )
+        self.assertIn("Le documentaire ne peut pas être chargé pour le moment.", self.html)
