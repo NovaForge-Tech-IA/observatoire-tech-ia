@@ -1,0 +1,49 @@
+name: ZYVERIQ security and ForgeKit checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [feat/zyveriq-security-honeytokens]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  worker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Test Cloudflare Worker
+        working-directory: worker
+        run: node --test test/*.test.js
+
+  forgekit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install ForgeKit test dependencies
+        run: python -m pip install -e "toolkit[dev]"
+      - name: Run ForgeKit tests
+        run: python -m pytest toolkit/tests -q
+      - name: Lint
+        run: ruff check toolkit forgekit
+      - name: Generate fictitious decoys
+        run: python forgekit/generate_decoys.py "$RUNNER_TEMP/zyveriq-decoys"
+      - name: Confirm ForgeKit detects both decoys
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from forgekit.cli import check
+          findings = check(Path(__import__("os").environ["RUNNER_TEMP"]) / "zyveriq-decoys")
+          detected = sum("Honeytoken détecté" in finding[1] for finding in findings)
+          assert detected == 2, f"Expected 2 honeytoken documents, detected {detected}"
+          print(f"OK: {detected} honeytoken documents detected")
+          PY
