@@ -82,6 +82,29 @@ class ArticleTranslationBackfillTests(unittest.TestCase):
             result = backfill_translations(5)
         self.assertEqual(result, {"translated": 5, "remaining": 1, "total": 6})
 
+
+    def test_existing_audio_references_resolve_inside_site(self):
+        articles_path = Path(main.ARTICLES_FILE)
+        articles = json.loads(articles_path.read_text(encoding="utf-8"))
+        site_dir = articles_path.parent
+        for article in articles:
+            references = [article.get("audio_url")]
+            translations = article.get("translations", {})
+            if isinstance(translations, dict):
+                references.extend(
+                    item.get("audio_url")
+                    for item in translations.values()
+                    if isinstance(item, dict)
+                )
+            for reference in references:
+                if reference is None:
+                    continue
+                with self.subTest(article=article.get("id"), reference=reference):
+                    self.assertIsInstance(reference, str)
+                    self.assertTrue(reference.startswith("audio/"))
+                    self.assertFalse(".." in Path(reference).parts)
+                    self.assertTrue((site_dir / reference).is_file())
+
     def test_rejects_oversized_batch(self):
         with patch.object(main, "ARTICLES_FILE", self.path):
             with self.assertRaises(ValueError):
