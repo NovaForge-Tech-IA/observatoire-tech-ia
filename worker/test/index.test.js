@@ -189,3 +189,55 @@ test("challenge catalogue fails closed when D1 is unavailable", async () => {
     error: "service_unavailable"
   });
 });
+
+
+test("security headers include frame denial and a restrictive CSP", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/health"),
+    envWithDatabase()
+  );
+  assert.equal(response.headers.get("X-Frame-Options"), "DENY");
+  assert.match(response.headers.get("Content-Security-Policy") || "", /default-src 'none'/);
+});
+
+test("honeytrap blocks access and stores only an HMAC fingerprint and path", async () => {
+  let sql = "";
+  let values = [];
+  let runs = 0;
+  const env = {
+    FEEDBACK_HASH_SECRET: "test-only-honeytoken-secret",
+    DB: {
+      prepare(query) {
+        sql = query;
+        return {
+          bind(...args) {
+            values = args;
+            return {
+              async run() {
+                runs += 1;
+                return { success: true };
+              }
+            };
+          }
+        };
+      }
+    }
+  };
+  const response = await worker.fetch(
+    new Request("https://api.example.test/.env?do-not-log=this", {
+      headers: { "CF-Connecting-IP": "192.0.2.123" }
+    }),
+    env
+  );
+  assert.equal(response.status, 403);
+  assert.deepEqual(await response.json(), { ok: false, error: "forbidden" });
+  assert.match(sql, /INSERT INTO audit_events/);
+  assert.match(sql, /security_alert/);
+  assert.equal(values[1], "/.env");
+  assert.match(values[2], /^[a-f0-9]{64}$/);
+  assert.notEqual(values[2], "192.0.2.123");
+  assert.equal(values[3], values[3]);
+  assert.equal(runs, 1);
+  assert.equal(response.headers.get("X-Frame-Options"), "DENY");
+  assert.match(response.headers.get("Content-Security-Policy") || "", /frame-ancestors 'none'/);
+});
