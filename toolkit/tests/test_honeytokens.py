@@ -1,5 +1,5 @@
-from pathlib import Path
 import runpy
+from pathlib import Path
 
 
 def test_decoy_generator_creates_two_marked_fictional_files(tmp_path: Path):
