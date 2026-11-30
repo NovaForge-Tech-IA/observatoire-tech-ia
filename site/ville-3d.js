@@ -18,17 +18,28 @@
     zh: { three: "3D 视图", two: "2D 视图", ready: "交互式 3D 城市：拖动以旋转视角。", fallback: "此设备不支持 3D 视图，仍可使用 2D 视图。", twoActive: "等距 2D 视图已启用。", canvas: "等距视角的三维虚拟城市。" }
   };
   const t = (key) => (labels[document.documentElement.lang] || labels.fr)[key] || labels.fr[key];
+  function showFallback(){
+    canvas.hidden=true;
+    svg.hidden=false;
+    button3d.disabled=true;
+    button2d.disabled=true;
+    button3d.textContent=t("three");
+    button2d.textContent=t("two");
+    status.textContent=t("fallback");
+    const fallbackLanguageObserver=new MutationObserver(()=>{
+      button3d.textContent=t("three");
+      button2d.textContent=t("two");
+      status.textContent=t("fallback");
+    });
+    fallbackLanguageObserver.observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+  }
   button3d.textContent = t("three");
   button2d.textContent = t("two");
   canvas.setAttribute("aria-label", t("canvas"));
 
   const gl = canvas.getContext("webgl", { antialias: true, alpha: false, powerPreference: "low-power" });
   if (!gl) {
-    canvas.hidden = true;
-    svg.hidden = false;
-    button3d.disabled = true;
-    button2d.disabled = true;
-    status.textContent = t("fallback");
+    showFallback();
     return;
   }
 
@@ -53,11 +64,7 @@
     gl.linkProgram(program);
     if (!gl.getProgramParameter(program, gl.LINK_STATUS)) throw new Error("program_link_failed");
   } catch (_) {
-    canvas.hidden = true;
-    svg.hidden = false;
-    button3d.disabled = true;
-    button2d.disabled = true;
-    status.textContent = t("fallback");
+    showFallback();
     return;
   }
 
@@ -222,7 +229,7 @@
     button3d.textContent=t("three");
     button2d.textContent=t("two");
     canvas.setAttribute("aria-label",t("canvas"));
-    if(!button3d.disabled)status.textContent=canvas.hidden?t("twoActive"):t("ready");
+    status.textContent=button3d.disabled?t("fallback"):(canvas.hidden?t("twoActive"):t("ready"));
   };
   window.addEventListener("languagechange",refreshLanguage);
   const languageObserver=new MutationObserver(refreshLanguage);
