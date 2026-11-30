@@ -90,12 +90,13 @@
     const sections = [
       { element: document.getElementById("accueil"), link: links[0] },
       { element: document.getElementById("publications"), link: links[1] },
+      // La rubrique Documentaires appartient à l'onglet Actualités.
+      { element: document.getElementById("documentaires"), link: links[1] },
       { element: document.getElementById("challenges"), link: links[2] }
     ].filter((item) => item.element);
     let active = sections[0];
     for (const item of sections) {
       if (item.element.getBoundingClientRect().top <= activationLine) active = item;
-      else break;
     }
     if (active) setActive(active.link);
   };
