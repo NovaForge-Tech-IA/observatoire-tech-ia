@@ -18,6 +18,9 @@ class DocumentaryTtsChunkTests(unittest.TestCase):
     def test_empty_narration_returns_no_chunks(self):
         self.assertEqual(decouper_texte_narration("   "), [])
 
+    def test_normalizes_repeated_whitespace_without_losing_words(self):
+        self.assertEqual(decouper_texte_narration("alpha   beta\\n gamma"), ["alpha beta gamma"])
+
     def test_does_not_split_words_between_chunks(self):
         chunks = decouper_texte_narration("alpha beta gamma delta", max_chars=10)
         self.assertEqual(chunks, ["alpha beta", "gamma", "delta"])
