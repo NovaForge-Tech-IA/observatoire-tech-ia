@@ -34,6 +34,10 @@ async function recordHoneytrap(request, env, pathname) {
   try {
     const ipHash = await fingerprint(request, env);
     if (!ipHash) return;
+    const recent = await env.DB.prepare(
+      "SELECT 1 FROM audit_events WHERE ip_hash = ? AND path = ? AND created_at >= strftime('%Y-%m-%dT%H:%M:%fZ','now','-60 seconds') LIMIT 1"
+    ).bind(ipHash, pathname).first();
+    if (recent) return;
     await env.DB.prepare(
       "INSERT INTO audit_events (id, event_type, path, ip_hash, created_at) VALUES (?, 'security_alert', ?, ?, ?)"
     ).bind(crypto.randomUUID(), pathname, ipHash, new Date().toISOString()).run();
