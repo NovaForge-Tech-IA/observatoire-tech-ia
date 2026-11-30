@@ -57,8 +57,30 @@ small{color:#9eafd0}
     zh: {pageTitle:"纪录片 — 观察站",back:"← 返回媒体主页",language:"语言",archive:"档案至少保留 30 天",description:"根据已发布文章汇编的纪录片。",contentNote:"本版本在可用时提供翻译后的文本、旁白、视频和字幕。来源名称和链接仍保留原始语言。",intro:"简介",chapter:"章节",sources:"来源",retention:"预计保留至"}
   };
   const selector = document.getElementById("language");
+  const translatedMedia = JSON.parse(document.getElementById("translation-data").textContent || "{}");
+  const hasCompleteMedia = language => {
+    if (language === "fr") return true;
+    const item = translatedMedia[language];
+    return Boolean(
+      item &&
+      ["audio", "video", "subtitles"].every(key => typeof item[key] === "string" && item[key].trim()) &&
+      item.text &&
+      typeof item.text.title === "string" &&
+      typeof item.text.intro === "string" &&
+      Array.isArray(item.text.chapters) &&
+      item.text.chapters.length > 0
+    );
+  };
+  [...selector.options].forEach(option => {
+    if (option.value !== "fr" && !hasCompleteMedia(option.value)) {
+      option.disabled = true;
+      if (!option.textContent.includes("indisponible")) {
+        option.textContent += " (indisponible)";
+      }
+    }
+  });
   function applyLanguage(language) {
-    const lang = labels[language] ? language : "fr";
+    const lang = labels[language] && hasCompleteMedia(language) ? language : "fr";
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
     document.title = labels[lang].pageTitle;
@@ -73,7 +95,6 @@ small{color:#9eafd0}
   const video = document.getElementById("documentary-video");
   const audio = document.getElementById("documentary-audio");
   const track = document.getElementById("subtitle-track");
-  const translatedMedia = JSON.parse(document.getElementById("translation-data").textContent || "{}");
   const baseVideo = video.getAttribute("src");
   const baseAudio = audio.getAttribute("src");
   const baseTitle = document.querySelector("header h1").textContent;
@@ -83,7 +104,7 @@ small{color:#9eafd0}
     paragraph: section.querySelector("p")?.textContent || ""
   }));
   function applyContentLanguage(language) {
-    const item = translatedMedia[language];
+    const item = hasCompleteMedia(language) ? translatedMedia[language] : null;
     if (!item) {
       video.src = baseVideo;
       audio.src = baseAudio;
