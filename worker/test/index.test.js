@@ -213,6 +213,9 @@ test("honeytrap blocks access and stores only an HMAC fingerprint and path", asy
           bind(...args) {
             values = args;
             return {
+              async first() {
+                return null;
+              },
               async run() {
                 runs += 1;
                 return { success: true };
