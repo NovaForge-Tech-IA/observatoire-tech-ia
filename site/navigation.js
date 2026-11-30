@@ -1,4 +1,4 @@
-/* Zyveriq — navigation persistante en bas de chaque page. */
+/* Zyveriq — navigation adaptative : bas sur mobile/tablette, côté sur ordinateur. */
 (() => {
   if (document.querySelector(".zy-bottom-nav")) return;
   const labels = {
@@ -55,7 +55,7 @@
     .zy-bottom-nav span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
     body{padding-bottom:calc(88px + env(safe-area-inset-bottom))!important}
     @media(max-width:900px){.shell{grid-template-columns:minmax(0,1fr)!important}aside{position:relative!important;top:auto!important;height:auto!important;padding:10px 14px!important;border-right:0!important;border-bottom:1px solid #303030!important}.brand{padding:0 4px 8px!important}.nav,.navlabel,.nav-divider,.sidebottom{display:none!important}main{padding-top:18px!important}}
-    @media(min-width:901px){.zy-bottom-nav{bottom:18px}.zy-bottom-nav a{flex-direction:row;gap:8px;padding:8px 12px;font-size:12px}.zy-bottom-nav svg{width:17px;height:17px}body{padding-bottom:100px!important}}
+    @media(min-width:901px){.zy-bottom-nav{display:none!important}body{padding-bottom:0!important}}
     @media(prefers-reduced-motion:reduce){.zy-bottom-nav{backdrop-filter:none;-webkit-backdrop-filter:none}}
   `;
   document.head.append(style);
