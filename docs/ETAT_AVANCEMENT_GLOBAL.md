@@ -407,8 +407,17 @@ Cette mise en production améliore la disponibilité du catalogue public, mais n
 ## Mise à jour vérifiée — 30 novembre 2026
 
 - **Catalogue public des défis (#59) :** filtre par thème ajouté, libellés du filtre et option « tous les thèmes » traduits dans les sept langues de l'interface. Le chargement est limité à huit secondes et la structure des réponses est validée avant affichage. Les tests automatiques et l'analyse avancée ont réussi avant la fusion dans `main`.
-- **Ville virtuelle :** le projet conserve exclusivement sa vue isométrique 2D et sa simulation locale. Une proposition de rendu WebGL 3D (#60) a été fermée sans fusion à la demande du propriétaire du projet ; aucun code de cette proposition n'est intégré à `main`.
+- **Ville virtuelle :** supprimée du site à la demande du propriétaire le 30 novembre 2026. La page, les liens de navigation et du centre de pilotage, ainsi que son entrée dans le cache PWA sont retirés. Aucune ville 2D ou 3D ne doit être présentée comme une fonction du produit.
 - **Limites inchangées :** le catalogue des défis est en lecture seule. Les soumissions publiques, les récompenses serveur, le classement mondial et les comptes ne sont pas encore opérationnels.
 - **Validation :** la fusion de #59 confirme les contrôles CI associés à cette modification, pas une validation physique sur tous les appareils ni un test HTTP manuel du Worker depuis un navigateur externe.
 
 Aucun nouveau score global n'est attribué : une seule amélioration fonctionnelle ciblée ne justifie pas de recalculer l'audit complet.
+
+
+## Correction fonctionnelle — suppression de la ville — 30 novembre 2026
+
+- La page publique `site/ville.html` est supprimée.
+- Le lien « Ville virtuelle » est retiré de la navigation principale et du centre de pilotage, dans toutes les langues.
+- Le service worker ne met plus cette page en cache ; le cache PWA est renouvelé lors du prochain chargement.
+- La décision vaut pour les versions futures : aucune ville 2D ou 3D ne fait partie du périmètre du produit.
+- Les mentions historiques antérieures de la ville dans ce document décrivent d'anciennes versions et ne représentent plus une fonction disponible.
