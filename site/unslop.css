@@ -1,0 +1,185 @@
+/* Zyveriq — Unslop design pass
+   Direction: editorial technology newsroom, precise, quiet, evidence-led.
+   Kept the existing product, content order, logo and navigation destinations. */
+:root {
+  color-scheme: dark;
+  --bg: #202124;
+  --panel: #292a2d;
+  --panel-raised: #303135;
+  --line: #414247;
+  --text: #f2f2ef;
+  --muted: #b7b8b2;
+  --accent: #d7d9d1;
+  --accent-ink: #202124;
+  --good: #91b99a;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); }
+.shell { grid-template-columns: 240px minmax(0, 1fr); }
+aside {
+  background: #191a1c;
+  border-right: 1px solid var(--line);
+  padding: 20px 16px;
+}
+.brand { padding: 4px 8px 28px; gap: 12px; }
+.brand-word { color: var(--text); letter-spacing: .08em; }
+.navlabel {
+  color: #a4a59f;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: none;
+  padding: 12px 12px 8px;
+}
+.nav { display: flex; flex-direction: column; gap: 4px; }
+.nav a {
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  color: #c4c5bf;
+  font-size: 13px;
+}
+.nav a:hover { background: #292a2d; color: var(--text); }
+.nav a.active {
+  background: #303135;
+  border-color: #48494e;
+  color: #fff;
+  box-shadow: none;
+}
+.nav a:focus-visible, .btn:focus-visible, button:focus-visible,
+select:focus-visible, input:focus-visible, a:focus-visible {
+  outline: 2px solid #d7d9d1;
+  outline-offset: 3px;
+}
+.nav a svg {
+  display: block;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.nav-divider { height: 1px; background: var(--line); margin: 8px 8px; }
+main { max-width: 1200px; padding: 28px clamp(20px, 4vw, 48px) 56px; }
+.topbar { border-bottom: 1px solid var(--line); padding-bottom: 16px; }
+.crumb, .language-label { color: var(--muted); }
+#language {
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  min-height: 36px;
+}
+.live {
+  color: var(--good);
+  background: #263129;
+  border: 1px solid #405447;
+  border-radius: 8px;
+}
+.dot { background: var(--good); box-shadow: none; }
+.hero {
+  padding: 32px 0;
+  margin-bottom: 24px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.hero:after { display: none; }
+.hero .eyebrow, .article .meta { color: #c2c4bb; }
+.hero h1, .sectionhead h2, .feature h3, .challenge-card h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.hero h1 {
+  max-width: 760px;
+  font-size: clamp(34px, 4.2vw, 52px);
+  line-height: 1.08;
+}
+.hero p, .feature p, .article p, .challenge-card p {
+  color: #c2c3bd;
+  line-height: 1.75;
+}
+.btn {
+  min-height: 40px;
+  padding: 10px 16px;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+.btn.primary {
+  color: var(--accent-ink);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.btn:hover { transform: none; box-shadow: none; background: #38393d; }
+.btn.primary:hover { background: #e6e7e1; }
+.sectionhead { margin: 32px 0 16px; }
+.sectionhead h2 { font-size: 22px; color: var(--text); }
+.article-tools, .challenge-rank {
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.article-tools label, .article-tools span { color: var(--muted); }
+.article-tools input, .article-tools select, .public-challenge-toolbar select {
+  color: var(--text);
+  background: var(--panel-raised);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  min-height: 38px;
+}
+.article, .feature, .stat, .challenge-card {
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: none;
+}
+.article { border-top: 1px solid var(--line); }
+.article h3, .stat strong, .feature h3 { color: var(--text); }
+.article .meta, .article .label, .challenge-number { color: #c6c8c0; }
+.article a { color: #d8d9d2; text-decoration: underline; text-underline-offset: 3px; }
+.article audio { accent-color: var(--accent); }
+.challenge-card button, .challenge-footer button, .challenge-footer .challenge-import-label {
+  color: var(--text);
+  background: var(--panel-raised);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.challenge-card button[aria-pressed="true"] { color: #fff; background: #3a443c; }
+.challenge-rank strong, .challenge-footer span:first-child { color: var(--good); }
+.notice { color: #e1d5b5; background: #302c22; border: 1px solid #554b35; border-radius: 8px; }
+.empty { color: var(--muted); border-color: #55565a; }
+footer { color: #9c9d97; letter-spacing: .04em; }
+@media (max-width: 900px) {
+  .shell { grid-template-columns: minmax(0, 1fr); }
+  aside { padding: 12px 16px; }
+  .nav { flex-direction: row; overflow-x: auto; gap: 4px; }
+  .nav a { flex: 0 0 auto; white-space: nowrap; }
+  .nav-divider { flex: 0 0 1px; width: 1px; height: 24px; margin: 6px 4px; }
+}
+@media (max-width: 600px) {
+  main { padding: 20px 16px 44px; }
+  .hero { padding: 24px 0; }
+  .hero h1 { font-size: 36px; }
+  .hero-actions { gap: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}
