@@ -15,11 +15,71 @@ label{display:block;font-weight:700;margin:14px 0 6px}input,select{width:100%;pa
 #status{display:block;margin-top:13px;min-height:28px;font-weight:650;color:var(--green);overflow-wrap:anywhere}.small,footer{font-size:13px;color:var(--muted)}
 footer{width:min(920px,calc(100% - 28px));margin:0 auto 36px}@media(max-width:600px){.grid{grid-template-columns:1fr}.card{padding:17px}header{padding:16px}}
 </style>
-<link rel="stylesheet" href="./zyveriq.css"></head><body>
+<link rel="stylesheet" href="./zyveriq.css"><link rel="stylesheet" href="./atelier-pro.css"></head><body>
 <header><a class="brand-lockup" href="./index.html" aria-label="Zyveriq — accueil"><img class="brand-mark" src="./logo.svg" alt=""><span class="brand-word">ZYVERIQ</span></a><label for="language" style="display:flex;align-items:center;gap:8px;margin:0"><span data-i18n="language">Langue</span><select id="language" aria-label="Language"><option value="fr">Français</option><option value="en">English</option><option value="es">Español</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ar">العربية</option><option value="zh">中文</option></select></label></header>
 <main><h1 data-i18n="title">Atelier de création</h1>
 <p class="lead" data-i18n="lead">Crée gratuitement un projet de départ pour le web, les jeux, Godot, Unity, Python, l'audio ou la vidéo. Le ZIP est fabriqué directement dans ton navigateur.</p>
 <div class="notice" data-i18n="privacy">Aucun fichier n'est envoyé à Zyveriq ou à un serveur. Le code n'est jamais exécuté et rien n'est publié automatiquement.</div>
+
+<section class="studio" aria-labelledby="studio-title">
+  <div class="studio-heading">
+    <div><p class="studio-kicker">ZYVERIQ / STUDIO</p><h2 id="studio-title">Construis comme une équipe professionnelle</h2>
+      <p class="studio-intro">Décris ton idée. Prépare un cahier des charges, un plan de réalisation et un prompt de travail pour une IA de développement.</p></div>
+    <span class="studio-status"><span aria-hidden="true"></span> Outils gratuits sélectionnés</span>
+  </div>
+  <div class="studio-layout">
+    <section class="studio-panel">
+      <h3>1. Ton idée</h3>
+      <label for="studio-idea">Que veux-tu créer ?</label>
+      <textarea id="studio-idea" maxlength="4000" rows="5" placeholder="Ex. : une application de gestion de projets avec comptes, tableau de bord et version mobile…"></textarea>
+      <div class="studio-fields">
+        <div><label for="studio-kind">Type de création</label><select id="studio-kind"><option value="site">Site web</option><option value="webapp">Application web</option><option value="mobile">Application mobile</option><option value="game">Jeu vidéo</option><option value="desktop">Logiciel ordinateur</option><option value="video">Vidéo / documentaire</option><option value="audio">Projet audio</option><option value="other">Autre projet</option></select></div>
+        <div><label for="studio-platform">Plateforme visée</label><select id="studio-platform"><option>Web et mobile</option><option>Android</option><option>Windows / Linux</option><option>Web uniquement</option><option>PC et consoles</option><option>Multiplateforme</option></select></div>
+        <div><label for="studio-level">Niveau de départ</label><select id="studio-level"><option>Débutant, explique chaque étape</option><option>Intermédiaire</option><option>Avancé, exigences de production</option></select></div>
+        <div><label for="studio-budget">Budget</label><select id="studio-budget"><option>0 € — gratuit uniquement</option><option>Gratuit en priorité</option><option>Comparer gratuit et payant</option></select></div>
+      </div>
+      <label for="studio-priority">Priorité principale</label>
+      <select id="studio-priority"><option>Un résultat fonctionnel avant tout</option><option>Un design professionnel</option><option>La rapidité et les performances</option><option>La sécurité et la confidentialité</option><option>Un produit complet et évolutif</option></select>
+      <div class="studio-actions"><button type="button" id="studio-plan" class="studio-primary">Préparer mon plan de projet</button><button type="button" id="studio-reset" class="studio-secondary">Effacer</button></div>
+      <p class="studio-disclaimer">Le copilote organise ton projet dans le navigateur : il ne prétend pas être un modèle IA connecté. Il prépare un brief précis à donner à une IA de code.</p>
+    </section>
+    <section class="studio-panel studio-output" aria-labelledby="studio-output-title">
+      <h3 id="studio-output-title">2. Ton plan professionnel</h3>
+      <div id="studio-empty" class="studio-empty"><span class="studio-empty-mark" aria-hidden="true">01</span><strong>Ton espace de conception est prêt.</strong><p>Ajoute ton idée pour obtenir les étapes, les livrables et les contrôles à prévoir.</p></div>
+      <div id="studio-result" hidden>
+        <div class="studio-result-head"><span class="studio-tag">PLAN DE PROJET</span><span id="studio-kind-label"></span></div>
+        <h4 id="studio-result-title"></h4>
+        <ol id="studio-steps" class="studio-steps"></ol>
+        <h4>Contrôles avant livraison</h4>
+        <ul class="studio-checks"><li>Fonctions testées sur les appareils visés</li><li>Accessibilité clavier et lisibilité mobile</li><li>Sécurité, confidentialité et droits des contenus</li><li>Documentation, installation et sauvegarde</li><li>Aucune fonction annoncée sans test réel</li></ul>
+        <label for="studio-prompt">Prompt professionnel prêt à copier</label>
+        <textarea id="studio-prompt" rows="10" readonly></textarea>
+        <div class="studio-actions"><button type="button" id="studio-copy" class="studio-primary">Copier le prompt</button><button type="button" id="studio-download" class="studio-secondary">Télécharger le cahier des charges</button></div>
+        <p id="studio-message" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+  </div>
+  <section class="tool-library" aria-labelledby="tool-library-title">
+    <div class="tool-library-heading"><div><p class="studio-kicker">BOÎTE À OUTILS</p><h3 id="tool-library-title">Les outils pour passer de l'idée au produit</h3></div><p>Logiciels gratuits ou open source. Certains assistants IA demandent un modèle ou une clé : l'extension gratuite ne rend pas forcément l'IA gratuite.</p></div>
+    <div class="tool-grid">
+      <a class="tool-card" href="https://cline.bot/" target="_blank" rel="noopener noreferrer"><span class="tool-category">ASSISTANT IA</span><strong>Cline</strong><p>Agent de développement dans l'éditeur : planifie, modifie et teste le code. Modèle à fournir.</p><span class="tool-meta">Open source · IA selon fournisseur ↗</span></a>
+      <a class="tool-card" href="https://aider.chat/" target="_blank" rel="noopener noreferrer"><span class="tool-category">ASSISTANT IA</span><strong>Aider</strong><p>Assistant de programmation dans un dépôt Git, avec modifications contrôlées et historique.</p><span class="tool-meta">Open source · Modèle à fournir ↗</span></a>
+      <a class="tool-card" href="https://all-hands.dev/" target="_blank" rel="noopener noreferrer"><span class="tool-category">AGENT DE CODE</span><strong>OpenHands</strong><p>Agent logiciel open source pour travailler sur des tâches de développement plus longues.</p><span class="tool-meta">Auto-hébergement · Coût du modèle possible ↗</span></a>
+      <a class="tool-card" href="https://codeassist.google/" target="_blank" rel="noopener noreferrer"><span class="tool-category">ASSISTANT IA</span><strong>Gemini Code Assist</strong><p>Assistance au code dans l'éditeur. Offre individuelle gratuite soumise à des limites.</p><span class="tool-meta">Gratuit avec quotas · Vérifier les conditions ↗</span></a>
+      <a class="tool-card" href="https://godotengine.org/" target="_blank" rel="noopener noreferrer"><span class="tool-category">JEUX VIDÉO</span><strong>Godot</strong><p>Moteur open source pour créer des jeux 2D et 3D sans licence payante.</p><span class="tool-meta">Gratuit · Open source ↗</span></a>
+      <a class="tool-card" href="https://www.blender.org/" target="_blank" rel="noopener noreferrer"><span class="tool-category">3D & CRÉATION</span><strong>Blender</strong><p>Modélisation, animation, rendu 3D et création d'éléments pour les jeux.</p><span class="tool-meta">Gratuit · Open source ↗</span></a>
+      <a class="tool-card" href="https://penpot.app/" target="_blank" rel="noopener noreferrer"><span class="tool-category">DESIGN UI</span><strong>Penpot</strong><p>Maquettes d'interfaces, composants et prototypes avant de coder.</p><span class="tool-meta">Open source · Offre gratuite ↗</span></a>
+      <a class="tool-card" href="https://www.gimp.org/" target="_blank" rel="noopener noreferrer"><span class="tool-category">IMAGES</span><strong>GIMP</strong><p>Retouche photo, textures, bannières et éléments graphiques.</p><span class="tool-meta">Gratuit · Open source ↗</span></a>
+      <a class="tool-card" href="https://kdenlive.org/" target="_blank" rel="noopener noreferrer"><span class="tool-category">VIDÉO</span><strong>Kdenlive</strong><p>Montage vidéo, pistes audio, titres et export de documentaires.</p><span class="tool-meta">Gratuit · Open source ↗</span></a>
+      <a class="tool-card" href="https://www.audacityteam.org/" target="_blank" rel="noopener noreferrer"><span class="tool-category">AUDIO</span><strong>Audacity</strong><p>Enregistrement, nettoyage de voix, montage et traitement audio.</p><span class="tool-meta">Gratuit · Open source ↗</span></a>
+      <a class="tool-card" href="https://pages.github.com/" target="_blank" rel="noopener noreferrer"><span class="tool-category">PUBLICATION</span><strong>GitHub Pages</strong><p>Hébergement de sites statiques directement depuis un dépôt GitHub public.</p><span class="tool-meta">Gratuit · Limites de service ↗</span></a>
+      <a class="tool-card" href="https://developers.cloudflare.com/pages/" target="_blank" rel="noopener noreferrer"><span class="tool-category">PUBLICATION</span><strong>Cloudflare Pages</strong><p>Déploiement de sites et frontends avec une offre gratuite soumise à quotas.</p><span class="tool-meta">Free tier · Quotas applicables ↗</span></a>
+      <a class="tool-card" href="https://playwright.dev/" target="_blank" rel="noopener noreferrer"><span class="tool-category">TESTS</span><strong>Playwright</strong><p>Tests automatisés des parcours sur Chromium, Firefox et WebKit.</p><span class="tool-meta">Gratuit · Open source ↗</span></a>
+      <a class="tool-card" href="https://github.com/" target="_blank" rel="noopener noreferrer"><span class="tool-category">CODE & VERSION</span><strong>GitHub</strong><p>Code source, historique, issues, demandes de fusion et automatisation.</p><span class="tool-meta">Offre gratuite · Quotas applicables ↗</span></a>
+    </div>
+  </section>
+</section>
+
 <section class="card"><h2 data-i18n="formTitle">Nouveau projet</h2><div class="grid">
 <div><label for="project-name" data-i18n="nameLabel">Nom du projet</label><input id="project-name" maxlength="50" minlength="2" pattern="[A-Za-z][A-Za-z0-9_-]{1,49}" value="MonProjet" autocomplete="off" required></div>
 <div><label for="template" data-i18n="templateLabel">Type de projet</label><select id="template"></select></div></div>
@@ -59,4 +119,4 @@ function applyLanguage(code){const lang=TEXT[code]?code:"fr",t=TEXT[lang],select
 try{applyLanguage(localStorage.getItem("nexora-language")||"fr");}catch(_){applyLanguage("fr");}
 language.addEventListener("change",()=>applyLanguage(language.value));
 document.getElementById("generate").addEventListener("click",()=>{const t=TEXT[language.value]||TEXT.fr,name=document.getElementById("project-name").value.trim(),kind=template.value;if(!/^[A-Za-z][A-Za-z0-9_-]{1,49}$/.test(name)){status.textContent=t.invalid;return;}try{const files=Object.entries(TEMPLATES[kind]).map(([path,content])=>[name+"/"+path,content.replaceAll("__NAME__",name)]);const bytes=makeZip(files);window.__nexoraLastZipBytes=Array.from(bytes.slice(0,4));window.__nexoraLastZipData=Array.from(bytes);window.__nexoraLastFiles=files.map(item=>item[0]);const blob=new Blob([bytes],{type:"application/zip"}),url=URL.createObjectURL(blob),link=document.createElement("a");link.href=url;link.download=name+".zip";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);status.textContent=t.ready+files.length+t.files;}catch(error){status.textContent=t.failed;}});
-</script></body></html>
+</script><script src="./atelier-pro.js" defer></script></body></html>
