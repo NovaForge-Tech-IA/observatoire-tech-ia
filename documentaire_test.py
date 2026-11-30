@@ -97,7 +97,7 @@ async def generer_audio_par_segments(text, output_path, voice="fr-FR-RemyMultili
                         last_error = None
                         break
                     last_error = RuntimeError("Segment audio vide ou trop petit.")
-                except (asyncio.TimeoutError, OSError, RuntimeError, aiohttp.ClientError) as exc:
+                except (TimeoutError, OSError, RuntimeError, aiohttp.ClientError) as exc:
                     last_error = exc
                     if attempt == 0:
                         await asyncio.sleep(2)
@@ -121,7 +121,7 @@ async def generer_audio_par_segments(text, output_path, voice="fr-FR-RemyMultili
         )
         try:
             _stdout, stderr = await asyncio.wait_for(process.communicate(), timeout=120)
-        except asyncio.TimeoutError as exc:
+        except TimeoutError as exc:
             process.kill()
             await process.wait()
             raise RuntimeError("Assemblage audio interrompu après 120 secondes.") from exc
