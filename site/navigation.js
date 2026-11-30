@@ -70,7 +70,7 @@
     });
   };
   const pageLink = () => {
-    const path = location.pathname.replace(/\\/$/, "");
+    const path = location.pathname.replace(/\/$/, "");
     if (path.endsWith("/atelier.html")) return links[3];
     if (path.endsWith("/espace.html")) return links[4];
     if (!onHome) return null;
@@ -90,12 +90,13 @@
     const sections = [
       { element: document.getElementById("accueil"), link: links[0] },
       { element: document.getElementById("publications"), link: links[1] },
+      // La rubrique Documentaires appartient à l'onglet Actualités.
+      { element: document.getElementById("documentaires"), link: links[1] },
       { element: document.getElementById("challenges"), link: links[2] }
     ].filter((item) => item.element);
     let active = sections[0];
     for (const item of sections) {
       if (item.element.getBoundingClientRect().top <= activationLine) active = item;
-      else break;
     }
     if (active) setActive(active.link);
   };
