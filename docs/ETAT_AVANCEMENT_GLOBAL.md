@@ -402,3 +402,12 @@ Aucun nouveau pourcentage global n'est attribué ici : les changements fusionné
 - La vérification de l'état du déploiement, des paramètres et de D1 a réussi via l'API Cloudflare. Le test HTTP direct depuis l'environnement de travail n'a pas pu atteindre le domaine workers.dev (requêtes sortantes bloquées avant le Worker) ; un contrôle depuis un navigateur normal reste donc à faire.
 
 Cette mise en production améliore la disponibilité du catalogue public, mais ne rend pas les autres fonctions de compte et de communauté opérationnelles et ne modifie pas le score historique de 65,70 / 100 sans audit complet.
+
+## Restauration de la ville WebGL — 30 novembre 2026
+
+- La page site/ville.html propose désormais une vue WebGL 3D locale et un basculement explicite vers la carte isométrique SVG 2D.
+- Le rendu 3D utilise un petit moteur WebGL sans bibliothèque distante : sol, routes, bâtiments et arbres synthétiques. La vue peut tourner lentement ou être orientée par glisser-déposer ; les flèches gauche/droite permettent aussi de la tourner au clavier.
+- Le rendu est plafonné à environ 30 images/s, utilise une préférence GPU basse consommation, suspend l'animation lorsque l'onglet est masqué et n'anime pas en continu si la préférence de réduction des mouvements est activée.
+- Si WebGL est indisponible ou si le contexte est perdu, la page revient à la carte 2D. Le script est ajouté au cache essentiel de la PWA pour la consultation hors ligne après installation/mise à jour du service worker.
+- Des tests statiques couvrent la présence des vues, les contrôles clavier/tactiles, le repli, la préférence de réduction des mouvements et le cache hors ligne.
+- Cette ville reste une simulation fictive locale : pas de multijoueur, de données municipales réelles, de comptes, de serveur partagé ni de synchronisation cloud. La validation sur appareils physiques et le test réel du rendu WebGL restent nécessaires ; aucun nouveau score global n'est attribué avant les contrôles CI.
