@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261130T153850-afb60eab",
+    "date": "2026-11-30T15:38+00:00",
+    "theme": "AI-Driven Innovations in Gaming and Tech Events",
+    "title": "GTA 6 : mise à jour 01.003.000 sans patch note, fashion sous question",
+    "summary": "La dernière mise à jour de GTA 6, numéro 01.003.000, est disponible mais la note de patch n’a pas encore été publiée, ce qui rend difficile d’évaluer l’impact des ajustements. Par ailleurs, une critique de la scène « fashion » du jeu souligne des problèmes de représentation, sans toutefois préciser si ces éléments influenceront les futures tendances du titre. Les lecteurs peuvent donc suivre l’évolution de ces éléments tout en restant attentifs aux prochaines communiqués officiels.",
+    "verdict": "Les sources consultées ne confirment pas la présence d’une note de patch détaillée ni l’impact concret des critiques fashion, laissant place à l’incertitude.",
+    "tip": "Surveillez les prochaines publications de Rockstar pour obtenir la patch note complète et les réponses aux critiques de la scène fashion.",
+    "sources": [
+      {
+        "title": "GTA 6 vous permet de complètement foirer l'un des moments les plus stylés du jeu",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 30 Nov 2026 15:11:16 +0000",
+        "description": "Busted.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94346/gta-6-vous-permet-de-completement-foirer-lun-des-moments-les-plus-styles-du-jeu",
+        "source_type": "media"
+      },
+      {
+        "title": "La mise à jour 01.003.000 de GTA 6 est dispo — découvrez la patch note complète",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 30 Nov 2026 12:46:20 +0000",
+        "description": "Vous reprendrez bien quelques petits réglages ?",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94339/la-mise-a-jour-01003000-de-gta-6-est-dispo-mais-sans-patch-note",
+        "source_type": "media"
+      },
+      {
+        "title": "GTA 6 : Jason et Lucia, ces fashion victims !",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 30 Nov 2026 12:34:52 +0000",
+        "description": "",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94341/gta-6-fashion-gallery",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "AI-Driven Innovations in Gaming and Tech Events",
+        "title": "GTA 6: Update 01.003.000 without patch note, fashion under question",
+        "summary": "The latest GTA 6 update, number 01.003.000, is available but the patch note has not yet been released, making it difficult to assess the impact of the adjustments. Additionally, a critique of the game’s “fashion” scene highlights representation issues, without specifying whether these elements will influence future trends of the title. Readers can therefore follow the evolution of these elements while staying alert to upcoming official statements.",
+        "verdict": "The consulted sources do not confirm the presence of a detailed patch note nor the concrete impact of the fashion critiques, leaving room for uncertainty.",
+        "tip": "Watch for Rockstar’s next releases to obtain the full patch note and responses to the fashion scene critiques.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "audio_url": "audio/20261130T153850-afb60eab-en.mp3"
+      },
+      "es": {
+        "theme": "Innovaciones impulsadas por IA en eventos de juegos y tecnología",
+        "title": "GTA 6: Actualización 01.003.000 sin nota de parche, moda bajo cuestionamiento",
+        "summary": "La última actualización de GTA 6, número 01.003.000, está disponible pero la nota de parche aún no se ha publicado, lo que dificulta evaluar el impacto de los ajustes. Además, una crítica a la escena de “moda” del juego destaca problemas de representación, sin especificar si estos elementos influirán en las tendencias futuras del título. Los lectores pueden seguir la evolución de estos elementos mientras permanecen atentos a los próximos comunicados oficiales.",
+        "verdict": "Las fuentes consultadas no confirman la presencia de una nota de parche detallada ni el impacto concreto de las críticas de moda, dejando espacio para la incertidumbre.",
+        "tip": "Vigila las próximas publicaciones de Rockstar para obtener la nota de parche completa y las respuestas a las críticas de la escena de moda.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261130T153850-afb60eab-es.mp3"
+      },
+      "de": {
+        "theme": "KI-gesteuerte Innovationen bei Gaming- und Technologietreffen",
+        "title": "GTA 6: Update 01.003.000 ohne Patchnote, Mode unter Frage",
+        "summary": "Das neueste GTA 6-Update, Nummer 01.003.000, ist verfügbar, aber die Patchnote wurde noch nicht veröffentlicht, was die Bewertung der Auswirkungen der Anpassungen erschwert. Darüber hinaus hebt eine Kritik an der „Mode“-Szene des Spiels Probleme der Repräsentation hervor, ohne anzugeben, ob diese Elemente zukünftige Trends des Titels beeinflussen werden. Leser können die Entwicklung dieser Elemente verfolgen und gleichzeitig auf kommende offizielle Mitteilungen achten.",
+        "verdict": "Die konsultierten Quellen bestätigen weder das Vorhandensein einer detaillierten Patchnote noch die konkreten Auswirkungen der Modekritiken, was Raum für Unsicherheit lässt.",
+        "tip": "Behalte die nächsten Veröffentlichungen von Rockstar im Auge, um die vollständige Patchnote und Antworten auf die Modekritiken zu erhalten.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261130T153850-afb60eab-de.mp3"
+      },
+      "pt": {
+        "theme": "Inovações impulsionadas por IA em eventos de jogos e tecnologia",
+        "title": "GTA 6: Atualização 01.003.000 sem nota de patch, moda em questão",
+        "summary": "A última atualização do GTA 6, número 01.003.000, está disponível, mas a nota de patch ainda não foi publicada, dificultando a avaliação do impacto dos ajustes. Além disso, uma crítica à cena de “moda” do jogo destaca problemas de representação, sem especificar se esses elementos influenciarão as tendências futuras do título. Os leitores podem acompanhar a evolução desses elementos enquanto permanecem atentos aos próximos comunicados oficiais.",
+        "verdict": "As fontes consultadas não confirmam a presença de uma nota de patch detalhada nem o impacto concreto das críticas de moda, deixando espaço para incerteza.",
+        "tip": "Acompanhe as próximas publicações da Rockstar para obter a nota de patch completa e respostas às críticas da cena de moda.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261130T153850-afb60eab-pt.mp3"
+      },
+      "ar": {
+        "theme": "الابتكارات المدفوعة بالذكاء الاصطناعي في أحداث الألعاب والتكنولوجيا",
+        "title": "GTA 6: التحديث 01.003.000 بدون ملاحظة تصحيح، الموضة تحت السؤال",
+        "summary": "التحديث الأخير لـ GTA 6، رقم 01.003.000، متاح لكن ملاحظة التصحيح لم تُنشر بعد، مما يجعل من الصعب تقييم تأثير التعديلات. بالإضافة إلى ذلك، يسلط نقد مشهد \"الموضة\" في اللعبة الضوء على مشاكل التمثيل، دون تحديد ما إذا كانت هذه العناصر ستؤثر على الاتجاهات المستقبلية للعنوان. يمكن للقراء متابعة تطور هذه العناصر مع البقاء على اطلاع على البيانات الرسمية القادمة.",
+        "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد وجود ملاحظة تصحيح مفصلة ولا التأثير الفعلي للانتقادات المتعلقة بالموضة، مما يترك مجالاً للغموض.",
+        "tip": "راقب منشورات Rockstar القادمة للحصول على ملاحظة التصحيح الكاملة وردود الفعل على انتقادات مشهد الموضة.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261130T153850-afb60eab-ar.mp3"
+      }
+    },
+    "audio_url": "audio/20261130T153850-afb60eab.mp3"
+  },
+  {
     "id": "20261130T115152-85182973",
     "date": "2026-11-30T11:51+00:00",
     "theme": "Innovation et IA dans le gaming et au-delà",
@@ -1742,36 +1829,5 @@
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
     "audio_url": "audio/20261124T095802-087bf674.mp3"
-  },
-  {
-    "id": "20261123T184857-039c53e9",
-    "date": "2026-11-23T18:48+00:00",
-    "theme": "GTA VI — lancement et premiers retours vérifiés",
-    "title": "GTA VI : fuites, libération de hacker et doutes sur la légitimité des fichiers",
-    "summary": "Un fichier .exe prétendument issu d’une recompilation native du jeu a été publié par le leaker Cyberleek, mais aucune confirmation officielle n’existe, ce qui soulève des doutes sur sa légitimité. Parallèlement, un juge a libéré le hacker responsable de la fuite massive de 2022, lui adressant un avertissement, laissant planer l’incertitude sur les conséquences juridiques et la sécurité des données futures. Les lecteurs doivent donc rester prudents face à ces informations non vérifiées.",
-    "verdict": "Les sources consultées ne confirment pas l’existence d’une version officielle du fichier .exe ni la date de sortie de GTA VI. Elles indiquent uniquement des fuites et des décisions judiciaires sans preuve de légitimité.",
-    "tip": "Surveillez les communiqués officiels de Rockstar pour toute confirmation future.",
-    "sources": [
-      {
-        "title": "Le leaker GTA 6, Cyberleek, publie un fichier .exe qui correspondrait à un projet de recompilation natif du jeu sur PC, réalisé à partir d'une version Xbox",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 23 Nov 2026 18:06:28 +0000",
-        "description": "Le leaker persiste et signe : il ne s'agit pas d'une arnaque crypto.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94205/le-leaker-gta-6-cyberleek-publie-un-fichier-exe-qui-correspondrait-a-un-projet-de-recompilation-nati",
-        "source_type": "media"
-      },
-      {
-        "title": "Un juge libère le hacker à l’origine de la fuite massive concernant GTA 6 en 2022, en lui adressant un avertissement : « Que cela ne se reproduise plus »",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 23 Nov 2026 16:48:25 +0000",
-        "description": "Pan sur les doigts.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94204/un-juge-libere-le-hacker-a-lorigine-de-la-fuite-massive-concernant-gta-6-en-2022-en-lui-adressant-un",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261123T184857-039c53e9.mp3"
   }
 ]
