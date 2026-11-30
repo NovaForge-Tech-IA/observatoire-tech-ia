@@ -152,7 +152,7 @@
     if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;}
   }
   function scheduleDraw(){
-    if(visible)scheduleDraw();
+    if(visible&&!canvas.hidden&&!frameId)frameId=requestAnimationFrame(draw);
   }
   function draw(time){
     frameId=0;
