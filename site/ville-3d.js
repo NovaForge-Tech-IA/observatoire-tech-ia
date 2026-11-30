@@ -151,6 +151,9 @@
     const width=Math.max(1,Math.floor(rect.width*dpr)),height=Math.max(1,Math.floor(rect.height*dpr));
     if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;}
   }
+  function scheduleDraw(){
+    if(visible)scheduleDraw();
+  }
   function draw(time){
     frameId=0;
     if(!visible||canvas.hidden)return;
@@ -171,7 +174,7 @@
     const view=lookAt([Math.sin(angle)*13,10,Math.cos(angle)*13],[0,0.4,0],[0,1,0]);
     gl.uniformMatrix4fv(matrixLocation,false,multiply(projection,view));
     gl.drawArrays(gl.TRIANGLES,0,vertices.length/6);
-    frameId=requestAnimationFrame(draw);
+    if(!reduced)frameId=requestAnimationFrame(draw);
   }
   function setView(mode){
     const use3d=mode==="3d";
@@ -180,7 +183,7 @@
     button3d.setAttribute("aria-pressed",String(use3d));
     button2d.setAttribute("aria-pressed",String(!use3d));
     status.textContent=use3d?t("ready"):t("twoActive");
-    if(use3d){lastFrame=0;if(!frameId)frameId=requestAnimationFrame(draw);}
+    if(use3d){lastFrame=0;scheduleDraw();}
   }
   button3d.addEventListener("click",()=>setView("3d"));
   button2d.addEventListener("click",()=>setView("2d"));
@@ -189,11 +192,11 @@
     if(event.key==="ArrowLeft"||event.key==="ArrowRight"){
       event.preventDefault();
       angle+=(event.key==="ArrowLeft"?-1:1)*0.12;
-      if(!frameId&&!canvas.hidden)frameId=requestAnimationFrame(draw);
+      scheduleDraw();
     }
   });
   canvas.addEventListener("pointerdown",event=>{dragging=true;lastX=event.clientX;canvas.setPointerCapture(event.pointerId);});
-  canvas.addEventListener("pointermove",event=>{if(!dragging)return;angle+=(event.clientX-lastX)*0.008;lastX=event.clientX;});
+  canvas.addEventListener("pointermove",event=>{if(!dragging)return;angle+=(event.clientX-lastX)*0.008;lastX=event.clientX;scheduleDraw();});
   function endDrag(){dragging=false;}
   canvas.addEventListener("pointerup",endDrag);
   canvas.addEventListener("pointercancel",endDrag);
@@ -203,7 +206,18 @@
     if(visible&&!canvas.hidden&&!frameId)frameId=requestAnimationFrame(draw);
     if(!visible&&frameId){cancelAnimationFrame(frameId);frameId=0;}
   });
-  if("ResizeObserver" in window)new ResizeObserver(()=>{if(!canvas.hidden)resize();}).observe(canvas);
+  if("ResizeObserver" in window)new ResizeObserver(()=>{if(!canvas.hidden){resize();scheduleDraw();}}).observe(canvas);
+  window.addEventListener("resize",()=>{if(!canvas.hidden){resize();scheduleDraw();}});
+  canvas.addEventListener("webglcontextlost",event=>{
+    event.preventDefault();
+    if(frameId)cancelAnimationFrame(frameId);
+    frameId=0;
+    canvas.hidden=true;svg.hidden=false;
+    button3d.disabled=true;
+    button3d.setAttribute("aria-pressed","false");
+    button2d.setAttribute("aria-pressed","true");
+    status.textContent=t("fallback");
+  });
   const refreshLanguage=()=>{
     button3d.textContent=t("three");
     button2d.textContent=t("two");
