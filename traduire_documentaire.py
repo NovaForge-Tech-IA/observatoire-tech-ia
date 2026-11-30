@@ -7,8 +7,8 @@ import subprocess
 from pathlib import Path
 
 from ai_providers import generate_text
-from video_documentaire import generer_video
 from tts_utils import generer_audio_par_segments
+from video_documentaire import generer_video
 
 LANGUAGES = {
     "en": {"name": "English", "voice": "en-US-AriaNeural"},
