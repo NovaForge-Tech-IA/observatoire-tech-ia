@@ -389,7 +389,7 @@ async function inspectPage(browser, route, viewport) {
     console.error("\nÉCHECS :\n- " + failures.join("\n- "));
     process.exit(1);
   }
-  console.log("Parcours responsive terminés : 3 pages × 3 largeurs.");
+  console.log("Parcours responsive terminés : 5 pages × 3 largeurs.");
 })().catch(error => {
   console.error(error);
   process.exit(1);
