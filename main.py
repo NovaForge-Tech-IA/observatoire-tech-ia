@@ -583,9 +583,9 @@ def traduire_article(article):
             "et termes techniques. N'invente aucune source. Réponds uniquement en JSON valide."
         )},
         {"role": "user", "content": (
-            "Traduis les quatre champs dans toutes les langues indiquées. Garde le sens, les incertitudes, "
+            "Traduis les six champs éditoriaux dans toutes les langues indiquées : theme, title, summary, verdict, tip et ai_notice. Garde le sens, les incertitudes, "
             "les réserves et le ton journalistique. Ne traduis pas les noms propres. Chaque langue doit "
-            "contenir exactement les quatre champs.\nLangues : " + languages +
+            "contenir exactement ces six champs, sans en omettre ni en ajouter.\nLangues : " + languages +
             "\nTexte français :\n" + json.dumps(original, ensure_ascii=False)
         )},
     ]
