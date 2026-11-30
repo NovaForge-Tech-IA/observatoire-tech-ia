@@ -1,6 +1,6 @@
 "use strict";
 // nexora-public-v1 était l’ancien cache ; la version 2 force une actualisation complète.
-const CACHE_NAME = "zyveriq-public-v6";
+const CACHE_NAME = "zyveriq-public-v7";
 const CORE_URLS = [
  "./","./index.html","./methode.html","./documentaire-test.html","./offline.html",
  "./manifest.webmanifest","./icon.svg","./logo.svg","./zyveriq.css","./articles.json",
