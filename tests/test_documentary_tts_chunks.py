@@ -1,6 +1,6 @@
 import unittest
 
-from documentaire_test import decouper_texte_narration
+from tts_utils import decouper_texte_narration
 
 
 class DocumentaryTtsChunkTests(unittest.TestCase):
