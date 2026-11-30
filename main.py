@@ -15,6 +15,7 @@ from defusedxml import ElementTree as ET
 from agent_gardien import contient_secret_potentiel, verifier_conformite_legale
 from ai_providers import generate_text
 from sources_specialisees import fetch_specialized_sources
+from translation_quality import validate_translation
 
 ROOT = Path(__file__).resolve().parent
 SITE_DIR = ROOT / "site"
@@ -614,11 +615,21 @@ def traduire_article(article):
                     break
                 clean[field] = value.strip()[:1200 if field == "summary" else 500]
             if len(clean) == len(ARTICLE_TRANSLATION_FIELDS):
+                issues = validate_translation(original, clean, language)
+                if issues:
+                    print(
+                        f"AVERTISSEMENT : traduction {language} refusée par le contrôle linguistique : "
+                        + "; ".join(issues)
+                    )
+                    continue
                 translations[language] = clean
         if translations:
-            print("INFO : traductions d'article validées pour " + ", ".join(sorted(translations)) + f" via {provider}.")
+            print(
+                "INFO : traductions ayant passé le contrôle hors ligne de langue et de structure pour "
+                + ", ".join(sorted(translations)) + f" via {provider}."
+            )
         else:
-            print("AVERTISSEMENT : aucune traduction complète n'a été validée.")
+            print("AVERTISSEMENT : aucune traduction n'a passé le contrôle linguistique.")
         return translations
     except Exception as exc:  # noqa: BLE001 - traduction facultative, publication préservée.
         print(f"AVERTISSEMENT : traduction facultative indisponible ({type(exc).__name__}).")
