@@ -88,7 +88,7 @@ test("preflight accepts only the configured site origin", async () => {
   );
   assert.equal(allowed.status, 204);
   assert.equal(allowed.headers.get("Access-Control-Allow-Origin"), ORIGIN);
-  assert.equal(allowed.headers.get("Access-Control-Allow-Methods"), "GET, OPTIONS");
+  assert.equal(allowed.headers.get("Access-Control-Allow-Methods"), "GET, POST, OPTIONS");
 
   const local = await worker.fetch(
     new Request("https://api.example.test/health", {
