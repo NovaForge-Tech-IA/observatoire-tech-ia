@@ -1,5 +1,83 @@
 [
   {
+    "id": "20261201T160136-6d54d273",
+    "date": "2026-12-01T16:01+00:00",
+    "theme": "Moteurs et logiciels de création de jeux",
+    "title": "Unity montre les limites de ses outils VR et LiDAR",
+    "summary": "Unity illustre comment son moteur permet de créer des expériences VR immersives sans restreindre la liberté du joueur, comme dans le projet Eddie & I, tout en soulignant que l’adoption à grande échelle reste incertaine. Le même moteur sert à simuler la pose de capteurs LiDAR avant l’installation, offrant un gain de temps notable, mais son efficacité dans des environnements complexes n’est pas encore confirmée. Les développeurs peuvent donc profiter de ces fonctionnalités tout en restant vigilants quant à leur portée réelle.",
+    "verdict": "Les sources indiquent que Unity propose des outils VR et de simulation LiDAR, mais l’efficacité à grande échelle et dans des scénarios complexes reste à vérifier.",
+    "tip": "Pour approfondir, consultez les articles Unity sur Eddie & I et Outsight, puis testez les simulations dans votre propre pipeline.",
+    "sources": [
+      {
+        "title": "Building responsive VR storytelling in Eddie and I",
+        "publisher": "Unity",
+        "domain": "unity.com",
+        "published": "Tue, 01 Dec 2026 00:00:00 GMT",
+        "description": "Learn how the team behind Eddie and I used Unity, full-body embodiment, and gesture recognition to tell a VR story without limiting player freedom.",
+        "url": "https://unity.com/blog/eddie-and-i-unity-vr-storytelling",
+        "source_type": "source_editeur"
+      },
+      {
+        "title": "Simulating the invisible: How Outsight uses Unity to prove LiDAR sensor placement before installation",
+        "publisher": "Unity",
+        "domain": "unity.com",
+        "published": "Mon, 30 Nov 2026 00:00:00 GMT",
+        "description": "See how Outsight uses Unity to test LiDAR sensor placement in virtual airports before installation, and how SHIFT Simulator works.",
+        "url": "https://unity.com/blog/outsight-unity-lidar-simulation",
+        "source_type": "source_editeur"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Game engines and creation software",
+        "title": "Unity shows limits of its VR and LiDAR tools",
+        "summary": "Unity illustrates how its engine enables immersive VR experiences without restricting player freedom, as in the Eddie & I project, while noting that large‑scale adoption remains uncertain. The same engine also simulates LiDAR sensor placement before installation, offering a notable time saving, but its effectiveness in complex environments is not yet confirmed. Developers can therefore enjoy these features while staying alert to their real reach.",
+        "verdict": "Sources indicate that Unity offers VR and LiDAR simulation tools, but large‑scale effectiveness and performance in complex scenarios remain to be verified.",
+        "tip": "To delve deeper, consult Unity articles on Eddie & I and Outsight, then test simulations in your own pipeline.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
+        "audio_url": "audio/20261201T160136-6d54d273-en.mp3"
+      },
+      "es": {
+        "theme": "Motores y software de creación de juegos",
+        "title": "Unity muestra los límites de sus herramientas VR y LiDAR",
+        "summary": "Unity ilustra cómo su motor permite crear experiencias VR inmersivas sin restringir la libertad del jugador, como en el proyecto Eddie & I, mientras destaca que la adopción a gran escala sigue siendo incierta. El mismo motor también sirve para simular la colocación de sensores LiDAR antes de la instalación, ofreciendo un ahorro de tiempo notable, pero su eficacia en entornos complejos aún no está confirmada. Los desarrolladores pueden aprovechar estas funcionalidades manteniéndose alerta sobre su alcance real.",
+        "verdict": "Las fuentes indican que Unity ofrece herramientas VR y simulación LiDAR, pero la eficacia a gran escala y en escenarios complejos aún debe verificarse.",
+        "tip": "Para profundizar, consulta los artículos de Unity sobre Eddie & I y Outsight, luego prueba las simulaciones en tu propio flujo de trabajo.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261201T160136-6d54d273-es.mp3"
+      },
+      "de": {
+        "theme": "Spiele-Engines und Erstellungssoftware",
+        "title": "Unity zeigt die Grenzen seiner VR- und LiDAR-Tools",
+        "summary": "Unity veranschaulicht, wie sein Engine immersive VR-Erlebnisse ermöglicht, ohne die Freiheit des Spielers einzuschränken, wie im Projekt Eddie & I, und betont gleichzeitig, dass die großflächige Einführung noch unsicher ist. Die gleiche Engine dient auch dazu, die Platzierung von LiDAR-Sensoren vor der Installation zu simulieren, was einen bemerkenswerten Zeitgewinn bietet, jedoch ihre Wirksamkeit in komplexen Umgebungen noch nicht bestätigt ist. Entwickler können diese Funktionen nutzen, sollten aber die tatsächliche Reichweite im Auge behalten.",
+        "verdict": "Quellen deuten darauf hin, dass Unity VR- und LiDAR-Simulationswerkzeuge anbietet, aber die Wirksamkeit in großem Maßstab und in komplexen Szenarien muss noch überprüft werden.",
+        "tip": "Um tiefer einzutauchen, konsultieren Sie die Unity-Artikel zu Eddie & I und Outsight, und testen Sie die Simulationen in Ihrem eigenen Pipeline.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261201T160136-6d54d273-de.mp3"
+      },
+      "pt": {
+        "theme": "Motores e softwares de criação de jogos",
+        "title": "Unity mostra os limites de suas ferramentas VR e LiDAR",
+        "summary": "Unity ilustra como seu motor permite criar experiências VR imersivas sem restringir a liberdade do jogador, como no projeto Eddie & I, ao mesmo tempo em que destaca que a adoção em larga escala permanece incerta. O mesmo motor também serve para simular a colocação de sensores LiDAR antes da instalação, oferecendo uma economia de tempo notável, mas sua eficácia em ambientes complexos ainda não foi confirmada. Os desenvolvedores podem, portanto, aproveitar esses recursos mantendo atenção ao seu alcance real.",
+        "verdict": "As fontes indicam que o Unity oferece ferramentas VR e simulação LiDAR, mas a eficácia em larga escala e em cenários complexos ainda precisa ser verificada.",
+        "tip": "Para aprofundar, consulte os artigos da Unity sobre Eddie & I e Outsight, e teste as simulações em seu próprio pipeline.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261201T160136-6d54d273-pt.mp3"
+      },
+      "ar": {
+        "theme": "محركات وبرامج إنشاء الألعاب",
+        "title": "يوضح Unity حدود أدواته للـ VR و LiDAR",
+        "summary": "يوضح Unity كيف يتيح محركه تجارب VR غامرة دون تقييد حرية اللاعب، كما في مشروع Eddie & I، مع التأكيد على أن تبنيها على نطاق واسع لا يزال غير مؤكد. كما يستخدم نفس المحرك لمحاكاة وضع حساسات LiDAR قبل التثبيت، ما يوفر توفيرًا ملحوظًا للوقت، لكن فعاليته في البيئات المعقدة لم يتم تأكيده بعد. يمكن للمطورين الاستفادة من هذه الميزات مع البقاء يقظين بشأن نطاقها الحقيقي.",
+        "verdict": "تشير المصادر إلى أن Unity يقدم أدوات VR ومحاكاة LiDAR، لكن فعالية استخدامها على نطاق واسع وفي سيناريوهات معقدة لا تزال بحاجة للتحقق.",
+        "tip": "للتعمق، راجع مقالات Unity حول Eddie & I و Outsight، ثم اختبر المحاكيات في خط أنابيبك الخاص.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261201T160136-6d54d273-ar.mp3"
+      }
+    },
+    "audio_url": "audio/20261201T160136-6d54d273.mp3"
+  },
+  {
     "id": "20261201T111347-3e1a175c",
     "date": "2026-12-01T11:13+00:00",
     "theme": "Veille générale — résumé documentaire de secours",
@@ -2071,83 +2149,5 @@
       }
     },
     "audio_url": "audio/20261125T095942-74cc754a.mp3"
-  },
-  {
-    "id": "20261124T184753-b282b416",
-    "date": "2026-11-24T18:47+00:00",
-    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
-    "title": "GTA 6 et Fortnite : deux nouvelles histoires de l’économie du jeu",
-    "summary": "Les joueurs de GTA 6 ont trouvé une faille qui, selon IGN France, permettrait de gagner jusqu’à 100 000 $ en dix minutes, bien que la véracité de ces chiffres reste incertaine. Parallèlement, Fortnite introduit des skins Scott Pilgrim et Ramona Flowers, mais le prix en V‑Bucks n’a pas encore été confirmé, rendant difficile l’évaluation de l’impact économique de ce crossover. Les deux reportages soulignent l’incertitude autour des chiffres annoncés.",
-    "verdict": "Les informations proviennent de sources médiatiques indépendantes (IGN France) et ne constituent pas des confirmations officielles. Les chiffres de GTA 6 et le prix des skins Fortnite restent à vérifier par des sources officielles.",
-    "tip": "Les lecteurs intéressés par les stratégies de monétisation dans les jeux vidéo devraient surveiller les mises à jour officielles de Rockstar et Epic Games pour confirmer ces données.",
-    "sources": [
-      {
-        "title": "Les joueurs de GTA 6 optimisent à l'extrême une faille pour faire de l'argent facile, au point de générer 100 000 $ en seulement 10 minutes",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 24 Nov 2026 17:42:46 +0000",
-        "description": "C'est pas la crise pour tout le monde.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94226/les-joueurs-de-gta-6-optimisent-a-lextreme-une-faille-pour-faire-de-largent-facile-au-point-de-gener",
-        "source_type": "media"
-      },
-      {
-        "title": "Scott Pilgrim et Ramona Flowers débarquent dans Fortnite cette semaine",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 24 Nov 2026 15:09:22 +0000",
-        "description": "Ex factor. Scott Pilgrim va rejoindre l'univers de Fortnite plus tard cette semaine, à l'occasion du prochain crossover du célèbre battle royale. Des skins à l'effigie de Scott Pilgrim et Ramona Flowers seront proposés dans la boutique, pour un montant en V-Bucks encore inconnu. On précise quand même qu'il s'agit des versions …",
-        "url": "https://fr.ign.com/fortnite/94227/scott-pilgrim-et-ramona-flowers-debarquent-dans-fortnite-cette-semaine",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261124T184753-b282b416.mp3",
-    "translations": {
-      "en": {
-        "theme": "Technology, AI and video games — general backup watch",
-        "title": "GTA 6 and Fortnite: Two New Stories of the Game Economy",
-        "summary": "GTA 6 players discovered a bug that, according to IGN France, could allow earning up to $100,000 in ten minutes, though the veracity of these figures remains uncertain. Meanwhile, Fortnite introduces Scott Pilgrim and Ramona Flowers skins, but the V‑Bucks price has not yet been confirmed, making it difficult to assess the economic impact of this crossover. Both reports highlight uncertainty around the announced figures.",
-        "verdict": "The information comes from independent media sources (IGN France) and does not constitute official confirmation. The GTA 6 figures and Fortnite skin prices remain to be verified by official sources.",
-        "tip": "Readers interested in monetization strategies in video games should monitor official updates from Rockstar and Epic Games to confirm these data.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261124T184753-b282b416-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
-        "title": "GTA 6 y Fortnite: Dos nuevas historias de la economía del juego",
-        "summary": "Los jugadores de GTA 6 encontraron una falla que, según IGN France, permitiría ganar hasta 100 000 $ en diez minutos, aunque la veracidad de estos números sigue siendo incierta. Paralelamente, Fortnite introduce los skins Scott Pilgrim y Ramona Flowers, pero el precio en V‑Bucks aún no ha sido confirmado, lo que dificulta evaluar el impacto económico de este crossover. Los dos reportajes subrayan la incertidumbre alrededor de los números anunciados.",
-        "verdict": "La información proviene de fuentes mediáticas independientes (IGN France) y no constituye confirmaciones oficiales. Los números de GTA 6 y el precio de los skins de Fortnite siguen siendo verificables por fuentes oficiales.",
-        "tip": "Los lectores interesados en estrategias de monetización en videojuegos deberían vigilar las actualizaciones oficiales de Rockstar y Epic Games para confirmar estos datos.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261124T184753-b282b416-es.mp3"
-      },
-      "de": {
-        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
-        "title": "GTA 6 und Fortnite: Zwei neue Geschichten zur Spielwirtschaft",
-        "summary": "GTA 6-Spieler entdeckten einen Fehler, der laut IGN France bis zu 100 000 $ in zehn Minuten einbringen könnte, wobei die Richtigkeit dieser Zahlen jedoch ungewiss bleibt. Gleichzeitig führt Fortnite die Skins Scott Pilgrim und Ramona Flowers ein, aber der Preis in V‑Bucks wurde noch nicht bestätigt, was die Bewertung der wirtschaftlichen Auswirkungen dieses Crossovers erschwert. Beide Berichte betonen die Unsicherheit um die angekündigten Zahlen.",
-        "verdict": "Die Informationen stammen von unabhängigen Medienquellen (IGN France) und stellen keine offiziellen Bestätigungen dar. Die GTA 6-Zahlen und die Preise der Fortnite-Skins müssen noch von offiziellen Quellen verifiziert werden.",
-        "tip": "Leser, die sich für Monetarisierungsstrategien in Videospielen interessieren, sollten offizielle Updates von Rockstar und Epic Games verfolgen, um diese Daten zu bestätigen.",
-        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261124T184753-b282b416-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
-        "title": "GTA 6 e Fortnite: Duas novas histórias da economia dos jogos",
-        "summary": "Jogadores de GTA 6 encontraram uma falha que, segundo IGN France, permitiria ganhar até US$100.000 em dez minutos, embora a veracidade desses números permaneça incerta. Paralelamente, Fortnite introduz skins Scott Pilgrim e Ramona Flowers, mas o preço em V‑Bucks ainda não foi confirmado, dificultando a avaliação do impacto econômico desse crossover. Os dois reportagens destacam a incerteza em torno dos números anunciados.",
-        "verdict": "As informações vêm de fontes de mídia independentes (IGN France) e não constituem confirmações oficiais. Os números de GTA 6 e o preço das skins de Fortnite ainda precisam ser verificados por fontes oficiais.",
-        "tip": "Os leitores interessados em estratégias de monetização em videogames devem acompanhar as atualizações oficiais da Rockstar e da Epic Games para confirmar esses dados.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261124T184753-b282b416-pt.mp3"
-      },
-      "ar": {
-        "theme": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
-        "title": "GTA 6 وفورتنايت: قصتان جديدتان عن اقتصاد اللعبة",
-        "summary": "اكتشف لاعبو GTA 6 ثغرة، وفقًا لـ IGN France، قد تسمح لكسب ما يصل إلى 100 000 دولار في عشر دقائق، على الرغم من أن صحة هذه الأرقام لا تزال غير مؤكدة. في الوقت نفسه، يقدم فورتنايت أزياء سكوت بيلغريم ورامونا فلوورز، لكن سعر V‑Bucks لم يُؤكد بعد، مما يجعل من الصعب تقييم الأثر الاقتصادي لهذا التداخل. يسلط كلا التقريرين الضوء على عدم اليقين حول الأرقام المعلنة.",
-        "verdict": "المعلومات تأتي من مصادر إعلامية مستقلة (IGN France) ولا تشكل تأكيدًا رسميًا. لا تزال أرقام GTA 6 وسعر أزياء فورتنايت بحاجة إلى التحقق من مصادر رسمية.",
-        "tip": "يجب على القراء المهتمين باستراتيجيات تحقيق الدخل في ألعاب الفيديو متابعة التحديثات الرسمية من Rockstar وEpic Games لتأكيد هذه البيانات.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261124T184753-b282b416-ar.mp3"
-      }
-    }
   }
 ]
