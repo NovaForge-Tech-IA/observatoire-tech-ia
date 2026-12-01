@@ -1,5 +1,63 @@
 [
   {
+    "id": "20261201T194800-9c6ccc50",
+    "date": "2026-12-01T19:48+00:00",
+    "theme": "Veille générale — résumé documentaire de secours",
+    "title": "Veille technologique : sources à consulter",
+    "summary": "Les flux consultés ont fourni des liens vers des publications sur la technologie, l’intelligence artificielle et les jeux vidéo. Ce résumé de secours ne confirme aucune annonce, date, disponibilité, prix ou caractéristique précise : les éléments détaillés doivent être vérifiés directement dans les articles d’origine. Cette sélection sert de point d’entrée documentaire et ne remplace pas la lecture des sources.",
+    "verdict": "Les liens sont disponibles, mais aucune annonce précise n’est validée par ce résumé.",
+    "tip": "Ouvrir les articles d’origine et vérifier chaque information importante dans sa source primaire.",
+    "sources": [
+      {
+        "title": "Monnaie de Paris : la collection Batman 2026 qui mêle projection lumineuse, argent et or",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 01 Dec 2026 17:57:57 +0000",
+        "description": "Le Bat-Signal frappé sur métal.",
+        "url": "https://fr.ign.com/geekstyle/94406/monnaie-de-paris-la-collection-batman-2026-qui-mele-projection-lumineuse-argent-et-or",
+        "source_type": "media"
+      },
+      {
+        "title": "THE GUNDAM BASE POP-UP Paris : la boutique officielle éphémère et ses Gunpla exclusifs ouvrent en décembre 2026",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 01 Dec 2026 17:12:46 +0000",
+        "description": "Paris passe en mode Gunpla.",
+        "url": "https://fr.ign.com/mobile-suit-gundam-1979/94405/the-gundam-base-pop-up-paris-la-boutique-officielle-ephemere-et-ses-gunpla-exclusifs-ouvrent-en-dece",
+        "source_type": "media"
+      },
+      {
+        "title": "Moins de 24 heures après que Rockstar ait corrigé le bug permettant de jouer à GTA 6 en vue FPS, les joueurs ont découvert une nouvelle parade",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 01 Dec 2026 16:49:32 +0000",
+        "description": "Judas.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94404/moins-de-24-heures-apres-que-rockstar-ait-corrige-le-bug-permettant-de-jouer-a-gta-6-en-vue-fps-les",
+        "source_type": "media"
+      },
+      {
+        "title": "Clear the Snow - Trailer de lancement officiel",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 01 Dec 2026 16:38:41 +0000",
+        "description": "Voici un aperçu de la bande-annonce de lancement de Clear the Snow, un jeu de gestion de la neige à la première personne développé par Garden of Dreams. Les joueurs devront déblayer la neige, seuls ou entre amis, à l'aide de pelles, de souffleuses à neige et d'autres outils, afin de mener à bien leur mission. Clear the Snow est désormais disponible sur PC (Steam).",
+        "url": "https://fr.ign.com/clear-the-snow/94402/clear-the-snow-trailer-de-lancement-officiel",
+        "source_type": "media"
+      },
+      {
+        "title": "Que peut-on espérer de Motherbrain, la filiale d'Ubisoft lancée en pleine tourmente pour sauver les jeux vidéo de l'éditeur grâce à l'IA?",
+        "publisher": "BFM",
+        "domain": "news.google.com",
+        "published": "Mon, 30 Nov 2026 13:19:43 GMT",
+        "description": "Que peut-on espérer de Motherbrain, la filiale d'Ubisoft lancée en pleine tourmente pour sauver les jeux vidéo de l'éditeur grâce à l'IA?    BFM",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNb3VHQzlTVHpfbjdmY3NxSHpaa004bEVMWDVlX0RxeGZ4VXBubk5qTV9LOFgxSTVrckxFRXhOYUMySnh0X0gwMzkxZlBJRGJoTngtdm9JemVJUlhFQnptTWVUWng4TWU2QW1CM1BCWThSNU44dkJqbFIxVmVNZEhncVNMenU4dURpRGoyVDFtNzZOcG9IekV0djZ5QUU1a29jRnFzaG5XYlBJNVpJQ1NuUG5IQ3FWdnV4dDdRNTRpSWp1QVEwODlveTNOemE3Rm83bU9fZmp2eUNFODNnd0dHbEhtTTJzNnh0Y1htMHN4Nm1rdlBDWjdVOXVNVjNfOGh1RkxlQTFSaGg5R3kyTlNmMTRwajdITjlUdGc?oc=5",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Résumé documentaire de secours assemblé automatiquement à partir des liens collectés ; aucune annonce spécifique n’est confirmée.",
+    "audio_url": "audio/20261201T194800-9c6ccc50.mp3"
+  },
+  {
     "id": "20261201T160136-6d54d273",
     "date": "2026-12-01T16:01+00:00",
     "theme": "Moteurs et logiciels de création de jeux",
@@ -76,111 +134,6 @@
       }
     },
     "audio_url": "audio/20261201T160136-6d54d273.mp3"
-  },
-  {
-    "id": "20261201T111347-3e1a175c",
-    "date": "2026-12-01T11:13+00:00",
-    "theme": "Veille générale — résumé documentaire de secours",
-    "title": "Veille technologique : sources à consulter",
-    "summary": "Les flux consultés ont fourni des liens vers des publications sur la technologie, l’intelligence artificielle et les jeux vidéo. Ce résumé de secours ne confirme aucune annonce, date, disponibilité, prix ou caractéristique précise : les éléments détaillés doivent être vérifiés directement dans les articles d’origine. Cette sélection sert de point d’entrée documentaire et ne remplace pas la lecture des sources.",
-    "verdict": "Les liens sont disponibles, mais aucune annonce précise n’est validée par ce résumé.",
-    "tip": "Ouvrir les articles d’origine et vérifier chaque information importante dans sa source primaire.",
-    "sources": [
-      {
-        "title": "Se faire passer pour Jason Duval et braquer des commerces dans la vraie vie comme dans GTA 6 il fallait oser : cet Américain l'a fait",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 01 Dec 2026 10:59:36 +0000",
-        "description": "Évidemment, ne faites pas ça chez vous.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94370/se-faire-passer-pour-jason-duval-et-braquer-des-commerces-dans-la-vraie-vie-comme-dans-gta-6-il-fall",
-        "source_type": "media"
-      },
-      {
-        "title": "Le développeur de MindsEye poursuit un YouTubeur en justice, lui réclamant 200 millions de dollars et l'accusant d'avoir saboté le jeu",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 01 Dec 2026 09:59:03 +0000",
-        "description": "Quel bordel.",
-        "url": "https://fr.ign.com/mindseye/94361/le-developpeur-de-mindseye-poursuit-un-youtubeur-en-justice-lui-reclamant-200-millions-de-dollars-et",
-        "source_type": "media"
-      },
-      {
-        "title": "Blizzard annonce que Holly Longdale dirigera une nouvelle équipe de développement, de quoi laisser entrevoir une expansion de l’univers de World of Warcraft",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 01 Dec 2026 09:31:43 +0000",
-        "description": "Le Game Director Ion Hazzikostas est désormais aux commandes de WoW.",
-        "url": "https://fr.ign.com/warcraft-theater/94366/blizzard-annonce-que-holly-longdale-dirigera-une-nouvelle-equipe-de-developpement-de-quoi-laisser-en",
-        "source_type": "media"
-      },
-      {
-        "title": "Rockstar Games confirme que GTA 6 a été conçu de manière à ce que des futures mises à jour viennent enrichir l'expérience",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 01 Dec 2026 09:18:23 +0000",
-        "description": "Ce n'est que le début.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94367/rockstar-games-confirme-que-gta-6-a-ete-concu-de-maniere-a-ce-que-des-futures-mises-a-jour-viennent",
-        "source_type": "media"
-      },
-      {
-        "title": "Que peut-on espérer de Motherbrain, la filiale d'Ubisoft lancée en pleine tourmente pour sauver les jeux vidéo de l'éditeur grâce à l'IA?",
-        "publisher": "BFM",
-        "domain": "news.google.com",
-        "published": "Mon, 30 Nov 2026 13:19:43 GMT",
-        "description": "Que peut-on espérer de Motherbrain, la filiale d'Ubisoft lancée en pleine tourmente pour sauver les jeux vidéo de l'éditeur grâce à l'IA?    BFM",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNb3VHQzlTVHpfbjdmY3NxSHpaa004bEVMWDVlX0RxeGZ4VXBubk5qTV9LOFgxSTVrckxFRXhOYUMySnh0X0gwMzkxZlBJRGJoTngtdm9JemVJUlhFQnptTWVUWng4TWU2QW1CM1BCWThSNU44dkJqbFIxVmVNZEhncVNMenU4dURpRGoyVDFtNzZOcG9IekV0djZ5QUU1a29jRnFzaG5XYlBJNVpJQ1NuUG5IQ3FWdnV4dDdRNTRpSWp1QVEwODlveTNOemE3Rm83bU9fZmp2eUNFODNnd0dHbEhtTTJzNnh0Y1htMHN4Nm1rdlBDWjdVOXVNVjNfOGh1RkxlQTFSaGg5R3kyTlNmMTRwajdITjlUdGc?oc=5",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Résumé documentaire de secours assemblé automatiquement à partir des liens collectés ; aucune annonce spécifique n’est confirmée.",
-    "translations": {
-      "en": {
-        "theme": "General monitoring — backup documentary summary",
-        "title": "Technology watch: sources to consult",
-        "summary": "The consulted feeds provided links to publications on technology, artificial intelligence, and video games. This backup summary does not confirm any announcement, date, availability, price, or specific feature: the detailed items must be verified directly in the original articles. This selection serves as a documentary entry point and does not replace reading the sources.",
-        "verdict": "The links are available, but no specific announcement is validated by this summary.",
-        "tip": "Open the original articles and verify each important piece of information in its primary source.",
-        "ai_notice": "Backup documentary summary automatically assembled from collected links; no specific announcement is confirmed.",
-        "audio_url": "audio/20261201T111347-3e1a175c-en.mp3"
-      },
-      "es": {
-        "theme": "Vigilancia general — resumen documental de respaldo",
-        "title": "Vigilancia tecnológica: fuentes a consultar",
-        "summary": "Los flujos consultados proporcionaron enlaces a publicaciones sobre tecnología, inteligencia artificial y videojuegos. Este resumen de respaldo no confirma ningún anuncio, fecha, disponibilidad, precio o característica específica: los elementos detallados deben verificarse directamente en los artículos originales. Esta selección sirve como punto de entrada documental y no reemplaza la lectura de las fuentes.",
-        "verdict": "Los enlaces están disponibles, pero ningún anuncio específico está validado por este resumen.",
-        "tip": "Abra los artículos originales y verifique cada información importante en su fuente primaria.",
-        "ai_notice": "Resumen documental de respaldo ensamblado automáticamente a partir de los enlaces recopilados; no se confirma ningún anuncio específico.",
-        "audio_url": "audio/20261201T111347-3e1a175c-es.mp3"
-      },
-      "de": {
-        "theme": "Allgemeine Überwachung — Backup-Dokumentationszusammenfassung",
-        "title": "Technologieüberwachung: zu konsultierende Quellen",
-        "summary": "Die konsultierten Feeds lieferten Links zu Publikationen über Technologie, künstliche Intelligenz und Videospiele. Diese Backup-Zusammenfassung bestätigt keine Ankündigung, Datum, Verfügbarkeit, Preis oder spezifische Eigenschaft: die detaillierten Elemente müssen direkt in den Originalartikeln überprüft werden. Diese Auswahl dient als dokumentarischer Einstiegspunkt und ersetzt nicht das Lesen der Quellen.",
-        "verdict": "Die Links sind verfügbar, aber keine spezifische Ankündigung wird durch diese Zusammenfassung bestätigt.",
-        "tip": "Öffnen Sie die Originalartikel und überprüfen Sie jede wichtige Information in ihrer Primärquelle.",
-        "ai_notice": "Backup-Dokumentationszusammenfassung automatisch aus gesammelten Links zusammengestellt; keine spezifische Ankündigung wird bestätigt.",
-        "audio_url": "audio/20261201T111347-3e1a175c-de.mp3"
-      },
-      "pt": {
-        "theme": "Monitoramento geral — resumo documental de backup",
-        "title": "Monitoramento tecnológico: fontes a consultar",
-        "summary": "Os fluxos consultados forneceram links para publicações sobre tecnologia, inteligência artificial e videogames. Este resumo de backup não confirma nenhuma anúncio, data, disponibilidade, preço ou característica específica: os itens detalhados devem ser verificados diretamente nos artigos originais. Esta seleção serve como ponto de entrada documental e não substitui a leitura das fontes.",
-        "verdict": "Os links estão disponíveis, mas nenhuma anúncio específico é validado por este resumo.",
-        "tip": "Abra os artigos originais e verifique cada informação importante em sua fonte primária.",
-        "ai_notice": "Resumo documental de backup montado automaticamente a partir dos links coletados; nenhuma anúncio específico é confirmado.",
-        "audio_url": "audio/20261201T111347-3e1a175c-pt.mp3"
-      },
-      "ar": {
-        "theme": "المراقبة العامة — ملخص وثائقي احتياطي",
-        "title": "مراقبة التكنولوجيا: المصادر التي يجب الاطلاع عليها",
-        "summary": "قدمت التدفقات التي تم استشارتها روابط إلى منشورات حول التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو. لا يؤكد هذا الملخص الاحتياطي أي إعلان، تاريخ، توافر، سعر أو ميزة محددة: يجب التحقق من العناصر المفصلة مباشرةً في المقالات الأصلية. تُعد هذه الاختيار نقطة دخول وثائقية ولا تحل محل قراءة المصادر.",
-        "verdict": "الروابط متاحة، لكن لا يتم تأكيد أي إعلان محدد من خلال هذا الملخص.",
-        "tip": "افتح المقالات الأصلية وتحقق من كل معلومة مهمة في المصدر الأساسي.",
-        "ai_notice": "ملخص وثائقي احتياطي تم تجميعه تلقائيًا من الروابط المجمعة؛ لا يتم تأكيد أي إعلان محدد.",
-        "audio_url": "audio/20261201T111347-3e1a175c-ar.mp3"
-      }
-    },
-    "audio_url": "audio/20261201T111347-3e1a175c.mp3"
   },
   {
     "id": "20261130T185634-ad974848",
