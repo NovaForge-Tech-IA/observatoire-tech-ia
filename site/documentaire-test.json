@@ -1,188 +1,188 @@
 {
-  "created_at": "2026-11-30T12:20:55.484160+00:00",
-  "expires_at": "2026-12-30T12:20:55.484160+00:00",
-  "audio_file": "documentaire-test-20261130T122055Z.mp3",
-  "video_file": "documentaire-test-20261130T122055Z.mp4",
-  "archive_file": "documentaire-test-20261130T122055Z.md",
+  "created_at": "2026-12-01T12:20:54.514043+00:00",
+  "expires_at": "2026-12-31T12:20:54.514043+00:00",
+  "audio_file": "documentaire-test-20261201T122054Z.mp3",
+  "video_file": "documentaire-test-20261201T122054Z.mp4",
+  "archive_file": "documentaire-test-20261201T122054Z.md",
   "title": "Les actualités Tech & Gaming : quatre dossiers à vérifier",
   "retention_days": 30,
   "translations": {
     "en": {
       "name": "English",
-      "audio": "documentaire-en-20261130T122055Z.mp3",
-      "video": "documentaire-en-20261130T122055Z.mp4",
-      "subtitles": "documentaire-en-20261130T122055Z.vtt",
+      "audio": "documentaire-en-20261201T122054Z.mp3",
+      "video": "documentaire-en-20261201T122054Z.mp4",
+      "subtitles": "documentaire-en-20261201T122054Z.vtt",
       "text": {
-        "title": "Tech & Gaming News: Four Stories to Verify",
-        "intro": "This documentary compiles four recent dossiers already published by the Observatory. The summaries, verdicts and tips are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain indicated.",
+        "title": "Tech & Gaming News: Four Files to Verify",
+        "intro": "This documentary compiles four recent files already published by the Observatory. The summaries, verdicts, and advice are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain indicated.",
         "chapters": [
           {
-            "title": "GTA 6 Updates and Dune Images: Persistent Uncertainties",
-            "summary": "The latest GTA 6 update (01.003.000) is available but without a patch note, leaving players in the dark about the fixes made. Meanwhile, new images of \"Dune: Part Three\" are released, while director Denis Villeneuve expresses reservations about the adaptation’s fidelity, highlighting a possible divergence from the book. These elements show that even with official releases, details remain fuzzy, intriguing fans and critics.",
-            "verdict": "The information comes exclusively from IGN France publications; no official source from Rockstar or Denis Villeneuve specifies the exact changes or the film’s conformity to the novel.",
-            "tip": "Check future GTA 6 patch notes and official statements from Villeneuve to clarify these uncertainties."
+            "title": "Technology Watch: Sources to Consult",
+            "summary": "The consulted feeds provided links to publications on technology, artificial intelligence, and video games. This backup summary does not confirm any announcement, date, availability, price, or specific feature: the detailed items must be verified directly in the original articles. This selection serves as a documentary entry point and does not replace reading the sources.",
+            "verdict": "The links are available, but no specific announcement is validated by this summary.",
+            "tip": "Open the original articles and verify each important piece of information in its primary source."
           },
           {
-            "title": "Red Dead Redemption 2 Sees Player Peak While Waiting for GTA 6",
-            "summary": "On Steam, Red Dead Redemption 2 recently recorded a new player peak, indicating strong demand for Rockstar titles while GTA 6 is not yet available on PC. The peak is short‑lived, with tracking data still limited. The buzz around Carly Rae Jepsen’s music in GTA 6 generated positive reactions, but its real influence on sales or engagement remains to be confirmed.",
-            "verdict": "The consulted sources indicate a player peak for Red Dead Redemption 2 and musical buzz around GTA 6, without evidence of concrete commercial impact.",
-            "tip": "Monitor upcoming Steam releases and Rockstar analyses to see if the peak sustains and if the musical content truly influences sales."
+            "title": "Artificial Intelligence News: Insufficient Details in Sources",
+            "summary": "The retrieved results indicate news related to Artificial Intelligence News, but the available excerpts mainly reproduce titles and do not provide enough elements to confirm the scope, effects, or modalities of the announcement. Consult the original article and the organization's press release before retaining details.",
+            "verdict": "The retrieved excerpts are insufficient to confirm the details.",
+            "tip": "Read the original article and look for an official press release before sharing the information."
           },
           {
-            "title": "Red Dead on Steam and the Shadow of GTA 6",
-            "summary": "On Steam, Red Dead Redemption 2 recently surpassed a new player peak, indicating strong demand for Rockstar titles on PC even though GTA 6 is not yet ported. This dynamic could influence Rockstar’s strategy, but no official data confirms an imminent port. Meanwhile, Ken Christiansen unveiled an artistic concept for a Disney fighting game inspired by Super Smash Bros Ultimate, while Disney’s latest film, Hexed, performed poorly at the box office, raising doubts about the commercial viability of similar projects.",
-            "verdict": "The data shows strong PC activity around Rockstar, but the impact on future strategy remains uncertain. Christiansen’s artistic concept indicates ongoing interest in Disney franchises, though recent commercial success is mixed.",
-            "tip": "Watch official announcements from Rockstar and Disney to confirm any developments regarding GTA 6 on PC or a new fighting game."
+            "title": "Rockstar Removes GTA 6 FPS Bug, Impact Still Uncertain",
+            "summary": "Rockstar recently removed a bug that allowed players to switch to an FPS view in GTA 6, a decision that was not universally welcomed. The same day, IGN France reported that unpredictable weather conditions complicate the piloting of airborne vehicles in the game, although details remain vague. Players wonder if these changes will truly affect the overall experience, while developers have not yet clarified the reasons for the removal.",
+            "verdict": "The consulted sources do not confirm the concrete impact of these changes on the community, but indicate some controversy.",
+            "tip": "Check Rockstar's official updates for more clarity on the reasons for the bug removal and the effects of the weather conditions."
           },
           {
-            "title": "Red Dead Redemption 2 Rising, but Accessibility Remains Uncertain",
-            "summary": "Red Dead Redemption 2 reached a new player peak on Steam, according to IGN France, while fans still await the official GTA 6 port. This growing popularity raises questions about accessibility, but no precise data is available on technological adaptations or inclusion initiatives in these titles. Readers interested in AI and gaming accessibility will remain without clear answers on the measures taken by developers.",
-            "verdict": "The consulted sources here do not document precise data on accessibility in Red Dead Redemption 2; this does not mean no initiative exists, but it is not confirmed.",
-            "tip": "Check publishers’ official statements for detailed information on AI adaptations and accessibility options."
+            "title": "GTA 6: Update 01.003.000 Without Patch Note, Fashion Questioned",
+            "summary": "The latest update for GTA 6, number 01.003.000, is available but the patch note has not yet been published, making it difficult to assess the impact of the adjustments. Additionally, a critique of the game's \"fashion\" scene highlights representation issues, without specifying whether these elements will influence future trends of the title. Readers can therefore follow the evolution of these elements while staying alert to upcoming official statements.",
+            "verdict": "The consulted sources do not confirm the presence of a detailed patch note nor the concrete impact of the fashion critiques, leaving uncertainty.",
+            "tip": "Monitor Rockstar's upcoming releases for the complete patch note and responses to the fashion scene critiques."
           }
         ]
       }
     },
     "es": {
       "name": "Español",
-      "audio": "documentaire-es-20261130T122055Z.mp3",
-      "video": "documentaire-es-20261130T122055Z.mp4",
-      "subtitles": "documentaire-es-20261130T122055Z.vtt",
+      "audio": "documentaire-es-20261201T122054Z.mp3",
+      "video": "documentaire-es-20261201T122054Z.mp4",
+      "subtitles": "documentaire-es-20261201T122054Z.vtt",
       "text": {
-        "title": "Noticias de Tecnología y Juegos: cuatro dossiers a verificar",
-        "intro": "Este documental compila cuatro dossiers recientes ya publicados por el Observatorio. Los resúmenes, veredictos y consejos se repiten sin añadir nuevos hechos. Los enlaces permiten consultar las fuentes originales y las incertidumbres siguen señaladas.",
+        "title": "Noticias de Tecnología y Juegos: cuatro archivos a verificar",
+        "intro": "Este documental compila cuatro archivos recientes ya publicados por el Observatorio. Los resúmenes, veredictos y consejos se repiten sin añadir nuevos hechos. Los enlaces permiten consultar las fuentes originales y las incertidumbres permanecen señaladas.",
         "chapters": [
           {
-            "title": "Actualizaciones de GTA 6 e imágenes de Dune: incertidumbres persistentes",
-            "summary": "La última actualización de GTA 6 (01.003.000) está disponible pero sin notas de parche, dejando a los jugadores en la oscuridad sobre las correcciones realizadas. Paralelamente, se publican nuevas imágenes de \"Dune: Tercera Parte\", mientras que el director Denis Villeneuve expresa reservas sobre la fidelidad de la adaptación, subrayando una posible divergencia con el libro. Estos elementos muestran que, incluso con lanzamientos oficiales, los detalles siguen siendo borrosos, lo que intriga a los fans y críticos.",
-            "verdict": "La información proviene exclusivamente de publicaciones IGN France; ninguna fuente oficial de Rockstar o de Denis Villeneuve especifica los cambios exactos o la conformidad de la película con la novela.",
-            "tip": "Verifique las futuras notas de parche de GTA 6 y las declaraciones oficiales de Villeneuve para aclarar estas incertidumbres."
+            "title": "Vigilancia tecnológica: fuentes a consultar",
+            "summary": "Los flujos consultados proporcionaron enlaces a publicaciones sobre tecnología, inteligencia artificial y videojuegos. Este resumen de respaldo no confirma ninguna anuncio, fecha, disponibilidad, precio o característica precisa: los elementos detallados deben verificarse directamente en los artículos originales. Esta selección sirve como punto de entrada documental y no reemplaza la lectura de las fuentes.",
+            "verdict": "Los enlaces están disponibles, pero ninguna anuncio preciso está validado por este resumen.",
+            "tip": "Abrir los artículos originales y verificar cada información importante en su fuente primaria."
           },
           {
-            "title": "Red Dead Redemption 2 ve un pico de jugadores mientras se espera GTA 6",
-            "summary": "En Steam, Red Dead Redemption 2 registró recientemente un nuevo pico de jugadores, señal de una fuerte demanda por los títulos Rockstar mientras GTA 6 aún no está disponible en PC. El pico es de corta duración, los datos de seguimiento aún son limitados. El buzz alrededor de la música de Carly Rae Jepsen en GTA 6 generó reacciones positivas, pero su influencia real en ventas o compromiso sigue por confirmar.",
-            "verdict": "Las fuentes consultadas indican un pico de jugadores para Red Dead Redemption 2 y un buzz musical alrededor de GTA 6, sin evidencia de impacto comercial concreto.",
-            "tip": "Monitoree las próximas publicaciones de Steam y los análisis de Rockstar para saber si el pico se mantiene y si el contenido musical influye realmente en las ventas."
+            "title": "Noticias de inteligencia artificial: detalles insuficientes en las fuentes",
+            "summary": "Los resultados recuperados indican una noticia relacionada con Noticias de inteligencia artificial, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización concerniente antes de retener detalles.",
+            "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
+            "tip": "Leer el artículo original y buscar un comunicado oficial antes de compartir la información."
           },
           {
-            "title": "Red Dead en Steam y la sombra de GTA 6",
-            "summary": "En Steam, Red Dead Redemption 2 alcanzó recientemente un nuevo pico de jugadores, señal de una demanda fuerte por los títulos Rockstar en PC, aunque GTA 6 aún no se haya portado. Esta dinámica podría influir en la estrategia de Rockstar, pero ninguna información oficial confirma un portado inminente. Paralelamente, Ken Christiansen reveló un concepto artístico para un juego de lucha Disney inspirado en Super Smash Bros Ultimate, mientras que la última película Disney, Hexed, tuvo un desempeño malo en taquilla, dejando dudas sobre la viabilidad comercial de proyectos similares.",
-            "verdict": "Los datos muestran una fuerte actividad en PC alrededor de Rockstar, pero el impacto en la estrategia futura sigue incierto. El concepto artístico de Christiansen indica un interés continuo por las franquicias Disney, aunque el éxito comercial reciente sea mixto.",
-            "tip": "Monitoree los anuncios oficiales de Rockstar y Disney para confirmar cualquier evolución respecto a GTA 6 en PC o un nuevo juego de lucha."
+            "title": "Rockstar elimina el bug FPS de GTA 6, pero el impacto sigue incierto",
+            "summary": "Rockstar recientemente retiró un bug que permitía a los jugadores pasar a una vista FPS en GTA 6, una decisión que no fue recibida de manera unánime. El mismo día, IGN France informó que condiciones meteorológicas impredecibles complican la conducción de vehículos aéreos en el juego, aunque los detalles siguen siendo confusos. Los jugadores se preguntan si estos cambios afectarán realmente la experiencia global, mientras que los desarrolladores aún no han especificado las razones de la eliminación.",
+            "verdict": "Las fuentes consultadas no confirman el impacto concreto de estas modificaciones en la comunidad, pero indican cierta controversia.",
+            "tip": "Verifique las actualizaciones oficiales de Rockstar para mayor claridad sobre las razones de la eliminación del bug y los efectos de las condiciones meteorológicas."
           },
           {
-            "title": "Red Dead Redemption 2 en aumento, pero la accesibilidad sigue incierta",
-            "summary": "Red Dead Redemption 2 alcanzó un nuevo pico de jugadores en Steam, según IGN France, mientras los fans aún esperan el portado oficial de GTA 6. Esta creciente popularidad plantea preguntas sobre la accesibilidad, pero no hay datos precisos sobre adaptaciones tecnológicas o iniciativas de inclusión en estos títulos. Los lectores interesados en IA y accesibilidad en los videojuegos seguirán sin respuesta clara sobre las medidas tomadas por los desarrolladores.",
-            "verdict": "Las fuentes consultadas aquí no documentan datos precisos sobre la accesibilidad en Red Dead Redemption 2; esto no significa que no exista alguna iniciativa, pero no está confirmada.",
-            "tip": "Verifique los comunicados oficiales de los editores para obtener información detallada sobre las adaptaciones de IA y las opciones de accesibilidad."
+            "title": "GTA 6: actualización 01.003.000 sin nota de parche, moda bajo cuestionamiento",
+            "summary": "La última actualización de GTA 6, número 01.003.000, está disponible pero la nota de parche aún no se ha publicado, lo que dificulta evaluar el impacto de los ajustes. Además, una crítica de la escena \"fashion\" del juego señala problemas de representación, sin especificar si estos elementos influirán en las tendencias futuras del título. Los lectores pueden seguir la evolución de estos elementos mientras permanecen atentos a los próximos comunicados oficiales.",
+            "verdict": "Las fuentes consultadas no confirman la presencia de una nota de parche detallada ni el impacto concreto de las críticas de moda, dejando espacio a la incertidumbre.",
+            "tip": "Supervise las próximas publicaciones de Rockstar para obtener la nota de parche completa y las respuestas a las críticas de la escena fashion."
           }
         ]
       }
     },
     "de": {
       "name": "Deutsch",
-      "audio": "documentaire-de-20261130T122055Z.mp3",
-      "video": "documentaire-de-20261130T122055Z.mp4",
-      "subtitles": "documentaire-de-20261130T122055Z.vtt",
+      "audio": "documentaire-de-20261201T122054Z.mp3",
+      "video": "documentaire-de-20261201T122054Z.mp4",
+      "subtitles": "documentaire-de-20261201T122054Z.vtt",
       "text": {
         "title": "Tech & Gaming Nachrichten: vier zu prüfende Fälle",
-        "intro": "Dieses Dokument sammelt vier kürzlich veröffentlichte Fälle des Observatoriums. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten wiedergegeben. Die Links ermöglichen die Originalquellen zu prüfen und Unsicherheiten bleiben gekennzeichnet.",
+        "intro": "Dieser Dokumentarfilm fasst vier aktuelle Fälle zusammen, die bereits vom Observatorium veröffentlicht wurden. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten übernommen. Die Links ermöglichen die Konsultation der Originalquellen, und Unsicherheiten bleiben gekennzeichnet.",
         "chapters": [
           {
-            "title": "GTA 6 Updates und Dune Bilder: anhaltende Unsicherheiten",
-            "summary": "Das letzte Update von GTA 6 (01.003.000) ist verfügbar, jedoch ohne Patchnote, sodass Spieler im Unklaren bleiben, welche Korrekturen vorgenommen wurden. Parallel dazu werden neue Bilder von \"Dune: Third Part\" veröffentlicht, während Regisseur Denis Villeneuve Bedenken hinsichtlich der Treue der Adaption äußert und auf mögliche Abweichungen vom Buch hinweist. Diese Elemente zeigen, dass selbst bei offiziellen Veröffentlichungen Details unklar bleiben, was Fans und Kritiker fasziniert.",
-            "verdict": "Die Informationen stammen ausschließlich von IGN France; keine offizielle Quelle von Rockstar oder Denis Villeneuve gibt die genauen Änderungen oder die Übereinstimmung des Films mit dem Roman an.",
-            "tip": "Überprüfen Sie zukünftige Patchnotes von GTA 6 und offizielle Erklärungen von Villeneuve, um diese Unsicherheiten zu klären."
+            "title": "Technologisches Monitoring: zu konsultierende Quellen",
+            "summary": "Die überprüften Streams lieferten Links zu Veröffentlichungen über Technologie, künstliche Intelligenz und Videospiele. Diese Notfallzusammenfassung bestätigt keine Ankündigung, Datum, Verfügbarkeit, Preis oder genaue Eigenschaft: die detaillierten Elemente müssen direkt in den Originalartikeln überprüft werden. Diese Auswahl dient als dokumentarischer Einstiegspunkt und ersetzt nicht das Lesen der Quellen.",
+            "verdict": "Die Links sind verfügbar, aber keine genaue Ankündigung wird durch diese Zusammenfassung bestätigt.",
+            "tip": "Öffnen Sie die Originalartikel und überprüfen Sie jede wichtige Information in ihrer Primärquelle."
           },
           {
-            "title": "Red Dead Redemption 2 erlebt einen Spieleranstieg während der Wartezeit auf GTA 6",
-            "summary": "Auf Steam verzeichnete Red Dead Redemption 2 kürzlich einen neuen Spieleranstieg, ein Zeichen für die hohe Nachfrage nach Rockstar-Titeln, während GTA 6 noch nicht für PC verfügbar ist. Der Anstieg ist jedoch von kurzer Dauer, die Tracking-Daten sind noch begrenzt. Der Hype um die Musik von Carly Rae Jepsen in GTA 6 erzeugte positive Reaktionen, aber ihr tatsächlicher Einfluss auf Verkäufe oder Engagement ist noch zu bestätigen.",
-            "verdict": "Die konsultierten Quellen zeigen einen Spieleranstieg für Red Dead Redemption 2 und einen musikalischen Hype um GTA 6, ohne konkrete Beweise für einen kommerziellen Einfluss.",
-            "tip": "Beobachten Sie die nächsten Steam-Veröffentlichungen und Rockstar-Analysen, um festzustellen, ob der Anstieg anhält und ob die Musik tatsächlich die Verkäufe beeinflusst."
+            "title": "Künstliche Intelligenz Nachrichten: unzureichende Details in den Quellen",
+            "summary": "Die abgerufenen Ergebnisse weisen auf eine Nachricht zu Künstlicher Intelligenz hin, aber die verfügbaren Auszüge enthalten hauptsächlich Titel und liefern nicht genügend Elemente, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Lesen Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details festhalten.",
+            "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
+            "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen."
           },
           {
-            "title": "Red Dead auf Steam und der Schatten von GTA 6",
-            "summary": "Auf Steam erreichte Red Dead Redemption 2 erneut einen Spieleranstieg, ein Zeichen für die anhaltende Nachfrage nach Rockstar-Titeln auf PC, obwohl GTA 6 noch nicht portiert ist. Diese Dynamik könnte die Strategie von Rockstar beeinflussen, jedoch bestätigen keine offiziellen Daten einen bevorstehenden Port. Gleichzeitig präsentierte Ken Christiansen ein künstlerisches Konzept für ein Disney-Kampfspiel inspiriert von Super Smash Bros Ultimate, während der letzte Disney-Film Hexed schlecht am Kinokassenstand abschneidet, was Zweifel an der kommerziellen Machbarkeit ähnlicher Projekte aufkommen lässt.",
-            "verdict": "Die Daten zeigen eine starke PC-Aktivität rund um Rockstar, aber die Auswirkungen auf die zukünftige Strategie bleiben unsicher. Das künstlerische Konzept von Christiansen deutet auf ein fortgesetztes Interesse an Disney-Franchises hin, obwohl der jüngste kommerzielle Erfolg gemischt ist.",
-            "tip": "Beobachten Sie offizielle Ankündigungen von Rockstar und Disney, um jegliche Entwicklungen bezüglich GTA 6 auf PC oder eines neuen Kampfspiels zu bestätigen."
+            "title": "Rockstar entfernt den FPS-Fehler in GTA 6, aber die Auswirkungen bleiben unsicher",
+            "summary": "Rockstar hat kürzlich einen Fehler entfernt, der es Spielern ermöglichte, in GTA 6 in eine FPS-Ansicht zu wechseln, eine Entscheidung, die nicht einhellig aufgenommen wurde. Am selben Tag meldete IGN France, dass unvorhersehbare Wetterbedingungen das Fliegen von Luftfahrzeugen im Spiel erschweren, obwohl die Details unklar bleiben. Spieler fragen sich, ob diese Änderungen die Gesamterfahrung wirklich beeinflussen, während die Entwickler noch nicht die Gründe für die Entfernung angegeben haben.",
+            "verdict": "Die konsultierten Quellen bestätigen nicht die konkreten Auswirkungen dieser Änderungen auf die Community, weisen jedoch auf eine gewisse Kontroverse hin.",
+            "tip": "Überprüfen Sie die offiziellen Updates von Rockstar für mehr Klarheit über die Gründe für die Entfernung des Fehlers und die Auswirkungen der Wetterbedingungen."
           },
           {
-            "title": "Red Dead Redemption 2 steigt, aber die Zugänglichkeit bleibt unsicher",
-            "summary": "Red Dead Redemption 2 erreichte einen neuen Spieleranstieg auf Steam, laut IGN France, während Fans noch auf die offizielle Portierung von GTA 6 warten. Diese wachsende Popularität wirft Fragen zur Zugänglichkeit auf, jedoch liegen keine genauen Daten zu technologischen Anpassungen oder Inklusionsinitiativen in diesen Titeln vor. Leser, die an KI und Zugänglichkeit im Gaming interessiert sind, bleiben daher ohne klare Antworten zu den von Entwicklern ergriffenen Maßnahmen.",
-            "verdict": "Die hier konsultierten Quellen dokumentieren keine genauen Daten zur Zugänglichkeit in Red Dead Redemption 2; dies bedeutet nicht, dass keine Initiative existiert, aber sie ist nicht bestätigt.",
-            "tip": "Überprüfen Sie offizielle Pressemitteilungen der Publisher für detaillierte Informationen zu KI-Anpassungen und Zugänglichkeitsoptionen."
+            "title": "GTA 6: Update 01.003.000 ohne Patchnote, Mode unter Frage",
+            "summary": "Das letzte Update von GTA 6, Nummer 01.003.000, ist verfügbar, aber die Patchnote wurde noch nicht veröffentlicht, was die Bewertung der Auswirkungen der Anpassungen erschwert. Darüber hinaus hebt eine Kritik an der „Mode“-Szene des Spiels Probleme mit der Darstellung hervor, ohne jedoch anzugeben, ob diese Elemente zukünftige Trends des Titels beeinflussen werden. Leser können die Entwicklung dieser Elemente verfolgen und gleichzeitig auf kommende offizielle Mitteilungen achten.",
+            "verdict": "Die konsultierten Quellen bestätigen nicht das Vorhandensein einer detaillierten Patchnote oder die konkreten Auswirkungen der Modekritik, was Unsicherheit zulässt.",
+            "tip": "Beobachten Sie die kommenden Veröffentlichungen von Rockstar, um die vollständige Patchnote und Antworten auf die Modekritik zu erhalten."
           }
         ]
       }
     },
     "ar": {
       "name": "العربية",
-      "audio": "documentaire-ar-20261130T122055Z.mp3",
-      "video": "documentaire-ar-20261130T122055Z.mp4",
-      "subtitles": "documentaire-ar-20261130T122055Z.vtt",
+      "audio": "documentaire-ar-20261201T122054Z.mp3",
+      "video": "documentaire-ar-20261201T122054Z.mp4",
+      "subtitles": "documentaire-ar-20261201T122054Z.vtt",
       "text": {
         "title": "أخبار التقنية والألعاب: أربعة ملفات للتحقق",
-        "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقب. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل الشكوك معلقة.",
+        "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقب. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل عدم اليقين موضحة.",
         "chapters": [
           {
-            "title": "تحديثات GTA 6 وصور Dune: الشكوك مستمرة",
-            "summary": "التحديث الأخير لـ GTA 6 (01.003.000) متاح لكن بدون ملاحظات التصحيح، مما يترك اللاعبين في الظل حول التصحيحات المضافة. في الوقت نفسه، تم نشر صور جديدة لـ \"Dune: Troisième partie\"، بينما يعبر المخرج Denis Villeneuve عن تحفظاته على وفاء التكييف، مشيرًا إلى احتمال انحراف عن الكتاب. تُظهر هذه العناصر أنه، حتى مع الإصدارات الرسمية، تبقى التفاصيل غامضة، ما يثير فضول المعجبين والنقاد.",
-            "verdict": "المعلومات تأتي حصريًا من منشورات IGN France؛ لا توجد مصدر رسمي من Rockstar أو Denis Villeneuve يوضح التغييرات الدقيقة أو مطابقة الفيلم للرواية.",
-            "tip": "تحقق من ملاحظات التصحيح المستقبلية لـ GTA 6 وتصريحات Villeneuve الرسمية لتوضيح هذه الشكوك."
+            "title": "المراقبة التقنية: المصادر التي يجب الاطلاع عليها",
+            "summary": "المسارات التي تم استعراضها وفرت روابط إلى منشورات حول التكنولوجيا، الذكاء الاصطناعي، وألعاب الفيديو. هذا الملخص الاحتياطي لا يؤكد أي إعلان، تاريخ، توفر، سعر أو ميزة محددة: يجب التحقق من العناصر المفصلة مباشرةً في المقالات الأصلية. هذا الاختيار يعمل كنقطة دخول وثائقية ولا يحل محل قراءة المصادر.",
+            "verdict": "الروابط متاحة، لكن لا يتم تأكيد أي إعلان محدد من خلال هذا الملخص.",
+            "tip": "افتح المقالات الأصلية وتحقق من كل معلومة مهمة في المصدر الأساسي."
           },
           {
-            "title": "Red Dead Redemption 2 يحقق قمة اللاعبين أثناء انتظار GTA 6",
-            "summary": "على Steam، سجل Red Dead Redemption 2 مؤخرًا قمة جديدة من اللاعبين، علامة على الطلب القوي على عناوين Rockstar بينما لا يزال GTA 6 غير متاح على PC. القمة قصيرة الأمد، والبيانات المتتبعة محدودة. أثار الضجة حول موسيقى Carly Rae Jepsen في GTA 6 ردود فعل إيجابية، لكن تأثيرها الحقيقي على المبيعات أو التفاعل لا يزال بحاجة إلى تأكيد.",
-            "verdict": "المصادر التي تم استشارةها تشير إلى قمة اللاعبين لـ Red Dead Redemption 2 وضجة موسيقية حول GTA 6، دون دليل على تأثير تجاري ملموس.",
-            "tip": "راقب منشورات Steam القادمة وتحليلات Rockstar لمعرفة ما إذا كانت القمة ستستمر وما إذا كان المحتوى الموسيقي سيؤثر فعليًا على المبيعات."
+            "title": "أخبار الذكاء الاصطناعي: تفاصيل غير كافية في المصادر",
+            "summary": "النتائج التي تم جمعها تشير إلى خبر متعلق بأخبار الذكاء الاصطناعي، لكن المقتطفات المتاحة تتضمن في الغالب العناوين ولا توفر ما يكفي من العناصر لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي والبيان الرسمي للمنظمة المعنية قبل اعتماد أي تفاصيل.",
+            "verdict": "المقتطفات التي تم جمعها لا تكفي لتأكيد التفاصيل.",
+            "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات."
           },
           {
-            "title": "Red Dead على Steam وظل GTA 6",
-            "summary": "على Steam، تجاوز Red Dead Redemption 2 مؤخرًا قمة جديدة من اللاعبين، علامة على الطلب القوي على عناوين Rockstar على PC، حتى لو لم يتم نقل GTA 6 بعد. قد تؤثر هذه الديناميكية على استراتيجية Rockstar، لكن لا توجد بيانات رسمية تؤكد نقل قريب. في الوقت نفسه، كشف Ken Christiansen عن مفهوم فني للعبة قتال Disney مستوحاة من Super Smash Bros Ultimate، بينما فشل أحدث فيلم Disney، Hexed، في المبيعات، مما يثير الشكوك حول جدوى المشاريع المشابهة.",
-            "verdict": "البيانات تُظهر نشاطًا قويًا على PC حول Rockstar، لكن تأثيره على الاستراتيجية المستقبلية غير مؤكد. يشير المفهوم الفني لـ Christiansen إلى اهتمام مستمر بامتيازات Disney، على الرغم من نجاح تجاري حديث متقلب.",
-            "tip": "راقب الإعلانات الرسمية من Rockstar وDisney لتأكيد أي تطورات بشأن GTA 6 على PC أو لعبة قتالية جديدة."
+            "title": "روكستار يزيل عيب FPS في GTA 6، لكن الأثر غير مؤكد",
+            "summary": "روكستار أزال مؤخرًا عيبًا يتيح للاعبين التبديل إلى منظور FPS في GTA 6، وهو قرار لم يُستقبل بالإجماع. في نفس اليوم، أبلغ IGN فرنسا أن الظروف الجوية غير المتوقعة تعيق قيادة المركبات الجوية في اللعبة، على الرغم من أن التفاصيل ما زالت غامضة. يشتبه اللاعبون في ما إذا كان لهذه التغييرات تأثير فعلي على التجربة العامة، بينما لم يوضح المطورون بعد أسباب الإزالة.",
+            "verdict": "المصادر التي تم استعراضها لا تؤكد الأثر الفعلي لهذه التغييرات على المجتمع، لكنها تشير إلى بعض الجدل.",
+            "tip": "تحقق من التحديثات الرسمية من روكستار لمزيد من الوضوح حول أسباب إزالة العيب وتأثير الظروف الجوية."
           },
           {
-            "title": "Red Dead Redemption 2 في ارتفاع، لكن الوصولية لا تزال غير مؤكدة",
-            "summary": "حقق Red Dead Redemption 2 قمة جديدة من اللاعبين على Steam، وفقًا لـ IGN France، بينما لا يزال المعجبون ينتظرون نقل GTA 6 الرسمي. يثير هذا الشعبية المتزايدة أسئلة حول الوصولية، لكن لا توجد بيانات دقيقة حول التكييفات التقنية أو مبادرات الشمول في هذه العناوين. سيظل القراء المهتمون بالذكاء الاصطناعي والوصولية في الألعاب دون إجابة واضحة حول الإجراءات المتخذة من قبل المطورين.",
-            "verdict": "المصادر التي تم استشارةها هنا لا توثق بيانات دقيقة حول الوصولية في Red Dead Redemption 2؛ هذا لا يعني عدم وجود مبادرة، لكنها غير مؤكدة.",
-            "tip": "تحقق من البيانات الرسمية للناشرين للحصول على معلومات مفصلة حول التكييفات الذكاء الاصطناعي وخيارات الوصولية."
+            "title": "GTA 6: التحديث 01.003.000 بدون مذكرة تصحيح، الموضة تحت التساؤل",
+            "summary": "التحديث الأخير لـ GTA 6، رقم 01.003.000، متاح لكن مذكرة التصحيح لم تُنشر بعد، مما يجعل من الصعب تقييم تأثير التعديلات. علاوة على ذلك، يسلط نقد على مشهد \"الموضة\" في اللعبة الضوء على مشاكل التمثيل، دون تحديد ما إذا كان هذه العناصر ستؤثر على الاتجاهات المستقبلية للعنوان. يمكن للقراء متابعة تطور هذه العناصر مع البقاء على اطلاع على البيانات الرسمية القادمة.",
+            "verdict": "المصادر التي تم استعراضها لا تؤكد وجود مذكرة تصحيح مفصلة أو الأثر الفعلي للانتقادات المتعلقة بالموضة، مما يترك مجالًا للغموض.",
+            "tip": "راقب المنشورات القادمة من روكستار للحصول على مذكرة التصحيح الكاملة والردود على انتقادات مشهد الموضة."
           }
         ]
       }
     },
     "zh": {
       "name": "中文",
-      "audio": "documentaire-zh-20261130T122055Z.mp3",
-      "video": "documentaire-zh-20261130T122055Z.mp4",
-      "subtitles": "documentaire-zh-20261130T122055Z.vtt",
+      "audio": "documentaire-zh-20261201T122054Z.mp3",
+      "video": "documentaire-zh-20261201T122054Z.mp4",
+      "subtitles": "documentaire-zh-20261201T122054Z.vtt",
       "text": {
-        "title": "Tech & Gaming 新闻：四个待核实的文件",
-        "intro": "本纪录片汇编了四份已由观察站发布的最新文件。摘要、结论和建议均按原样引用，不添加新事实。链接可供查阅原始来源，未确定信息仍标注。",
+        "title": "科技与游戏新闻：四个待核实的专题",
+        "intro": "本纪录片汇编了四个已由观察站发布的最新专题。摘要、结论和建议均按原文复述，不添加新事实。链接可供查阅原始来源，未确定信息仍标注不确定。",
         "chapters": [
           {
-            "title": "GTA 6 更新与《沙丘》影像：持续不确定性",
-            "summary": "GTA 6 最新更新（01.003.000）已发布，但无补丁说明，玩家对修复内容仍不清楚。与此同时，《沙丘：第三部》新影像已公布，导演丹尼斯·维伦纽瓦对改编的忠实度表示保留意见，暗示可能与原著存在偏差。这些因素表明，即使有官方发布，细节仍模糊，引发粉丝和评论家的兴趣。",
-            "verdict": "信息仅来自 IGN France；Rockstar 或丹尼斯·维伦纽瓦的官方来源未明确具体更改或电影与小说的一致性。",
-            "tip": "关注 GTA 6 的未来补丁说明和维伦纽瓦的官方声明，以澄清这些不确定性。"
+            "title": "技术监测：可查阅的来源",
+            "summary": "所查阅的流媒体提供了关于技术、人工智能和电子游戏的出版物链接。本备份摘要未确认任何公告、日期、可用性、价格或具体特征：详细内容需直接在原始文章中核实。本选择作为文档入口点，不能替代阅读原始来源。",
+            "verdict": "链接可用，但本摘要未验证任何具体公告。",
+            "tip": "打开原始文章并在其原始来源中核实每条重要信息。"
           },
           {
-            "title": "Red Dead Redemption 2 在等待 GTA 6 时玩家峰值上升",
-            "summary": "Steam 上的 Red Dead Redemption 2 最近出现新玩家峰值，显示对 Rockstar 标题的强烈需求，尽管 GTA 6 尚未在 PC 上发布。峰值持续时间短，跟踪数据仍有限。GTA 6 中 Carly Rae Jepsen 的音乐热度产生正面反响，但其对销量或参与度的实际影响尚待确认。",
-            "verdict": "所查资料显示 Red Dead Redemption 2 的玩家峰值和 GTA 6 的音乐热度，但未证实商业影响。",
-            "tip": "关注 Steam 的后续发布和 Rockstar 的分析，以判断峰值是否持续以及音乐内容是否真正影响销量。"
+            "title": "人工智能新闻：来源信息不足",
+            "summary": "检索结果显示与人工智能新闻相关的内容，但可用摘录主要是标题，未提供足够信息以确认公告的范围、影响或实施方式。在保留细节前请先查阅原始文章和相关组织的公告。",
+            "verdict": "检索摘录不足以确认细节。",
+            "tip": "阅读原始文章并寻找官方公告后再分享信息。"
           },
           {
-            "title": "Red Dead 在 Steam 上与 GTA 6 的阴影",
-            "summary": "Steam 上的 Red Dead Redemption 2 最近突破新玩家峰值，表明 PC 上对 Rockstar 标题的持续强劲需求，即使 GTA 6 尚未移植。此动态可能影响 Rockstar 的战略，但无官方数据确认即将移植。与此同时，Ken Christiansen 展示了受 Super Smash Bros Ultimate 启发的 Disney 战斗游戏概念，然而最新 Disney 电影《Hexed》票房表现不佳，令类似项目的商业可行性存疑。",
-            "verdict": "数据显示 PC 上对 Rockstar 的高活跃度，但对未来战略的影响仍不确定。Christiansen 的概念表明 Disney 系列持续受关注，尽管近期商业成功有限。",
-            "tip": "关注 Rockstar 和 Disney 的官方公告，以确认 GTA 6 在 PC 上的任何进展或新战斗游戏的动向。"
+            "title": "Rockstar 删除 GTA 6 的 FPS 错误，但影响仍不确定",
+            "summary": "Rockstar 最近删除了允许玩家在 GTA 6 中切换到第一人称视角的错误，但此举并未得到普遍认可。同日，IGN 法国报道，游戏中不可预测的天气条件使空中车辆操控变得困难，细节仍不清晰。玩家担心这些更改是否会真正影响整体体验，开发者尚未说明删除错误的原因。",
+            "verdict": "所查来源未确认这些更改对社区的具体影响，但显示存在一定争议。",
+            "tip": "核查 Rockstar 官方更新以获取删除错误原因及天气条件影响的更清晰说明。"
           },
           {
-            "title": "Red Dead Redemption 2 上升，但可访问性仍不确定",
-            "summary": "Red Dead Redemption 2 在 Steam 上达到新玩家峰值，IGN France 报道，粉丝仍在等待 GTA 6 的官方移植。此增长引发对可访问性的疑问，但暂无关于技术适配或包容性举措的具体数据。对 AI 与游戏可访问性感兴趣的读者将无法获得开发者采取措施的明确答案。",
-            "verdict": "此处所查资料未记录 Red Dead Redemption 2 的可访问性数据；这并不意味着不存在任何举措，但未得到确认。",
-            "tip": "查看发行商的官方公告，以获取关于 AI 适配和可访问性选项的详细信息。"
+            "title": "GTA 6：更新 01.003.000 无补丁说明，时尚场景受质疑",
+            "summary": "GTA 6 的最新更新 01.003.000 已发布，但补丁说明尚未公布，难以评估调整的影响。此外，游戏中“时尚”场景的批评指出了表现问题，但未说明这些元素是否会影响未来的游戏趋势。读者可关注这些元素的演变，同时留意即将发布的官方公告。",
+            "verdict": "所查来源未确认补丁说明的存在或时尚批评的具体影响，仍存不确定性。",
+            "tip": "关注 Rockstar 的后续发布，以获取完整补丁说明和对时尚场景批评的回应。"
           }
         ]
       }
