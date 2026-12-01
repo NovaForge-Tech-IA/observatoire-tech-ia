@@ -1490,7 +1490,54 @@
       }
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261128T210042-58e7949d.mp3"
+    "audio_url": "audio/20261128T210042-58e7949d.mp3",
+    "translations": {
+      "en": {
+        "theme": "AI-Driven Innovations in Gaming and Tech Events",
+        "title": "AI-Driven Innovations in Gaming and Tech Events: insufficient details in sources",
+        "summary": "The retrieved results indicate news related to AI-Driven Innovations in Gaming and Tech Events, but the available excerpts mainly contain titles and do not provide enough information to confirm the scope, effects, or details of the announcement. Refer to the original article and the organization’s press release before accepting details.",
+        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
+        "tip": "Read the original article and look for an official press release before sharing the information.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261128T210042-58e7949d-en.mp3"
+      },
+      "es": {
+        "theme": "Innovaciones impulsadas por IA en eventos de juegos y tecnología",
+        "title": "Innovaciones impulsadas por IA en eventos de juegos y tecnología: detalles insuficientes en las fuentes",
+        "summary": "Los resultados recuperados indican noticias relacionadas con Innovaciones impulsadas por IA en eventos de juegos y tecnología, pero los fragmentos disponibles contienen principalmente títulos y no proporcionan suficiente información para confirmar el alcance, los efectos o los detalles del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar los detalles.",
+        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
+        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261128T210042-58e7949d-es.mp3"
+      },
+      "de": {
+        "theme": "KI-gesteuerte Innovationen bei Gaming- und Technologietreffen",
+        "title": "KI-gesteuerte Innovationen bei Gaming- und Technologietreffen: unzureichende Details in den Quellen",
+        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu KI-gesteuerten Innovationen bei Gaming- und Technologietreffen hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Details der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details akzeptieren.",
+        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
+        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen.",
+        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261128T210042-58e7949d-de.mp3"
+      },
+      "pt": {
+        "theme": "Inovações impulsionadas por IA em eventos de jogos e tecnologia",
+        "title": "Inovações impulsionadas por IA em eventos de jogos e tecnologia: detalhes insuficientes nas fontes",
+        "summary": "Os resultados recuperados indicam notícias relacionadas a Inovações impulsionadas por IA em eventos de jogos e tecnologia, mas os trechos disponíveis contêm principalmente títulos e não fornecem informações suficientes para confirmar o escopo, os efeitos ou os detalhes do anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar os detalhes.",
+        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
+        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261128T210042-58e7949d-pt.mp3"
+      },
+      "ar": {
+        "theme": "الابتكارات المدفوعة بالذكاء الاصطناعي في فعاليات الألعاب والتكنولوجيا",
+        "title": "الابتكارات المدفوعة بالذكاء الاصطناعي في فعاليات الألعاب والتكنولوجيا: تفاصيل غير كافية في المصادر",
+        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالابتكارات المدفوعة بالذكاء الاصطناعي في فعاليات الألعاب والتكنولوجيا، لكن المقتطفات المتاحة تحتوي أساساً على العناوين ولا توفر معلومات كافية لتأكيد النطاق أو الآثار أو تفاصيل الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل قبول التفاصيل.",
+        "verdict": "المقتطفات المسترجعة غير كافية لتأكيد التفاصيل.",
+        "tip": "اقرأ المقال الأصلي وابحث عن بيان صحفي رسمي قبل مشاركة المعلومات.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261128T210042-58e7949d-ar.mp3"
+      }
+    }
   },
   {
     "id": "20261128T203531-1ba5b3c9",
@@ -1530,7 +1577,54 @@
       }
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261128T203531-1ba5b3c9.mp3"
+    "audio_url": "audio/20261128T203531-1ba5b3c9.mp3",
+    "translations": {
+      "en": {
+        "theme": "Innovation and AI in gaming and beyond",
+        "title": "Innovation and AI in gaming and beyond: insufficient details in sources",
+        "summary": "The retrieved results indicate news related to Innovation and AI in gaming and beyond, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or modalities of the announcement. Refer to the original article and the organization’s press release before accepting details.",
+        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
+        "tip": "Read the original article and look for an official press release before sharing the information.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261128T203531-1ba5b3c9-en.mp3"
+      },
+      "es": {
+        "theme": "Innovación y IA en los videojuegos y más allá",
+        "title": "Innovación y IA en los videojuegos y más allá: detalles insuficientes en las fuentes",
+        "summary": "Los resultados recuperados indican noticias relacionadas con Innovación y IA en los videojuegos y más allá, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
+        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
+        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261128T203531-1ba5b3c9-es.mp3"
+      },
+      "de": {
+        "theme": "Innovation und KI im Gaming und darüber hinaus",
+        "title": "Innovation und KI im Gaming und darüber hinaus: unzureichende Details in den Quellen",
+        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu Innovation und KI im Gaming und darüber hinaus hin, aber die verfügbaren Auszüge wiedergeben hauptsächlich die Titel und liefern nicht genügend Informationen, um Umfang, Auswirkungen oder Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details annehmen.",
+        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
+        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261128T203531-1ba5b3c9-de.mp3"
+      },
+      "pt": {
+        "theme": "Inovação e IA em jogos e além",
+        "title": "Inovação e IA em jogos e além: detalhes insuficientes nas fontes",
+        "summary": "Os resultados recuperados indicam notícias relacionadas à Inovação e IA em jogos e além, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar detalhes.",
+        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
+        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261128T203531-1ba5b3c9-pt.mp3"
+      },
+      "ar": {
+        "theme": "الابتكار والذكاء الاصطناعي في الألعاب وما بعدها",
+        "title": "الابتكار والذكاء الاصطناعي في الألعاب وما بعدها: تفاصيل غير كافية في المصادر",
+        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالابتكار والذكاء الاصطناعي في الألعاب وما بعدها، لكن المقتطفات المتاحة تعيد في الغالب العناوين ولا توفر عناصر كافية لتأكيد النطاق أو الآثار أو أساليب الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل اعتماد التفاصيل.",
+        "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
+        "tip": "اقرأ المقال الأصلي وابحث عن بيان صحفي رسمي قبل مشاركة المعلومات.",
+        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261128T203531-1ba5b3c9-ar.mp3"
+      }
+    }
   },
   {
     "id": "20261128T200949-47d9f88e",
@@ -1767,7 +1861,7 @@
       "en": {
         "theme": "Video game release calendar 2026 and announcements",
         "title": "2026 Calendar: \"Sea of Sorrow\" expansion confirmed, other titles remain uncertain",
-        "summary": "Team Cherry announced the release date of the *Sea of Sorrow* expansion for *Hollow Knight: Silksong* via IGN France. November 2026 events, such as the UGC Bercy event for *Avengers: Doomsday* or the rumors of *GTA 6*, still lack official dates. Readers can plan for the expansion but should remain vigilant about other titles that have no confirmed schedule.",
+        "summary": "Team Cherry announced the release date of the *Sea of Sorrow* expansion for *Hollow Knight: Silksong* via IGN France. November 2026 events, such as the UGC Bercy event for *Avengers: Doomsday* or the *GTA 6* rumors, still lack official dates. Readers can plan for the expansion but should remain vigilant about other titles without confirmed schedules.",
         "verdict": "The available information confirms only the date for *Sea of Sorrow*; the other games mentioned do not yet have official dates.",
         "tip": "Check each publisher’s official statements for subsequent updates.",
         "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for full context.",
@@ -1776,37 +1870,37 @@
       "es": {
         "theme": "Calendario de lanzamientos de videojuegos 2026 y anuncios",
         "title": "Calendario 2026: expansión \"Sea of Sorrow\" confirmada, otros títulos siguen inciertos",
-        "summary": "Team Cherry anunció la fecha de lanzamiento de la expansión *Sea of Sorrow* de *Hollow Knight: Silksong* a través de IGN France. Los eventos de noviembre de 2026, como el de UGC Bercy para *Avengers: Doomsday* o las rumores de *GTA 6*, aún no tienen fechas oficiales. Los lectores pueden planificar la expansión, pero deben mantenerse alerta respecto a los demás títulos que no tienen calendario confirmado.",
-        "verdict": "La información disponible confirma únicamente la fecha de *Sea of Sorrow*; los demás juegos mencionados aún no disponen de fechas oficiales.",
+        "summary": "Team Cherry anunció la fecha de lanzamiento de la expansión *Sea of Sorrow* de *Hollow Knight: Silksong* a través de IGN France. Los eventos de noviembre de 2026, como el de UGC Bercy para *Avengers: Doomsday* o las rumores de *GTA 6*, aún no tienen fechas oficiales. Los lectores pueden planificar la expansión, pero deben mantenerse alerta respecto a otros títulos sin calendario confirmado.",
+        "verdict": "La información disponible confirma únicamente la fecha de *Sea of Sorrow*; los demás juegos mencionados aún no tienen fechas oficiales.",
         "tip": "Verifique los comunicados oficiales de cada editor para actualizaciones posteriores.",
         "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
         "audio_url": "audio/20261127T184455-14114cbd-es.mp3"
       },
       "de": {
         "theme": "Veröffentlichungsplan für Videospiele 2026 und Ankündigungen",
-        "title": "2026-Kalender: \"Sea of Sorrow\"-Erweiterung bestätigt, andere Titel bleiben unsicher",
-        "summary": "Team Cherry hat das Veröffentlichungsdatum der *Sea of Sorrow*-Erweiterung für *Hollow Knight: Silksong* über IGN France bekannt gegeben. Die Ereignisse im November 2026, wie die UGC Bercy-Veranstaltung für *Avengers: Doomsday* oder die Gerüchte zu *GTA 6*, haben noch keine offiziellen Termine. Leser können die Erweiterung planen, sollten aber bei den anderen Titeln, die keinen bestätigten Zeitplan haben, wachsam bleiben.",
-        "verdict": "Die verfügbaren Informationen bestätigen nur das Datum für *Sea of Sorrow*; die anderen genannten Spiele haben noch keine offiziellen Termine.",
+        "title": "Kalender 2026: \"Sea of Sorrow\"-Erweiterung bestätigt, andere Titel bleiben unsicher",
+        "summary": "Team Cherry hat das Veröffentlichungsdatum der *Sea of Sorrow*-Erweiterung für *Hollow Knight: Silksong* über IGN France bekannt gegeben. Die Ereignisse im November 2026, wie die UGC Bercy-Veranstaltung für *Avengers: Doomsday* oder die Gerüchte zu *GTA 6*, haben noch keine offiziellen Termine. Leser können die Erweiterung planen, sollten aber bei anderen Titeln ohne bestätigten Zeitplan wachsam bleiben.",
+        "verdict": "Die verfügbaren Informationen bestätigen ausschließlich das Datum für *Sea of Sorrow*; die anderen genannten Spiele haben noch keine offiziellen Termine.",
         "tip": "Überprüfen Sie die offiziellen Mitteilungen jedes Herausgebers für spätere Updates.",
         "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Konsultieren Sie die Links für den vollständigen Kontext.",
         "audio_url": "audio/20261127T184455-14114cbd-de.mp3"
       },
       "pt": {
-        "theme": "Calendário de lançamentos de jogos de vídeo 2026 e anúncios",
+        "theme": "Calendário de lançamentos de jogos 2026 e anúncios",
         "title": "Calendário 2026: expansão \"Sea of Sorrow\" confirmada, outros títulos permanecem incertos",
-        "summary": "Team Cherry anunciou a data de lançamento da expansão *Sea of Sorrow* de *Hollow Knight: Silksong* via IGN France. Os eventos de novembro de 2026, como o evento UGC Bercy para *Avengers: Doomsday* ou as boatos de *GTA 6*, ainda não têm datas oficiais. Os leitores podem planejar a expansão, mas devem permanecer vigilantes quanto aos outros títulos que não têm calendário confirmado.",
+        "summary": "Team Cherry anunciou a data de lançamento da expansão *Sea of Sorrow* de *Hollow Knight: Silksong* via IGN France. Os eventos de novembro de 2026, como o evento UGC Bercy para *Avengers: Doomsday* ou as boatos de *GTA 6*, ainda não têm datas oficiais. Os leitores podem planejar a expansão, mas devem permanecer vigilantes quanto a outros títulos sem calendário confirmado.",
         "verdict": "As informações disponíveis confirmam apenas a data de *Sea of Sorrow*; os outros jogos mencionados ainda não têm datas oficiais.",
-        "tip": "Verifique os comunicados oficiais de cada editor para atualizações subsequentes.",
+        "tip": "Verifique os comunicados oficiais de cada editor para atualizações posteriores.",
         "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
         "audio_url": "audio/20261127T184455-14114cbd-pt.mp3"
       },
       "ar": {
         "theme": "تقويم إصدارات ألعاب الفيديو 2026 والإعلانات",
-        "title": "تقويم 2026: تم تأكيد توسعة \"Sea of Sorrow\"، باقي العناوين غير مؤكدة",
+        "title": "تقويم 2026: تم تأكيد توسعة \"Sea of Sorrow\"، عناوين أخرى غير مؤكدة",
         "summary": "أعلنت شركة Team Cherry تاريخ إصدار توسعة *Sea of Sorrow* للعبة *Hollow Knight: Silksong* عبر IGN France. لا تزال أحداث نوفمبر 2026، مثل حدث UGC Bercy لـ *Avengers: Doomsday* أو شائعات *GTA 6*، بدون تواريخ رسمية. يمكن للقراء التخطيط للتوسعة، لكن يجب أن يظلوا يقظين بشأن العناوين الأخرى التي لا توجد لها جداول مؤكدة.",
         "verdict": "المعلومات المتاحة تؤكد فقط تاريخ *Sea of Sorrow*؛ الألعاب الأخرى المذكورة لا تزال بدون تواريخ رسمية.",
         "tip": "تحقق من البيانات الرسمية لكل ناشر للحصول على تحديثات لاحقة.",
-        "ai_notice": "المقال مكتوب بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261127T184455-14114cbd-ar.mp3"
       }
     }
@@ -1922,46 +2016,46 @@
     "translations": {
       "en": {
         "theme": "AI Technologies and Disruptive Innovations in Gaming",
-        "title": "Delta Force Invitationals and GTA 6: Two Announcements Raising Questions",
-        "summary": "The Delta Force Invitationals LAN championship starts this weekend in Sweden, promising huge in‑game rewards but without specifying their value, leaving players uncertain about the real economic impact. Meanwhile, Rockstar has removed certain weapons deemed \"too much\" from GTA 6, without detailing the selection criteria, raising doubts about the technical justification of these decisions. These two developments show how publishers adjust their content while keeping some details confidential.",
+        "title": "Delta Force Invitationals and GTA 6: Two Announcements Raising Questions",
+        "summary": "The Delta Force Invitationals LAN championship starts this weekend in Sweden, promising huge in‑game rewards but without specifying their value, leaving players uncertain about the real economic impact. Meanwhile, Rockstar has removed certain weapons deemed \"too much\" from GTA 6, without detailing the selection criteria, raising doubts about the technical justification of these decisions. These two developments show how publishers adjust their content while keeping some details confidential.",
         "verdict": "The information comes from two IGN France articles published on the same day. Precise details on prizes and selection criteria remain unknown.",
-        "tip": "Check the official statements from Delta Force and Rockstar for clarification on rewards and content decisions.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for the full context.",
+        "tip": "Check official statements from Delta Force and Rockstar for clarification on rewards and content decisions.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for full context.",
         "audio_url": "audio/20261126T184627-49f9eacb-en.mp3"
       },
       "es": {
         "theme": "Tecnologías de IA e innovaciones disruptivas en el gaming",
-        "title": "Delta Force Invitationals y GTA 6: dos anuncios que plantean preguntas",
-        "summary": "El campeonato LAN Delta Force Invitationals comienza este fin de semana en Suecia, prometiendo enormes recompensas en juego pero sin especificar su valor, lo que deja a los jugadores inciertos sobre el impacto económico real. Paralelamente, Rockstar ha retirado ciertas armas consideradas \"too much\" de GTA 6, sin detallar los criterios de selección, lo que plantea dudas sobre la justificación técnica de estas decisiones. Estos dos desarrollos muestran cómo los editores ajustan su contenido mientras mantienen algunos detalles confidenciales.",
-        "verdict": "La información proviene de dos artículos de IGN France publicados el mismo día. Los detalles precisos sobre los premios y los criterios de selección siguen siendo desconocidos.",
-        "tip": "Verifique los comunicados oficiales de Delta Force y Rockstar para obtener aclaraciones sobre las recompensas y las decisiones de contenido.",
+        "title": "Delta Force Invitationals y GTA 6: dos anuncios que plantean preguntas",
+        "summary": "El campeonato LAN Delta Force Invitationals comienza este fin de semana en Suecia, prometiendo enormes recompensas en juego pero sin especificar su valor, lo que deja a los jugadores inciertos sobre el impacto económico real. Paralelamente, Rockstar ha retirado ciertas armas consideradas \"too much\" de GTA 6, sin detallar los criterios de selección, lo que plantea dudas sobre la justificación técnica de estas decisiones. Estos dos desarrollos muestran cómo los editores ajustan su contenido mientras mantienen algunos detalles confidenciales.",
+        "verdict": "La información proviene de dos artículos de IGN France publicados el mismo día. Los detalles precisos sobre premios y criterios de selección siguen siendo desconocidos.",
+        "tip": "Verifique los comunicados oficiales de Delta Force y Rockstar para obtener aclaraciones sobre las recompensas y las decisiones de contenido.",
         "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
         "audio_url": "audio/20261126T184627-49f9eacb-es.mp3"
       },
       "de": {
         "theme": "KI-Technologien und disruptive Innovationen im Gaming",
-        "title": "Delta Force Invitationals und GTA 6: Zwei Ankündigungen, die Fragen aufwerfen",
-        "summary": "Die Delta Force Invitationals LAN-Meisterschaft beginnt dieses Wochenende in Schweden und verspricht enorme In‑Game-Belohnungen, gibt jedoch keine Angaben zu deren Wert, was die Spieler über die tatsächliche wirtschaftliche Wirkung unsicher macht. Gleichzeitig hat Rockstar bestimmte Waffen, die als \"too much\" eingestuft wurden, aus GTA 6 entfernt, ohne die Auswahlkriterien zu erläutern, was Zweifel an der technischen Rechtfertigung dieser Entscheidungen aufkommen lässt. Diese beiden Entwicklungen zeigen, wie Publisher ihre Inhalte anpassen, während sie einige Details vertraulich halten.",
-        "verdict": "Die Informationen stammen aus zwei IGN France‑Artikel, die am selben Tag veröffentlicht wurden. Präzise Details zu Preisen und Auswahlkriterien bleiben unbekannt.",
-        "tip": "Überprüfen Sie die offiziellen Mitteilungen von Delta Force und Rockstar, um Klarstellungen zu Belohnungen und Inhaltsentscheidungen zu erhalten.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Bitte beachten Sie die Links für den vollständigen Kontext.",
+        "title": "Delta Force Invitationals und GTA 6: Zwei Ankündigungen, die Fragen aufwerfen",
+        "summary": "Die LAN-Meisterschaft Delta Force Invitationals beginnt dieses Wochenende in Schweden und verspricht enorme In‑Game-Belohnungen, gibt jedoch keine Angaben zu deren Wert, was die Spieler über die tatsächliche wirtschaftliche Auswirkung unsicher macht. Gleichzeitig hat Rockstar bestimmte Waffen, die als \"too much\" gelten, aus GTA 6 entfernt, ohne die Auswahlkriterien zu erläutern, was Zweifel an der technischen Rechtfertigung dieser Entscheidungen aufkommen lässt. Diese beiden Entwicklungen zeigen, wie Publisher ihre Inhalte anpassen und gleichzeitig einige Details vertraulich halten.",
+        "verdict": "Die Informationen stammen aus zwei IGN France-Artikeln, die am selben Tag veröffentlicht wurden. Präzise Details zu Preisen und Auswahlkriterien bleiben unbekannt.",
+        "tip": "Überprüfen Sie die offiziellen Mitteilungen von Delta Force und Rockstar, um Klarstellungen zu Belohnungen und Inhaltsentscheidungen zu erhalten.",
+        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Bitte prüfen Sie die Links für den vollständigen Kontext.",
         "audio_url": "audio/20261126T184627-49f9eacb-de.mp3"
       },
       "pt": {
         "theme": "Tecnologias de IA e inovações disruptivas no gaming",
-        "title": "Delta Force Invitationals e GTA 6: duas anúncios que levantam questões",
-        "summary": "O campeonato LAN Delta Force Invitationals começa neste fim de semana na Suécia, prometendo enormes recompensas no jogo, mas sem especificar seu valor, deixando os jogadores incertos sobre o impacto econômico real. Paralelamente, a Rockstar retirou algumas armas consideradas \"too much\" de GTA 6, sem detalhar os critérios de seleção, levantando dúvidas sobre a justificativa técnica dessas decisões. Esses dois desenvolvimentos mostram como os editores ajustam seu conteúdo enquanto mantêm alguns detalhes confidenciais.",
+        "title": "Delta Force Invitationals e GTA 6: duas anúncios que levantam questões",
+        "summary": "O campeonato LAN Delta Force Invitationals começa neste fim de semana na Suécia, prometendo enormes recompensas no jogo, mas sem especificar seu valor, deixando os jogadores incertos sobre o impacto econômico real. Paralelamente, a Rockstar retirou algumas armas consideradas \"too much\" de GTA 6, sem detalhar os critérios de seleção, levantando dúvidas sobre a justificativa técnica dessas decisões. Esses dois desenvolvimentos mostram como os editores ajustam seu conteúdo enquanto mantêm alguns detalhes confidenciais.",
         "verdict": "As informações vêm de dois artigos da IGN France publicados no mesmo dia. Os detalhes precisos sobre prêmios e critérios de seleção permanecem desconhecidos.",
-        "tip": "Verifique os comunicados oficiais da Delta Force e da Rockstar para esclarecimentos sobre recompensas e decisões de conteúdo.",
+        "tip": "Verifique os comunicados oficiais da Delta Force e da Rockstar para esclarecimentos sobre recompensas e decisões de conteúdo.",
         "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
         "audio_url": "audio/20261126T184627-49f9eacb-pt.mp3"
       },
       "ar": {
-        "theme": "تكنولوجيا الذكاء الاصطناعي والابتكارات المدمرة في الألعاب",
-        "title": "دعوات Delta Force وGTA 6: إعلانان يثيران الأسئلة",
-        "summary": "يبدأ بطولة LAN Delta Force Invitationals هذا الأسبوع في السويد، مع وعد بجوائز ضخمة داخل اللعبة دون تحديد قيمتها، مما يترك اللاعبين غير متأكدين من الأثر الاقتصادي الحقيقي. في الوقت نفسه، أزالت Rockstar بعض الأسلحة التي اعتبرتها \"too much\" من GTA 6، دون توضيح معايير الاختيار، ما يثير الشكوك حول المبررات التقنية لهذه القرارات. تُظهر هاتان التطوران كيف يقوم الناشرون بضبط محتواهم مع الحفاظ على بعض التفاصيل سرية.",
+        "theme": "تكنولوجيات الذكاء الاصطناعي والابتكارات المدمرة في الألعاب",
+        "title": "ديلتا فورس إنفيتشونالز وGTA 6: إعلانان يثيران تساؤلات",
+        "summary": "يبدأ بطولة LAN ديلتا فورس إنفيتشونالز هذا الأسبوع في السويد، مع وعد بجوائز ضخمة داخل اللعبة دون تحديد قيمتها، مما يترك اللاعبين غير متأكدين من الأثر الاقتصادي الحقيقي. في الوقت نفسه، أزالت روكستار بعض الأسلحة التي اعتبرتها \"too much\" من GTA 6، دون توضيح معايير الاختيار، ما يثير شكوكًا حول المبررات التقنية لهذه القرارات. تُظهر هاتان التطوران كيف يضبط الناشرون محتواهم مع الحفاظ على بعض التفاصيل سرية.",
         "verdict": "المعلومات مأخوذة من مقالتين من IGN France منشورتين في نفس اليوم. تفاصيل الجوائز ومعايير الاختيار لا تزال غير معروفة.",
-        "tip": "تحقق من البيانات الرسمية لـ Delta Force وRockstar للحصول على توضيحات حول الجوائز وقرارات المحتوى.",
+        "tip": "تحقق من البيانات الرسمية لديلتا فورس وروكستار للحصول على تفاصيل حول الجوائز وقرارات المحتوى.",
         "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261126T184627-49f9eacb-ar.mp3"
       }
@@ -2010,7 +2104,7 @@
       "en": {
         "theme": "AI and Accessibility Technologies in Modern Gaming",
         "title": "Rockstar Tightens GTA 6 Protection, Take‑Two Cleans Up Portings",
-        "summary": "Rockstar has imposed a highly restrictive NDA for GTA 6, as reported by IGN France, without the publisher confirming the precise details. Meanwhile, Take‑Two appears to be removing unofficial PC versions of the game and has blocked a fan port on iPhone after a complaint. These actions demonstrate heightened vigilance over intellectual property, but the concrete impact on independent developers remains uncertain.",
+        "summary": "Rockstar has imposed a highly restrictive NDA for GTA 6, as reported by IGN France, without the publisher confirming the precise details. Meanwhile, Take‑Two appears to be pulling unofficial PC versions of the game and has blocked a fan port on iPhone after a complaint. These actions demonstrate heightened vigilance over intellectual property, but the concrete impact on independent developers remains uncertain.",
         "verdict": "The information comes solely from media sources IGN France; no official confirmation is available.",
         "tip": "Check Rockstar and Take‑Two’s official statements to confirm the scope of the NDA and the port removal decisions.",
         "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for full context.",
@@ -2019,7 +2113,7 @@
       "es": {
         "theme": "Tecnologías de IA y accesibilidad en el gaming moderno",
         "title": "Rockstar refuerza la protección de GTA 6, Take‑Two limpia los portajes",
-        "summary": "Rockstar ha impuesto un NDA muy restrictivo para GTA 6, según informa IGN France, sin que el editor confirme los detalles precisos. Paralelamente, Take‑Two parece retirar las versiones PC no oficiales del juego y ha bloqueado un portaje de fan en iPhone tras una denuncia. Estas acciones muestran una mayor vigilancia sobre la propiedad intelectual, pero el impacto concreto en los desarrolladores independientes sigue siendo incierto.",
+        "summary": "Rockstar ha impuesto un NDA muy restrictivo para GTA 6, según informa IGN France, sin que el editor confirme los detalles precisos. Paralelamente, Take‑Two parece retirar las versiones PC no oficiales del juego y ha bloqueado un port de fan en iPhone tras una denuncia. Estas acciones muestran una mayor vigilancia sobre la propiedad intelectual, pero el impacto concreto en los desarrolladores independientes sigue siendo incierto.",
         "verdict": "La información proviene únicamente de fuentes mediáticas IGN France; no hay confirmación oficial disponible.",
         "tip": "Verifique los comunicados oficiales de Rockstar y Take‑Two para confirmar el alcance del NDA y las decisiones de retiro de portajes.",
         "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
@@ -2027,7 +2121,7 @@
       },
       "de": {
         "theme": "KI- und Barrierefreiheitstechnologien im modernen Gaming",
-        "title": "Rockstar stärkt GTA 6-Schutz, Take‑Two räumt Portierungen auf",
+        "title": "Rockstar verstärkt den Schutz von GTA 6, Take‑Two räumt Portierungen auf",
         "summary": "Rockstar hat ein sehr restriktives NDA für GTA 6 eingeführt, wie IGN France berichtet, ohne dass der Verlag die genauen Details bestätigt. Gleichzeitig scheint Take‑Two die nicht offiziellen PC-Versionen des Spiels zu entfernen und hat ein Fan‑Port auf dem iPhone nach einer Beschwerde blockiert. Diese Maßnahmen zeigen eine verstärkte Wachsamkeit gegenüber geistigem Eigentum, aber die konkrete Auswirkung auf unabhängige Entwickler bleibt ungewiss.",
         "verdict": "Die Informationen stammen ausschließlich aus Medienquellen IGN France; es gibt keine offizielle Bestätigung.",
         "tip": "Überprüfen Sie die offiziellen Mitteilungen von Rockstar und Take‑Two, um den Umfang des NDAs und die Entscheidungen zur Entfernung von Portierungen zu bestätigen.",
@@ -2037,19 +2131,19 @@
       "pt": {
         "theme": "Tecnologias de IA e acessibilidade no gaming moderno",
         "title": "Rockstar reforça proteção de GTA 6, Take‑Two limpa portagens",
-        "summary": "Rockstar impôs um NDA altamente restritivo para GTA 6, conforme relatado pela IGN France, sem que o editor confirmasse os detalhes precisos. Paralelamente, a Take‑Two parece estar retirando versões PC não oficiais do jogo e bloqueou um port de fã no iPhone após uma denúncia. Essas ações demonstram maior vigilância sobre propriedade intelectual, mas o impacto concreto nos desenvolvedores independentes permanece incerto.",
+        "summary": "Rockstar impôs um NDA altamente restritivo para GTA 6, conforme relatado pela IGN France, sem que o editor confirmasse os detalhes precisos. Paralelamente, a Take‑Two parece estar retirando versões PC não oficiais do jogo e bloqueou um port de fã no iPhone após uma denúncia. Essas ações demonstram maior vigilância sobre propriedade intelectual, mas o impacto concreto sobre desenvolvedores independentes permanece incerto.",
         "verdict": "As informações vêm apenas de fontes de mídia IGN France; não há confirmação oficial disponível.",
-        "tip": "Verifique os comunicados oficiais da Rockstar e Take‑Two para confirmar o escopo do NDA e as decisões de remoção de portagens.",
+        "tip": "Verifique os comunicados oficiais da Rockstar e da Take‑Two para confirmar o escopo do NDA e as decisões de remoção de portagens.",
         "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
         "audio_url": "audio/20261125T184141-55d5bcf7-pt.mp3"
       },
       "ar": {
         "theme": "تكنولوجيات الذكاء الاصطناعي وإمكانية الوصول في الألعاب الحديثة",
         "title": "روكستار تعزز حماية GTA 6، تايك-تو تنظف التصديرات",
-        "summary": "فرضت روكستار NDA صارمًا للغاية على GTA 6، كما أبلغت IGN France، دون أن يؤكد الناشر التفاصيل الدقيقة. في الوقت نفسه، يبدو أن تايك-تو تقوم بإزالة الإصدارات غير الرسمية للكمبيوتر الشخصي للعبة وقد حظرت نسخة طرفية على iPhone بعد شكوى. تُظهر هذه الإجراءات حذرًا متزايدًا بشأن الملكية الفكرية، لكن الأثر الفعلي على المطورين المستقلين لا يزال غير مؤكد.",
+        "summary": "فرضت روكستار اتفاقية عدم إفشاء صارمة للغاية على GTA 6، كما أبلغت IGN France، دون أن يؤكد الناشر التفاصيل الدقيقة. في الوقت نفسه، يبدو أن تايك-تو تقوم بسحب الإصدارات غير الرسمية للكمبيوتر الشخصي للعبة وقد حظرت نسخة طرفية على iPhone بعد شكوى. تُظهر هذه الإجراءات حذرًا متزايدًا بشأن الملكية الفكرية، لكن الأثر الفعلي على المطورين المستقلين لا يزال غير مؤكد.",
         "verdict": "المعلومات تأتي فقط من مصادر إعلامية IGN France؛ لا توجد تأكيدات رسمية متاحة.",
-        "tip": "تحقق من البيانات الرسمية لروكستار وتايك-تو لتأكيد نطاق NDA وقرارات إزالة التصديرات.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "tip": "تحقق من البيانات الرسمية لروكستار وتايك-تو لتأكيد نطاق اتفاقية عدم الإفشاء وقرارات سحب التصديرات.",
+        "ai_notice": "المقال مكتوب بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261125T184141-55d5bcf7-ar.mp3"
       }
     }
