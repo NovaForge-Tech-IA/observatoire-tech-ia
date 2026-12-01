@@ -239,12 +239,9 @@ __marimo__/
 .ssh/
 credentials.json
 service-account*.json
-
-# Secrets locaux et données de développement
+# Zyveriq — Secrets locaux Worker, leurres de test et sauvegardes SQL
 .dev.vars
 **/.dev.vars
-
-# Fichiers internes de forge et bases de données locales
 forgekit/decoys/
 *.sql
 !worker/migrations/*.sql
