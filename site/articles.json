@@ -1,5 +1,73 @@
 [
   {
+    "id": "20261202T194705-e7d671b7",
+    "date": "2026-12-02T19:47+00:00",
+    "theme": "Call of Duty: Modern Warfare 4 — suivi après lancement (23 octobre 2026)",
+    "title": "Call of Duty: Modern Warfare 4 : détails chiffrés non confirmés",
+    "summary": "Les sources consultées mentionnent Call of Duty: Modern Warfare 4, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
+    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
+    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
+    "sources": [
+      {
+        "title": "La saison 1 Reloaded de Call of Duty: Modern Warfare 4 arrive le 2 décembre",
+        "publisher": "nofrag.com",
+        "domain": "nofrag.com",
+        "published": "Tue, 01 Dec 2026 11:45:00 GMT",
+        "description": "La mise à jour de mi-saison du dernier Call of Duty en date, Modern Warfare 4, arrivera demain, le 2 décembre, vers 18 h, heure française. Elle apportera deux ...",
+        "url": "https://nofrag.com/la-saison-1-reloaded-de-call-of-duty-modern-warfare-4-arrive-le-2-decembre/",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Call of Duty: Modern Warfare 4 — post-launch follow-up (October 23, 2026)",
+        "title": "Call of Duty: Modern Warfare 4: Unconfirmed Numerical Details",
+        "summary": "Sources consulted mention Call of Duty: Modern Warfare 4, but they do not provide enough information to confirm the advanced numerical specifications. Performance, compatibility, and technical specifications should be verified in official documentation.",
+        "verdict": "The detailed figures and specifications are not established by the consulted sources.",
+        "tip": "Check official announcements and technical sheets before relying on precise numbers.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for the full context.",
+        "audio_url": "audio/20261202T194705-e7d671b7-en.mp3"
+      },
+      "es": {
+        "theme": "Call of Duty: Modern Warfare 4 — seguimiento post-lanzamiento (23 de octubre de 2026)",
+        "title": "Call of Duty: Modern Warfare 4: Detalles numéricos no confirmados",
+        "summary": "Las fuentes consultadas mencionan Call of Duty: Modern Warfare 4, pero no proporcionan suficientes elementos para confirmar las especificaciones numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en los documentos oficiales.",
+        "verdict": "Los números y especificaciones detalladas no están establecidos por las fuentes consultadas.",
+        "tip": "Consulte los anuncios y fichas técnicas oficiales antes de confiar en cifras precisas.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261202T194705-e7d671b7-es.mp3"
+      },
+      "de": {
+        "theme": "Call of Duty: Modern Warfare 4 — Nachverfolgung nach dem Launch (23. Oktober 2026)",
+        "title": "Call of Duty: Modern Warfare 4: Nicht bestätigte Zahlenangaben",
+        "summary": "Die konsultierten Quellen erwähnen Call of Duty: Modern Warfare 4, liefern jedoch nicht genügend Informationen, um die fortgeschrittenen numerischen Spezifikationen zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in den offiziellen Unterlagen überprüft werden.",
+        "verdict": "Die detaillierten Zahlen und Spezifikationen sind von den konsultierten Quellen nicht festgelegt.",
+        "tip": "Überprüfen Sie die offiziellen Ankündigungen und technischen Datenblätter, bevor Sie sich auf genaue Zahlen verlassen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Bitte prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261202T194705-e7d671b7-de.mp3"
+      },
+      "pt": {
+        "theme": "Call of Duty: Modern Warfare 4 — acompanhamento pós-lançamento (23 de outubro de 2026)",
+        "title": "Call of Duty: Modern Warfare 4: Detalhes numéricos não confirmados",
+        "summary": "As fontes consultadas mencionam Call of Duty: Modern Warfare 4, mas não fornecem elementos suficientes para confirmar as especificações numéricas avançadas. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nos documentos oficiais.",
+        "verdict": "Os números e especificações detalhadas não são estabelecidos pelas fontes consultadas.",
+        "tip": "Consulte os anúncios e fichas técnicas oficiais antes de confiar em números precisos.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261202T194705-e7d671b7-pt.mp3"
+      },
+      "ar": {
+        "theme": "Call of Duty: Modern Warfare 4 — المتابعة بعد الإطلاق (23 أكتوبر 2026)",
+        "title": "Call of Duty: Modern Warfare 4: تفاصيل رقمية غير مؤكدة",
+        "summary": "المصادر التي تم استشارةها تشير إلى Call of Duty: Modern Warfare 4، لكنها لا توفر ما يكفي من العناصر لتأكيد المواصفات الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الوثائق الرسمية.",
+        "verdict": "الأرقام والمواصفات المفصلة غير معتمدة من قبل المصادر التي تم استشارتها.",
+        "tip": "راجع الإعلانات والملفات التقنية الرسمية قبل الاعتماد على أرقام دقيقة.",
+        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل."
+      }
+    },
+    "audio_url": "audio/20261202T194705-e7d671b7.mp3"
+  },
+  {
     "id": "20261202T110741-df88a7d2",
     "date": "2026-12-02T11:07+00:00",
     "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
@@ -2089,93 +2157,6 @@
         "tip": "تحقق من البيانات الرسمية لديلتا فورس وروكستار للحصول على توضيحات حول الجوائز وقرارات المحتوى.",
         "ai_notice": "المقال مكتوب بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261126T184627-49f9eacb-ar.mp3"
-      }
-    }
-  },
-  {
-    "id": "20261125T184141-55d5bcf7",
-    "date": "2026-11-25T18:41+00:00",
-    "theme": "Technologies d'IA et d'accessibilité dans le gaming moderne",
-    "title": "Rockstar renforce la protection de GTA 6, Take‑Two nettoie les portages",
-    "summary": "Rockstar a imposé un NDA très restrictif pour GTA 6, comme le rapporte IGN France, sans que les détails précis soient confirmés par l’éditeur. Parallèlement, Take‑Two semble retirer les versions PC non officielles du jeu et a bloqué un fan‑portage sur iPhone après une plainte. Ces actions montrent une vigilance accrue sur la propriété intellectuelle, mais l’impact concret sur les développeurs indépendants reste incertain.",
-    "verdict": "Les informations proviennent uniquement de sources médiatiques IGN France ; aucune confirmation officielle n’est disponible.",
-    "tip": "Vérifier les communiqués officiels de Rockstar et Take‑Two pour confirmer la portée du NDA et les décisions de retrait des portages.",
-    "sources": [
-      {
-        "title": "« Incroyablement secret » - Une actrice de GTA 6 dévoile des détails de « l'énorme » NDA de Rockstar",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Wed, 25 Nov 2026 18:00:35 +0000",
-        "description": "« Avez-vous déjà signé des documents pour acheter une maison ? »",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94270/incroyablement-secret-une-actrice-de-gta-6-devoile-des-details-de-lenorme-nda-de-rockstar",
-        "source_type": "media"
-      },
-      {
-        "title": "Take-Two semble en plein nettoyage de portage PC de GTA 6, tandis que les vibecoders font la course à première place",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Wed, 25 Nov 2026 17:55:57 +0000",
-        "description": "Ca travaille dur.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94276/take-two-semble-en-plein-nettoyage-de-portage-pc-de-gta-6-tandis-que-les-vibecoders-font-la-course-a",
-        "source_type": "media"
-      },
-      {
-        "title": "Un portage de fan de GTA 5 sur iPhone s'arrête net après une plainte de Take-Two",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Wed, 25 Nov 2026 17:47:17 +0000",
-        "description": "Grillé.",
-        "url": "https://fr.ign.com/grand-theft-auto-v/94274/un-portage-de-fan-de-gta-5-sur-iphone-sarrete-net-apres-une-plainte-de-take-two",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261125T184141-55d5bcf7.mp3",
-    "translations": {
-      "en": {
-        "theme": "AI Technologies and Accessibility in Modern Gaming",
-        "title": "Rockstar Tightens GTA 6 Protection, Take‑Two Cleans Up Portings",
-        "summary": "Rockstar has imposed a highly restrictive NDA for GTA 6, as reported by IGN France, without the publisher confirming the precise details. Meanwhile, Take‑Two appears to be removing unofficial PC versions of the game and has blocked a fan port on iPhone after a complaint. These actions demonstrate heightened vigilance over intellectual property, but the concrete impact on independent developers remains uncertain.",
-        "verdict": "The information comes solely from media sources IGN France; no official confirmation is available.",
-        "tip": "Check Rockstar and Take‑Two’s official statements to confirm the scope of the NDA and the port removal decisions.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for full context.",
-        "audio_url": "audio/20261125T184141-55d5bcf7-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnologías de IA y accesibilidad en el gaming moderno",
-        "title": "Rockstar refuerza la protección de GTA 6, Take‑Two limpia los portajes",
-        "summary": "Rockstar ha impuesto un NDA muy restrictivo para GTA 6, según informa IGN France, sin que el editor confirme los detalles precisos. Paralelamente, Take‑Two parece retirar las versiones PC no oficiales del juego y ha bloqueado un portaje de fan en iPhone tras una queja. Estas acciones muestran una mayor vigilancia sobre la propiedad intelectual, pero el impacto concreto en los desarrolladores independientes sigue siendo incierto.",
-        "verdict": "La información proviene únicamente de fuentes mediáticas IGN France; no hay confirmación oficial disponible.",
-        "tip": "Verifique los comunicados oficiales de Rockstar y Take‑Two para confirmar el alcance del NDA y las decisiones de retiro de portajes.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261125T184141-55d5bcf7-es.mp3"
-      },
-      "de": {
-        "theme": "KI-Technologien und Barrierefreiheit im modernen Gaming",
-        "title": "Rockstar verstärkt den Schutz von GTA 6, Take‑Two räumt Portierungen auf",
-        "summary": "Rockstar hat ein sehr restriktives NDA für GTA 6 eingeführt, wie IGN France berichtet, ohne dass der Verlag die genauen Details bestätigt. Gleichzeitig scheint Take‑Two die nicht offiziellen PC-Versionen des Spiels zu entfernen und hat ein Fan‑Port auf dem iPhone nach einer Beschwerde blockiert. Diese Maßnahmen zeigen eine verstärkte Wachsamkeit gegenüber geistigem Eigentum, aber die konkreten Auswirkungen auf unabhängige Entwickler bleiben ungewiss.",
-        "verdict": "Die Informationen stammen ausschließlich aus Medienquellen IGN France; es gibt keine offizielle Bestätigung.",
-        "tip": "Überprüfen Sie die offiziellen Mitteilungen von Rockstar und Take‑Two, um den Umfang des NDAs und die Entscheidungen zur Entfernung von Portierungen zu bestätigen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Bitte prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261125T184141-55d5bcf7-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologias de IA e acessibilidade no gaming moderno",
-        "title": "Rockstar reforça proteção de GTA 6, Take‑Two limpa portagens",
-        "summary": "Rockstar impôs um NDA muito restritivo para GTA 6, conforme relatado pela IGN France, sem que o editor confirmasse os detalhes precisos. Paralelamente, a Take‑Two parece estar retirando as versões PC não oficiais do jogo e bloqueou um port de fã no iPhone após uma reclamação. Essas ações demonstram maior vigilância sobre propriedade intelectual, mas o impacto concreto sobre desenvolvedores independentes permanece incerto.",
-        "verdict": "As informações vêm apenas de fontes de mídia IGN France; não há confirmação oficial disponível.",
-        "tip": "Verifique os comunicados oficiais da Rockstar e da Take‑Two para confirmar o escopo do NDA e as decisões de remoção de portagens.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261125T184141-55d5bcf7-pt.mp3"
-      },
-      "ar": {
-        "theme": "تكنولوجيات الذكاء الاصطناعي وإمكانية الوصول في الألعاب الحديثة",
-        "title": "روكستار تعزز حماية GTA 6، تايك-تو تنظف التصديرات",
-        "summary": "فرضت روكستار اتفاقية عدم الإفشاء (NDA) صارمة للغاية على GTA 6، كما ذكرت IGN France، دون أن يؤكد الناشر التفاصيل الدقيقة. في الوقت نفسه، يبدو أن تايك-تو تقوم بإزالة الإصدارات غير الرسمية للعبة على الكمبيوتر الشخصي وقد حظرت نسخة طرفية على iPhone بعد شكوى. تُظهر هذه الإجراءات حذرًا متزايدًا بشأن الملكية الفكرية، لكن الأثر الفعلي على المطورين المستقلين لا يزال غير مؤكد.",
-        "verdict": "المعلومات تأتي فقط من مصادر إعلامية IGN France؛ لا توجد تأكيدات رسمية متاحة.",
-        "tip": "تحقق من البيانات الرسمية لروكستار وتايك-تو لتأكيد نطاق NDA وقرارات إزالة التصديرات.",
-        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261125T184141-55d5bcf7-ar.mp3"
       }
     }
   }

@@ -618,3 +618,7 @@ Sources : https://fr.ign.com/geekstyle/94406/monnaie-de-paris-la-collection-batm
 [2026-12-02T11:07+00:00] Technologie, IA et jeux vidéo — veille générale de secours — Marvel’s Blade et Skyblivion : deux projets en attente de confirmation
 Les développeurs d’Arkane Lyon ont évoqué la possibilité d’une sortie prochaine de Marvel’s Blade sur Xbox, mais aucune annonce officielle n’a encore été faite. Parallèlement, le mod Skyblivion, après 14 ans de développement, devrait être prêt début 2027, selon une déclaration de l’équipe, bien que la date exacte dépende d’une prochaine présentation. Ces informations proviennent d’articles IGN France, sans confirmation directe de l’éditeur.
 Sources : https://fr.ign.com/blade/94421/lespoir-renait-pour-le-jeu-marvels-blade-darkane-lyon-xbox-serait-sur-le-point-de-conclure-un-accord ; https://fr.ign.com/the-elder-scrolls-iv-oblivion/94411/apres-plusieurs-reports-et-14-ans-de-developpement-lequipe-de-skyblivion-declare-que-le-mod-sera-pre
+
+[2026-12-02T19:47+00:00] Call of Duty: Modern Warfare 4 — suivi après lancement (23 octobre 2026) — Call of Duty: Modern Warfare 4 : détails chiffrés non confirmés
+Les sources consultées mentionnent Call of Duty: Modern Warfare 4, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.
+Sources : https://nofrag.com/la-saison-1-reloaded-de-call-of-duty-modern-warfare-4-arrive-le-2-decembre/
