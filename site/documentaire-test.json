@@ -1,188 +1,188 @@
 {
-  "created_at": "2026-12-01T12:20:54.514043+00:00",
-  "expires_at": "2026-12-31T12:20:54.514043+00:00",
-  "audio_file": "documentaire-test-20261201T122054Z.mp3",
-  "video_file": "documentaire-test-20261201T122054Z.mp4",
-  "archive_file": "documentaire-test-20261201T122054Z.md",
+  "created_at": "2026-12-02T12:18:07.354742+00:00",
+  "expires_at": "2027-01-01T12:18:07.354742+00:00",
+  "audio_file": "documentaire-test-20261202T121807Z.mp3",
+  "video_file": "documentaire-test-20261202T121807Z.mp4",
+  "archive_file": "documentaire-test-20261202T121807Z.md",
   "title": "Les actualités Tech & Gaming : quatre dossiers à vérifier",
   "retention_days": 30,
   "translations": {
     "en": {
       "name": "English",
-      "audio": "documentaire-en-20261201T122054Z.mp3",
-      "video": "documentaire-en-20261201T122054Z.mp4",
-      "subtitles": "documentaire-en-20261201T122054Z.vtt",
+      "audio": "documentaire-en-20261202T121807Z.mp3",
+      "video": "documentaire-en-20261202T121807Z.mp4",
+      "subtitles": "documentaire-en-20261202T121807Z.vtt",
       "text": {
-        "title": "Tech & Gaming News: Four Files to Verify",
-        "intro": "This documentary compiles four recent files already published by the Observatory. The summaries, verdicts, and advice are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain indicated.",
+        "title": "Tech & Gaming News: Four Stories to Verify",
+        "intro": "This documentary compiles four recent dossiers already published by the Observatory. The summaries, verdicts and tips are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain noted.",
         "chapters": [
           {
+            "title": "Marvel’s Blade and Skyblivion: Two Projects Awaiting Confirmation",
+            "summary": "Arkane Lyon developers mentioned the possibility of a forthcoming release of Marvel’s Blade on Xbox, but no official announcement has yet been made. Meanwhile, the Skyblivion mod, after 14 years of development, is expected to be ready in early 2027, according to a statement from the team, although the exact date depends on a forthcoming presentation. This information comes from IGN France articles, with no direct confirmation from the publisher.",
+            "verdict": "Both projects remain speculative; no official confirmation has been published by the publishers.",
+            "tip": "Watch for official statements from Arkane Lyon and the Skyblivion team for precise updates."
+          },
+          {
             "title": "Technology Watch: Sources to Consult",
-            "summary": "The consulted feeds provided links to publications on technology, artificial intelligence, and video games. This backup summary does not confirm any announcement, date, availability, price, or specific feature: the detailed items must be verified directly in the original articles. This selection serves as a documentary entry point and does not replace reading the sources.",
-            "verdict": "The links are available, but no specific announcement is validated by this summary.",
+            "summary": "The consulted feeds provided links to publications on technology, artificial intelligence and video games. This backup summary does not confirm any announcement, date, availability, price or specific feature: the detailed items must be verified directly in the original articles. This selection serves as a documentary entry point and does not replace reading the sources.",
+            "verdict": "The links are available, but no precise announcement is validated by this summary.",
             "tip": "Open the original articles and verify each important piece of information in its primary source."
           },
           {
+            "title": "Unity Shows Limits of Its VR and LiDAR Tools",
+            "summary": "Unity illustrates how its engine allows creating immersive VR experiences without restricting player freedom, as in the Eddie & I project, while highlighting that large-scale adoption remains uncertain. The same engine is used to simulate the placement of LiDAR sensors before installation, offering a notable time saving, but its effectiveness in complex environments is not yet confirmed. Developers can therefore enjoy these features while remaining vigilant about their real scope.",
+            "verdict": "Sources indicate that Unity offers VR and LiDAR simulation tools, but large-scale effectiveness and performance in complex scenarios remain to be verified.",
+            "tip": "To delve deeper, consult Unity articles on Eddie & I and Outsight, then test the simulations in your own pipeline."
+          },
+          {
             "title": "Artificial Intelligence News: Insufficient Details in Sources",
-            "summary": "The retrieved results indicate news related to Artificial Intelligence News, but the available excerpts mainly reproduce titles and do not provide enough elements to confirm the scope, effects, or modalities of the announcement. Consult the original article and the organization's press release before retaining details.",
-            "verdict": "The retrieved excerpts are insufficient to confirm the details.",
+            "summary": "The retrieved results signal news related to Artificial Intelligence News, but the available excerpts mainly reproduce titles and do not provide enough elements to confirm the scope, effects or modalities of the announcement. Consult the original article and the organization's press release before retaining details.",
+            "verdict": "The retrieved excerpts are insufficient to confirm details.",
             "tip": "Read the original article and look for an official press release before sharing the information."
-          },
-          {
-            "title": "Rockstar Removes GTA 6 FPS Bug, Impact Still Uncertain",
-            "summary": "Rockstar recently removed a bug that allowed players to switch to an FPS view in GTA 6, a decision that was not universally welcomed. The same day, IGN France reported that unpredictable weather conditions complicate the piloting of airborne vehicles in the game, although details remain vague. Players wonder if these changes will truly affect the overall experience, while developers have not yet clarified the reasons for the removal.",
-            "verdict": "The consulted sources do not confirm the concrete impact of these changes on the community, but indicate some controversy.",
-            "tip": "Check Rockstar's official updates for more clarity on the reasons for the bug removal and the effects of the weather conditions."
-          },
-          {
-            "title": "GTA 6: Update 01.003.000 Without Patch Note, Fashion Questioned",
-            "summary": "The latest update for GTA 6, number 01.003.000, is available but the patch note has not yet been published, making it difficult to assess the impact of the adjustments. Additionally, a critique of the game's \"fashion\" scene highlights representation issues, without specifying whether these elements will influence future trends of the title. Readers can therefore follow the evolution of these elements while staying alert to upcoming official statements.",
-            "verdict": "The consulted sources do not confirm the presence of a detailed patch note nor the concrete impact of the fashion critiques, leaving uncertainty.",
-            "tip": "Monitor Rockstar's upcoming releases for the complete patch note and responses to the fashion scene critiques."
           }
         ]
       }
     },
     "es": {
       "name": "Español",
-      "audio": "documentaire-es-20261201T122054Z.mp3",
-      "video": "documentaire-es-20261201T122054Z.mp4",
-      "subtitles": "documentaire-es-20261201T122054Z.vtt",
+      "audio": "documentaire-es-20261202T121807Z.mp3",
+      "video": "documentaire-es-20261202T121807Z.mp4",
+      "subtitles": "documentaire-es-20261202T121807Z.vtt",
       "text": {
-        "title": "Noticias de Tecnología y Juegos: cuatro archivos a verificar",
-        "intro": "Este documental compila cuatro archivos recientes ya publicados por el Observatorio. Los resúmenes, veredictos y consejos se repiten sin añadir nuevos hechos. Los enlaces permiten consultar las fuentes originales y las incertidumbres permanecen señaladas.",
+        "title": "Noticias de Tecnología y Juegos: cuatro dossiers a verificar",
+        "intro": "Este documental compila cuatro dossiers recientes ya publicados por el Observatorio. Los resúmenes, veredictos y consejos se repiten sin añadir nuevos hechos. Los enlaces permiten consultar las fuentes originales y las incertidumbres siguen señaladas.",
         "chapters": [
+          {
+            "title": "Marvel’s Blade y Skyblivion: dos proyectos en espera de confirmación",
+            "summary": "Los desarrolladores de Arkane Lyon han mencionado la posibilidad de una próxima salida de Marvel’s Blade en Xbox, pero aún no se ha hecho un anuncio oficial. Paralelamente, el mod Skyblivion, después de 14 años de desarrollo, debería estar listo a principios de 2027, según una declaración del equipo, aunque la fecha exacta depende de una próxima presentación. Esta información proviene de artículos IGN France, sin confirmación directa del editor.",
+            "verdict": "Los dos proyectos siguen en fase de especulación; no se ha publicado ninguna confirmación oficial por parte de los editores.",
+            "tip": "Observa los comunicados oficiales de Arkane Lyon y del equipo Skyblivion para actualizaciones precisas."
+          },
           {
             "title": "Vigilancia tecnológica: fuentes a consultar",
             "summary": "Los flujos consultados proporcionaron enlaces a publicaciones sobre tecnología, inteligencia artificial y videojuegos. Este resumen de respaldo no confirma ninguna anuncio, fecha, disponibilidad, precio o característica precisa: los elementos detallados deben verificarse directamente en los artículos originales. Esta selección sirve como punto de entrada documental y no reemplaza la lectura de las fuentes.",
-            "verdict": "Los enlaces están disponibles, pero ninguna anuncio preciso está validado por este resumen.",
-            "tip": "Abrir los artículos originales y verificar cada información importante en su fuente primaria."
+            "verdict": "Los enlaces están disponibles, pero no se ha validado ninguna anuncio precisa por este resumen.",
+            "tip": "Abre los artículos originales y verifica cada información importante en su fuente primaria."
+          },
+          {
+            "title": "Unity muestra los límites de sus herramientas VR y LiDAR",
+            "summary": "Unity ilustra cómo su motor permite crear experiencias VR inmersivas sin restringir la libertad del jugador, como en el proyecto Eddie & I, mientras destaca que la adopción a gran escala sigue siendo incierta. El mismo motor se utiliza para simular la colocación de sensores LiDAR antes de la instalación, ofreciendo un ahorro de tiempo notable, pero su eficacia en entornos complejos aún no está confirmada. Los desarrolladores pueden aprovechar estas funcionalidades mientras permanecen vigilantes respecto a su alcance real.",
+            "verdict": "Las fuentes indican que Unity ofrece herramientas VR y de simulación LiDAR, pero la eficacia a gran escala y en escenarios complejos sigue por verificar.",
+            "tip": "Para profundizar, consulta los artículos de Unity sobre Eddie & I y Outsight, y luego prueba las simulaciones en tu propio pipeline."
           },
           {
             "title": "Noticias de inteligencia artificial: detalles insuficientes en las fuentes",
-            "summary": "Los resultados recuperados indican una noticia relacionada con Noticias de inteligencia artificial, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización concerniente antes de retener detalles.",
+            "summary": "Los resultados recuperados indican una noticia relacionada con Noticias de inteligencia artificial, pero los fragmentos disponibles citan principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulta el artículo original y el comunicado de la organización correspondiente antes de retener detalles.",
             "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
-            "tip": "Leer el artículo original y buscar un comunicado oficial antes de compartir la información."
-          },
-          {
-            "title": "Rockstar elimina el bug FPS de GTA 6, pero el impacto sigue incierto",
-            "summary": "Rockstar recientemente retiró un bug que permitía a los jugadores pasar a una vista FPS en GTA 6, una decisión que no fue recibida de manera unánime. El mismo día, IGN France informó que condiciones meteorológicas impredecibles complican la conducción de vehículos aéreos en el juego, aunque los detalles siguen siendo confusos. Los jugadores se preguntan si estos cambios afectarán realmente la experiencia global, mientras que los desarrolladores aún no han especificado las razones de la eliminación.",
-            "verdict": "Las fuentes consultadas no confirman el impacto concreto de estas modificaciones en la comunidad, pero indican cierta controversia.",
-            "tip": "Verifique las actualizaciones oficiales de Rockstar para mayor claridad sobre las razones de la eliminación del bug y los efectos de las condiciones meteorológicas."
-          },
-          {
-            "title": "GTA 6: actualización 01.003.000 sin nota de parche, moda bajo cuestionamiento",
-            "summary": "La última actualización de GTA 6, número 01.003.000, está disponible pero la nota de parche aún no se ha publicado, lo que dificulta evaluar el impacto de los ajustes. Además, una crítica de la escena \"fashion\" del juego señala problemas de representación, sin especificar si estos elementos influirán en las tendencias futuras del título. Los lectores pueden seguir la evolución de estos elementos mientras permanecen atentos a los próximos comunicados oficiales.",
-            "verdict": "Las fuentes consultadas no confirman la presencia de una nota de parche detallada ni el impacto concreto de las críticas de moda, dejando espacio a la incertidumbre.",
-            "tip": "Supervise las próximas publicaciones de Rockstar para obtener la nota de parche completa y las respuestas a las críticas de la escena fashion."
+            "tip": "Lee el artículo original y busca un comunicado oficial antes de compartir la información."
           }
         ]
       }
     },
     "de": {
       "name": "Deutsch",
-      "audio": "documentaire-de-20261201T122054Z.mp3",
-      "video": "documentaire-de-20261201T122054Z.mp4",
-      "subtitles": "documentaire-de-20261201T122054Z.vtt",
+      "audio": "documentaire-de-20261202T121807Z.mp3",
+      "video": "documentaire-de-20261202T121807Z.mp4",
+      "subtitles": "documentaire-de-20261202T121807Z.vtt",
       "text": {
-        "title": "Tech & Gaming Nachrichten: vier zu prüfende Fälle",
-        "intro": "Dieser Dokumentarfilm fasst vier aktuelle Fälle zusammen, die bereits vom Observatorium veröffentlicht wurden. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten übernommen. Die Links ermöglichen die Konsultation der Originalquellen, und Unsicherheiten bleiben gekennzeichnet.",
+        "title": "Tech & Gaming Nachrichten: vier Fälle zu prüfen",
+        "intro": "Dieses Dokument sammelt vier aktuelle Fälle, die bereits vom Observatorium veröffentlicht wurden. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten wiedergegeben. Die Links ermöglichen die Konsultation der Originalquellen, und Unsicherheiten bleiben gekennzeichnet.",
         "chapters": [
           {
+            "title": "Marvel’s Blade und Skyblivion: zwei Projekte in Bestätigungswarten",
+            "summary": "Die Entwickler von Arkane Lyon erwähnten die Möglichkeit einer kommenden Veröffentlichung von Marvel’s Blade auf Xbox, jedoch wurde noch keine offizielle Ankündigung gemacht. Parallel dazu soll das Mod Skyblivion, nach 14 Jahren Entwicklung, Anfang 2027 fertig sein, laut einer Aussage des Teams, wobei das genaue Datum von einer kommenden Präsentation abhängt. Diese Informationen stammen von IGN France, ohne direkte Bestätigung des Publishers.",
+            "verdict": "Die beiden Projekte bleiben in der Spekulationsphase; es wurde keine offizielle Bestätigung von den Publishern veröffentlicht.",
+            "tip": "Beobachten Sie die offiziellen Mitteilungen von Arkane Lyon und dem Skyblivion-Team für präzise Updates."
+          },
+          {
             "title": "Technologisches Monitoring: zu konsultierende Quellen",
-            "summary": "Die überprüften Streams lieferten Links zu Veröffentlichungen über Technologie, künstliche Intelligenz und Videospiele. Diese Notfallzusammenfassung bestätigt keine Ankündigung, Datum, Verfügbarkeit, Preis oder genaue Eigenschaft: die detaillierten Elemente müssen direkt in den Originalartikeln überprüft werden. Diese Auswahl dient als dokumentarischer Einstiegspunkt und ersetzt nicht das Lesen der Quellen.",
-            "verdict": "Die Links sind verfügbar, aber keine genaue Ankündigung wird durch diese Zusammenfassung bestätigt.",
+            "summary": "Die konsultierten Feeds lieferten Links zu Veröffentlichungen über Technologie, künstliche Intelligenz und Videospiele. Diese Notfallzusammenfassung bestätigt keine Ankündigung, Datum, Verfügbarkeit, Preis oder genaue Eigenschaft: die detaillierten Elemente müssen direkt in den Originalartikeln überprüft werden. Diese Auswahl dient als dokumentarischer Einstiegspunkt und ersetzt nicht das Lesen der Quellen.",
+            "verdict": "Die Links sind verfügbar, jedoch ist keine präzise Ankündigung durch diese Zusammenfassung bestätigt.",
             "tip": "Öffnen Sie die Originalartikel und überprüfen Sie jede wichtige Information in ihrer Primärquelle."
           },
           {
-            "title": "Künstliche Intelligenz Nachrichten: unzureichende Details in den Quellen",
-            "summary": "Die abgerufenen Ergebnisse weisen auf eine Nachricht zu Künstlicher Intelligenz hin, aber die verfügbaren Auszüge enthalten hauptsächlich Titel und liefern nicht genügend Elemente, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Lesen Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details festhalten.",
-            "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
+            "title": "Unity zeigt die Grenzen seiner VR- und LiDAR-Tools",
+            "summary": "Unity veranschaulicht, wie seine Engine immersive VR-Erlebnisse ermöglicht, ohne die Freiheit des Spielers einzuschränken, wie im Projekt Eddie & I, und betont gleichzeitig, dass die großflächige Adoption unsicher bleibt. Die gleiche Engine wird verwendet, um die Platzierung von LiDAR-Sensoren vor der Installation zu simulieren, was eine erhebliche Zeiteinsparung bietet, deren Wirksamkeit in komplexen Umgebungen jedoch noch nicht bestätigt ist. Entwickler können diese Funktionen nutzen, sollten aber die tatsächliche Reichweite im Auge behalten.",
+            "verdict": "Die Quellen deuten darauf hin, dass Unity VR- und LiDAR-Simulationswerkzeuge anbietet, jedoch bleibt die Wirksamkeit in großem Maßstab und komplexen Szenarien zu prüfen.",
+            "tip": "Zur Vertiefung lesen Sie die Unity-Artikel zu Eddie & I und Outsight und testen Sie die Simulationen in Ihrem eigenen Pipeline."
+          },
+          {
+            "title": "KI-Nachrichten: Details in den Quellen unzureichend",
+            "summary": "Die abgerufenen Ergebnisse weisen auf eine Nachricht im Bereich KI hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Lesen Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details festhalten.",
+            "verdict": "Die abgerufenen Auszüge reichen nicht aus, um Details zu bestätigen.",
             "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen."
-          },
-          {
-            "title": "Rockstar entfernt den FPS-Fehler in GTA 6, aber die Auswirkungen bleiben unsicher",
-            "summary": "Rockstar hat kürzlich einen Fehler entfernt, der es Spielern ermöglichte, in GTA 6 in eine FPS-Ansicht zu wechseln, eine Entscheidung, die nicht einhellig aufgenommen wurde. Am selben Tag meldete IGN France, dass unvorhersehbare Wetterbedingungen das Fliegen von Luftfahrzeugen im Spiel erschweren, obwohl die Details unklar bleiben. Spieler fragen sich, ob diese Änderungen die Gesamterfahrung wirklich beeinflussen, während die Entwickler noch nicht die Gründe für die Entfernung angegeben haben.",
-            "verdict": "Die konsultierten Quellen bestätigen nicht die konkreten Auswirkungen dieser Änderungen auf die Community, weisen jedoch auf eine gewisse Kontroverse hin.",
-            "tip": "Überprüfen Sie die offiziellen Updates von Rockstar für mehr Klarheit über die Gründe für die Entfernung des Fehlers und die Auswirkungen der Wetterbedingungen."
-          },
-          {
-            "title": "GTA 6: Update 01.003.000 ohne Patchnote, Mode unter Frage",
-            "summary": "Das letzte Update von GTA 6, Nummer 01.003.000, ist verfügbar, aber die Patchnote wurde noch nicht veröffentlicht, was die Bewertung der Auswirkungen der Anpassungen erschwert. Darüber hinaus hebt eine Kritik an der „Mode“-Szene des Spiels Probleme mit der Darstellung hervor, ohne jedoch anzugeben, ob diese Elemente zukünftige Trends des Titels beeinflussen werden. Leser können die Entwicklung dieser Elemente verfolgen und gleichzeitig auf kommende offizielle Mitteilungen achten.",
-            "verdict": "Die konsultierten Quellen bestätigen nicht das Vorhandensein einer detaillierten Patchnote oder die konkreten Auswirkungen der Modekritik, was Unsicherheit zulässt.",
-            "tip": "Beobachten Sie die kommenden Veröffentlichungen von Rockstar, um die vollständige Patchnote und Antworten auf die Modekritik zu erhalten."
           }
         ]
       }
     },
     "ar": {
       "name": "العربية",
-      "audio": "documentaire-ar-20261201T122054Z.mp3",
-      "video": "documentaire-ar-20261201T122054Z.mp4",
-      "subtitles": "documentaire-ar-20261201T122054Z.vtt",
+      "audio": "documentaire-ar-20261202T121807Z.mp3",
+      "video": "documentaire-ar-20261202T121807Z.mp4",
+      "subtitles": "documentaire-ar-20261202T121807Z.vtt",
       "text": {
         "title": "أخبار التقنية والألعاب: أربعة ملفات للتحقق",
-        "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقب. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل عدم اليقين موضحة.",
+        "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقب. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل المخاوف معلقة.",
         "chapters": [
           {
-            "title": "المراقبة التقنية: المصادر التي يجب الاطلاع عليها",
-            "summary": "المسارات التي تم استعراضها وفرت روابط إلى منشورات حول التكنولوجيا، الذكاء الاصطناعي، وألعاب الفيديو. هذا الملخص الاحتياطي لا يؤكد أي إعلان، تاريخ، توفر، سعر أو ميزة محددة: يجب التحقق من العناصر المفصلة مباشرةً في المقالات الأصلية. هذا الاختيار يعمل كنقطة دخول وثائقية ولا يحل محل قراءة المصادر.",
-            "verdict": "الروابط متاحة، لكن لا يتم تأكيد أي إعلان محدد من خلال هذا الملخص.",
+            "title": "مشروع Marvel’s Blade و Skyblivion: مشروعان في انتظار التأكيد",
+            "summary": "أشار مطورو Arkane Lyon إلى إمكانية صدور Marvel’s Blade على Xbox قريباً، لكن لم يتم الإعلان الرسمي بعد. في الوقت نفسه، من المتوقع أن يكون تعديل Skyblivion جاهزاً في أوائل 2027 بعد 14 عاماً من التطوير، وفقاً لتصريح الفريق، مع أن التاريخ الدقيق يعتمد على عرض قادم. هذه المعلومات جاءت من مقالات IGN France، دون تأكيد مباشر من الناشر.",
+            "verdict": "المشروعان لا يزالان في مرحلة التكهن؛ لم يُنشر تأكيد رسمي من الناشرين.",
+            "tip": "راقبوا البيانات الرسمية من Arkane Lyon وفريق Skyblivion للحصول على تحديثات دقيقة."
+          },
+          {
+            "title": "المراقبة التقنية: مصادر للرجوع إليها",
+            "summary": "قدمت التدفقات روابط إلى منشورات حول التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو. لا يؤكد هذا الملخص أي إعلان، تاريخ، توفر، سعر أو ميزة محددة: يجب التحقق من العناصر المفصلة مباشرةً في المقالات الأصلية. تُعد هذه المجموعة نقطة دخول وثائقية ولا تحل محل قراءة المصادر.",
+            "verdict": "الروابط متاحة، لكن لا يوجد إعلان محدد موثق في هذا الملخص.",
             "tip": "افتح المقالات الأصلية وتحقق من كل معلومة مهمة في المصدر الأساسي."
           },
           {
+            "title": "Unity تُظهر حدود أدواتها للـVR وLiDAR",
+            "summary": "يوضح Unity كيف يتيح محركه إنشاء تجارب VR غامرة دون تقييد حرية اللاعب، كما في مشروع Eddie & I، مع التأكيد على أن التبني على نطاق واسع لا يزال غير مؤكد. يستخدم نفس المحرك لمحاكاة وضع حساسات LiDAR قبل التثبيت، ما يوفر وقتاً ملحوظاً، لكن كفاءته في البيئات المعقدة لم يُؤكد بعد. يمكن للمطورين الاستفادة من هذه الميزات مع البقاء يقظين بشأن نطاقها الفعلي.",
+            "verdict": "المصادر تشير إلى أن Unity تقدم أدوات VR ومحاكاة LiDAR، لكن الفعالية على نطاق واسع وفي سيناريوهات معقدة لا تزال بحاجة للتحقق.",
+            "tip": "للتعمق، راجع مقالات Unity حول Eddie & I وOutsight، ثم اختبر المحاكيات في خط أنابيبك الخاص."
+          },
+          {
             "title": "أخبار الذكاء الاصطناعي: تفاصيل غير كافية في المصادر",
-            "summary": "النتائج التي تم جمعها تشير إلى خبر متعلق بأخبار الذكاء الاصطناعي، لكن المقتطفات المتاحة تتضمن في الغالب العناوين ولا توفر ما يكفي من العناصر لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي والبيان الرسمي للمنظمة المعنية قبل اعتماد أي تفاصيل.",
-            "verdict": "المقتطفات التي تم جمعها لا تكفي لتأكيد التفاصيل.",
+            "summary": "تشير النتائج المسترجعة إلى خبر متعلق بأخبار الذكاء الاصطناعي، لكن المقتطفات المتاحة تتضمن عناوين فقط ولا توفر عناصر كافية لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي والبيان الرسمي للمنظمة المعنية قبل اعتماد التفاصيل.",
+            "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
             "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات."
-          },
-          {
-            "title": "روكستار يزيل عيب FPS في GTA 6، لكن الأثر غير مؤكد",
-            "summary": "روكستار أزال مؤخرًا عيبًا يتيح للاعبين التبديل إلى منظور FPS في GTA 6، وهو قرار لم يُستقبل بالإجماع. في نفس اليوم، أبلغ IGN فرنسا أن الظروف الجوية غير المتوقعة تعيق قيادة المركبات الجوية في اللعبة، على الرغم من أن التفاصيل ما زالت غامضة. يشتبه اللاعبون في ما إذا كان لهذه التغييرات تأثير فعلي على التجربة العامة، بينما لم يوضح المطورون بعد أسباب الإزالة.",
-            "verdict": "المصادر التي تم استعراضها لا تؤكد الأثر الفعلي لهذه التغييرات على المجتمع، لكنها تشير إلى بعض الجدل.",
-            "tip": "تحقق من التحديثات الرسمية من روكستار لمزيد من الوضوح حول أسباب إزالة العيب وتأثير الظروف الجوية."
-          },
-          {
-            "title": "GTA 6: التحديث 01.003.000 بدون مذكرة تصحيح، الموضة تحت التساؤل",
-            "summary": "التحديث الأخير لـ GTA 6، رقم 01.003.000، متاح لكن مذكرة التصحيح لم تُنشر بعد، مما يجعل من الصعب تقييم تأثير التعديلات. علاوة على ذلك، يسلط نقد على مشهد \"الموضة\" في اللعبة الضوء على مشاكل التمثيل، دون تحديد ما إذا كان هذه العناصر ستؤثر على الاتجاهات المستقبلية للعنوان. يمكن للقراء متابعة تطور هذه العناصر مع البقاء على اطلاع على البيانات الرسمية القادمة.",
-            "verdict": "المصادر التي تم استعراضها لا تؤكد وجود مذكرة تصحيح مفصلة أو الأثر الفعلي للانتقادات المتعلقة بالموضة، مما يترك مجالًا للغموض.",
-            "tip": "راقب المنشورات القادمة من روكستار للحصول على مذكرة التصحيح الكاملة والردود على انتقادات مشهد الموضة."
           }
         ]
       }
     },
     "zh": {
       "name": "中文",
-      "audio": "documentaire-zh-20261201T122054Z.mp3",
-      "video": "documentaire-zh-20261201T122054Z.mp4",
-      "subtitles": "documentaire-zh-20261201T122054Z.vtt",
+      "audio": "documentaire-zh-20261202T121807Z.mp3",
+      "video": "documentaire-zh-20261202T121807Z.mp4",
+      "subtitles": "documentaire-zh-20261202T121807Z.vtt",
       "text": {
         "title": "科技与游戏新闻：四个待核实的专题",
-        "intro": "本纪录片汇编了四个已由观察站发布的最新专题。摘要、结论和建议均按原文复述，不添加新事实。链接可供查阅原始来源，未确定信息仍标注不确定。",
+        "intro": "本纪录片汇编了观测站已发布的四个最新专题。摘要、结论和建议均按原文复述，不添加新事实。链接可供查阅原始来源，未确定信息仍标注。",
         "chapters": [
           {
-            "title": "技术监测：可查阅的来源",
-            "summary": "所查阅的流媒体提供了关于技术、人工智能和电子游戏的出版物链接。本备份摘要未确认任何公告、日期、可用性、价格或具体特征：详细内容需直接在原始文章中核实。本选择作为文档入口点，不能替代阅读原始来源。",
+            "title": "Marvel’s Blade 与 Skyblivion：两项目待确认",
+            "summary": "Arkane Lyon 的开发者提到 Marvel’s Blade 可能在 Xbox 上即将发布，但尚未有官方公告。与此同时，Skyblivion 模组在 14 年开发后，预计 2027 年初完成，团队声明称具体日期取决于即将举行的演示。信息来源为 IGN France 文章，未得到发行商直接确认。",
+            "verdict": "两项目仍处于推测阶段；发行商未发布官方确认。",
+            "tip": "关注 Arkane Lyon 与 Skyblivion 团队的官方公告，以获取准确信息。"
+          },
+          {
+            "title": "技术监测：可参考的来源",
+            "summary": "所查阅的流媒体提供了关于技术、人工智能和电子游戏的出版链接。本备份摘要不确认任何公告、日期、可用性、价格或具体特征：详细内容需直接在原始文章中核实。本选择作为文档入口点，不能替代阅读原始来源。",
             "verdict": "链接可用，但本摘要未验证任何具体公告。",
             "tip": "打开原始文章并在其原始来源中核实每条重要信息。"
           },
           {
+            "title": "Unity 展示其 VR 与 LiDAR 工具的局限性",
+            "summary": "Unity 展示其引擎如何创建沉浸式 VR 体验而不限制玩家自由，例如在 Eddie & I 项目中，同时指出大规模采用仍不确定。相同引擎用于在安装前模拟 LiDAR 传感器位置，节省时间，但在复杂环境中的效果尚未确认。开发者可利用这些功能，但需警惕其实际范围。",
+            "verdict": "资料显示 Unity 提供 VR 与 LiDAR 仿真工具，但大规模及复杂场景的效果仍待验证。",
+            "tip": "欲深入了解，请查阅 Unity 关于 Eddie & I 与 Outsight 的文章，并在自身流程中测试仿真。"
+          },
+          {
             "title": "人工智能新闻：来源信息不足",
-            "summary": "检索结果显示与人工智能新闻相关的内容，但可用摘录主要是标题，未提供足够信息以确认公告的范围、影响或实施方式。在保留细节前请先查阅原始文章和相关组织的公告。",
+            "summary": "检索结果显示与人工智能新闻相关的内容，但可用摘录主要为标题，未提供足够信息以确认公告的范围、影响或细节。请在引用前查阅原始文章和相关组织的官方通告。",
             "verdict": "检索摘录不足以确认细节。",
-            "tip": "阅读原始文章并寻找官方公告后再分享信息。"
-          },
-          {
-            "title": "Rockstar 删除 GTA 6 的 FPS 错误，但影响仍不确定",
-            "summary": "Rockstar 最近删除了允许玩家在 GTA 6 中切换到第一人称视角的错误，但此举并未得到普遍认可。同日，IGN 法国报道，游戏中不可预测的天气条件使空中车辆操控变得困难，细节仍不清晰。玩家担心这些更改是否会真正影响整体体验，开发者尚未说明删除错误的原因。",
-            "verdict": "所查来源未确认这些更改对社区的具体影响，但显示存在一定争议。",
-            "tip": "核查 Rockstar 官方更新以获取删除错误原因及天气条件影响的更清晰说明。"
-          },
-          {
-            "title": "GTA 6：更新 01.003.000 无补丁说明，时尚场景受质疑",
-            "summary": "GTA 6 的最新更新 01.003.000 已发布，但补丁说明尚未公布，难以评估调整的影响。此外，游戏中“时尚”场景的批评指出了表现问题，但未说明这些元素是否会影响未来的游戏趋势。读者可关注这些元素的演变，同时留意即将发布的官方公告。",
-            "verdict": "所查来源未确认补丁说明的存在或时尚批评的具体影响，仍存不确定性。",
-            "tip": "关注 Rockstar 的后续发布，以获取完整补丁说明和对时尚场景批评的回应。"
+            "tip": "阅读原始文章并寻找官方通告后再分享信息。"
           }
         ]
       }
