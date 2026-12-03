@@ -1,5 +1,74 @@
 [
   {
+    "id": "20261203T111636-8f0423de",
+    "date": "2026-12-03T11:16+00:00",
+    "theme": "A.O.T. 3 / Attack on Titan — sortie le 10 décembre 2026",
+    "title": "A.O.T. 3 / Attack on Titan : détails chiffrés non confirmés",
+    "summary": "Les sources consultées mentionnent A.O.T. 3 / Attack on Titan, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
+    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
+    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
+    "sources": [
+      {
+        "title": "A.O.T. 3 [2026]",
+        "publisher": "scifi-universe.com",
+        "domain": "scifi-universe.com",
+        "published": "Sat, 28 Nov 2026 12:50:00 GMT",
+        "description": "Ce jeu représente une compilation de la série de jeux Attack on Titan, ce qui vous permet de découvrir son histoire du début à la fin. Il propose de toutes nouvelles histoires, mais aussi des combats ...",
+        "url": "https://www.scifi-universe.com/jeuxvideo/54010/a-o-t-3",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "A.O.T. 3 / Attack on Titan — release on December 10, 2026",
+        "title": "A.O.T. 3 / Attack on Titan: Unconfirmed Numerical Details",
+        "summary": "Sources consulted mention A.O.T. 3 / Attack on Titan, but they do not provide sufficient information to confirm the advanced numerical characteristics. Performance, compatibility, and technical specifications should be verified in official datasheets.",
+        "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
+        "tip": "Consult official announcements and technical sheets before relying on precise figures.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "audio_url": "audio/20261203T111636-8f0423de-en.mp3"
+      },
+      "es": {
+        "theme": "A.O.T. 3 / Attack on Titan — lanzamiento el 10 de diciembre de 2026",
+        "title": "A.O.T. 3 / Attack on Titan: Detalles numéricos no confirmados",
+        "summary": "Las fuentes consultadas mencionan A.O.T. 3 / Attack on Titan, pero no proporcionan suficientes elementos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
+        "verdict": "Los números y características detallados no están establecidos por las fuentes consultadas.",
+        "tip": "Consultar los anuncios y fichas técnicas oficiales antes de confiar en cifras precisas.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261203T111636-8f0423de-es.mp3"
+      },
+      "de": {
+        "theme": "A.O.T. 3 / Attack on Titan — Veröffentlichung am 10. Dezember 2026",
+        "title": "A.O.T. 3 / Attack on Titan: Nicht bestätigte Zahlenangaben",
+        "summary": "Die konsultierten Quellen erwähnen A.O.T. 3 / Attack on Titan, liefern jedoch nicht genügend Informationen, um die fortgeschrittenen numerischen Merkmale zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
+        "verdict": "Die detaillierten Zahlen und Merkmale sind von den konsultierten Quellen nicht festgelegt.",
+        "tip": "Konsultieren Sie offizielle Ankündigungen und technische Blätter, bevor Sie sich auf genaue Zahlen verlassen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261203T111636-8f0423de-de.mp3"
+      },
+      "pt": {
+        "theme": "A.O.T. 3 / Attack on Titan — lançamento em 10 de dezembro de 2026",
+        "title": "A.O.T. 3 / Attack on Titan: Detalhes numéricos não confirmados",
+        "summary": "As fontes consultadas mencionam A.O.T. 3 / Attack on Titan, mas não fornecem elementos suficientes para confirmar as características numéricas avançadas. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nas fichas oficiais.",
+        "verdict": "Os números e características detalhadas não são estabelecidos pelas fontes consultadas.",
+        "tip": "Consulte anúncios e fichas técnicas oficiais antes de confiar em números precisos.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261203T111636-8f0423de-pt.mp3"
+      },
+      "ar": {
+        "theme": "A.O.T. 3 / Attack on Titan — الإصدار في 10 ديسمبر 2026",
+        "title": "A.O.T. 3 / Attack on Titan: تفاصيل رقمية غير مؤكدة",
+        "summary": "المصادر التي تم استشارتها تشير إلى A.O.T. 3 / Attack on Titan، لكنها لا توفر عناصر كافية لتأكيد الخصائص الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الجداول الرسمية.",
+        "verdict": "الأرقام والخصائص المفصلة غير معتمدة من قبل المصادر التي تم استشارتها.",
+        "tip": "راجع الإعلانات والجداول التقنية الرسمية قبل الاعتماد على أرقام دقيقة.",
+        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261203T111636-8f0423de-ar.mp3"
+      }
+    },
+    "audio_url": "audio/20261203T111636-8f0423de.mp3"
+  },
+  {
     "id": "20261202T194705-e7d671b7",
     "date": "2026-12-02T19:47+00:00",
     "theme": "Call of Duty: Modern Warfare 4 — suivi après lancement (23 octobre 2026)",
@@ -1147,28 +1216,6 @@
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
     "audio_url": "audio/20261129T183818-47e79e61.mp3"
-  },
-  {
-    "id": "20261129T180000-bb0bd87d",
-    "date": "2026-11-29T18:00+00:00",
-    "theme": "A.O.T. 3 / Attack on Titan — sortie le 10 décembre 2026",
-    "title": "A.O.T. 3 / Attack on Titan : détails chiffrés non confirmés",
-    "summary": "Les sources consultées mentionnent A.O.T. 3 / Attack on Titan, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
-    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
-    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
-    "sources": [
-      {
-        "title": "A.O.T. 3 [2026]",
-        "publisher": "scifi-universe.com",
-        "domain": "scifi-universe.com",
-        "published": "Sat, 28 Nov 2026 12:50:00 GMT",
-        "description": "Ce jeu représente une compilation de la série de jeux Attack on Titan, ce qui vous permet de découvrir son histoire du début à la fin. Il propose de toutes nouvelles histoires, mais aussi des combats ...",
-        "url": "https://www.scifi-universe.com/jeuxvideo/54010/a-o-t-3",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261129T180000-bb0bd87d.mp3"
   },
   {
     "id": "20261129T175340-4082e89f",
