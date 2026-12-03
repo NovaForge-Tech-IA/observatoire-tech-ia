@@ -1,5 +1,54 @@
 [
   {
+    "id": "20261203T194211-5334af89",
+    "date": "2026-12-03T19:42+00:00",
+    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
+    "title": "Activision, EA Motive et The Witcher 4 : annonces et incertitudes",
+    "summary": "Activision a révélé un nouveau studio chargé de développer la prochaine entrée de la série Halo, tandis qu’Ea Motive a confirmé un jeu Iron Man prévu pour 2027, avec un premier trailer et une date de sortie annoncées. La possible annonce de The Witcher 4 aux Game Awards 2026 reste spéculative, aucune confirmation officielle n’étant encore publiée. Ces développements suscitent l’intérêt des fans, mais les détails de production restent flous.",
+    "verdict": "Les informations proviennent de communiqués de presse et de reportages d’IGN France, confirmant les annonces de Activision et d’Ea Motive, mais la situation de The Witcher 4 demeure incertaine.",
+    "tip": "Surveillez les communiqués officiels d’Activision et d’Ea Motive pour des précisions supplémentaires, et attendez les Game Awards 2026 pour la confirmation de The Witcher 4.",
+    "sources": [
+      {
+        "title": "Marvel's Iron Man First Trailer Screenshots",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Thu, 03 Dec 2026 17:36:04 +0000",
+        "description": "",
+        "url": "https://fr.ign.com/ea-motive-project/94475/marvels-iron-man-first-trailer-screenshots",
+        "source_type": "media"
+      },
+      {
+        "title": "Le jeu Iron Man de Marvel dévoile sa date de sortie en 2027, et son premier trailer, avec la Guêpe, Crimson Dynamo et d’autres personnages",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Thu, 03 Dec 2026 17:36:04 +0000",
+        "description": "« C’est moi qui fais la une. »",
+        "url": "https://fr.ign.com/ea-motive-project/94474/le-jeu-iron-man-de-marvel-devoile-sa-date-de-sortie-en-2027-et-son-premier-trailer-avec-la-guepe-cri",
+        "source_type": "media"
+      },
+      {
+        "title": "Le nouveau studio qui développera Halo a été dévoilé par Activision",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Thu, 03 Dec 2026 17:17:31 +0000",
+        "description": "Master Chief quitte Seattle pour s’installer en Caroline du Nord.",
+        "url": "https://fr.ign.com/halo-campaign-evolved/94472/le-nouveau-studio-qui-developpera-halo-a-ete-devoile-par-activision",
+        "source_type": "media"
+      },
+      {
+        "title": "Une annonce relative à The Witcher 4 se profile pour les Game Awards 2026",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Thu, 03 Dec 2026 17:12:20 +0000",
+        "description": "Cirieusement.",
+        "url": "https://fr.ign.com/the-witcher-4-1/94471/une-annonce-relative-a-the-witcher-4-se-profile-pour-les-game-awards-2026",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "audio_url": "audio/20261203T194211-5334af89.mp3"
+  },
+  {
     "id": "20261203T111636-8f0423de",
     "date": "2026-12-03T11:16+00:00",
     "theme": "A.O.T. 3 / Attack on Titan — sortie le 10 décembre 2026",
@@ -2175,83 +2224,5 @@
       }
     },
     "audio_url": "audio/20261127T095701-1c378c1c.mp3"
-  },
-  {
-    "id": "20261126T184627-49f9eacb",
-    "date": "2026-11-26T18:46+00:00",
-    "theme": "Technologies d’IA et innovations disruptives dans le gaming",
-    "title": "Delta Force Invitationals et GTA 6 : deux annonces qui soulèvent des questions",
-    "summary": "Le championnat LAN Delta Force Invitationals démarre ce week‑end en Suède, promettant d’énormes récompenses en jeu, mais sans préciser leur valeur, ce qui laisse les joueurs incertains de l’impact économique réel. Parallèlement, Rockstar a retiré certaines armes jugées « too much » de GTA 6, sans détailler les critères de sélection, ce qui soulève des doutes sur la justification technique de ces décisions. Ces deux développements montrent comment les éditeurs ajustent leurs contenus tout en gardant certains détails confidentiels.",
-    "verdict": "Les informations proviennent de deux articles IGN France publiés le même jour. Les détails précis sur les prix et les critères de sélection restent inconnus.",
-    "tip": "Vérifiez les communiqués officiels de Delta Force et Rockstar pour des précisions sur les récompenses et les décisions de contenu.",
-    "sources": [
-      {
-        "title": "Tout ce qu’il faut savoir avant la grande finale des Delta Force Invitationals",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Thu, 26 Nov 2026 16:50:27 +0000",
-        "description": "Le championnat LAN de trois jours de ce shooter débute ce week-end en Suède - avec d’énormes récompenses en jeu pour ceux qui suivront l’événement !",
-        "url": "https://fr.ign.com/delta-force-mobile/94293/tout-ce-quil-faut-savoir-avant-la-grande-finale-des-delta-force-invitationals",
-        "source_type": "media"
-      },
-      {
-        "title": "Les tronçonneuses « auraient été un peu too much' même pour GTA 6, selon Rockstar qui explique pourquoi certaines armes manquent à l'appel",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Thu, 26 Nov 2026 16:26:41 +0000",
-        "description": "On a vu des joueurs très bien s'en passer...",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94292/les-tronconneuses-auraient-ete-un-peu-too-much-meme-pour-gta-6-selon-rockstar-qui-explique-pourquoi",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261126T184627-49f9eacb.mp3",
-    "translations": {
-      "en": {
-        "theme": "AI Technologies and Disruptive Innovations in Gaming",
-        "title": "Delta Force Invitationals and GTA 6: Two Announcements Raising Questions",
-        "summary": "The Delta Force Invitationals LAN championship starts this weekend in Sweden, promising huge in‑game rewards but without specifying their value, leaving players uncertain about the real economic impact. Meanwhile, Rockstar has removed certain weapons deemed \"too much\" from GTA 6, without detailing the selection criteria, raising doubts about the technical justification of these decisions. These two developments show how publishers adjust their content while keeping some details confidential.",
-        "verdict": "The information comes from two IGN France articles published on the same day. Precise details on the prizes and selection criteria remain unknown.",
-        "tip": "Check the official statements from Delta Force and Rockstar for clarifications on rewards and content decisions.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for the full context.",
-        "audio_url": "audio/20261126T184627-49f9eacb-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnologías de IA e innovaciones disruptivas en el gaming",
-        "title": "Delta Force Invitationals y GTA 6: dos anuncios que plantean preguntas",
-        "summary": "El campeonato LAN Delta Force Invitationals comienza este fin de semana en Suecia, prometiendo enormes recompensas en juego pero sin especificar su valor, lo que deja a los jugadores inciertos sobre el impacto económico real. Paralelamente, Rockstar ha retirado ciertas armas consideradas \"too much\" de GTA 6, sin detallar los criterios de selección, lo que plantea dudas sobre la justificación técnica de estas decisiones. Estos dos desarrollos muestran cómo los editores ajustan su contenido mientras mantienen algunos detalles confidenciales.",
-        "verdict": "La información proviene de dos artículos de IGN France publicados el mismo día. Los detalles precisos sobre los premios y los criterios de selección siguen siendo desconocidos.",
-        "tip": "Verifique los comunicados oficiales de Delta Force y Rockstar para obtener aclaraciones sobre las recompensas y las decisiones de contenido.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261126T184627-49f9eacb-es.mp3"
-      },
-      "de": {
-        "theme": "KI-Technologien und disruptive Innovationen im Gaming",
-        "title": "Delta Force Invitationals und GTA 6: Zwei Ankündigungen, die Fragen aufwerfen",
-        "summary": "Die LAN-Meisterschaft Delta Force Invitationals beginnt dieses Wochenende in Schweden und verspricht enorme In‑Game-Belohnungen, gibt jedoch keinen Wert an, was die Spieler in Bezug auf die tatsächliche wirtschaftliche Wirkung unsicher macht. Gleichzeitig hat Rockstar bestimmte Waffen, die als \"too much\" eingestuft wurden, aus GTA 6 entfernt, ohne die Auswahlkriterien zu erläutern, was Zweifel an der technischen Rechtfertigung dieser Entscheidungen aufkommen lässt. Diese beiden Entwicklungen zeigen, wie Publisher ihre Inhalte anpassen und gleichzeitig einige Details vertraulich halten.",
-        "verdict": "Die Informationen stammen aus zwei IGN France‑Artikeln, die am selben Tag veröffentlicht wurden. Präzise Details zu Preisen und Auswahlkriterien bleiben unbekannt.",
-        "tip": "Überprüfen Sie die offiziellen Mitteilungen von Delta Force und Rockstar für Klarstellungen zu Belohnungen und Inhaltsentscheidungen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Bitte prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261126T184627-49f9eacb-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologias de IA e inovações disruptivas no gaming",
-        "title": "Delta Force Invitationals e GTA 6: duas anúncios que levantam questões",
-        "summary": "O campeonato LAN Delta Force Invitationals começa neste fim de semana na Suécia, prometendo enormes recompensas no jogo, mas sem especificar seu valor, deixando os jogadores incertos sobre o impacto econômico real. Paralelamente, a Rockstar retirou algumas armas consideradas \"too much\" de GTA 6, sem detalhar os critérios de seleção, levantando dúvidas sobre a justificativa técnica dessas decisões. Esses dois desenvolvimentos mostram como os editores ajustam seus conteúdos enquanto mantêm alguns detalhes confidenciais.",
-        "verdict": "As informações vêm de dois artigos da IGN France publicados no mesmo dia. Os detalhes precisos sobre os prêmios e os critérios de seleção permanecem desconhecidos.",
-        "tip": "Verifique os comunicados oficiais da Delta Force e da Rockstar para esclarecimentos sobre as recompensas e as decisões de conteúdo.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261126T184627-49f9eacb-pt.mp3"
-      },
-      "ar": {
-        "theme": "تكنولوجيات الذكاء الاصطناعي والابتكارات المدمرة في الألعاب",
-        "title": "ديلتا فورس إنفيتشونالز وGTA 6: إعلانان يثيران تساؤلات",
-        "summary": "يبدأ بطولة LAN ديلتا فورس إنفيتشونالز هذا الأسبوع في السويد، مع وعد بجوائز ضخمة داخل اللعبة دون تحديد قيمتها، مما يترك اللاعبين غير متأكدين من الأثر الاقتصادي الحقيقي. في الوقت نفسه، أزالت روكستار بعض الأسلحة التي اعتبرتها \"too much\" من GTA 6، دون توضيح معايير الاختيار، ما يثير شكوكًا حول المبررات التقنية لهذه القرارات. تُظهر هاتان التطوران كيف يضبط الناشرون محتواهم مع الحفاظ على بعض التفاصيل سرية.",
-        "verdict": "المعلومات مأخوذة من مقالتين من IGN France نُشروا في نفس اليوم. تفاصيل الجوائز ومعايير الاختيار لا تزال غير معروفة.",
-        "tip": "تحقق من البيانات الرسمية لديلتا فورس وروكستار للحصول على تفاصيل حول الجوائز وقرارات المحتوى.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261126T184627-49f9eacb-ar.mp3"
-      }
-    }
   }
 ]
