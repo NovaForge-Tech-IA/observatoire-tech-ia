@@ -1431,7 +1431,54 @@
       }
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261129T143801-4d060050.mp3"
+    "audio_url": "audio/20261129T143801-4d060050.mp3",
+    "translations": {
+      "en": {
+        "theme": "Hardware and smartphones",
+        "title": "Hardware and smartphones: insufficient details in sources",
+        "summary": "The retrieved results indicate news related to Hardware and smartphones, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or modalities of the announcement. Refer to the original article and the concerned organization’s statement before accepting details.",
+        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
+        "tip": "Read the original article and look for an official statement before sharing the information.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261129T143801-4d060050-en.mp3"
+      },
+      "es": {
+        "theme": "Hardware y smartphones",
+        "title": "Hardware y smartphones: detalles insuficientes en las fuentes",
+        "summary": "Los resultados recuperados indican noticias relacionadas con Hardware y smartphones, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes datos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización correspondiente antes de aceptar detalles.",
+        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
+        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261129T143801-4d060050-es.mp3"
+      },
+      "de": {
+        "theme": "Hardware und Smartphones",
+        "title": "Hardware und Smartphones: unzureichende Details in den Quellen",
+        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten im Zusammenhang mit Hardware und Smartphones hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Stellungnahme der betreffenden Organisation, bevor Sie Details akzeptieren.",
+        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
+        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Stellungnahme, bevor Sie die Information teilen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261129T143801-4d060050-de.mp3"
+      },
+      "pt": {
+        "theme": "Hardware e smartphones",
+        "title": "Hardware e smartphones: detalhes insuficientes nas fontes",
+        "summary": "Os resultados recuperados indicam notícias relacionadas a Hardware e smartphones, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem informações suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização responsável antes de aceitar detalhes.",
+        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
+        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261129T143801-4d060050-pt.mp3"
+      },
+      "ar": {
+        "theme": "الأجهزة والهواتف الذكية",
+        "title": "الأجهزة والهواتف الذكية: تفاصيل غير كافية في المصادر",
+        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالأجهزة والهواتف الذكية، لكن المقتطفات المتاحة تعيد في الغالب العناوين ولا توفر معلومات كافية لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي وبيان المنظمة المعنية قبل قبول التفاصيل.",
+        "verdict": "المقتطفات المسترجعة غير كافية لتأكيد التفاصيل.",
+        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
+        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261129T143801-4d060050-ar.mp3"
+      }
+    }
   },
   {
     "id": "20261129T141601-ac9e35c1",
@@ -1465,48 +1512,48 @@
     "audio_url": "audio/20261129T141601-ac9e35c1.mp3",
     "translations": {
       "en": {
-        "theme": "Game Engines and Development Software",
-        "title": "Unity Releases Video Guide and eBook on ROAS, Effectiveness Unverified",
-        "summary": "Unity has launched a video series and an eBook detailing the setup of advertising campaigns and ROAS analysis, while noting that data fragmentation prevents seeing the full player journey. The proposed solutions, such as Unity Vector and MMP/GA/IAP integration, appear promising, but no concrete usage data has yet been published to confirm their effectiveness. Readers interested in game acquisition and monetization will therefore need to wait for real-world experience reports.",
-        "verdict": "The consulted sources do not confirm the real effectiveness of Unity's tools for ROAS, due to a lack of published usage data.",
+        "theme": "Game engines and creation software",
+        "title": "Unity releases video guide and ebook on ROAS, but effectiveness unverified",
+        "summary": "Unity has launched a video series and an ebook detailing the setup of advertising campaigns and ROAS analysis, while noting that data fragmentation prevents seeing the full player journey. The proposed solutions, such as Unity Vector and MMP/GA/IAP integration, appear promising, but no concrete usage data has yet been published to confirm their effectiveness. Readers interested in game acquisition and monetization will therefore need to wait for real-world experience reports.",
+        "verdict": "The consulted sources do not confirm the real effectiveness of Unity's tools for ROAS, due to lack of published usage data.",
         "tip": "Monitor future case studies or user reports to assess the real impact of these solutions.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
         "audio_url": "audio/20261129T141601-ac9e35c1-en.mp3"
       },
       "es": {
-        "theme": "Motores y software de desarrollo de juegos",
-        "title": "Unity publica guía en video y eBook sobre ROAS, pero su eficacia no está verificada",
-        "summary": "Unity ha lanzado una serie de videos y un eBook que detallan la configuración de campañas publicitarias y el análisis del ROAS, destacando que la fragmentación de datos impide ver el recorrido completo del jugador. Las soluciones propuestas, como Unity Vector e integración MMP/GA/IAP, parecen prometedoras, pero aún no se han publicado datos de uso concreto para confirmar su efectividad. Los lectores interesados en la adquisición y monetización de juegos deberán esperar retroalimentación real.",
+        "theme": "Motores y software de creación de juegos",
+        "title": "Unity publica guía en video y ebook sobre ROAS, pero su eficacia no está verificada",
+        "summary": "Unity ha lanzado una serie de videos y un ebook que detallan la configuración de campañas publicitarias y el análisis del ROAS, señalando que la fragmentación de datos impide ver el recorrido completo del jugador. Las soluciones propuestas, como Unity Vector e integración MMP/GA/IAP, parecen prometedoras, pero aún no se han publicado datos de uso concreto para confirmar su efectividad. Los lectores interesados en la adquisición y monetización de juegos deberán esperar retroalimentación real.",
         "verdict": "Las fuentes consultadas no confirman la efectividad real de las herramientas de Unity para el ROAS, debido a la falta de datos de uso publicados.",
         "tip": "Supervisa futuros estudios de caso o informes de usuarios para evaluar el impacto real de estas soluciones.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para encontrar el contexto completo.",
         "audio_url": "audio/20261129T141601-ac9e35c1-es.mp3"
       },
       "de": {
-        "theme": "Spiele-Engines und Entwicklungssoftware",
-        "title": "Unity veröffentlicht Videoanleitung und eBook zum ROAS, Wirksamkeit nicht verifiziert",
-        "summary": "Unity hat eine Videoserie und ein eBook veröffentlicht, die die Einrichtung von Werbekampagnen und die ROAS-Analyse detaillieren, wobei betont wird, dass Datenfragmentierung die vollständige Spielerreise verhindert. Die vorgeschlagenen Lösungen, wie Unity Vector und die Integration von MMP/GA/IAP, wirken vielversprechend, jedoch wurden noch keine konkreten Nutzungsdaten veröffentlicht, um ihre Wirksamkeit zu bestätigen. Leser, die sich für die Akquisition und Monetarisierung von Spielen interessieren, müssen daher auf reale Erfahrungsberichte warten.",
+        "theme": "Spiele-Engines und Erstellungssoftware",
+        "title": "Unity veröffentlicht Videoanleitung und Ebook zum ROAS, aber Wirksamkeit nicht verifiziert",
+        "summary": "Unity hat eine Videoserie und ein Ebook veröffentlicht, die die Einrichtung von Werbekampagnen und die ROAS-Analyse detaillieren, wobei betont wird, dass Datenfragmentierung das vollständige Spielerlebnis verhindert. Die vorgeschlagenen Lösungen, wie Unity Vector und die Integration von MMP/GA/IAP, wirken vielversprechend, jedoch wurden noch keine konkreten Nutzungsdaten veröffentlicht, um ihre Wirksamkeit zu bestätigen. Leser, die sich für die Akquisition und Monetarisierung von Spielen interessieren, müssen daher auf reale Erfahrungsberichte warten.",
         "verdict": "Die konsultierten Quellen bestätigen nicht die tatsächliche Wirksamkeit der Unity-Tools für ROAS, da keine veröffentlichten Nutzungsdaten vorliegen.",
         "tip": "Beobachte zukünftige Fallstudien oder Nutzerberichte, um die reale Wirkung dieser Lösungen zu bewerten.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links, um den vollständigen Kontext zu finden.",
         "audio_url": "audio/20261129T141601-ac9e35c1-de.mp3"
       },
       "pt": {
-        "theme": "Motores e softwares de desenvolvimento de jogos",
-        "title": "Unity lança guia em vídeo e eBook sobre ROAS, eficácia não verificada",
-        "summary": "Unity lançou uma série de vídeos e um eBook detalhando a configuração de campanhas publicitárias e a análise de ROAS, destacando que a fragmentação de dados impede a visualização completa da jornada do jogador. As soluções propostas, como Unity Vector e integração MMP/GA/IAP, parecem promissoras, mas ainda não foram publicadas dados de uso concretos para confirmar sua eficácia. Os leitores interessados em aquisição e monetização de jogos precisarão esperar por relatos de experiência reais.",
+        "theme": "Motores e softwares de criação de jogos",
+        "title": "Unity lança guia em vídeo e ebook sobre ROAS, mas eficácia não verificada",
+        "summary": "Unity lançou uma série de vídeos e um ebook detalhando a configuração de campanhas publicitárias e a análise de ROAS, ressaltando que a fragmentação de dados impede a visualização completa da jornada do jogador. As soluções propostas, como Unity Vector e a integração MMP/GA/IAP, parecem promissoras, mas ainda não foram publicadas dados concretos de uso para confirmar sua eficácia. Os leitores interessados em aquisição e monetização de jogos precisarão esperar por relatos de experiência reais.",
         "verdict": "As fontes consultadas não confirmam a eficácia real das ferramentas Unity para ROAS, devido à falta de dados de uso publicados.",
         "tip": "Acompanhe futuros estudos de caso ou relatórios de usuários para avaliar o impacto real dessas soluções.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
         "audio_url": "audio/20261129T141601-ac9e35c1-pt.mp3"
       },
       "ar": {
-        "theme": "محركات وبرمجيات تطوير الألعاب",
+        "theme": "محركات وبرامج إنشاء الألعاب",
         "title": "يوتيلي تطلق دليل فيديو وإيبوك حول ROAS، لكن فعاليته غير مؤكدة",
-        "summary": "أطلقت يوتيلي سلسلة فيديو وإيبوك يوضحان إعداد حملات إعلانية وتحليل ROAS، مع التأكيد على أن تجزئة البيانات تمنع رؤية مسار اللاعب الكامل. الحلول المقترحة، مثل Unity Vector وتكامل MMP/GA/IAP، تبدو واعدة، لكن لم تُنشر بيانات استخدام ملموسة بعد لتأكيد فعاليتها. سيحتاج القرّاء المهتمون بالحصول على ألعاب وتحقيق إيرادات إلى انتظار تقارير تجارب واقعية.",
+        "summary": "أطلقت يوتيلي سلسلة فيديو وإيبوك يوضحان إعداد حملات إعلانية وتحليل ROAS، مع التأكيد على أن تجزئة البيانات تمنع رؤية مسار اللاعب الكامل. الحلول المقترحة، مثل Unity Vector ودمج MMP/GA/IAP، تبدو واعدة، لكن لم تُنشر بيانات استخدام ملموسة بعد لتأكيد فعاليتها. سيحتاج القرّاء المهتمون بالحصول على ألعاب وتحقيق إيرادات إلى انتظار تقارير تجارب فعلية.",
         "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد فعالية أدوات يوتيلي للـ ROAS، بسبب عدم وجود بيانات استخدام منشورة.",
         "tip": "راقب دراسات الحالة المستقبلية أو تقارير المستخدمين لتقييم الأثر الحقيقي لهذه الحلول.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq استنادًا إلى المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
         "audio_url": "audio/20261129T141601-ac9e35c1-ar.mp3"
       }
     }
@@ -1738,7 +1785,7 @@
         "theme": "AI-Driven Innovations in Gaming and Tech Events",
         "title": "AI-Driven Innovations in Gaming and Tech Events: insufficient details in sources",
         "summary": "The retrieved results indicate news related to AI-Driven Innovations in Gaming and Tech Events, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or details of the announcement. Refer to the original article and the organization’s press release before accepting details.",
-        "verdict": "The retrieved excerpts are insufficient to confirm details.",
+        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
         "tip": "Read the original article and look for an official press release before sharing the information.",
         "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
         "audio_url": "audio/20261128T210042-58e7949d-en.mp3"
@@ -1755,10 +1802,10 @@
       "de": {
         "theme": "KI-gesteuerte Innovationen bei Gaming- und Technologietreffen",
         "title": "KI-gesteuerte Innovationen bei Gaming- und Technologietreffen: unzureichende Details in den Quellen",
-        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu KI-gesteuerten Innovationen bei Gaming- und Technologietreffen hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um Umfang, Auswirkungen oder Details der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details annehmen.",
-        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um Details zu bestätigen.",
+        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu KI-gesteuerten Innovationen bei Gaming- und Technologietreffen hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Details der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details annehmen.",
+        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
         "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen.",
-        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
         "audio_url": "audio/20261128T210042-58e7949d-de.mp3"
       },
       "pt": {
@@ -1773,7 +1820,7 @@
       "ar": {
         "theme": "الابتكارات المدفوعة بالذكاء الاصطناعي في فعاليات الألعاب والتكنولوجيا",
         "title": "الابتكارات المدفوعة بالذكاء الاصطناعي في فعاليات الألعاب والتكنولوجيا: تفاصيل غير كافية في المصادر",
-        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالابتكارات المدفوعة بالذكاء الاصطناعي في فعاليات الألعاب والتكنولوجيا، لكن المقتطفات المتاحة تعيد في الغالب العناوين ولا توفر عناصر كافية لتأكيد النطاق أو الآثار أو تفاصيل الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل اعتماد التفاصيل.",
+        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالابتكارات المدفوعة بالذكاء الاصطناعي في فعاليات الألعاب والتكنولوجيا، لكن المقتطفات المتاحة تعيد بشكل أساسي العناوين ولا توفر عناصر كافية لتأكيد النطاق أو الآثار أو تفاصيل الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل اعتماد التفاصيل.",
         "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
         "tip": "اقرأ المقال الأصلي وابحث عن بيان صحفي رسمي قبل مشاركة المعلومات.",
         "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
@@ -1824,46 +1871,46 @@
       "en": {
         "theme": "Innovation and AI in gaming and beyond",
         "title": "Innovation and AI in gaming and beyond: insufficient details in sources",
-        "summary": "The retrieved results indicate news related to Innovation and AI in gaming and beyond, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or modalities of the announcement. Refer to the original article and the organization’s statement before accepting details.",
+        "summary": "The retrieved results indicate news related to Innovation and AI in gaming and beyond, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or modalities of the announcement. Refer to the original article and the organization’s press release before accepting details.",
         "verdict": "The retrieved excerpts are insufficient to confirm the details.",
-        "tip": "Read the original article and look for an official statement before sharing the information.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "tip": "Read the original article and look for an official press release before sharing the information.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
         "audio_url": "audio/20261128T203531-1ba5b3c9-en.mp3"
       },
       "es": {
         "theme": "Innovación y IA en los videojuegos y más allá",
         "title": "Innovación y IA en los videojuegos y más allá: detalles insuficientes en las fuentes",
-        "summary": "Los resultados recuperados indican noticias relacionadas con Innovación y IA en los videojuegos y más allá, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
+        "summary": "Los resultados recuperados indican noticias relacionadas con Innovación y IA en los videojuegos y más allá, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes datos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
         "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
         "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
         "audio_url": "audio/20261128T203531-1ba5b3c9-es.mp3"
       },
       "de": {
         "theme": "Innovation und KI im Gaming und darüber hinaus",
         "title": "Innovation und KI im Gaming und darüber hinaus: unzureichende Details in den Quellen",
-        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu Innovation und KI im Gaming und darüber hinaus hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Stellungnahme der Organisation, bevor Sie Details akzeptieren.",
+        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu Innovation und KI im Gaming und darüber hinaus hin, aber die verfügbaren Auszüge wiedergeben hauptsächlich die Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details akzeptieren.",
         "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
-        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Stellungnahme, bevor Sie die Information teilen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
+        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
         "audio_url": "audio/20261128T203531-1ba5b3c9-de.mp3"
       },
       "pt": {
         "theme": "Inovação e IA em jogos e além",
         "title": "Inovação e IA em jogos e além: detalhes insuficientes nas fontes",
-        "summary": "Os resultados recuperados indicam notícias relacionadas à Inovação e IA em jogos e além, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar detalhes.",
+        "summary": "Os resultados recuperados indicam notícias relacionadas à Inovação e IA em jogos e além, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem informações suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar detalhes.",
         "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
         "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para obter o contexto completo.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
         "audio_url": "audio/20261128T203531-1ba5b3c9-pt.mp3"
       },
       "ar": {
         "theme": "الابتكار والذكاء الاصطناعي في الألعاب وما بعدها",
         "title": "الابتكار والذكاء الاصطناعي في الألعاب وما بعدها: تفاصيل غير كافية في المصادر",
-        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالابتكار والذكاء الاصطناعي في الألعاب وما بعدها، لكن المقتطفات المتاحة تعيد في الغالب العناوين ولا توفر عناصر كافية لتأكيد النطاق أو الآثار أو أساليب الإعلان. راجع المقال الأصلي وبيان المنظمة المعنية قبل اعتماد التفاصيل.",
-        "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
-        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
-        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للحصول على السياق الكامل.",
+        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالابتكار والذكاء الاصطناعي في الألعاب وما بعدها، لكن المقتطفات المتاحة تعيد بشكل أساسي العناوين ولا توفر معلومات كافية لتأكيد نطاق أو تأثير أو طُرُق الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل قبول التفاصيل.",
+        "verdict": "المقتطفات المسترجعة غير كافية لتأكيد التفاصيل.",
+        "tip": "اقرأ المقال الأصلي وابحث عن بيان صحفي رسمي قبل مشاركة المعلومات.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
         "audio_url": "audio/20261128T203531-1ba5b3c9-ar.mp3"
       }
     }
@@ -2103,7 +2150,7 @@
       "en": {
         "theme": "Video game release calendar 2026 and announcements",
         "title": "2026 Calendar: \"Sea of Sorrow\" expansion confirmed, other titles remain uncertain",
-        "summary": "Team Cherry announced the release date of the *Sea of Sorrow* expansion for *Hollow Knight: Silksong* via IGN France. November 2026 events, such as UGC Bercy for *Avengers: Doomsday* or the *GTA 6* rumors, still lack official dates. Readers can plan for the expansion but should stay alert about other titles without confirmed schedules.",
+        "summary": "Team Cherry announced the release date of the *Sea of Sorrow* expansion for *Hollow Knight: Silksong* via IGN France. November 2026 events, such as the UGC Bercy event for *Avengers: Doomsday* or the *GTA 6* rumors, still lack official dates. Readers can plan for the expansion but should stay alert about other titles without confirmed schedules.",
         "verdict": "The available information confirms only the date for *Sea of Sorrow*; the other games mentioned do not yet have official dates.",
         "tip": "Check each publisher’s official statements for subsequent updates.",
         "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for full context.",
@@ -2120,17 +2167,17 @@
       },
       "de": {
         "theme": "Veröffentlichungsplan für Videospiele 2026 und Ankündigungen",
-        "title": "Kalender 2026: \"Sea of Sorrow\"-Erweiterung bestätigt, andere Titel bleiben unsicher",
-        "summary": "Team Cherry hat das Veröffentlichungsdatum der *Sea of Sorrow*-Erweiterung für *Hollow Knight: Silksong* über IGN France bekannt gegeben. Die Ereignisse im November 2026, wie die UGC Bercy für *Avengers: Doomsday* oder die Gerüchte zu *GTA 6*, haben noch keine offiziellen Termine. Leser können die Erweiterung planen, sollten aber bei den anderen Titeln, die keinen bestätigten Zeitplan haben, wachsam bleiben.",
-        "verdict": "Die verfügbaren Informationen bestätigen ausschließlich das Datum für *Sea of Sorrow*; die anderen genannten Spiele haben noch keine offiziellen Termine.",
-        "tip": "Überprüfen Sie die offiziellen Mitteilungen jedes Herausgebers für spätere Updates.",
+        "title": "2026-Kalender: \"Sea of Sorrow\"-Erweiterung bestätigt, andere Titel bleiben unsicher",
+        "summary": "Team Cherry hat das Veröffentlichungsdatum der *Sea of Sorrow*-Erweiterung für *Hollow Knight: Silksong* über IGN France bekannt gegeben. Die Ereignisse im November 2026, wie die UGC Bercy-Veranstaltung für *Avengers: Doomsday* oder die Gerüchte zu *GTA 6*, haben noch keine offiziellen Termine. Leser können die Erweiterung planen, sollten aber bei den anderen Titeln, die keinen bestätigten Zeitplan haben, wachsam bleiben.",
+        "verdict": "Die verfügbaren Informationen bestätigen ausschließlich das Datum von *Sea of Sorrow*; die anderen genannten Spiele haben noch keine offiziellen Termine.",
+        "tip": "Überprüfen Sie die offiziellen Mitteilungen jedes Herausgebers für weitere Updates.",
         "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Konsultieren Sie die Links für den vollständigen Kontext.",
         "audio_url": "audio/20261127T184455-14114cbd-de.mp3"
       },
       "pt": {
         "theme": "Calendário de lançamentos de jogos de vídeo 2026 e anúncios",
         "title": "Calendário 2026: expansão \"Sea of Sorrow\" confirmada, outros títulos permanecem incertos",
-        "summary": "Team Cherry anunciou a data de lançamento da expansão *Sea of Sorrow* de *Hollow Knight: Silksong* via IGN France. Os eventos de novembro de 2026, como o do UGC Bercy para *Avengers: Doomsday* ou as boatos de *GTA 6*, ainda não têm datas oficiais. Os leitores podem planejar a expansão, mas devem ficar atentos aos outros títulos que não têm calendário confirmado.",
+        "summary": "Team Cherry anunciou a data de lançamento da expansão *Sea of Sorrow* de *Hollow Knight: Silksong* via IGN France. Os eventos de novembro de 2026, como o evento UGC Bercy para *Avengers: Doomsday* ou as boatos de *GTA 6*, ainda não têm datas oficiais. Os leitores podem planejar a expansão, mas devem ficar atentos aos outros títulos que não têm calendário confirmado.",
         "verdict": "As informações disponíveis confirmam apenas a data de *Sea of Sorrow*; os outros jogos mencionados ainda não têm datas oficiais.",
         "tip": "Verifique os comunicados oficiais de cada editor para atualizações posteriores.",
         "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
@@ -2138,11 +2185,11 @@
       },
       "ar": {
         "theme": "تقويم إصدارات ألعاب الفيديو 2026 والإعلانات",
-        "title": "تقويم 2026: تم تأكيد توسعة \"Sea of Sorrow\"، باقي العناوين غير مؤكدة",
+        "title": "تقويم 2026: تم تأكيد توسعة \"Sea of Sorrow\"، عناوين أخرى غير مؤكدة",
         "summary": "أعلنت شركة Team Cherry تاريخ إصدار توسعة *Sea of Sorrow* للعبة *Hollow Knight: Silksong* عبر IGN France. لا تزال أحداث نوفمبر 2026، مثل حدث UGC Bercy لـ *Avengers: Doomsday* أو شائعات *GTA 6*، بدون تواريخ رسمية. يمكن للقراء التخطيط للتوسعة، لكن يجب أن يظلوا يقظين بشأن العناوين الأخرى التي لا توجد لها جداول مؤكدة.",
         "verdict": "المعلومات المتاحة تؤكد فقط تاريخ *Sea of Sorrow*؛ الألعاب الأخرى المذكورة لا تزال بدون تواريخ رسمية.",
         "tip": "تحقق من البيانات الرسمية لكل ناشر للحصول على تحديثات لاحقة.",
-        "ai_notice": "تم كتابة المقال بمساعدة groq استنادًا إلى المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261127T184455-14114cbd-ar.mp3"
       }
     }
