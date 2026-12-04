@@ -1,5 +1,36 @@
 [
   {
+    "id": "20261204T185539-b1fd05cf",
+    "date": "2026-12-04T18:55+00:00",
+    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
+    "title": "Technologie, IA et jeux vidéo : détails insuffisants dans les sources",
+    "summary": "Les résultats récupérés signalent une actualité liée à Technologie, IA et jeux vidéo, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
+    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
+    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
+    "sources": [
+      {
+        "title": "DirectStorage 1.4 : un virage décisif pour alléger enfin les jeux PC ?",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Fri, 04 Dec 2026 17:30:18 +0000",
+        "description": "Des jeux PC moins lourds ?",
+        "url": "https://fr.ign.com/ssd/94491/directstorage-14-un-virage-decisif-pour-alleger-enfin-les-jeux-pc",
+        "source_type": "media"
+      },
+      {
+        "title": "C'est officiel, la performance musicale des Game Awards 2026 mettra GTA 6 à l'honneur",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Fri, 04 Dec 2026 16:55:19 +0000",
+        "description": "Alerte ouragan !",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94492/cest-officiel-la-performance-musicale-des-game-awards-2026-mettra-gta-6-a-lhonneur",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "audio_url": "audio/20261204T185539-b1fd05cf.mp3"
+  },
+  {
     "id": "20261204T095951-9b04950d",
     "date": "2026-12-04T09:59+00:00",
     "theme": "Veille générale — résumé documentaire de secours",
@@ -2057,93 +2088,6 @@
       }
     },
     "audio_url": "audio/20261128T200949-47d9f88e.mp3"
-  },
-  {
-    "id": "20261128T094352-7f1e28dc",
-    "date": "2026-11-28T09:43+00:00",
-    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
-    "title": "Technologie, IA et jeux vidéo : détails insuffisants dans les sources",
-    "summary": "Les résultats récupérés signalent une actualité liée à Technologie, IA et jeux vidéo, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
-    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
-    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
-    "sources": [
-      {
-        "title": "TRIMUI Brick Hammer Pro U : la console portable Android en série limitée enfin disponible",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 28 Nov 2026 05:11:27 +0000",
-        "description": "Du métal sous Android 15.",
-        "url": "https://fr.ign.com/trimui-brick-hammer-pro-u/94320/trimui-brick-hammer-pro-u-la-console-portable-android-en-serie-limitee-enfin-disponible",
-        "source_type": "media"
-      },
-      {
-        "title": "Avengers: Doomsday vous donne rendez-vous à UGC Bercy pour un événement exceptionnel",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Fri, 27 Nov 2026 17:33:47 +0000",
-        "description": "Aux grands maux, les grands remèdes.",
-        "url": "https://fr.ign.com/movies/94318/avengers-doomsday-vous-donne-rendez-vous-a-ugc-bercy-pour-un-evenement-exceptionnel",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Technology, AI and video games — general backup monitoring",
-        "title": "Technology, AI and video games: insufficient details in sources",
-        "summary": "The retrieved results indicate news related to Technology, AI and video games, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects or modalities of the announcement. Refer to the original article and the organization's press release before accepting details.",
-        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
-        "tip": "Read the original article and look for an official statement before sharing the information.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261128T094352-7f1e28dc-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
-        "title": "Tecnología, IA y videojuegos: detalles insuficientes en las fuentes",
-        "summary": "Los resultados recuperados indican noticias relacionadas con Tecnología, IA y videojuegos, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
-        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
-        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261128T094352-7f1e28dc-es.mp3"
-      },
-      "de": {
-        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
-        "title": "Technologie, KI und Videospiele: Unzureichende Details in den Quellen",
-        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten im Zusammenhang mit Technologie, KI und Videospielen hin, aber die verfügbaren Auszüge wiedergeben hauptsächlich die Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details übernehmen.",
-        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
-        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Stellungnahme, bevor Sie die Information teilen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261128T094352-7f1e28dc-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
-        "title": "Tecnologia, IA e videogames: detalhes insuficientes nas fontes",
-        "summary": "Os resultados recuperados indicam notícias relacionadas à Tecnologia, IA e videogames, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar detalhes.",
-        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
-        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261128T094352-7f1e28dc-pt.mp3"
-      },
-      "ar": {
-        "theme": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
-        "title": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو: تفاصيل غير كافية في المصادر",
-        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالتكنولوجيا والذكاء الاصطناعي وألعاب الفيديو، لكن المقتطفات المتاحة تعيد بشكل أساسي العناوين ولا توفر ما يكفي من العناصر لتأكيد نطاق أو تأثير أو نمط الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل اعتماد التفاصيل.",
-        "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
-        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261128T094352-7f1e28dc-ar.mp3"
-      },
-      "zh": {
-        "theme": "技术、人工智能与电子游戏——一般备份监测",
-        "title": "技术、人工智能与电子游戏：来源信息不足",
-        "summary": "检索结果显示与技术、人工智能与电子游戏相关的新闻，但可用摘录主要复现标题，未能提供足够信息以确认公告的范围、影响或方式。在采纳细节前，请查阅原始文章和相关组织的新闻稿。",
-        "verdict": "检索摘录不足以确认细节。",
-        "tip": "阅读原始文章并寻找官方声明后再分享信息。",
-        "ai_notice": "文章由 groq 根据所示来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261128T094352-7f1e28dc-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261128T094352-7f1e28dc.mp3"
   },
   {
     "id": "20261127T184455-14114cbd",
