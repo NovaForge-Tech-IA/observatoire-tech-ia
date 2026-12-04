@@ -1,5 +1,110 @@
 [
   {
+    "id": "20261204T095951-9b04950d",
+    "date": "2026-12-04T09:59+00:00",
+    "theme": "Veille générale — résumé documentaire de secours",
+    "title": "Veille technologique : sources à consulter",
+    "summary": "Les flux consultés ont fourni des liens vers des publications sur la technologie, l’intelligence artificielle et les jeux vidéo. Ce résumé de secours ne confirme aucune annonce, date, disponibilité, prix ou caractéristique précise : les éléments détaillés doivent être vérifiés directement dans les articles d’origine. Cette sélection sert de point d’entrée documentaire et ne remplace pas la lecture des sources.",
+    "verdict": "Les liens sont disponibles, mais aucune annonce précise n’est validée par ce résumé.",
+    "tip": "Ouvrir les articles d’origine et vérifier chaque information importante dans sa source primaire.",
+    "sources": [
+      {
+        "title": "P'tite Planète : trailer de lancement",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Fri, 04 Dec 2026 09:40:36 +0000",
+        "description": "Le jeu de simulation de vie/gacha d'HoYoverse se lance ce 4 décembre 2026 sur PC, iOS et Android.",
+        "url": "https://fr.ign.com/petit-planet/94487/ptite-planete-trailer-de-lancement",
+        "source_type": "media"
+      },
+      {
+        "title": "Avec P'tite Planète, HoYoverse rajoute un jeu hyper addictif aux côtés de Genshin Impact",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Fri, 04 Dec 2026 09:40:36 +0000",
+        "description": "HoYoverse rajoute un jeu hyper addictif aux côtés de Genshin Impact. P'tite Planète est indéniablement une réussite, mais attention : jeu très très addictif, comme son modèle, et même pire, car HoYoverse va le développer encore des années, avec son côté communautaire ultra poussé. Restez cosy !",
+        "url": "https://fr.ign.com/petit-planet/94478/avec-ptite-planete-hoyoverse-rajoute-un-jeu-hyper-addictif-aux-cotes-de-genshin-impact",
+        "source_type": "media"
+      },
+      {
+        "title": "Le casting de Star Wars épisode 10 serait en cours avec plusieurs jeunes acteurs déjà en lice",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Fri, 04 Dec 2026 09:00:32 +0000",
+        "description": "Un nouvel espoir.",
+        "url": "https://fr.ign.com/star-wars-trilogy-simon-kinberg-episode-1/94483/le-casting-de-star-wars-episode-10-serait-en-cours-avec-plusieurs-jeunes-acteurs-deja-en-lice",
+        "source_type": "media"
+      },
+      {
+        "title": "Dispatch - images du storyboard",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Fri, 04 Dec 2026 08:50:46 +0000",
+        "description": "",
+        "url": "https://fr.ign.com/dispatch/94482/dispatch-storyboard-mode-screenshots",
+        "source_type": "media"
+      },
+      {
+        "title": "L’invasion des jeux vidéo générés par IA fait dérailler le marché et provoque la colère des développeurs indépendants",
+        "publisher": "Le Figaro",
+        "domain": "news.google.com",
+        "published": "Tue, 01 Dec 2026 21:10:35 GMT",
+        "description": "L’invasion des jeux vidéo générés par IA fait dérailler le marché et provoque la colère des développeurs indépendants    Le Figaro",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSzVYNWxtU1J6UDRPc0lVX0dNc1dFeGlDdlZMeHZCT3puVVV4QXB5T1BHWnBqaTBWSkQtOVR5eW9wZVJxQjAxOXVjSXdzemtRNU94YW84dWNBRHI0ZllqeWlyMVFPMmlMZDBkRkVlOTZHd19jSmQxemI2VVZXNHhVTEFNWkIwYmNWbks1NE9vZ0RYUWg2ZjcxYkEzcHctVmxMdnpwbkF1OUF0dFpQcjBNTS1NaHR0dkVRM2tlbkVIU3RFOUxZLUFNRFpJdG5CZm5jX3lUMVVqMmlNVVd6d1RQdTQ5Mm5rbWp3bi1sdVN5WmNacGVzaWdjS0hrN3E?oc=5",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Résumé documentaire de secours assemblé automatiquement à partir des liens collectés ; aucune annonce spécifique n’est confirmée.",
+    "translations": {
+      "en": {
+        "theme": "General monitoring — emergency documentary summary",
+        "title": "Technology watch: sources to consult",
+        "summary": "The consulted feeds provided links to publications on technology, artificial intelligence, and video games. This emergency summary does not confirm any announcement, date, availability, price, or specific feature: the detailed items must be verified directly in the original articles. This selection serves as a documentary entry point and does not replace reading the sources.",
+        "verdict": "The links are available, but no specific announcement is validated by this summary.",
+        "tip": "Open the original articles and verify each important piece of information in its primary source.",
+        "ai_notice": "Emergency documentary summary automatically assembled from collected links; no specific announcement is confirmed.",
+        "audio_url": "audio/20261204T095951-9b04950d-en.mp3"
+      },
+      "es": {
+        "theme": "Vigilancia general — resumen documental de emergencia",
+        "title": "Vigilancia tecnológica: fuentes a consultar",
+        "summary": "Los flujos consultados proporcionaron enlaces a publicaciones sobre tecnología, inteligencia artificial y videojuegos. Este resumen de emergencia no confirma ningún anuncio, fecha, disponibilidad, precio o característica específica: los elementos detallados deben verificarse directamente en los artículos originales. Esta selección sirve como punto de entrada documental y no reemplaza la lectura de las fuentes.",
+        "verdict": "Los enlaces están disponibles, pero ningún anuncio específico está validado por este resumen.",
+        "tip": "Abra los artículos originales y verifique cada información importante en su fuente primaria.",
+        "ai_notice": "Resumen documental de emergencia ensamblado automáticamente a partir de los enlaces recopilados; no se confirma ningún anuncio específico.",
+        "audio_url": "audio/20261204T095951-9b04950d-es.mp3"
+      },
+      "de": {
+        "theme": "Allgemeine Überwachung — Notfall-Dokumentationszusammenfassung",
+        "title": "Technologieüberwachung: zu konsultierende Quellen",
+        "summary": "Die konsultierten Feeds lieferten Links zu Publikationen über Technologie, künstliche Intelligenz und Videospiele. Diese Notfall-Zusammenfassung bestätigt keine Ankündigung, Datum, Verfügbarkeit, Preis oder spezifische Eigenschaft: die detaillierten Elemente müssen direkt in den Originalartikeln überprüft werden. Diese Auswahl dient als dokumentarischer Einstiegspunkt und ersetzt nicht das Lesen der Quellen.",
+        "verdict": "Die Links sind verfügbar, aber keine spezifische Ankündigung wird durch diese Zusammenfassung bestätigt.",
+        "tip": "Öffnen Sie die Originalartikel und überprüfen Sie jede wichtige Information in ihrer Primärquelle.",
+        "ai_notice": "Notfall-Dokumentationszusammenfassung automatisch aus gesammelten Links zusammengestellt; keine spezifische Ankündigung wird bestätigt.",
+        "audio_url": "audio/20261204T095951-9b04950d-de.mp3"
+      },
+      "pt": {
+        "theme": "Monitoramento geral — resumo documental de emergência",
+        "title": "Monitoramento tecnológico: fontes a consultar",
+        "summary": "Os fluxos consultados forneceram links para publicações sobre tecnologia, inteligência artificial e videogames. Este resumo de emergência não confirma nenhuma anúncio, data, disponibilidade, preço ou característica específica: os itens detalhados devem ser verificados diretamente nos artigos originais. Esta seleção serve como ponto de entrada documental e não substitui a leitura das fontes.",
+        "verdict": "Os links estão disponíveis, mas nenhuma anúncio específico é validado por este resumo.",
+        "tip": "Abra os artigos originais e verifique cada informação importante em sua fonte primária.",
+        "ai_notice": "Resumo documental de emergência montado automaticamente a partir dos links coletados; nenhuma anúncio específico é confirmado.",
+        "audio_url": "audio/20261204T095951-9b04950d-pt.mp3"
+      },
+      "ar": {
+        "theme": "المراقبة العامة — ملخص وثائقي طارئ",
+        "title": "مراقبة التكنولوجيا: المصادر التي يجب الاطلاع عليها",
+        "summary": "قدمت التدفقات التي تم استشارتها روابط إلى منشورات حول التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو. لا يؤكد هذا الملخص الطارئ أي إعلان، تاريخ، توافر، سعر أو ميزة محددة: يجب التحقق من العناصر المفصلة مباشرةً في المقالات الأصلية. تُعد هذه الاختيار نقطة دخول وثائقية ولا تحل محل قراءة المصادر.",
+        "verdict": "الروابط متاحة، لكن لا يتم تأكيد أي إعلان محدد من خلال هذا الملخص.",
+        "tip": "افتح المقالات الأصلية وتحقق من كل معلومة مهمة في المصدر الأساسي.",
+        "ai_notice": "ملخص وثائقي طارئ مجمع تلقائيًا من الروابط المجمعة؛ لا يتم تأكيد أي إعلان محدد.",
+        "audio_url": "audio/20261204T095951-9b04950d-ar.mp3"
+      }
+    },
+    "audio_url": "audio/20261204T095951-9b04950d.mp3"
+  },
+  {
     "id": "20261203T194211-5334af89",
     "date": "2026-12-03T19:42+00:00",
     "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
@@ -262,64 +367,6 @@
       }
     },
     "audio_url": "audio/20261202T110741-df88a7d2.mp3"
-  },
-  {
-    "id": "20261201T194800-9c6ccc50",
-    "date": "2026-12-01T19:48+00:00",
-    "theme": "Veille générale — résumé documentaire de secours",
-    "title": "Veille technologique : sources à consulter",
-    "summary": "Les flux consultés ont fourni des liens vers des publications sur la technologie, l’intelligence artificielle et les jeux vidéo. Ce résumé de secours ne confirme aucune annonce, date, disponibilité, prix ou caractéristique précise : les éléments détaillés doivent être vérifiés directement dans les articles d’origine. Cette sélection sert de point d’entrée documentaire et ne remplace pas la lecture des sources.",
-    "verdict": "Les liens sont disponibles, mais aucune annonce précise n’est validée par ce résumé.",
-    "tip": "Ouvrir les articles d’origine et vérifier chaque information importante dans sa source primaire.",
-    "sources": [
-      {
-        "title": "Monnaie de Paris : la collection Batman 2026 qui mêle projection lumineuse, argent et or",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 01 Dec 2026 17:57:57 +0000",
-        "description": "Le Bat-Signal frappé sur métal.",
-        "url": "https://fr.ign.com/geekstyle/94406/monnaie-de-paris-la-collection-batman-2026-qui-mele-projection-lumineuse-argent-et-or",
-        "source_type": "media"
-      },
-      {
-        "title": "THE GUNDAM BASE POP-UP Paris : la boutique officielle éphémère et ses Gunpla exclusifs ouvrent en décembre 2026",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 01 Dec 2026 17:12:46 +0000",
-        "description": "Paris passe en mode Gunpla.",
-        "url": "https://fr.ign.com/mobile-suit-gundam-1979/94405/the-gundam-base-pop-up-paris-la-boutique-officielle-ephemere-et-ses-gunpla-exclusifs-ouvrent-en-dece",
-        "source_type": "media"
-      },
-      {
-        "title": "Moins de 24 heures après que Rockstar ait corrigé le bug permettant de jouer à GTA 6 en vue FPS, les joueurs ont découvert une nouvelle parade",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 01 Dec 2026 16:49:32 +0000",
-        "description": "Judas.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94404/moins-de-24-heures-apres-que-rockstar-ait-corrige-le-bug-permettant-de-jouer-a-gta-6-en-vue-fps-les",
-        "source_type": "media"
-      },
-      {
-        "title": "Clear the Snow - Trailer de lancement officiel",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 01 Dec 2026 16:38:41 +0000",
-        "description": "Voici un aperçu de la bande-annonce de lancement de Clear the Snow, un jeu de gestion de la neige à la première personne développé par Garden of Dreams. Les joueurs devront déblayer la neige, seuls ou entre amis, à l'aide de pelles, de souffleuses à neige et d'autres outils, afin de mener à bien leur mission. Clear the Snow est désormais disponible sur PC (Steam).",
-        "url": "https://fr.ign.com/clear-the-snow/94402/clear-the-snow-trailer-de-lancement-officiel",
-        "source_type": "media"
-      },
-      {
-        "title": "Que peut-on espérer de Motherbrain, la filiale d'Ubisoft lancée en pleine tourmente pour sauver les jeux vidéo de l'éditeur grâce à l'IA?",
-        "publisher": "BFM",
-        "domain": "news.google.com",
-        "published": "Mon, 30 Nov 2026 13:19:43 GMT",
-        "description": "Que peut-on espérer de Motherbrain, la filiale d'Ubisoft lancée en pleine tourmente pour sauver les jeux vidéo de l'éditeur grâce à l'IA?    BFM",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNb3VHQzlTVHpfbjdmY3NxSHpaa004bEVMWDVlX0RxeGZ4VXBubk5qTV9LOFgxSTVrckxFRXhOYUMySnh0X0gwMzkxZlBJRGJoTngtdm9JemVJUlhFQnptTWVUWng4TWU2QW1CM1BCWThSNU44dkJqbFIxVmVNZEhncVNMenU4dURpRGoyVDFtNzZOcG9IekV0djZ5QUU1a29jRnFzaG5XYlBJNVpJQ1NuUG5IQ3FWdnV4dDdRNTRpSWp1QVEwODlveTNOemE3Rm83bU9fZmp2eUNFODNnd0dHbEhtTTJzNnh0Y1htMHN4Nm1rdlBDWjdVOXVNVjNfOGh1RkxlQTFSaGg5R3kyTlNmMTRwajdITjlUdGc?oc=5",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Résumé documentaire de secours assemblé automatiquement à partir des liens collectés ; aucune annonce spécifique n’est confirmée.",
-    "audio_url": "audio/20261201T194800-9c6ccc50.mp3"
   },
   {
     "id": "20261201T160136-6d54d273",
