@@ -1,5 +1,5 @@
 "use strict";
-// Zyveriq v8 : actualisation du cache pour le nouveau logo et son icône.
+// Zyveriq v9 : cache de la scène animée Canvas et de ses styles.
 const CACHE_NAME = "zyveriq-public-v9";
 const CORE_URLS = [
  "./","./index.html","./methode.html","./documentaire-test.html","./offline.html",
