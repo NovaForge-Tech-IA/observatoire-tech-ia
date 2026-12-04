@@ -1,9 +1,9 @@
 "use strict";
 // Zyveriq v8 : actualisation du cache pour le nouveau logo et son icône.
-const CACHE_NAME = "zyveriq-public-v8";
+const CACHE_NAME = "zyveriq-public-v9";
 const CORE_URLS = [
  "./","./index.html","./methode.html","./documentaire-test.html","./offline.html",
- "./manifest.webmanifest","./icon.svg","./logo.svg","./zyveriq.css","./articles.json",
+ "./manifest.webmanifest","./icon.svg","./logo.svg","./zyveriq.css","./zyveriq-scroll-story.css","./zyveriq-scroll-story.js","./articles.json",
  "./atelier.html","./editeur.html","./espace.html","./documentaire-test.json","./data/agents.json"
 ];
 self.addEventListener("install",event=>{
