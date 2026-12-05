@@ -1,9 +1,9 @@
 "use strict";
-// Zyveriq v8 : actualisation du cache pour le nouveau logo et son icône.
-const CACHE_NAME = "zyveriq-public-v8";
+// Zyveriq v9 : cache de la scène animée Canvas et de ses styles.
+const CACHE_NAME = "zyveriq-public-v10";
 const CORE_URLS = [
  "./","./index.html","./methode.html","./documentaire-test.html","./offline.html",
- "./manifest.webmanifest","./icon.svg","./logo.svg","./zyveriq.css","./articles.json",
+ "./manifest.webmanifest","./icon.svg","./logo.svg","./zyveriq.css","./zyveriq-scroll-story.css","./zyveriq-scroll-story.js","./clubs.html","./clubs.css","./compte.html","./compte.css","./navigation.js","./articles.json",
  "./atelier.html","./editeur.html","./espace.html","./documentaire-test.json","./data/agents.json"
 ];
 self.addEventListener("install",event=>{
