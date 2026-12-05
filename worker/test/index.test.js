@@ -88,7 +88,7 @@ test("preflight accepts only the configured site origin", async () => {
   );
   assert.equal(allowed.status, 204);
   assert.equal(allowed.headers.get("Access-Control-Allow-Origin"), ORIGIN);
-  assert.equal(allowed.headers.get("Access-Control-Allow-Methods"), "GET, POST, OPTIONS");
+  assert.equal(allowed.headers.get("Access-Control-Allow-Methods"), "GET, POST, PUT, OPTIONS");
   assert.match(allowed.headers.get("Access-Control-Allow-Headers") || "", /Authorization/);
 
   const local = await worker.fetch(
@@ -191,6 +191,63 @@ test("challenge catalogue fails closed when D1 is unavailable", async () => {
   });
 });
 
+
+test("challenge submission endpoint rejects requests without a bearer token", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/challenges/public-science-observe/submissions", {
+      method: "POST",
+      headers: { Origin: ORIGIN, "Content-Type": "application/json" },
+      body: JSON.stringify({ text: "Une participation de test suffisamment longue." })
+    }),
+    {}
+  );
+  assert.equal(response.status, 401);
+  assert.equal(response.headers.get("WWW-Authenticate"), "Bearer");
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+});
+
+test("personal submissions endpoint rejects requests without a bearer token", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/me/submissions", { headers: { Origin: ORIGIN } }),
+    {}
+  );
+  assert.equal(response.status, 401);
+  assert.equal(response.headers.get("WWW-Authenticate"), "Bearer");
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+});
+
+test("clubs endpoint rejects requests without a bearer token", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/clubs", { headers: { Origin: ORIGIN } }),
+    {}
+  );
+  assert.equal(response.status, 401);
+  assert.equal(response.headers.get("WWW-Authenticate"), "Bearer");
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+});
+
+test("club join endpoint rejects requests without a bearer token", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/clubs/123e4567-e89b-42d3-a456-426614174000/join", {
+      method: "POST",
+      headers: { Origin: ORIGIN }
+    }),
+    {}
+  );
+  assert.equal(response.status, 401);
+  assert.equal(response.headers.get("WWW-Authenticate"), "Bearer");
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+});
+
+test("profile endpoint rejects requests without a bearer token", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/profile", { headers: { Origin: ORIGIN } }),
+    {}
+  );
+  assert.equal(response.status, 401);
+  assert.equal(response.headers.get("WWW-Authenticate"), "Bearer");
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+});
 
 test("identity endpoint rejects requests without a bearer token", async () => {
   const response = await worker.fetch(
