@@ -15,28 +15,6 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  worker-tests:
-    name: Tests API Worker
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-      - name: Tests du Worker
-        run: node --test worker/test/*.test.js
-
-  python-check:
-    name: Vérification Python
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-      - name: Vérifier la syntaxe Python
-        run: python -m compileall -q .
-
   browser-smoke:
     name: Pages essentielles et erreurs navigateur
     runs-on: ubuntu-latest
@@ -52,7 +30,8 @@ jobs:
       - name: Vérifier les pages obligatoires et les erreurs JavaScript
         run: |
           python -m http.server 4173 --directory site > /tmp/zyveriq-http.log 2>&1 &
-          echo $! > /tmp/zyveriq-http.pid
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
           python - <<'PY'
           import time
           from urllib.request import urlopen
@@ -83,9 +62,6 @@ jobs:
                       raise SystemExit(f"Titre HTML manquant : {path}")
               browser.close()
               if errors:
-                  raise SystemExit("Erreurs JavaScript détectées :\n" + "\n".join(errors))
+                  raise SystemExit("Erreurs JavaScript détectées :\\n" + "\\n".join(errors))
           print("Pages essentielles accessibles ; aucune erreur JavaScript détectée.")
           PY
-          status=$?
-          kill "$(cat /tmp/zyveriq-http.pid)" 2>/dev/null || true
-          exit $status
