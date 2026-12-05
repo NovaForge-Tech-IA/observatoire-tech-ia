@@ -421,3 +421,15 @@ Aucun nouveau score global n'est attribué : une seule amélioration fonctionnel
 - Le service worker ne met plus cette page en cache ; le cache PWA est renouvelé lors du prochain chargement.
 - La décision vaut pour les versions futures : aucune ville 2D ou 3D ne fait partie du périmètre du produit.
 - Les mentions historiques antérieures de la ville dans ce document décrivent d'anciennes versions et ne représentent plus une fonction disponible.
+
+
+## Audit complémentaire — 1er au 5 décembre 2026
+
+Contrôle du dépôt et des branches effectué le 5 décembre 2026. Cette note distingue les éléments présents dans une branche de ceux qui sont déjà intégrés à `main`.
+
+- **Accueil animé :** une première scène Canvas pilotée par le défilement existait dans `feat/zyveriq-reliability-v2`, mais pas dans `main`. Elle est reprise dans la branche de contrôle `feat/zyveriq-security-gates`. Elle reste une animation Canvas 2D, pas une séquence 3D photoréaliste.
+- **Contrôles automatisés :** ajoutés dans la branche de sécurité : tests Worker, compilation syntaxique Python, contrôle navigateur Playwright, CodeQL et revue des dépendances. Sur le premier passage du 5 décembre, les tests Worker, Python et CodeQL ont réussi ; Playwright a échoué car les pages Clubs et Compte manquaient. Le résultat doit être revérifié après leur ajout.
+- **Clubs et compte :** les pages statiques et leurs styles sont maintenant ajoutés comme aperçu. Elles n'activent ni inscription, ni connexion, ni création de club, ni classement mondial.
+- **Authentification :** une base de vérification JWT RS256 existe déjà dans la branche et la PR #32 (`feat/zyveriq-worker-auth-foundation`). Les tests de cette PR ont réussi, mais la PR n'est pas fusionnée et ne fournit pas l'inscription, la récupération de compte, la gestion de session ni un fournisseur d'identité configuré. Ne pas dupliquer cette brique ni prétendre que les comptes sont actifs.
+- **Sécurité post-quantique :** objectif de migration hybride TLS 1.3 au 1er mars 2027 ; aucun changement de configuration Cloudflare ou de cryptographie applicative n'est effectué par cette note. HMAC-SHA-256 existant n'est pas RSA et n'est pas remplacé arbitrairement.
+- **Publication :** aucune fusion, aucun déploiement, aucune migration de production et aucune ouverture de communauté n'ont été effectués. Les contrôles et pages restent en revue dans une branche isolée.
