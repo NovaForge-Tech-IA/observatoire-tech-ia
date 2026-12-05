@@ -2,7 +2,6 @@ import { verifyBearerToken } from "./auth.js";
 
 const ALLOWED_ORIGINS = new Set([
   "https://novaforge-tech-ia.github.io",
-  "https://ahmedgeu1277-tech.github.io",
   "http://127.0.0.1:4173"
 ]);
 
