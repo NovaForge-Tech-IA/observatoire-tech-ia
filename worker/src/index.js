@@ -55,6 +55,71 @@ async function listChallenges(url, env, headers) {
   }
 }
 
+
+async function profile(request, env, headers) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+
+  if (request.method === "GET") {
+    try {
+      const user = await env.DB.prepare(
+        "SELECT id, pseudonym, created_at FROM users WHERE auth_subject = ? AND status = 'active'"
+      ).bind(identity.subject).first();
+      if (!user) return jsonError("profile_not_found", 404, headers);
+      return Response.json({ ok: true, profile: user }, { headers });
+    } catch (error) {
+      console.error("Profile read failed");
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
+
+  if (request.method !== "PUT") {
+    return jsonError("method_not_allowed", 405, { ...headers, Allow: "GET, PUT, OPTIONS" });
+  }
+  if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) {
+    return jsonError("content_type_required", 415, headers);
+  }
+
+  const raw = await request.text();
+  if (raw.length > 1024) return jsonError("payload_too_large", 413, headers);
+  let data;
+  try { data = JSON.parse(raw); } catch { return jsonError("invalid_json", 400, headers); }
+  const pseudonym = typeof data.pseudonym === "string" ? data.pseudonym.normalize("NFC").trim() : "";
+  if (!/^[\p{L}\p{N}_-]{3,24}$/u.test(pseudonym)) {
+    return jsonError("invalid_pseudonym", 400, headers);
+  }
+
+  const id = crypto.randomUUID();
+  const normalized = pseudonym.toLowerCase();
+  try {
+    await env.DB.prepare(
+      `INSERT INTO users (id, auth_subject, pseudonym, pseudonym_normalized)
+       VALUES (?, ?, ?, ?)
+       ON CONFLICT(auth_subject) DO UPDATE SET
+         pseudonym = excluded.pseudonym,
+         pseudonym_normalized = excluded.pseudonym_normalized,
+         updated_at = strftime('%Y-%m-%dT%H:%M:%fZ','now')
+       WHERE users.status = 'active'`
+    ).bind(id, identity.subject, pseudonym, normalized).run();
+    const user = await env.DB.prepare(
+      "SELECT id, pseudonym, created_at FROM users WHERE auth_subject = ? AND status = 'active'"
+    ).bind(identity.subject).first();
+    if (!user) return jsonError("account_unavailable", 403, headers);
+    return Response.json({ ok: true, profile: user }, { headers });
+  } catch (error) {
+    const message = String(error?.message || "");
+    if (/UNIQUE constraint failed: users\.pseudonym_normalized/i.test(message)) {
+      return jsonError("pseudonym_taken", 409, headers);
+    }
+    console.error("Profile update failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
 async function fingerprint(request, env) {
   if (!env.FEEDBACK_HASH_SECRET) return null;
   const ip = request.headers.get("CF-Connecting-IP");
@@ -137,6 +202,7 @@ export default {
       headers["Access-Control-Max-Age"]="86400";
       return new Response(null,{status:204,headers});
     }
+    if(url.pathname==="/v1/profile") return profile(request,env,headers);
     if(url.pathname==="/v1/me"){
       if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
       const identity=await verifyBearerToken(request,env);
