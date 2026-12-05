@@ -11,7 +11,7 @@ from urllib.request import Request, urlopen
 
 BASE_URL = os.getenv(
     "SITE_BASE_URL",
-    "https://novaforge-tech-ia.github.io/observatoire-tech-ia/",
+    "https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/",
 ).rstrip("/") + "/"
 TIMEOUT = 20
 failures: list[str] = []
@@ -116,7 +116,7 @@ def safe_media_path(folder: str, filename: object) -> str | None:
     # Les manifestes ne peuvent référencer que des noms de fichiers simples.
     if filename != filename.rsplit("/", 1)[-1] or filename in (".", "..") or "\\" in filename:
         return None
-    return f"site/{folder}/{quote(filename)}"
+    return f"{folder}/{quote(filename)}"
 
 
 def safe_article_audio_path(audio_url: object) -> str | None:
@@ -131,20 +131,20 @@ def safe_article_audio_path(audio_url: object) -> str | None:
         or ".." in filename
     ):
         return None
-    return f"site/audio/{quote(filename)}"
+    return f"audio/{quote(filename)}"
 
 
 def main() -> int:
     print(f"Surveillance de production : {BASE_URL}")
     for path, label, mime in (
         ("", "page racine", "text/html"),
-        ("site/index.html", "accueil Zyveriq", "text/html"),
-        ("site/atelier.html", "atelier de création", "text/html"),
-        ("site/documentaire-test.html", "page documentaire", "text/html"),
+        ("index.html", "accueil Zyveriq", "text/html"),
+        ("atelier.html", "atelier de création", "text/html"),
+        ("documentaire-test.html", "page documentaire", "text/html"),
     ):
         check_url(path, label, expected_type=mime)
 
-    articles = read_json("site/articles.json", "catalogue des actualités")
+    articles = read_json("articles.json", "catalogue des actualités")
     if not isinstance(articles, list) or not articles:
         failures.append("ECHEC catalogue : aucun article publié.")
         articles = []
@@ -185,7 +185,7 @@ def main() -> int:
                         check_url(media_path, f"audio article {article.get('id', index)} {language}",
                                   expected_type="audio/")
 
-    manifest = read_json("site/documentaire-test.json", "manifeste documentaire")
+    manifest = read_json("documentaire-test.json", "manifeste documentaire")
     if isinstance(manifest, dict):
         for key, folder, mime in (
             ("audio_file", "audio", "audio/"),
