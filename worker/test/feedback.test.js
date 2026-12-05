@@ -16,9 +16,10 @@ test("health accepts the renamed Pages origin and keeps security headers",async(
  assert.equal(response.headers.get("X-Content-Type-Options"),"nosniff");
  assert.equal((await response.json()).version,"0.3.0");
 });
-test("legacy origin remains allowed during migration",async()=>{
+test("legacy origin is no longer allowed",async()=>{
  const response=await worker.fetch(new Request("https://api.example.test/health",{headers:{Origin:LEGACY_ORIGIN}}),envWithDatabase());
- assert.equal(response.headers.get("Access-Control-Allow-Origin"),LEGACY_ORIGIN);
+ assert.equal(response.status,200);
+ assert.equal(response.headers.get("Access-Control-Allow-Origin"),null);
 });
 test("preflight rejects unrelated origins",async()=>{
  const response=await worker.fetch(new Request("https://api.example.test/v1/feedback",{method:"OPTIONS",headers:{Origin:"https://attacker.example"}}),envWithDatabase());
