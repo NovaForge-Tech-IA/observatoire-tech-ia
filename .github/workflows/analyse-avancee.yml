@@ -204,10 +204,28 @@ jobs:
                 failures.push('Documentaire : sélecteur de langue absent.');
               } else {
                 const portugueseOption = page.locator('#language option[value="pt"]');
-                if (!(await portugueseOption.isDisabled())) {
-                  failures.push('Documentaire : le portugais doit être désactivé tant que ses médias traduits ne sont pas complets.');
+                if (await portugueseOption.isDisabled()) {
+                  failures.push('Documentaire : le portugais devrait être activé car ses médias traduits sont présents.');
+                } else {
+                  const portuguese = await page.locator('#translation-data').evaluate(el => JSON.parse(el.textContent || '{}').pt || null);
+                  if (!portuguese) {
+                    failures.push('Documentaire : données de traduction portugaise absentes.');
+                  } else {
+                    for (const [field, folder] of [['audio', 'audio'], ['video', 'video'], ['subtitles', 'video']]) {
+                      const filename = portuguese[field];
+                      if (typeof filename !== 'string' || !filename || filename.includes('/') || filename.includes(String.fromCharCode(92))) {
+                        failures.push('Documentaire : chemin portugais invalide pour ' + field + '.');
+                      } else {
+                        const mediaResponse = await page.request.get('http://127.0.0.1:4173/site/' + folder + '/' + filename);
+                        if (!mediaResponse.ok()) failures.push('Documentaire : média portugais inaccessible (' + field + ', HTTP ' + mediaResponse.status() + ').');
+                      }
+                    }
+                    await documentarySelector.selectOption('pt');
+                    const portugueseState = await page.locator('html').evaluate(el => el.lang);
+                    if (portugueseState !== 'pt') failures.push('Documentaire : langue portugaise non appliquée.');
+                  }
                 }
-                for (const lang of ['en', 'es', 'de', 'ar', 'zh', 'fr']) {
+                for (const lang of ['en', 'es', 'de', 'pt', 'ar', 'zh', 'fr']) {
                   await documentarySelector.selectOption(lang);
                   const actual = await page.locator('html').evaluate(el => ({lang: el.lang, dir: el.dir}));
                   if (actual.lang !== lang) failures.push('Documentaire : langue non appliquée : ' + lang);
