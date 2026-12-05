@@ -65,3 +65,17 @@ jobs:
                   raise SystemExit("Erreurs JavaScript détectées :\\n" + "\\n".join(errors))
           print("Pages essentielles accessibles ; aucune erreur JavaScript détectée.")
           PY
+
+  production-smoke:
+    name: Vérifier le site actuellement publié
+    if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Contrôler les pages et médias publics en production
+        env:
+          SITE_BASE_URL: https://novaforge-tech-ia.github.io/observatoire-tech-ia/
+        run: python scripts/check_live_site.py
