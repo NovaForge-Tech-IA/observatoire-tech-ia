@@ -240,15 +240,22 @@ async function joinClub(request, env, headers, clubId) {
       "SELECT role FROM club_members WHERE club_id = ? AND user_id = ?"
     ).bind(clubId, user.id).first();
     if (existing) return jsonError("already_member", 409, headers);
-    const count = await env.DB.prepare(
-      "SELECT COUNT(*) AS count FROM club_members WHERE club_id = ?"
-    ).bind(clubId).first();
-    if (Number(count?.count || 0) >= club.member_limit) return jsonError("club_full", 409, headers);
-    await env.DB.prepare(
-      "INSERT INTO club_members (club_id, user_id, role) VALUES (?, ?, 'member')"
-    ).bind(clubId, user.id).run();
+    const insertion = await env.DB.prepare(
+      `INSERT INTO club_members (club_id, user_id, role)
+       SELECT ?, ?, 'member'
+       WHERE (SELECT COUNT(*) FROM club_members WHERE club_id = ?)
+         < (SELECT member_limit FROM clubs
+            WHERE id = ? AND status = 'active'
+              AND visibility = 'public' AND join_policy = 'open')`
+    ).bind(clubId, user.id, clubId, clubId).run();
+    if (Number(insertion.meta?.changes || 0) !== 1) {
+      return jsonError("club_full_or_unavailable", 409, headers);
+    }
     return Response.json({ ok: true, joined: true, club_id: clubId }, { status: 201, headers });
   } catch (error) {
+    if (/UNIQUE constraint failed: club_members\.club_id, club_members\.user_id/i.test(String(error?.message || ""))) {
+      return jsonError("already_member", 409, headers);
+    }
     console.error("Club join failed");
     return jsonError("service_unavailable", 503, headers);
   }
