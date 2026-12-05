@@ -192,6 +192,16 @@ test("challenge catalogue fails closed when D1 is unavailable", async () => {
 });
 
 
+test("profile endpoint rejects requests without a bearer token", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/profile", { headers: { Origin: ORIGIN } }),
+    {}
+  );
+  assert.equal(response.status, 401);
+  assert.equal(response.headers.get("WWW-Authenticate"), "Bearer");
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+});
+
 test("identity endpoint rejects requests without a bearer token", async () => {
   const response = await worker.fetch(
     new Request("https://api.example.test/v1/me", { headers: { Origin: ORIGIN } }),
