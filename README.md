@@ -4,13 +4,13 @@ Média indépendant consacré à l'actualité de la technologie, de l'intelligen
 
 ## Site public
 
-https://ahmedgeu1277-tech.github.io/observatoire-tech-ia/
+https://novaforge-tech-ia.github.io/observatoire-tech-ia/
 
 Le site présente des articles et des documentaires issus de sources publiques. Les contenus générés avec l'aide de l'IA peuvent comporter des erreurs : consultez les sources originales avant de prendre une décision.
 
 ## Centre de pilotage public
 
-La page [Centre de pilotage](https://ahmedgeu1277-tech.github.io/observatoire-tech-ia/espace.html) regroupe les accès aux outils publics et propose un contrôle depuis le navigateur des pages, articles, audios et médias documentaires réellement publiés. Ce contrôle est ponctuel : il ne remplace pas la surveillance GitHub Actions.
+La page [Centre de pilotage](https://novaforge-tech-ia.github.io/observatoire-tech-ia/espace.html) regroupe les accès aux outils publics et propose un contrôle depuis le navigateur des pages, articles, audios et médias documentaires réellement publiés. Ce contrôle est ponctuel : il ne remplace pas la surveillance GitHub Actions.
 
 ## Fonctionnalités actuellement présentes
 
