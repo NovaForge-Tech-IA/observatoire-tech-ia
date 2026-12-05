@@ -61,3 +61,24 @@ Référence officielle : https://developer.apple.com/help/account/membership/pro
 ## État de livraison
 
 Ce document prépare la configuration ; il ne signifie pas que le tenant Auth0 existe, que les fournisseurs sont activés, que les e-mails sont livrés, ni que l'inscription publique fonctionne. Le déploiement et toute modification des secrets de production restent soumis à une approbation explicite.
+
+
+## Interface du site (préparation)
+
+La page `site/compte.html` charge le SDK officiel Auth0 SPA depuis le CDN Auth0, puis `site/auth-config.js` et `site/auth.js`.
+
+Le fichier `site/auth-config.js` ne contient que des paramètres publics :
+- `domain` : domaine du tenant Auth0, sans protocole.
+- `clientId` : identifiant de l'application SPA.
+- `audience` : identifiant de l'API ZYVERIQ.
+- `apiBaseUrl` : URL publique du Worker.
+
+Ne jamais y placer de secret. Tant que les trois champs Auth0 ne sont pas remplis, les boutons restent désactivés. Le parcours utilise Authorization Code + PKCE via le SDK Auth0 ; le mot de passe n'est jamais saisi sur le site ZYVERIQ.
+
+Dans Auth0, les valeurs « Allowed Callback URLs », « Allowed Logout URLs » et « Allowed Web Origins » doivent être les URL exactes du site publié, avec le chemin `/compte.html` pour callback/logout si cette page est utilisée. Ajouter les URL de prévisualisation uniquement si elles sont réellement nécessaires et contrôlées par le projet.
+
+Le bouton « Créer un compte » utilise `screen_hint=signup`. Les quatre méthodes sont proposées par Universal Login seulement si elles sont activées dans le tenant. Les noms/identifiants de connexions sociales ne sont donc pas codés en dur dans le navigateur.
+
+Après redirection, le site demande un Access Token pour l'audience API et appelle `GET /v1/me`. Tant que les variables Auth0 du Worker ne sont pas configurées, la vérification API échoue volontairement et aucun espace communautaire ne doit être ouvert.
+
+La session SDK utilise le cache mémoire du navigateur : elle n'est pas persistée dans localStorage. La compatibilité de session doit être testée sur les navigateurs mobiles ciblés avant lancement.
