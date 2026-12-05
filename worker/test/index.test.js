@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import worker from "../src/index.js";
 
-const ORIGIN = "https://ahmedgeu1277-tech.github.io";
+const ORIGIN = "https://novaforge-tech-ia.github.io";
 const LOCAL_TEST_ORIGIN = "http://127.0.0.1:4173";
 
 function envWithDatabase(result = { ok: 1 }) {
