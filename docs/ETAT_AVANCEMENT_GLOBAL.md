@@ -442,6 +442,8 @@ Contrôle du dépôt et des branches effectué le 5 décembre 2026. Cette note d
 - L'URL du README, la valeur par défaut du script de surveillance et la variable du workflow sont corrigées dans la branche `feat/zyveriq-security-gates`.
 - Cette correction n'est pas encore active sur `main` et doit être vérifiée par une nouvelle exécution après fusion/déploiement autorisés.
 
-- **Correction complémentaire du contrôle de production :** le site GitHub Pages publie le contenu du dossier `site/` à la racine du site. Le moniteur ajoutait à tort un préfixe `site/` aux pages, JSON et médias, provoquant des 404 même avec le bon domaine. Les chemins ont été corrigés dans `scripts/check_live_site.py` et les tests unitaires associés sont mis à jour dans cette branche.
+- **Correction complémentaire du contrôle de production :** le journal du build Jekyll confirme que le dépôt est publié depuis sa racine et que les fichiers du dossier `site/` restent sous le chemin public `/site/`. Le préfixe `site/` doit donc être conservé. La première correction l'avait retiré à tort ; il est rétabli dans `scripts/check_live_site.py` et les tests unitaires associés dans `tests/test_live_site.py`.
 
 - **Revue GitHub des dépendances :** l'action officielle `dependency-review-action` a été testée le 5 décembre, mais GitHub a répondu que la fonction n'est pas prise en charge car le Dependency Graph du dépôt est désactivé. Le workflow dédié a été retiré pour ne pas laisser un contrôle systématiquement rouge. Les contrôles existants Ruff, Bandit, pip-audit, Gitleaks et CodeQL restent en place. L'activation du Dependency Graph nécessite un réglage dans les paramètres de sécurité du dépôt.
+
+- **Résultat de vérification du chemin publié :** le build Jekyll du 5 décembre montre explicitement `_site/site/index.html`, `_site/site/documentaire-test.html` et `_site/site/audio/...`. Le moniteur conserve donc le chemin `/site/` et ne corrige que l'ancien nom d'hôte.
