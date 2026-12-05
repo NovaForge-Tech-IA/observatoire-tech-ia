@@ -1,5 +1,36 @@
 [
   {
+    "id": "20261205T094550-9835b946",
+    "date": "2026-12-05T09:45+00:00",
+    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
+    "title": "Technologie, IA et jeux vidéo : détails chiffrés non confirmés",
+    "summary": "Les sources consultées mentionnent Technologie, IA et jeux vidéo, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
+    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
+    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
+    "sources": [
+      {
+        "title": "Le trailer de Marvel's Iron Man aurait été retiré des Game Awards suite à une fuite de gameplay",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 05 Dec 2026 09:36:52 +0000",
+        "description": "C'est lui l'actu.",
+        "url": "https://fr.ign.com/ea-motive-project/94504/le-trailer-de-marvels-iron-man-aurait-ete-retire-des-game-awards-suite-a-une-fuite-de-gameplay",
+        "source_type": "media"
+      },
+      {
+        "title": "L'acteur de Brian dans GTA 6 a enregistré 15000 lignes de dialogues rien que pour les situations inattendues",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 05 Dec 2026 09:23:16 +0000",
+        "description": "Faut savoir s'arrêter Jason, compris ? Faut savoir s'arrêter, Jason, compris ?",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94502/lacteur-de-brian-dans-gta-6-a-enregistre-15000-lignes-de-dialogues-rien-que-pour-les-situations-inat",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "audio_url": "audio/20261205T094550-9835b946.mp3"
+  },
+  {
     "id": "20261204T185539-b1fd05cf",
     "date": "2026-12-04T18:55+00:00",
     "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
@@ -2184,83 +2215,5 @@
         "audio_url": "audio/20261127T184455-14114cbd-ar.mp3"
       }
     }
-  },
-  {
-    "id": "20261127T095701-1c378c1c",
-    "date": "2026-11-27T09:57+00:00",
-    "theme": "Dragon Quest Monsters: The Withered World — sortie annoncée le 3 décembre 2026",
-    "title": "Dragon Quest Monsters: The Withered World : détails insuffisants dans les sources",
-    "summary": "Les résultats récupérés signalent une actualité liée à Dragon Quest Monsters: The Withered World, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
-    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
-    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
-    "sources": [
-      {
-        "title": "Funghi Days annoncé sur console pour les 15 ans de la série Nameko",
-        "publisher": "big-n.fr",
-        "domain": "news.google.com",
-        "published": "Thu, 26 Nov 2026 03:29:58 GMT",
-        "description": "Funghi Days annoncé sur console pour les 15 ans de la série Nameko    big-n.fr",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNckRia3hGbFhEVXJwZDBhbUpjSUFKU055QkZxSjQyYjVKaHkyRmIxdEhXeEJKdmZSYlpaQmh5R085TWhfbFBscFpFM21oWFdOaTBuSktnaENEYWcwOGhZUW5rTy1nU3RsT3VFU3FXYTNWZW9CaWtfc2NhNE9ERjgxT0FR?oc=5",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Dragon Quest Monsters: The Withered World — release announced December 3, 2026",
-        "title": "Dragon Quest Monsters: The Withered World: insufficient details in sources",
-        "summary": "The retrieved results indicate news related to Dragon Quest Monsters: The Withered World, but the available excerpts mainly contain titles and do not provide enough information to confirm the scope, effects, or details of the announcement. Refer to the original article and the organization’s statement before accepting details.",
-        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
-        "tip": "Read the original article and look for an official statement before sharing the information.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
-        "audio_url": "audio/20261127T095701-1c378c1c-en.mp3"
-      },
-      "es": {
-        "theme": "Dragon Quest Monsters: The Withered World — anuncio de lanzamiento el 3 de diciembre de 2026",
-        "title": "Dragon Quest Monsters: The Withered World: detalles insuficientes en las fuentes",
-        "summary": "Los resultados recuperados indican noticias relacionadas con Dragon Quest Monsters: The Withered World, pero los fragmentos disponibles contienen principalmente títulos y no proporcionan suficientes datos para confirmar el alcance, los efectos o los detalles del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
-        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
-        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261127T095701-1c378c1c-es.mp3"
-      },
-      "de": {
-        "theme": "Dragon Quest Monsters: The Withered World — Veröffentlichung am 3. Dezember 2026 angekündigt",
-        "title": "Dragon Quest Monsters: The Withered World: unzureichende Details in den Quellen",
-        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu Dragon Quest Monsters: The Withered World hin, aber die verfügbaren Auszüge enthalten hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Stellungnahme der betreffenden Organisation, bevor Sie Details übernehmen.",
-        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
-        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Mitteilung, bevor Sie die Information teilen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261127T095701-1c378c1c-de.mp3"
-      },
-      "pt": {
-        "theme": "Dragon Quest Monsters: The Withered World — lançamento anunciado em 3 de dezembro de 2026",
-        "title": "Dragon Quest Monsters: The Withered World: detalhes insuficientes nas fontes",
-        "summary": "Os resultados recuperados indicam notícias relacionadas a Dragon Quest Monsters: The Withered World, mas os trechos disponíveis contêm principalmente títulos e não fornecem informações suficientes para confirmar o escopo, os efeitos ou os detalhes do anúncio. Consulte o artigo original e a declaração da organização antes de aceitar detalhes.",
-        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
-        "tip": "Leia o artigo original e procure uma declaração oficial antes de compartilhar a informação.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para obter o contexto completo.",
-        "audio_url": "audio/20261127T095701-1c378c1c-pt.mp3"
-      },
-      "ar": {
-        "theme": "Dragon Quest Monsters: The Withered World — الإعلان عن الإصدار في 3 ديسمبر 2026",
-        "title": "Dragon Quest Monsters: The Withered World: تفاصيل غير كافية في المصادر",
-        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بـ Dragon Quest Monsters: The Withered World، لكن المقتطفات المتاحة تحتوي أساساً على العناوين ولا توفر معلومات كافية لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي وبيان المنظمة المعنية قبل اعتماد التفاصيل.",
-        "verdict": "المقتطفات المسترجعة غير كافية لتأكيد التفاصيل.",
-        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
-        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261127T095701-1c378c1c-ar.mp3"
-      },
-      "zh": {
-        "theme": "Dragon Quest Monsters: The Withered World — 2026年12月3日发布公告",
-        "title": "Dragon Quest Monsters: The Withered World：来源信息不足",
-        "summary": "检索到的结果表明与 Dragon Quest Monsters: The Withered World 相关的新闻，但可用摘录主要包含标题，未提供足够信息来确认公告的范围、影响或细节。在接受细节之前，请参阅原始文章和相关组织的声明。",
-        "verdict": "检索到的摘录不足以确认细节。",
-        "tip": "在分享信息之前，请阅读原始文章并寻找官方声明。",
-        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261127T095701-1c378c1c-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261127T095701-1c378c1c.mp3"
   }
 ]
