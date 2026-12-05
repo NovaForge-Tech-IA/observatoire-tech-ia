@@ -2,13 +2,13 @@
 (() => {
   if (document.querySelector(".zy-bottom-nav")) return;
   const labels = {
-    fr: ["Accueil", "Actualités", "Défis", "Atelier", "Pilotage"],
-    en: ["Home", "News", "Challenges", "Studio", "Dashboard"],
-    es: ["Inicio", "Noticias", "Retos", "Taller", "Panel"],
-    de: ["Start", "News", "Aufgaben", "Studio", "Übersicht"],
-    pt: ["Início", "Notícias", "Desafios", "Estúdio", "Painel"],
-    ar: ["الرئيسية", "الأخبار", "التحديات", "الاستوديو", "لوحة التحكم"],
-    zh: ["首页", "新闻", "挑战", "工作室", "控制台"]
+    fr: ["Accueil", "Actualités", "Défis", "Clubs", "Compte", "Atelier", "Pilotage"],
+    en: ["Home", "News", "Challenges", "Clubs", "Account", "Studio", "Dashboard"],
+    es: ["Inicio", "Noticias", "Retos", "Clubes", "Cuenta", "Taller", "Panel"],
+    de: ["Start", "News", "Aufgaben", "Clubs", "Konto", "Studio", "Übersicht"],
+    pt: ["Início", "Notícias", "Desafios", "Clubes", "Conta", "Estúdio", "Painel"],
+    ar: ["الرئيسية", "الأخبار", "التحديات", "الأندية", "الحساب", "الاستوديو", "لوحة التحكم"],
+    zh: ["首页", "新闻", "挑战", "俱乐部", "账户", "工作室", "控制台"]
   };
   const lang = (document.documentElement.lang || "fr").slice(0, 2);
   let words = labels[lang] || labels.fr;
@@ -17,6 +17,8 @@
     onHome ? "#accueil" : "./index.html#accueil",
     onHome ? "#publications" : "./index.html#publications",
     onHome ? "#challenges" : "./index.html#challenges",
+    "./clubs.html",
+    "./compte.html",
     "./atelier.html",
     "./espace.html"
   ];
@@ -24,6 +26,8 @@
     '<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/>',
     '<circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/>',
     '<path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
+    '<path d="M4 7h16M4 12h16M4 17h16"/><circle cx="8" cy="7" r="2"/><circle cx="16" cy="17" r="2"/>',
+    '<circle cx="12" cy="8" r="3.2"/><path d="M5 21c.7-4 3-6 7-6s6.3 2 7 6"/>',
     '<rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/>',
     '<path d="M4 6h16M4 12h16M4 18h16"/>'
   ];
@@ -35,6 +39,8 @@
     a.href = href;
     a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + icons[i] + '</svg><span></span>';
     a.querySelector("span").textContent = words[i];
+    a.setAttribute("aria-label", words[i]);
+    a.title = words[i];
     if ((i === 0 && onHome && location.hash === "#accueil") ||
         (i === 1 && onHome && location.hash === "#publications") ||
         (i === 2 && onHome && location.hash === "#challenges") ||
@@ -46,7 +52,7 @@
   });
   const style = document.createElement("style");
   style.textContent = `
-    .zy-bottom-nav{position:fixed;z-index:10000;left:50%;bottom:max(10px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(720px,calc(100% - 20px));display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;padding:7px;background:#17191f;border:1px solid #515866;border-radius:17px;box-shadow:0 10px 35px rgba(0,0,0,.34);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+    .zy-bottom-nav{position:fixed;z-index:10000;left:50%;bottom:max(10px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(720px,calc(100% - 20px));display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;padding:7px;background:#17191f;border:1px solid #515866;border-radius:17px;box-shadow:0 10px 35px rgba(0,0,0,.34);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
     .zy-bottom-nav a{min-width:0;min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:7px 3px;border:1px solid transparent;border-radius:12px;color:#e8ebf2!important;text-decoration:none!important;font:650 10px/1.2 system-ui,sans-serif;text-align:center;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
     .zy-bottom-nav a[aria-current="page"]{background:#39465c;border:1px solid #8294b5;color:#fff!important;box-shadow:inset 0 0 0 1px #ffffff18}
     .zy-bottom-nav a:focus-visible{outline:3px solid #b9c9ed;outline-offset:2px}
@@ -55,7 +61,8 @@
     .zy-bottom-nav span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
     body{padding-bottom:calc(88px + env(safe-area-inset-bottom))!important}
     @media(max-width:900px){.shell{grid-template-columns:minmax(0,1fr)!important}aside{position:relative!important;top:auto!important;height:auto!important;padding:10px 14px!important;border-right:0!important;border-bottom:1px solid #303030!important}.brand{padding:0 4px 8px!important}.nav,.navlabel,.nav-divider,.sidebottom{display:none!important}main{padding-top:18px!important}}
-    @media(min-width:901px){.zy-bottom-nav{bottom:18px}.zy-bottom-nav a{flex-direction:row;gap:8px;padding:8px 12px;font-size:12px}.zy-bottom-nav svg{width:17px;height:17px}body{padding-bottom:100px!important}}
+    @media(max-width:480px){.zy-bottom-nav a{min-height:48px;gap:0}.zy-bottom-nav a span{display:none}.zy-bottom-nav svg{width:20px;height:20px}}
+    @media(min-width:901px){.zy-bottom-nav{bottom:18px}.zy-bottom-nav a{flex-direction:row;gap:7px;padding:8px 9px;font-size:11px}.zy-bottom-nav svg{width:17px;height:17px}body{padding-bottom:100px!important}}
     @media(prefers-reduced-motion:reduce){.zy-bottom-nav{backdrop-filter:none;-webkit-backdrop-filter:none}}
   `;
   document.head.append(style);
@@ -71,8 +78,10 @@
   };
   const pageLink = () => {
     const path = location.pathname.replace(/\/$/, "");
-    if (path.endsWith("/atelier.html")) return links[3];
-    if (path.endsWith("/espace.html")) return links[4];
+    if (path.endsWith("/clubs.html")) return links[3];
+    if (path.endsWith("/compte.html")) return links[4];
+    if (path.endsWith("/atelier.html")) return links[5];
+    if (path.endsWith("/espace.html")) return links[6];
     if (!onHome) return null;
     const hash = location.hash;
     if (hash === "#publications") return links[1];
@@ -133,8 +142,10 @@
     const nextLang = (document.documentElement.lang || "fr").slice(0, 2);
     words = labels[nextLang] || labels.fr;
     nav.setAttribute("aria-label", nextLang === "en" ? "Main navigation" : "Navigation principale");
-    nav.querySelectorAll("a span").forEach((span, index) => {
-      span.textContent = words[index];
+    nav.querySelectorAll("a").forEach((link, index) => {
+      link.querySelector("span").textContent = words[index];
+      link.setAttribute("aria-label", words[index]);
+      link.title = words[index];
     });
   };
   new MutationObserver(refreshLanguage).observe(document.documentElement, {
