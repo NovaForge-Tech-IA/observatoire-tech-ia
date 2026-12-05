@@ -266,8 +266,8 @@ async function inspectPage(browser, route, viewport) {
     if (!(await selector.count())) fail("Documentaire : sélecteur de langue absent.");
     else {
       const portugueseOption = page.locator('#language option[value="pt"]');
-      if (!(await portugueseOption.isDisabled())) {
-        fail("Documentaire : le portugais doit être désactivé tant que sa vidéo et ses sous-titres ne sont pas disponibles.");
+      if (await portugueseOption.isDisabled()) {
+        fail("Documentaire : le portugais devrait être activé car ses médias traduits sont présents.");
       }
       const frenchBaseline = await page.evaluate(() => ({
         title: document.querySelector("header h1").textContent,
@@ -280,9 +280,23 @@ async function inspectPage(browser, route, viewport) {
       const mediaManifest = await page.evaluate(() =>
         JSON.parse(document.getElementById("translation-data").textContent || "{}")
       );
+      const portugueseMedia = mediaManifest.pt;
+      if (!portugueseMedia) {
+        fail("Documentaire : manifeste portugais absent.");
+      } else {
+        for (const [field, folder] of [["audio", "audio"], ["video", "video"], ["subtitles", "video"]]) {
+          const filename = portugueseMedia[field];
+          if (typeof filename !== "string" || !filename || filename.includes("/") || filename.includes(String.fromCharCode(92))) {
+            fail("Documentaire : chemin portugais invalide pour " + field + ".");
+          } else {
+            const response = await page.request.get(BASE + "/site/" + folder + "/" + filename);
+            if (!response.ok()) fail("Documentaire : média portugais inaccessible pour " + field + ".");
+          }
+        }
+      }
       for (const [language, expected] of [
         ["en", "Sources"], ["es", "Fuentes"], ["de", "Quellen"],
-        ["ar", "المصادر"], ["zh", "来源"],
+        ["pt", "Fontes"], ["ar", "المصادر"], ["zh", "来源"],
       ]) {
         await page.selectOption("#language", language);
         const state = await page.evaluate(() => ({
