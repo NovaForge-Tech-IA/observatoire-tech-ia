@@ -17,7 +17,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertRegex(worker, r'const CACHE_NAME = "zyveriq-public-v\\d+"')
+        self.assertRegex(worker, r'const CACHE_NAME = "zyveriq-public-v\d+"')
         for asset in ("./clubs.html", "./clubs.css", "./compte.html", "./compte.css",
                       "./zyveriq-scroll-story.js", "./zyveriq-scroll-story.css"):
             self.assertIn(f'"{asset}"', worker)
