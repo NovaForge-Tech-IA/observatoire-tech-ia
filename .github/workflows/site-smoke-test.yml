@@ -91,5 +91,5 @@ jobs:
           python-version: "3.11"
       - name: Contrôler les pages et médias publics en production
         env:
-          SITE_BASE_URL: https://novaforge-tech-ia.github.io/observatoire-tech-ia/
+          SITE_BASE_URL: https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/
         run: python scripts/check_live_site.py
