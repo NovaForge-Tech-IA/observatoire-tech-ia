@@ -7,7 +7,7 @@ class SafeArticleAudioPathTests(unittest.TestCase):
     def test_accepts_simple_audio_filenames(self):
         self.assertEqual(
             safe_article_audio_path("audio/article-en.mp3"),
-            "site/audio/article-en.mp3",
+            "audio/article-en.mp3",
         )
 
     def test_rejects_external_or_traversal_paths(self):
@@ -23,9 +23,9 @@ class SafeArticleAudioPathTests(unittest.TestCase):
                 self.assertIsNone(safe_article_audio_path(value))
 
     
-    def test_media_paths_match_the_published_site_subdirectory(self):
-        self.assertEqual(safe_media_path("video", "clip.mp4"), "site/video/clip.mp4")
-        self.assertEqual(safe_media_path("audio", "voice.mp3"), "site/audio/voice.mp3")
+    def test_media_paths_match_the_published_app_root(self):
+        self.assertEqual(safe_media_path("video", "clip.mp4"), "video/clip.mp4")
+        self.assertEqual(safe_media_path("audio", "voice.mp3"), "audio/voice.mp3")
 
     def test_media_paths_reject_directory_traversal(self):
         for value in ("../secret.mp4", "folder/file.mp4", r"..\\secret.mp4"):
