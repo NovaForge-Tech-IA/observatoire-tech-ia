@@ -54,12 +54,26 @@ jobs:
               errors = []
               page.on("pageerror", lambda error: errors.append(str(error)))
               page.on("console", lambda message: errors.append("console: " + message.text) if message.type == "error" else None)
-              for path in required:
-                  response = page.goto(base + path, wait_until="networkidle")
-                  if response is None or response.status != 200:
-                      raise SystemExit(f"Page obligatoire absente ou inaccessible : {path} (HTTP {response.status if response else 'aucune réponse'})")
-                  if not page.title().strip():
-                      raise SystemExit(f"Titre HTML manquant : {path}")
+              for width in (390, 768, 1280):
+                  page.set_viewport_size({"width": width, "height": 900})
+                  for path in required:
+                      response = page.goto(base + path, wait_until="networkidle")
+                      if response is None or response.status != 200:
+                          raise SystemExit(f"Page obligatoire absente ou inaccessible : {path} (HTTP {response.status if response else 'aucune réponse'})")
+                      if not page.title().strip():
+                          raise SystemExit(f"Titre HTML manquant : {path}")
+                      overflow = page.evaluate("document.documentElement.scrollWidth > window.innerWidth")
+                      if overflow:
+                          raise SystemExit(f"Débordement horizontal à {width}px : {path}")
+                      if page.locator(".zy-bottom-nav a").count() != 7:
+                          raise SystemExit(f"Navigation incomplète à {width}px : {path}")
+                      if path == "/clubs.html" and page.locator(".zy-division-card").count() != 5:
+                          raise SystemExit("La page Clubs doit afficher les cinq divisions.")
+                      if path == "/compte.html":
+                          if page.locator("form").count() != 0:
+                              raise SystemExit("La page Compte ne doit pas collecter de données avant l'activation réelle.")
+                          if not page.get_by_text("Connexion pas encore activée").is_visible():
+                              raise SystemExit("L'état de préparation du compte n'est pas visible.")
               browser.close()
               if errors:
                   raise SystemExit("Erreurs JavaScript détectées :\\n" + "\\n".join(errors))
