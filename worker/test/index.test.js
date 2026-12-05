@@ -192,6 +192,29 @@ test("challenge catalogue fails closed when D1 is unavailable", async () => {
 });
 
 
+test("clubs endpoint rejects requests without a bearer token", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/clubs", { headers: { Origin: ORIGIN } }),
+    {}
+  );
+  assert.equal(response.status, 401);
+  assert.equal(response.headers.get("WWW-Authenticate"), "Bearer");
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+});
+
+test("club join endpoint rejects requests without a bearer token", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/clubs/123e4567-e89b-42d3-a456-426614174000/join", {
+      method: "POST",
+      headers: { Origin: ORIGIN }
+    }),
+    {}
+  );
+  assert.equal(response.status, 401);
+  assert.equal(response.headers.get("WWW-Authenticate"), "Bearer");
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+});
+
 test("profile endpoint rejects requests without a bearer token", async () => {
   const response = await worker.fetch(
     new Request("https://api.example.test/v1/profile", { headers: { Origin: ORIGIN } }),
