@@ -213,7 +213,7 @@ jobs:
                   } else {
                     for (const [field, folder] of [['audio', 'audio'], ['video', 'video'], ['subtitles', 'video']]) {
                       const filename = portuguese[field];
-                      if (typeof filename !== 'string' || !filename || filename.includes('/') || filename.includes('\\\\')) {
+                      if (typeof filename !== 'string' || !filename || filename.includes('/') || filename.includes(String.fromCharCode(92))) {
                         failures.push('Documentaire : chemin portugais invalide pour ' + field + '.');
                       } else {
                         const mediaResponse = await page.request.get('http://127.0.0.1:4173/site/' + folder + '/' + filename);
