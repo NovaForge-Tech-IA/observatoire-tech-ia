@@ -261,6 +261,111 @@ async function joinClub(request, env, headers, clubId) {
   }
 }
 
+
+async function submitChallenge(request, env, headers, challengeId) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+  if (request.method !== "POST") {
+    return jsonError("method_not_allowed", 405, { ...headers, Allow: "POST, OPTIONS" });
+  }
+  if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) {
+    return jsonError("content_type_required", 415, headers);
+  }
+  const raw = await request.text();
+  if (raw.length > 6000) return jsonError("payload_too_large", 413, headers);
+  let data;
+  try { data = JSON.parse(raw); } catch { return jsonError("invalid_json", 400, headers); }
+  const submissionText = typeof data.text === "string" ? data.text.normalize("NFC").trim() : "";
+  if (submissionText.length < 30 || submissionText.length > 5000 ||
+      /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(submissionText)) {
+    return jsonError("invalid_submission", 400, headers);
+  }
+  try {
+    const user = await env.DB.prepare(
+      "SELECT id FROM users WHERE auth_subject = ? AND status = 'active'"
+    ).bind(identity.subject).first();
+    if (!user) return jsonError("profile_required", 403, headers);
+
+    const now = new Date().toISOString();
+    const challenge = await env.DB.prepare(
+      "SELECT id FROM challenges WHERE id = ? AND status = 'open' AND starts_at <= ? AND ends_at >= ?"
+    ).bind(challengeId, now, now).first();
+    if (!challenge) return jsonError("challenge_not_open", 404, headers);
+
+    const id = crypto.randomUUID();
+    await env.DB.prepare(
+      "INSERT INTO challenge_submissions (id, challenge_id, user_id, submission_text, status) VALUES (?, ?, ?, ?, 'submitted')"
+    ).bind(id, challengeId, user.id, submissionText).run();
+    return Response.json({ ok: true, submission: { id, challenge_id: challengeId, status: "submitted" } }, { status: 201, headers });
+  } catch (error) {
+    if (/UNIQUE constraint failed: challenge_submissions\.challenge_id, challenge_submissions\.user_id/i.test(String(error?.message || ""))) {
+      return jsonError("already_submitted", 409, headers);
+    }
+    console.error("Challenge submission failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
+async function myChallengeSubmissions(request, env, headers) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+  if (request.method !== "GET") {
+    return jsonError("method_not_allowed", 405, { ...headers, Allow: "GET, OPTIONS" });
+  }
+  try {
+    const user = await env.DB.prepare(
+      "SELECT id FROM users WHERE auth_subject = ? AND status = 'active'"
+    ).bind(identity.subject).first();
+    if (!user) return jsonError("profile_required", 403, headers);
+    const result = await env.DB.prepare(
+      `SELECT s.id, s.challenge_id, c.title AS challenge_title, s.status,
+              s.awarded_points, s.submitted_at, s.reviewed_at
+       FROM challenge_submissions s
+       JOIN challenges c ON c.id = s.challenge_id
+       WHERE s.user_id = ?
+       ORDER BY s.submitted_at DESC LIMIT 50`
+    ).bind(user.id).all();
+    return Response.json({ ok: true, items: result.results || [] }, { headers });
+  } catch (error) {
+    console.error("Challenge submissions lookup failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
+async function leaderboard(url, env, headers) {
+  const rawLimit = url.searchParams.get("limit");
+  const limit = rawLimit === null ? 20 : Number(rawLimit);
+  if (!Number.isInteger(limit) || limit < 1 || limit > 50) {
+    return jsonError("invalid_limit", 400, headers);
+  }
+  try {
+    const result = await env.DB.prepare(
+      `SELECT u.pseudonym, COALESCE(SUM(p.amount), 0) AS points
+       FROM users u
+       LEFT JOIN points_ledger p ON p.user_id = u.id
+       WHERE u.status = 'active'
+       GROUP BY u.id, u.pseudonym
+       ORDER BY points DESC, u.pseudonym_normalized ASC
+       LIMIT ?`
+    ).bind(limit).all();
+    const items = (result.results || []).map((row, index) => ({
+      rank: index + 1, pseudonym: row.pseudonym, points: Number(row.points || 0)
+    }));
+    return Response.json({ ok: true, count: items.length, items }, { headers });
+  } catch (error) {
+    console.error("Leaderboard query failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
 async function fingerprint(request, env) {
   if (!env.FEEDBACK_HASH_SECRET) return null;
   const ip = request.headers.get("CF-Connecting-IP");
@@ -357,6 +462,13 @@ export default {
       }
       return Response.json({ok:true,authenticated:true,subject:identity.subject},{headers});
     }
+    if(url.pathname==="/v1/me/submissions") return myChallengeSubmissions(request,env,headers);
+    if(url.pathname==="/v1/leaderboard"){
+      if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
+      return leaderboard(url,env,headers);
+    }
+    const submissionMatch=url.pathname.match(/^\/v1\/challenges\/([a-zA-Z0-9_-]{1,80})\/submissions$/);
+    if(submissionMatch) return submitChallenge(request,env,headers,submissionMatch[1]);
     if(url.pathname==="/v1/challenges"){
       if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
       return listChallenges(url,env,headers);
