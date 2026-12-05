@@ -449,3 +449,16 @@ Contrôle du dépôt et des branches effectué le 5 décembre 2026. Cette note d
 - **Résultat de vérification du chemin publié :** le build Jekyll du 5 décembre montre explicitement `_site/site/index.html`, `_site/site/documentaire-test.html` et `_site/site/audio/...`. Le moniteur conserve donc le chemin `/site/` et ne corrige que l'ancien nom d'hôte.
 
 - **Validation de l'URL de l'application :** le premier test de production a montré que la racine du dépôt répondait avec une page Jekyll générique de 547 octets, tandis que les fichiers de l'application sont sous `/site/`. L'URL publique de l'application est donc `https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/`. Le contrôle de production est réaligné sur cette base.
+
+
+## Vérification finale automatisée — 5 décembre 2026
+
+Commit contrôlé : `85de51cf1d` sur `feat/zyveriq-security-gates`.
+
+- **Tests Python :** 291 tests exécutés, tous réussis.
+- **Smoke test des pages essentielles :** Accueil, Clubs et Compte chargés à 390, 768 et 1280 px ; navigation à sept entrées, cinq divisions visibles, aucun formulaire de compte factice, pas de débordement horizontal et aucune erreur JavaScript.
+- **Test du site publié :** 179 requêtes de contrôle, 0 erreur. Les pages, le catalogue, les audios, la vidéo documentaire et les médias traduits, dont le portugais, répondent en HTTP 200.
+- **Contrôle navigateur complet :** 10 pages HTML testées ; parcours responsive et fonctionnalités existantes validés.
+- **Sécurité/qualité :** CodeQL JavaScript/TypeScript réussi, CodeQL Python réussi, Gitleaks réussi, Ruff/Bandit réussis.
+- **Limites :** aucune revue par Claude/Mistral ou autre IA externe n'a été exécutée ; aucun connecteur de ces services n'était disponible. Les validations ci-dessus sont celles des outils automatisés GitHub et Playwright.
+- **État Git :** PR #89 toujours en brouillon, non fusionnée. `main` n'a pas été modifiée et aucun déploiement n'a été lancé depuis cette branche. Les pages Clubs et Compte restent des aperçus ; l'authentification réelle et les fonctions communautaires restent à terminer.
