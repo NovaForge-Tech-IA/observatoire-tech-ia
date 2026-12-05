@@ -44,8 +44,10 @@
     if ((i === 0 && onHome && location.hash === "#accueil") ||
         (i === 1 && onHome && location.hash === "#publications") ||
         (i === 2 && onHome && location.hash === "#challenges") ||
-        (i === 3 && location.pathname.endsWith("/atelier.html")) ||
-        (i === 4 && location.pathname.endsWith("/espace.html"))) {
+        (i === 3 && location.pathname.endsWith("/clubs.html")) ||
+        (i === 4 && location.pathname.endsWith("/compte.html")) ||
+        (i === 5 && location.pathname.endsWith("/atelier.html")) ||
+        (i === 6 && location.pathname.endsWith("/espace.html"))) {
       a.setAttribute("aria-current", "page");
     }
     nav.append(a);
