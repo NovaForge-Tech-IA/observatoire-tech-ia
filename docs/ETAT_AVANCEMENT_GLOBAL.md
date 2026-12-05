@@ -441,3 +441,5 @@ Contrôle du dépôt et des branches effectué le 5 décembre 2026. Cette note d
 - Le journal officiel du déploiement GitHub Pages du 5 décembre confirme l'URL de publication : `https://novaforge-tech-ia.github.io/observatoire-tech-ia/`.
 - L'URL du README, la valeur par défaut du script de surveillance et la variable du workflow sont corrigées dans la branche `feat/zyveriq-security-gates`.
 - Cette correction n'est pas encore active sur `main` et doit être vérifiée par une nouvelle exécution après fusion/déploiement autorisés.
+
+- **Correction complémentaire du contrôle de production :** le site GitHub Pages publie le contenu du dossier `site/` à la racine du site. Le moniteur ajoutait à tort un préfixe `site/` aux pages, JSON et médias, provoquant des 404 même avec le bon domaine. Les chemins ont été corrigés dans `scripts/check_live_site.py` et les tests unitaires associés sont mis à jour dans cette branche.
