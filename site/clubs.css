@@ -1,0 +1,29 @@
+:root{--club-ink:#24352b;--club-muted:#69756b;--club-line:#dce2d8;--club-card:#fffefa}
+body{margin:0;background:#f3f3ec;color:var(--club-ink)}
+.zy-page-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px max(18px,calc((100% - 1120px)/2));background:rgba(255,254,250,.94);border-bottom:1px solid var(--club-line)}
+.zy-page-header .brand-lockup{display:flex;align-items:center;gap:10px;text-decoration:none}.zy-page-header .brand-mark{width:34px;height:34px;object-fit:contain}
+.zy-page-header .brand-word{font:700 14px/1 system-ui,sans-serif;letter-spacing:.13em;color:#294735}.zy-back-link{font-size:12px;font-weight:700;color:#476a50;text-decoration:none}
+.zy-page{width:min(1120px,calc(100% - 32px));margin:42px auto 110px}.zy-eyebrow{margin:0 0 9px;color:#57765c;font-size:10px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+.zy-page h1{margin:0;font:500 clamp(36px,6vw,58px)/1.04 Georgia,serif;letter-spacing:-.04em;color:#24352b}
+.zy-lead{max-width:720px;color:var(--club-muted);font-size:15px;line-height:1.8;margin:16px 0 24px}
+.zy-status{display:flex;align-items:center;gap:13px;padding:15px 17px;border:1px solid #e6ddc6;border-radius:12px;background:#f7f2e7;margin:24px 0 38px}
+.zy-status-dot{width:9px;height:9px;border-radius:50%;background:#b18a4a;flex:none}.zy-status strong,.zy-status span{display:block}
+.zy-status strong{font-size:13px;color:#66522d}.zy-status div span{margin-top:4px;color:#786b4f;font-size:12px;line-height:1.5}
+.zy-section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:16px}.zy-section-heading h2,.zy-leaderboard h2{margin:0;font:500 clamp(24px,4vw,32px)/1.1 Georgia,serif;color:#24352b}
+.zy-division-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.zy-division-card{position:relative;min-width:0;padding:18px 15px 16px;border:1px solid var(--club-line);border-radius:13px;background:var(--club-card);box-shadow:0 5px 18px #24312808}
+.zy-rank-index{position:absolute;top:13px;right:14px;color:#a1a99e;font-size:10px;font-weight:800;letter-spacing:.1em}
+.zy-rank-symbol{display:grid;place-items:center;width:42px;height:42px;margin:2px 0 17px;border:1px solid currentColor;border-radius:13px;font:500 22px Georgia,serif}
+.zy-division-card h3{margin:0 0 8px;font:500 21px Georgia,serif;color:#29392e}.zy-division-card p{min-height:68px;margin:0;color:var(--club-muted);font-size:12px;line-height:1.65}
+.zy-rank-state{display:inline-flex;margin-top:13px;padding:6px 8px;border-radius:30px;background:#f0f2ed;color:#647166;font-size:10px;font-weight:750}
+[data-rank="bronze"] .zy-rank-symbol{color:#9a6946;background:#f8eee6}[data-rank="argent"] .zy-rank-symbol{color:#78838c;background:#f0f2f4}
+[data-rank="or"] .zy-rank-symbol{color:#a17b36;background:#faf4e5}[data-rank="diamant"] .zy-rank-symbol{color:#54818a;background:#eaf3f4}
+[data-rank="maitre"] .zy-rank-symbol{color:#77649a;background:#f0edf7}
+.zy-leaderboard{display:grid;grid-template-columns:1fr minmax(260px,.8fr);gap:22px;align-items:center;margin-top:34px;padding:23px;border:1px solid var(--club-line);border-radius:15px;background:#fffefa}
+.zy-muted{max-width:520px;color:var(--club-muted);font-size:13px;line-height:1.7}.zy-empty-state{display:grid;justify-items:center;text-align:center;padding:22px;border:1px dashed #d9dfd6;border-radius:12px;background:#fafbf8}
+.zy-empty-state>span{font-size:26px;color:#9aa69a}.zy-empty-state strong{margin:8px 0 4px;font-size:13px}.zy-empty-state p{margin:0;color:var(--club-muted);font-size:11px;line-height:1.6}
+.zy-page-footnote{margin:22px 0 0;color:#7a8379;font-size:11px;line-height:1.65}
+@media(max-width:900px){.zy-division-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.zy-page{margin-top:28px}.zy-division-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.zy-division-card p{min-height:0}.zy-leaderboard{grid-template-columns:1fr;padding:17px}.zy-page-header{padding:12px 16px}}
+@media(max-width:380px){.zy-division-grid{grid-template-columns:1fr}.zy-division-card{display:grid;grid-template-columns:46px 1fr;column-gap:12px;align-items:center}.zy-rank-symbol{grid-row:span 2;margin:0}.zy-division-card h3{align-self:end}.zy-division-card p{grid-column:2;min-height:0}.zy-rank-state{grid-column:2;justify-self:start}}
+@media(prefers-reduced-motion:reduce){.zy-page *{scroll-behavior:auto!important;transition:none!important}}
