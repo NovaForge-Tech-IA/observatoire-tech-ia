@@ -433,3 +433,11 @@ Contrôle du dépôt et des branches effectué le 5 décembre 2026. Cette note d
 - **Authentification :** une base de vérification JWT RS256 existe déjà dans la branche et la PR #32 (`feat/zyveriq-worker-auth-foundation`). Les tests de cette PR ont réussi, mais la PR n'est pas fusionnée et ne fournit pas l'inscription, la récupération de compte, la gestion de session ni un fournisseur d'identité configuré. Ne pas dupliquer cette brique ni prétendre que les comptes sont actifs.
 - **Sécurité post-quantique :** objectif de migration hybride TLS 1.3 au 1er mars 2027 ; aucun changement de configuration Cloudflare ou de cryptographie applicative n'est effectué par cette note. HMAC-SHA-256 existant n'est pas RSA et n'est pas remplacé arbitrairement.
 - **Publication :** aucune fusion, aucun déploiement, aucune migration de production et aucune ouverture de communauté n'ont été effectués. Les contrôles et pages restent en revue dans une branche isolée.
+
+
+### Correction du contrôle de disponibilité — 5 décembre 2026
+
+- Les exécutions du contrôle de production échouaient toutes sur HTTP 404 parce que le script et le workflow utilisaient encore l'ancien hôte `ahmedgeu1277-tech.github.io`.
+- Le journal officiel du déploiement GitHub Pages du 5 décembre confirme l'URL de publication : `https://novaforge-tech-ia.github.io/observatoire-tech-ia/`.
+- L'URL du README, la valeur par défaut du script de surveillance et la variable du workflow sont corrigées dans la branche `feat/zyveriq-security-gates`.
+- Cette correction n'est pas encore active sur `main` et doit être vérifiée par une nouvelle exécution après fusion/déploiement autorisés.
