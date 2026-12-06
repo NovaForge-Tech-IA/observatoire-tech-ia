@@ -204,6 +204,64 @@ async function inspectPage(browser, route, viewport) {
     if (!moderationStatus.includes("pas encore configurée")) {
       fail("Modération : l'état de configuration de l'authentification n'est pas expliqué.");
     }
+
+    if (viewport.width === 390) {
+      const moderatorPage = await browser.newPage({ viewport });
+      await moderatorPage.addInitScript(() => { window.confirm = () => true; });
+      await moderatorPage.route("**/site/auth-config.js", route => route.fulfill({
+        status: 200, contentType: "application/javascript",
+        body: 'window.ZYVERIQ_AUTH_CONFIG = Object.freeze({domain:"zyveriq.test",clientId:"test-client",audience:"https://api.test",apiBaseUrl:"https://zyveriq-api.ahmedgeu1277.workers.dev"});'
+      }));
+      await moderatorPage.route("https://cdn.auth0.com/**", route => route.fulfill({
+        status: 200, contentType: "application/javascript",
+        body: 'window.auth0={createAuth0Client:async()=>({isAuthenticated:async()=>true,getTokenSilently:async()=>"test-token",handleRedirectCallback:async()=>{},loginWithRedirect:async()=>{},logout:async()=>{}})};'
+      }));
+      await moderatorPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/me", route => route.fulfill({
+        status: 200, contentType: "application/json",
+        body: JSON.stringify({ok:true,authenticated:true,subject:"auth0|moderator-browser-test"})
+      }));
+      let moderationReviewed = false;
+      await moderatorPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/moderation/submissions", route => route.fulfill({
+        status: 200, contentType: "application/json",
+        body: JSON.stringify({ok:true,items:moderationReviewed?[]:[{
+          id:"123e4567-e89b-42d3-a456-426614174000",
+          challenge_id:"public-science-observe",
+          challenge_title:"Observer un phénomène",
+          participant:"NovaModeratorTest",
+          submission_text:"J'ai observé un phénomène et noté les faits avec une méthode vérifiable.",
+          status:"submitted",
+          submitted_at:"2026-12-06T12:00:00.000Z"
+        }]})
+      }));
+      await moderatorPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/moderation/submissions/123e4567-e89b-42d3-a456-426614174000/review", async route => {
+        if (route.request().method() !== "POST") return route.continue();
+        const payload = route.request().postDataJSON();
+        if (payload.status !== "approved") {
+          return route.fulfill({status:400,contentType:"application/json",body:JSON.stringify({ok:false,error:"invalid_review_status"})});
+        }
+        moderationReviewed = true;
+        return route.fulfill({status:200,contentType:"application/json",body:JSON.stringify({
+          ok:true,submission:{id:"123e4567-e89b-42d3-a456-426614174000",status:"approved",awarded_points:25}
+        })});
+      }));
+      const moderationResponse = await moderatorPage.goto(BASE + route, { waitUntil:"domcontentloaded" });
+      if (!moderationResponse || !moderationResponse.ok()) {
+        fail("Modération : impossible d'ouvrir le parcours modérateur simulé.");
+      } else {
+        await moderatorPage.waitForFunction(() =>
+          document.querySelector("#moderation-queue .zy-moderation-card")?.textContent.includes("NovaModeratorTest")
+        );
+        await moderatorPage.locator(".zy-moderation-card button").first().click();
+        await moderatorPage.waitForFunction(() =>
+          document.querySelector("#moderation-queue-status")?.textContent.includes("25 points attribués")
+        );
+        if (!moderationReviewed) fail("Modération : la décision n'a pas été envoyée à l'API.");
+        if (await moderatorPage.locator("#moderation-queue .zy-moderation-card").count() !== 0) {
+          fail("Modération : une participation examinée reste dans la file d'attente.");
+        }
+      }
+      await moderatorPage.close();
+    }
   }
 
   if (route === "/site/compte.html") {
