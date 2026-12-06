@@ -49,7 +49,7 @@ async function inspectPage(browser, route, viewport) {
       status: 200, contentType: "application/json",
       body: JSON.stringify({ ok: true, count: 1, items: [{
         id: "club-test", name: "Atelier IA", description: "Créer ensemble",
-        theme: "ai", member_limit: 20, member_count: 4
+        theme: "ai", member_limit: 20, member_count: 4, collective_points: 125
       }] })
     }));
     await page.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/leaderboard**", route => route.fulfill({
@@ -66,6 +66,11 @@ async function inspectPage(browser, route, viewport) {
     );
     if (await page.locator("#zy-club-grid .zy-club-card h3").textContent() !== "Atelier IA") {
       fail("Clubs : le catalogue public n'affiche pas le club reçu par API.");
+    }
+    if (await page.locator("#zy-club-grid .zy-club-goal-score").textContent() !== "125 points validés ensemble" ||
+        await page.locator("#zy-club-grid .zy-club-goal-rewards .is-achieved").count() !== 1 ||
+        await page.locator("#zy-club-grid .zy-club-goal-rewards .is-locked").count() !== 2) {
+      fail("Clubs : les paliers collectifs ne reflètent pas les points validés du groupe.");
     }
     if (await page.locator("#zy-leaderboard .zy-leaderboard-row").textContent() !== "#1NovaTest75 pts") {
       fail("Clubs : le classement public ne présente pas les pseudonymes et points.");
