@@ -87,20 +87,14 @@ Confirmer la présence de `submission_text`, `role`, de la table `d1_migrations`
 - https://developers.cloudflare.com/d1/best-practices/import-export-data/
 
 
+## Migration 0006 — propositions de défis communautaires
+
+Cette migration crée `challenge_proposals`. Les propositions sont privées et restent en attente jusqu’à une décision d’un compte `moderator` ou `admin`. Une approbation publie un défi de 30 jours avec 20 points. Appliquer uniquement après sauvegarde D1, validation de la PR et approbation explicite du propriétaire du compte ; ne jamais exécuter sur la production dans le cadre des tests.
+
 ## Migration 0007 — registre des points collectifs des clubs
 
-Cette migration crée `club_points_ledger`, séparé de `points_ledger`. Le total collectif d'un club ne reprend donc plus les points personnels de ses membres. Aucun ancien point personnel n'est transféré vers un club. Tant qu'aucun flux d'attribution propre aux clubs n'est activé, le total collectif reste à zéro.
-
-Appliquer uniquement après sauvegarde D1, validation de la PR et approbation explicite du propriétaire du compte ; ne jamais exécuter sur la production dans le cadre des tests.
+Cette migration crée `club_points_ledger`, séparé de `points_ledger`. Le total collectif d'un club ne reprend donc plus les points personnels de ses membres. Aucun ancien point personnel n'est transféré vers un club.
 
 ## Migration 0008 — attribution d’une participation à un club
 
 Cette migration ajoute `challenge_submissions.club_id`, facultatif et limité à un club. L’API vérifie que le participant est membre du club au moment de l’envoi. À l’approbation, le Worker crédite séparément `points_ledger` (personnel) et `club_points_ledger` (collectif). Une participation sans club ne crédite que le membre ; un refus ne crédite personne. Aucun point ancien n’est déplacé.
-
-
-
-Cette migration ajoute `challenge_submissions.club_id`, facultatif et limité à un club. L’API vérifie que le participant est membre du club au moment de l’envoi. À l’approbation, le Worker crédite séparément `points_ledger` (personnel) et `club_points_ledger` (collectif). Une participation sans club ne crédite que le membre ; un refus ne crédite personne. Aucun point ancien n’est déplacé.
-
-## Migration 0006 — propositions de défis communautaires
-
-Cette migration crée `challenge_proposals`. Les propositions sont privées et restent en attente jusqu’à une décision d’un compte `moderator` ou `admin`. Une approbation publie un défi de 30 jours avec 20 points. Appliquer uniquement après sauvegarde D1, validation de la PR et approbation explicite du propriétaire du compte ; ne jamais exécuter sur la production dans le cadre des tests.
