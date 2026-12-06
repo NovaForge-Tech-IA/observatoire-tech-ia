@@ -19,7 +19,7 @@ Contrôle effectué avec les opérations D1 de lecture seule (métadonnées, `SE
 
 - Les tables du schéma initial sont présentes et leurs définitions correspondent aux migrations initiales.
 - Les six défis publics sont présents.
-- `users`, `clubs`, `challenge_submissions` et `points_ledger` sont vides ; aucun compte ni participation n'est à migrer.
+- `users`, `clubs`, `club_members`, `challenge_submissions` et `points_ledger` sont vides ; aucun compte, club, adhésion, participation ou point personnel n'est à migrer.
 - `feedback_comments` et `feedback_ratings` existent déjà.
 - La table de suivi `d1_migrations` est absente : Wrangler considérera donc les migrations du dossier comme non appliquées.
 - Les colonnes `users.role`, `challenge_submissions.submission_text` et `challenge_submissions.club_id` sont absentes.
@@ -28,9 +28,9 @@ Contrôle effectué avec les opérations D1 de lecture seule (métadonnées, `SE
 
 **Bookmark Time Travel relevé lors de cet audit :**
 
-`00000093-00000000-00005139-5aab45f66d81e61411317c71f1f92b0c`
+`00000094-00000000-00005139-a9925ce77c44067a5981e4718f49760b`
 
-Ce bookmark est une référence d'audit, pas une instruction de restauration. En relever un nouveau juste avant toute opération réelle ; un bookmark peut évoluer même sans écriture SQL de l'application.
+Ce bookmark a été relu le 6 décembre 2026 lors du précontrôle complémentaire. Il est une référence d'audit, pas une instruction de restauration. En relever un nouveau immédiatement avant toute opération réelle ; un bookmark peut évoluer même sans écriture SQL de l'application.
 
 ## 3. Migrations attendues
 
@@ -112,7 +112,8 @@ Vérifier les huit migrations dans le suivi, la présence de `users.role`, `chal
 - Aucun SQL d'écriture n'a été exécuté sur la production pendant cet audit.
 - Aucune migration n'a été appliquée.
 - Aucun Worker ni site n'a été déployé.
-- Les tests GitHub du commit contrôlé `f94dd502757e75b7b87c0c1f283a4218901209ab` sont verts pour le Worker et les contrôles navigateur. Le contrôle du site déjà publié est `skipped`, donc cela ne prouve pas l'état de la production.
+- Au précontrôle complémentaire du 6 décembre 2026, la base a été relue sans écriture : métadonnées `version: production`, juridiction `eu`, région `EEUR` ; `d1_migrations`, `challenge_proposals` et `club_points_ledger` sont absentes ; `users.role`, `challenge_submissions.submission_text` et `challenge_submissions.club_id` sont absentes ; six défis existent. Les comptes, clubs, adhésions, participations et points personnels sont à zéro. Les requêtes indiquaient `changed_db: false` et `rows_written: 0`.
+- Les tests GitHub du commit contrôlé `13d449b4bebce67a433323a843ae1138d0d25c59` sont verts pour le Worker et les contrôles navigateur. Le contrôle du site déjà publié est `skipped`, donc cela ne prouve pas l'état de la production.
 - La PR #91 est toujours ouverte, en brouillon et non fusionnée.
 - Ces migrations ne configurent pas Auth0 et ne rendent pas les emails de connexion/récupération opérationnels. L'authentification doit être configurée et testée séparément avant d'annoncer le service comme prêt.
 - Aucun retour arrière SQL automatique n'est fourni. Une restauration Time Travel est une opération distincte, destructive pour les écritures postérieures au point choisi, et nécessite une décision explicite et un accompagnement adulte.
