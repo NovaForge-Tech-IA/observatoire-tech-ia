@@ -55,6 +55,409 @@ async function listChallenges(url, env, headers) {
   }
 }
 
+
+async function profile(request, env, headers) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+
+  if (request.method === "GET") {
+    try {
+      const user = await env.DB.prepare(
+        "SELECT id, pseudonym, created_at FROM users WHERE auth_subject = ? AND status = 'active'"
+      ).bind(identity.subject).first();
+      if (!user) return jsonError("profile_not_found", 404, headers);
+      return Response.json({ ok: true, profile: user }, { headers });
+    } catch (error) {
+      console.error("Profile read failed");
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
+
+  if (request.method !== "PUT") {
+    return jsonError("method_not_allowed", 405, { ...headers, Allow: "GET, PUT, OPTIONS" });
+  }
+  if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) {
+    return jsonError("content_type_required", 415, headers);
+  }
+
+  const raw = await request.text();
+  if (raw.length > 1024) return jsonError("payload_too_large", 413, headers);
+  let data;
+  try { data = JSON.parse(raw); } catch { return jsonError("invalid_json", 400, headers); }
+  const pseudonym = typeof data.pseudonym === "string" ? data.pseudonym.normalize("NFC").trim() : "";
+  if (!/^[\p{L}\p{N}_-]{3,24}$/u.test(pseudonym)) {
+    return jsonError("invalid_pseudonym", 400, headers);
+  }
+
+  const id = crypto.randomUUID();
+  const normalized = pseudonym.toLowerCase();
+  try {
+    await env.DB.prepare(
+      `INSERT INTO users (id, auth_subject, pseudonym, pseudonym_normalized)
+       VALUES (?, ?, ?, ?)
+       ON CONFLICT(auth_subject) DO UPDATE SET
+         pseudonym = excluded.pseudonym,
+         pseudonym_normalized = excluded.pseudonym_normalized,
+         updated_at = strftime('%Y-%m-%dT%H:%M:%fZ','now')
+       WHERE users.status = 'active'`
+    ).bind(id, identity.subject, pseudonym, normalized).run();
+    const user = await env.DB.prepare(
+      "SELECT id, pseudonym, created_at FROM users WHERE auth_subject = ? AND status = 'active'"
+    ).bind(identity.subject).first();
+    if (!user) return jsonError("account_unavailable", 403, headers);
+    return Response.json({ ok: true, profile: user }, { headers });
+  } catch (error) {
+    const message = String(error?.message || "");
+    if (/UNIQUE constraint failed: users\.pseudonym_normalized/i.test(message)) {
+      return jsonError("pseudonym_taken", 409, headers);
+    }
+    console.error("Profile update failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
+
+async function clubs(request, env, headers, url) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+
+  let user;
+  try {
+    user = await env.DB.prepare(
+      "SELECT id FROM users WHERE auth_subject = ? AND status = 'active'"
+    ).bind(identity.subject).first();
+  } catch (error) {
+    console.error("Club identity lookup failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+  if (!user) return jsonError("profile_required", 403, headers);
+
+  if (request.method === "GET") {
+    const rawLimit = url.searchParams.get("limit");
+    const limit = rawLimit === null ? 20 : Number(rawLimit);
+    if (!Number.isInteger(limit) || limit < 1 || limit > 50) {
+      return jsonError("invalid_limit", 400, headers);
+    }
+    try {
+      const result = await env.DB.prepare(
+        `SELECT c.id, c.name, c.description, c.theme, c.member_limit, c.created_at,
+                COUNT(m.user_id) AS member_count,
+                MAX(CASE WHEN mine.user_id IS NULL THEN 0 ELSE 1 END) AS is_member
+         FROM clubs c
+         LEFT JOIN club_members m ON m.club_id = c.id
+         LEFT JOIN club_members mine ON mine.club_id = c.id AND mine.user_id = ?
+         WHERE c.visibility = 'public' AND c.status = 'active'
+         GROUP BY c.id
+         ORDER BY member_count DESC, c.created_at DESC
+         LIMIT ?`
+      ).bind(user.id, limit).all();
+      const items = (result.results || []).map(row => ({
+        id: row.id, name: row.name, description: row.description, theme: row.theme,
+        member_limit: row.member_limit, member_count: Number(row.member_count || 0),
+        is_member: Number(row.is_member || 0) === 1, created_at: row.created_at
+      }));
+      return Response.json({ ok: true, count: items.length, items }, { headers });
+    } catch (error) {
+      console.error("Club catalogue query failed");
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
+
+  if (request.method !== "POST") {
+    return jsonError("method_not_allowed", 405, { ...headers, Allow: "GET, POST, OPTIONS" });
+  }
+  if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) {
+    return jsonError("content_type_required", 415, headers);
+  }
+  const raw = await request.text();
+  if (raw.length > 2048) return jsonError("payload_too_large", 413, headers);
+  let data;
+  try { data = JSON.parse(raw); } catch { return jsonError("invalid_json", 400, headers); }
+
+  const name = typeof data.name === "string" ? data.name.normalize("NFC").trim() : "";
+  const description = typeof data.description === "string" ? data.description.trim() : "";
+  const theme = typeof data.theme === "string" ? data.theme.trim().toLowerCase() : "";
+  const memberLimit = data.member_limit === undefined ? 20 : Number(data.member_limit);
+  if (name.length < 3 || name.length > 40 || /[\u0000-\u001f]/.test(name) ||
+      description.length > 300 || /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(description) ||
+      !/^[a-z0-9-]{2,24}$/.test(theme) ||
+      !Number.isInteger(memberLimit) || memberLimit < 2 || memberLimit > 50) {
+    return jsonError("invalid_club", 400, headers);
+  }
+
+  const id = crypto.randomUUID();
+  try {
+    await env.DB.batch([
+      env.DB.prepare(
+        "INSERT INTO clubs (id, owner_user_id, name, description, theme, visibility, join_policy, member_limit) VALUES (?, ?, ?, ?, ?, 'public', 'open', ?)"
+      ).bind(id, user.id, name, description, theme, memberLimit),
+      env.DB.prepare(
+        "INSERT INTO club_members (club_id, user_id, role) VALUES (?, ?, 'owner')"
+      ).bind(id, user.id)
+    ]);
+    return Response.json({
+      ok: true,
+      club: { id, name, description, theme, member_limit: memberLimit, member_count: 1, is_member: true }
+    }, { status: 201, headers });
+  } catch (error) {
+    console.error("Club creation failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
+async function joinClub(request, env, headers, clubId) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+  if (request.method !== "POST") {
+    return jsonError("method_not_allowed", 405, { ...headers, Allow: "POST, OPTIONS" });
+  }
+  let user;
+  try {
+    user = await env.DB.prepare(
+      "SELECT id FROM users WHERE auth_subject = ? AND status = 'active'"
+    ).bind(identity.subject).first();
+    if (!user) return jsonError("profile_required", 403, headers);
+    const club = await env.DB.prepare(
+      "SELECT id, visibility, join_policy, member_limit, status FROM clubs WHERE id = ?"
+    ).bind(clubId).first();
+    if (!club || club.status !== "active" || club.visibility !== "public") {
+      return jsonError("club_not_found", 404, headers);
+    }
+    if (club.join_policy !== "open") return jsonError("club_not_open", 409, headers);
+    const existing = await env.DB.prepare(
+      "SELECT role FROM club_members WHERE club_id = ? AND user_id = ?"
+    ).bind(clubId, user.id).first();
+    if (existing) return jsonError("already_member", 409, headers);
+    const insertion = await env.DB.prepare(
+      `INSERT INTO club_members (club_id, user_id, role)
+       SELECT ?, ?, 'member'
+       WHERE (SELECT COUNT(*) FROM club_members WHERE club_id = ?)
+         < (SELECT member_limit FROM clubs
+            WHERE id = ? AND status = 'active'
+              AND visibility = 'public' AND join_policy = 'open')`
+    ).bind(clubId, user.id, clubId, clubId).run();
+    if (Number(insertion.meta?.changes || 0) !== 1) {
+      return jsonError("club_full_or_unavailable", 409, headers);
+    }
+    return Response.json({ ok: true, joined: true, club_id: clubId }, { status: 201, headers });
+  } catch (error) {
+    if (/UNIQUE constraint failed: club_members\.club_id, club_members\.user_id/i.test(String(error?.message || ""))) {
+      return jsonError("already_member", 409, headers);
+    }
+    console.error("Club join failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
+
+async function submitChallenge(request, env, headers, challengeId) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+  if (request.method !== "POST") {
+    return jsonError("method_not_allowed", 405, { ...headers, Allow: "POST, OPTIONS" });
+  }
+  if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) {
+    return jsonError("content_type_required", 415, headers);
+  }
+  const raw = await request.text();
+  if (raw.length > 6000) return jsonError("payload_too_large", 413, headers);
+  let data;
+  try { data = JSON.parse(raw); } catch { return jsonError("invalid_json", 400, headers); }
+  const submissionText = typeof data.text === "string" ? data.text.normalize("NFC").trim() : "";
+  if (submissionText.length < 30 || submissionText.length > 5000 ||
+      /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(submissionText)) {
+    return jsonError("invalid_submission", 400, headers);
+  }
+  try {
+    const user = await env.DB.prepare(
+      "SELECT id FROM users WHERE auth_subject = ? AND status = 'active'"
+    ).bind(identity.subject).first();
+    if (!user) return jsonError("profile_required", 403, headers);
+
+    const now = new Date().toISOString();
+    const challenge = await env.DB.prepare(
+      "SELECT id FROM challenges WHERE id = ? AND status = 'open' AND starts_at <= ? AND ends_at >= ?"
+    ).bind(challengeId, now, now).first();
+    if (!challenge) return jsonError("challenge_not_open", 404, headers);
+
+    const id = crypto.randomUUID();
+    await env.DB.prepare(
+      "INSERT INTO challenge_submissions (id, challenge_id, user_id, submission_text, status) VALUES (?, ?, ?, ?, 'submitted')"
+    ).bind(id, challengeId, user.id, submissionText).run();
+    return Response.json({ ok: true, submission: { id, challenge_id: challengeId, status: "submitted" } }, { status: 201, headers });
+  } catch (error) {
+    if (/UNIQUE constraint failed: challenge_submissions\.challenge_id, challenge_submissions\.user_id/i.test(String(error?.message || ""))) {
+      return jsonError("already_submitted", 409, headers);
+    }
+    console.error("Challenge submission failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
+async function myChallengeSubmissions(request, env, headers) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+  if (request.method !== "GET") {
+    return jsonError("method_not_allowed", 405, { ...headers, Allow: "GET, OPTIONS" });
+  }
+  try {
+    const user = await env.DB.prepare(
+      "SELECT id FROM users WHERE auth_subject = ? AND status = 'active'"
+    ).bind(identity.subject).first();
+    if (!user) return jsonError("profile_required", 403, headers);
+    const result = await env.DB.prepare(
+      `SELECT s.id, s.challenge_id, c.title AS challenge_title, s.status,
+              s.awarded_points, s.submitted_at, s.reviewed_at
+       FROM challenge_submissions s
+       JOIN challenges c ON c.id = s.challenge_id
+       WHERE s.user_id = ?
+       ORDER BY s.submitted_at DESC LIMIT 50`
+    ).bind(user.id).all();
+    return Response.json({ ok: true, items: result.results || [] }, { headers });
+  } catch (error) {
+    console.error("Challenge submissions lookup failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
+async function leaderboard(url, env, headers) {
+  const rawLimit = url.searchParams.get("limit");
+  const limit = rawLimit === null ? 20 : Number(rawLimit);
+  if (!Number.isInteger(limit) || limit < 1 || limit > 50) {
+    return jsonError("invalid_limit", 400, headers);
+  }
+  try {
+    const result = await env.DB.prepare(
+      `SELECT u.pseudonym, COALESCE(SUM(p.amount), 0) AS points
+       FROM users u
+       LEFT JOIN points_ledger p ON p.user_id = u.id
+       WHERE u.status = 'active'
+       GROUP BY u.id, u.pseudonym
+       ORDER BY points DESC, u.pseudonym_normalized ASC
+       LIMIT ?`
+    ).bind(limit).all();
+    const items = (result.results || []).map((row, index) => ({
+      rank: index + 1, pseudonym: row.pseudonym, points: Number(row.points || 0)
+    }));
+    return Response.json({ ok: true, count: items.length, items }, { headers });
+  } catch (error) {
+    console.error("Leaderboard query failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
+
+async function moderateSubmissions(request, env, headers, url, submissionId = null) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+  let moderator;
+  try {
+    moderator = await env.DB.prepare(
+      "SELECT id, role FROM users WHERE auth_subject = ? AND status = 'active' AND role IN ('moderator', 'admin')"
+    ).bind(identity.subject).first();
+  } catch (error) {
+    console.error("Moderator identity lookup failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+  if (!moderator) return jsonError("moderator_required", 403, headers);
+
+  if (!submissionId && request.method === "GET") {
+    try {
+      const result = await env.DB.prepare(
+        `SELECT s.id, s.challenge_id, c.title AS challenge_title,
+                u.pseudonym AS participant, s.submission_text, s.status, s.submitted_at
+         FROM challenge_submissions s
+         JOIN challenges c ON c.id = s.challenge_id
+         JOIN users u ON u.id = s.user_id
+         WHERE s.status = 'submitted'
+         ORDER BY s.submitted_at ASC LIMIT 50`
+      ).all();
+      return Response.json({ ok: true, items: result.results || [] }, { headers });
+    } catch (error) {
+      console.error("Moderation queue lookup failed");
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
+
+  if (submissionId && request.method === "POST") {
+    if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) {
+      return jsonError("content_type_required", 415, headers);
+    }
+    const raw = await request.text();
+    if (raw.length > 1024) return jsonError("payload_too_large", 413, headers);
+    let data;
+    try { data = JSON.parse(raw); } catch { return jsonError("invalid_json", 400, headers); }
+    if (!["approved", "rejected"].includes(data.status)) {
+      return jsonError("invalid_review_status", 400, headers);
+    }
+    const now = new Date().toISOString();
+    try {
+      const batch = await env.DB.batch([
+        env.DB.prepare(
+          `UPDATE challenge_submissions
+           SET status = ?, awarded_points = CASE WHEN ? = 'approved'
+             THEN (SELECT points FROM challenges WHERE challenges.id = challenge_submissions.challenge_id)
+             ELSE 0 END,
+             reviewed_by = ?, reviewed_at = ?
+           WHERE id = ? AND status = 'submitted'`
+        ).bind(data.status, data.status, moderator.id, now, submissionId),
+        env.DB.prepare(
+          `INSERT INTO points_ledger (id, user_id, amount, reason, reference_id)
+           SELECT ?, s.user_id, c.points, 'challenge_approved', s.id
+           FROM challenge_submissions s
+           JOIN challenges c ON c.id = s.challenge_id
+           WHERE s.id = ? AND s.status = 'approved'
+             AND s.reviewed_by = ? AND s.reviewed_at = ?
+             AND NOT EXISTS (
+               SELECT 1 FROM points_ledger p
+               WHERE p.reason = 'challenge_approved' AND p.reference_id = s.id
+             ) AND c.points > 0`
+        ).bind(crypto.randomUUID(), submissionId, moderator.id, now)
+      ]);
+      if (Number(batch[0]?.meta?.changes || 0) !== 1) {
+        return jsonError("submission_already_reviewed_or_missing", 409, headers);
+      }
+      const reviewed = await env.DB.prepare(
+        "SELECT awarded_points FROM challenge_submissions WHERE id = ?"
+      ).bind(submissionId).first();
+      return Response.json({
+        ok: true, submission: { id: submissionId, status: data.status,
+          awarded_points: Number(reviewed?.awarded_points || 0) }
+      }, { headers });
+    } catch (error) {
+      console.error("Submission moderation failed");
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
+  return jsonError("method_not_allowed", 405, {
+    ...headers, Allow: submissionId ? "POST, OPTIONS" : "GET, OPTIONS"
+  });
+}
+
 async function fingerprint(request, env) {
   if (!env.FEEDBACK_HASH_SECRET) return null;
   const ip = request.headers.get("CF-Connecting-IP");
@@ -132,11 +535,15 @@ export default {
     const headers=responseHeaders(origin);
     if(request.method==="OPTIONS"){
       if(!ALLOWED_ORIGINS.has(origin)) return new Response(null,{status:403,headers});
-      headers["Access-Control-Allow-Methods"]="GET, POST, OPTIONS";
+      headers["Access-Control-Allow-Methods"]="GET, POST, PUT, OPTIONS";
       headers["Access-Control-Allow-Headers"]="Authorization, Content-Type";
       headers["Access-Control-Max-Age"]="86400";
       return new Response(null,{status:204,headers});
     }
+    if(url.pathname==="/v1/profile") return profile(request,env,headers);
+    if(url.pathname==="/v1/clubs") return clubs(request,env,headers,url);
+    const joinMatch=url.pathname.match(/^\/v1\/clubs\/([0-9a-f-]{36})\/join$/i);
+    if(joinMatch) return joinClub(request,env,headers,joinMatch[1]);
     if(url.pathname==="/v1/me"){
       if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
       const identity=await verifyBearerToken(request,env);
@@ -147,6 +554,16 @@ export default {
       }
       return Response.json({ok:true,authenticated:true,subject:identity.subject},{headers});
     }
+    if(url.pathname==="/v1/moderation/submissions") return moderateSubmissions(request,env,headers,url);
+    const reviewMatch=url.pathname.match(/^\/v1\/moderation\/submissions\/([0-9a-f-]{36})\/review$/i);
+    if(reviewMatch) return moderateSubmissions(request,env,headers,url,reviewMatch[1]);
+    if(url.pathname==="/v1/me/submissions") return myChallengeSubmissions(request,env,headers);
+    if(url.pathname==="/v1/leaderboard"){
+      if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
+      return leaderboard(url,env,headers);
+    }
+    const submissionMatch=url.pathname.match(/^\/v1\/challenges\/([a-zA-Z0-9_-]{1,80})\/submissions$/);
+    if(submissionMatch) return submitChallenge(request,env,headers,submissionMatch[1]);
     if(url.pathname==="/v1/challenges"){
       if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
       return listChallenges(url,env,headers);
