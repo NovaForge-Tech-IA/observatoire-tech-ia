@@ -14,3 +14,7 @@ CREATE TABLE IF NOT EXISTS challenge_proposals (
 
 CREATE INDEX IF NOT EXISTS idx_challenge_proposals_status_created
   ON challenge_proposals(status, created_at);
+
+-- Bind a proposal to the one challenge created by its approval.
+-- The unique value also prevents a proposal from being published twice.
+ALTER TABLE challenge_proposals ADD COLUMN published_challenge_id TEXT UNIQUE;
