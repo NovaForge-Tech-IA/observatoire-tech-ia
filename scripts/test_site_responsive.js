@@ -70,6 +70,71 @@ async function inspectPage(browser, route, viewport) {
     if (await page.locator("#zy-club-grid a.zy-club-join").count() !== 1) {
       fail("Clubs : un visiteur doit recevoir un lien de connexion pour rejoindre un club.");
     }
+
+    // Deuxième parcours isolé : identité Auth0 simulée, création et adhésion via API.
+    const authPage = await browser.newPage({ viewport });
+    await authPage.route("**/site/auth-config.js", route => route.fulfill({
+      status: 200, contentType: "application/javascript",
+      body: 'window.ZYVERIQ_AUTH_CONFIG = Object.freeze({domain:"zyveriq.test",clientId:"test-client",audience:"https://api.test",apiBaseUrl:"https://zyveriq-api.ahmedgeu1277.workers.dev"});'
+    }));
+    await authPage.route("https://cdn.auth0.com/**", route => route.fulfill({
+      status: 200, contentType: "application/javascript",
+      body: 'window.auth0={createAuth0Client:async()=>({isAuthenticated:async()=>true,getTokenSilently:async()=>"test-token",handleRedirectCallback:async()=>{},loginWithRedirect:async()=>{},logout:async()=>{}})};'
+    }));
+    await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/me", route => route.fulfill({
+      status: 200, contentType: "application/json",
+      body: JSON.stringify({ok:true,authenticated:true,subject:"auth0|browser-test"})
+    }));
+    await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/profile", route => route.fulfill({
+      status: 200, contentType: "application/json",
+      body: JSON.stringify({ok:true,profile:{id:"user-test",pseudonym:"NovaTest"}})
+    }));
+    await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/clubs?limit=30", route => route.fulfill({
+      status: 200, contentType: "application/json",
+      body: JSON.stringify({ok:true,count:1,items:[{
+        id:"123e4567-e89b-42d3-a456-426614174000",name:"Club test",description:"Un club de test",
+        theme:"ai",member_limit:10,member_count:2
+      }]})
+    }));
+    await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/leaderboard?limit=20", route => route.fulfill({
+      status: 200, contentType: "application/json", body: JSON.stringify({ok:true,count:0,items:[]})
+    }));
+    await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/clubs", async route => {
+      if (route.request().method() !== "POST") return route.continue();
+      const payload = route.request().postDataJSON();
+      if (payload.name !== "Club créé test" || payload.theme !== "ai" || payload.member_limit !== 12) {
+        return route.fulfill({status:400,contentType:"application/json",body:JSON.stringify({ok:false,error:"invalid_club"})});
+      }
+      return route.fulfill({status:201,contentType:"application/json",body:JSON.stringify({
+        ok:true,club:{id:"223e4567-e89b-42d3-a456-426614174000",name:payload.name,
+          description:payload.description,theme:payload.theme,member_limit:12,member_count:1}
+      })});
+    });
+    await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/clubs/123e4567-e89b-42d3-a456-426614174000/join", route => route.fulfill({
+      status:201,contentType:"application/json",
+      body:JSON.stringify({ok:true,joined:true,club_id:"123e4567-e89b-42d3-a456-426614174000"})
+    }));
+    const authResponse = await authPage.goto(BASE + route, {waitUntil:"domcontentloaded"});
+    if (!authResponse || !authResponse.ok()) {
+      fail("Clubs : impossible d'ouvrir le parcours Auth0 simulé.");
+    } else {
+      await authPage.waitForFunction(() =>
+        !document.querySelector("#club-create-form")?.hidden &&
+        document.querySelector("#zy-club-grid .zy-club-card button.zy-club-join")
+      );
+      await authPage.locator("#club-name").fill("Club créé test");
+      await authPage.locator("#club-description").fill("Création vérifiée par le test navigateur.");
+      await authPage.locator("#club-theme").fill("ai");
+      await authPage.locator("#club-member-limit").fill("12");
+      await authPage.locator("#club-create-form button[type=submit]").click();
+      await authPage.waitForFunction(() => document.querySelector("#club-create-status")?.textContent.includes("Club créé"));
+      if (await authPage.locator("#zy-club-grid .zy-club-card h3").allTextContents().then(names => !names.includes("Club créé test"))) {
+        fail("Clubs : le club créé n'est pas ajouté au catalogue.");
+      }
+      await authPage.locator("#zy-club-grid .zy-club-card button.zy-club-join").first().click();
+      await authPage.waitForFunction(() => document.querySelector("#zy-club-grid .zy-club-card button.zy-club-join")?.textContent === "Tu as rejoint ce club");
+    }
+    await authPage.close();
   }
 
   if (route === "/site/compte.html" || route === "/site/clubs.html") {
