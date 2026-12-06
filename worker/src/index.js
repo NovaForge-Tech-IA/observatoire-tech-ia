@@ -23,6 +23,10 @@ function jsonError(error, status, headers) {
   return Response.json({ ok: false, error }, { status, headers });
 }
 
+function retryAfterSeconds(windowSeconds) {
+  return windowSeconds - (Math.floor(Date.now() / 1000) % windowSeconds);
+}
+
 async function consumeActionLimit(env, userId, action, limit, windowSeconds) {
   const windowStart = Math.floor(Date.now() / 1000 / windowSeconds) * windowSeconds;
   const bucketKey = action + ":" + userId;
@@ -210,7 +214,7 @@ async function clubs(request, env, headers, url) {
       !Number.isInteger(memberLimit) || memberLimit < 2 || memberLimit > 50) return jsonError("invalid_club", 400, headers);
   try {
     if (!(await consumeActionLimit(env, user.id, "create_club", 2, 86400))) {
-      return jsonError("rate_limited", 429, { ...headers, "Retry-After": "86400" });
+      return jsonError("rate_limited", 429, { ...headers, "Retry-After": String(retryAfterSeconds(86400)) });
     }
   } catch (error) {
     console.error("Club rate limit check failed");
