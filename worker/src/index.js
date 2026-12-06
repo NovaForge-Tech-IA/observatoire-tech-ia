@@ -23,6 +23,35 @@ function jsonError(error, status, headers) {
   return Response.json({ ok: false, error }, { status, headers });
 }
 
+async function consumeActionLimit(env, userId, action, limit, windowSeconds) {
+  const windowStart = Math.floor(Date.now() / 1000 / windowSeconds) * windowSeconds;
+  const bucketKey = action + ":" + userId;
+  const result = await env.DB.prepare(
+    "INSERT INTO api_action_limits (bucket_key, window_start, request_count) " +
+    "VALUES (?, ?, 1) ON CONFLICT(bucket_key) DO UPDATE SET " +
+    "request_count = CASE WHEN api_action_limits.window_start = excluded.window_start " +
+    "THEN api_action_limits.request_count + 1 ELSE 1 END, " +
+    "window_start = excluded.window_start " +
+    "WHERE api_action_limits.window_start != excluded.window_start " +
+    "OR api_action_limits.request_count < ?"
+  ).bind(bucketKey, windowStart, limit).run();
+  return Number(result.meta?.changes || 0) === 1;
+}
+
+async function findModerator(env, subject) {
+  // Only the exact subject in a Cloudflare secret can claim the first admin role.
+  if (env.INITIAL_ADMIN_AUTH_SUBJECT && subject === env.INITIAL_ADMIN_AUTH_SUBJECT) {
+    await env.DB.prepare(
+      "UPDATE users SET role = 'admin' " +
+      "WHERE auth_subject = ? AND status = 'active' AND role = 'member' " +
+      "AND NOT EXISTS (SELECT 1 FROM users WHERE role IN ('admin', 'moderator'))"
+    ).bind(subject).run();
+  }
+  return env.DB.prepare(
+    "SELECT id, role FROM users WHERE auth_subject = ? AND status = 'active' AND role IN ('moderator', 'admin')"
+  ).bind(subject).first();
+}
+
 async function listChallenges(url, env, headers) {
   const rawLimit = url.searchParams.get("limit");
   const limit = rawLimit === null ? 20 : Number(rawLimit);
@@ -179,6 +208,14 @@ async function clubs(request, env, headers, url) {
   if (name.length < 3 || name.length > 40 || /[\u0000-\u001f]/.test(name) || description.length > 300 ||
       /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(description) || !/^[a-z0-9-]{2,24}$/.test(theme) ||
       !Number.isInteger(memberLimit) || memberLimit < 2 || memberLimit > 50) return jsonError("invalid_club", 400, headers);
+  try {
+    if (!(await consumeActionLimit(env, user.id, "create_club", 2, 86400))) {
+      return jsonError("rate_limited", 429, { ...headers, "Retry-After": "86400" });
+    }
+  } catch (error) {
+    console.error("Club rate limit check failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
   const id = crypto.randomUUID();
   try {
     await env.DB.batch([
@@ -469,9 +506,7 @@ async function moderateSubmissions(request, env, headers, url, submissionId = nu
   }
   let moderator;
   try {
-    moderator = await env.DB.prepare(
-      "SELECT id, role FROM users WHERE auth_subject = ? AND status = 'active' AND role IN ('moderator', 'admin')"
-    ).bind(identity.subject).first();
+    moderator = await findModerator(env, identity.subject);
   } catch (error) {
     console.error("Moderator identity lookup failed");
     return jsonError("service_unavailable", 503, headers);
@@ -586,6 +621,9 @@ async function proposeChallenge(request, env, headers) {
   try {
     const user = await env.DB.prepare("SELECT id FROM users WHERE auth_subject = ? AND status = 'active'").bind(identity.subject).first();
     if (!user) return jsonError("profile_required", 403, headers);
+    if (!(await consumeActionLimit(env, user.id, "create_proposal", 3, 86400))) {
+      return jsonError("rate_limited", 429, { ...headers, "Retry-After": "86400" });
+    }
     const id = crypto.randomUUID();
     await env.DB.prepare(
       "INSERT INTO challenge_proposals (id, user_id, title, description, theme, difficulty, status) VALUES (?, ?, ?, ?, ?, ?, 'pending')"
@@ -606,9 +644,7 @@ async function moderateChallengeProposals(request, env, headers, proposalId = nu
   }
   let moderator;
   try {
-    moderator = await env.DB.prepare(
-      "SELECT id, role FROM users WHERE auth_subject = ? AND status = 'active' AND role IN ('moderator', 'admin')"
-    ).bind(identity.subject).first();
+    moderator = await findModerator(env, identity.subject);
   } catch (error) {
     console.error("Challenge proposal moderator lookup failed");
     return jsonError("service_unavailable", 503, headers);
