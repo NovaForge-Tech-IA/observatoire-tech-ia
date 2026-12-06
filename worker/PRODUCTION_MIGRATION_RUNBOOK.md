@@ -82,3 +82,8 @@ Confirmer la présence de `submission_text`, `role`, de la table `d1_migrations`
 - https://developers.cloudflare.com/d1/reference/time-travel/
 - https://developers.cloudflare.com/d1/wrangler-commands/
 - https://developers.cloudflare.com/d1/best-practices/import-export-data/
+
+
+## Migration 0006 — propositions de défis communautaires
+
+Cette migration crée `challenge_proposals`. Les propositions sont privées et restent en attente jusqu’à une décision d’un compte `moderator` ou `admin`. Une approbation publie un défi de 30 jours avec 20 points. Appliquer uniquement après sauvegarde D1, validation de la PR et approbation explicite du propriétaire du compte ; ne jamais exécuter sur la production dans le cadre des tests.
