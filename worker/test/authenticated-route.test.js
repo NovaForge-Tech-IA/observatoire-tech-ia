@@ -660,9 +660,12 @@ test("only moderators can approve a proposal and approval creates a public chall
     assert.equal(body.challenge.points, 20);
     assert.equal(statements.length, 2);
     assert.match(statements[0].sql, /UPDATE challenge_proposals SET status/);
+    assert.match(statements[0].sql, /published_challenge_id/);
     assert.match(statements[0].sql, /status = 'pending'/);
     assert.match(statements[1].sql, /INSERT INTO challenges/);
     assert.match(statements[1].sql, /FROM challenge_proposals/);
-    assert.match(statements[1].sql, /status = 'approved'/);
+    assert.match(statements[1].sql, /published_challenge_id = \?/);
+    assert.equal(statements[0].values[4], statements[1].values[0]);
+    assert.equal(statements[1].values[4], statements[1].values[0]);
   });
 });
