@@ -564,3 +564,109 @@ test("public leaderboard returns ordered pseudonyms and points without private a
   assert.equal(response.headers.get("Cache-Control"), "no-store");
 });
 
+
+test("active members can submit a private challenge proposal for moderation", async () => {
+  await withVerifiedIdentity(async token => {
+    let inserted = null;
+    const database = {
+      prepare(sql) {
+        return { bind(...values) { return {
+          async first() {
+            assert.match(sql, /SELECT id FROM users WHERE auth_subject/);
+            return { id: "member-1" };
+          },
+          async run() {
+            assert.match(sql, /INSERT INTO challenge_proposals/);
+            inserted = values;
+            return { meta: { changes: 1 } };
+          }
+        }; } };
+      }
+    };
+    const response = await worker.fetch(new Request("https://api.example.test/v1/challenge-proposals", {
+      method: "POST",
+      headers: { Authorization: "Bearer " + token, "Content-Type": "application/json", Origin: ORIGIN },
+      body: JSON.stringify({
+        title: "Défi de création numérique",
+        description: "Créer un petit prototype et expliquer clairement les choix réalisés.",
+        theme: "creation",
+        difficulty: "beginner"
+      })
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 201);
+    const body = await response.json();
+    assert.equal(body.ok, true);
+    assert.equal(body.proposal.status, "pending");
+    assert.deepEqual(inserted.slice(1), [
+      "member-1",
+      "Défi de création numérique",
+      "Créer un petit prototype et expliquer clairement les choix réalisés.",
+      "creation",
+      "beginner"
+    ]);
+  });
+});
+
+test("challenge proposals reject invalid fields before touching the database", async () => {
+  await withVerifiedIdentity(async token => {
+    let databaseTouched = false;
+    const database = { prepare() { databaseTouched = true; throw new Error("unexpected database access"); } };
+    const response = await worker.fetch(new Request("https://api.example.test/v1/challenge-proposals", {
+      method: "POST",
+      headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
+      body: JSON.stringify({ title: "No", description: "short", theme: "Bad Theme", difficulty: "expert" })
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 400);
+    assert.deepEqual(await response.json(), { ok: false, error: "invalid_challenge_proposal" });
+    assert.equal(databaseTouched, false);
+  });
+});
+
+test("only moderators can approve a proposal and approval creates a public challenge", async () => {
+  await withVerifiedIdentity(async token => {
+    const statements = [];
+    const database = {
+      prepare(sql) {
+        return { sql, values: [], bind(...values) { return { sql, values }; } };
+      },
+      async batch(queries) {
+        statements.push(...queries);
+        return [{ meta: { changes: 1 } }, { meta: { changes: 1 } }];
+      }
+    };
+    database.prepare = (sql => {
+      const original = database.prepare.bind(database);
+      return original(sql);
+    })(database.prepare);
+    const wrappedPrepare = database.prepare;
+    database.prepare = sql => {
+      const q = wrappedPrepare(sql);
+      return { ...q, bind(...values) { return {
+        sql, values,
+        async first() {
+          assert.match(sql, /role IN \('moderator', 'admin'\)/);
+          return { id: "moderator-1", role: "moderator" };
+        }
+      }; } };
+    };
+    const proposalId = "123e4567-e89b-42d3-a456-426614174000";
+    const response = await worker.fetch(new Request(
+      "https://api.example.test/v1/moderation/challenge-proposals/" + proposalId + "/review",
+      {
+        method: "POST",
+        headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
+        body: JSON.stringify({ status: "approved" })
+      }
+    ), authenticatedEnv(database));
+    assert.equal(response.status, 200);
+    const body = await response.json();
+    assert.equal(body.proposal.status, "approved");
+    assert.equal(body.challenge.points, 20);
+    assert.equal(statements.length, 2);
+    assert.match(statements[0].sql, /UPDATE challenge_proposals SET status/);
+    assert.match(statements[0].sql, /status = 'pending'/);
+    assert.match(statements[1].sql, /INSERT INTO challenges/);
+    assert.match(statements[1].sql, /FROM challenge_proposals/);
+    assert.match(statements[1].sql, /status = 'approved'/);
+  });
+});
