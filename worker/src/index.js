@@ -601,14 +601,14 @@ async function moderateChallengeProposals(request, env, headers, proposalId = nu
     try {
       const batch = await env.DB.batch([
         env.DB.prepare(
-          "UPDATE challenge_proposals SET status = ?, reviewed_by = ?, reviewed_at = ? WHERE id = ? AND status = 'pending'"
-        ).bind(data.status, moderator.id, now, proposalId),
+          "UPDATE challenge_proposals SET status = ?, reviewed_by = ?, reviewed_at = ?, published_challenge_id = CASE WHEN ? = 'approved' THEN ? ELSE NULL END WHERE id = ? AND status = 'pending'"
+        ).bind(data.status, moderator.id, now, data.status, challengeId, proposalId),
         env.DB.prepare(
           `INSERT INTO challenges (id, title, description, theme, difficulty, points, starts_at, ends_at, status)
            SELECT ?, title, description, theme, difficulty, 20, ?, ?, 'open'
            FROM challenge_proposals
-           WHERE id = ? AND status = 'approved' AND reviewed_by = ? AND reviewed_at = ?`
-        ).bind(challengeId, now, endsAt, proposalId, moderator.id, now)
+           WHERE id = ? AND status = 'approved' AND published_challenge_id = ?`
+        ).bind(challengeId, now, endsAt, proposalId, challengeId)
       ]);
       if (Number(batch[0]?.meta?.changes || 0) !== 1) return jsonError("proposal_already_reviewed_or_missing", 409, headers);
       return Response.json({
