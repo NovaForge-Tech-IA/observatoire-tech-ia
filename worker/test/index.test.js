@@ -156,6 +156,56 @@ test("challenge catalogue returns only public fields and bounded results", async
   assert.equal("private_note" in body.items[0], false);
 });
 
+test("public leaderboard returns pseudonyms and aggregated points only", async () => {
+  let query = "";
+  let bound = [];
+  const env = {
+    DB: {
+      prepare(sql) {
+        query = sql;
+        return {
+          bind(...values) {
+            bound = values;
+            return {
+              async all() {
+                return { results: [
+                  { pseudonym: "Nova", points: 75, email: "private@example.test" },
+                  { pseudonym: "Pixel", points: 20, email: "hidden@example.test" }
+                ] };
+              }
+            };
+          }
+        };
+      }
+    }
+  };
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/leaderboard?limit=5"),
+    env
+  );
+  assert.equal(response.status, 200);
+  assert.match(query, /SUM\(p\.amount\)/);
+  assert.match(query, /u\.status = 'active'/);
+  assert.deepEqual(bound, [5]);
+  assert.deepEqual(await response.json(), {
+    ok: true,
+    count: 2,
+    items: [
+      { rank: 1, pseudonym: "Nova", points: 75 },
+      { rank: 2, pseudonym: "Pixel", points: 20 }
+    ]
+  });
+});
+
+test("public leaderboard rejects invalid limits", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/leaderboard?limit=0"),
+    {}
+  );
+  assert.equal(response.status, 400);
+  assert.deepEqual(await response.json(), { ok: false, error: "invalid_limit" });
+});
+
 test("challenge catalogue rejects invalid limits", async () => {
   const response = await worker.fetch(
     new Request("https://api.example.test/v1/challenges?limit=500")
