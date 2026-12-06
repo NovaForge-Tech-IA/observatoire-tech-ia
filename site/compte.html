@@ -26,6 +26,13 @@
 <button class="account-action account-action-secondary" id="auth-logout" type="button" hidden>Se déconnecter</button>
 <p id="auth-user" role="status" aria-live="polite"></p>
 <p id="auth-status" role="status" aria-live="polite">Initialisation de la connexion…</p>
+<form class="profile-form" id="profile-form" hidden>
+<label for="profile-pseudonym">Choisis ton pseudonyme public</label>
+<p id="profile-help">Utilise un pseudo, pas ton vrai nom, ton adresse e-mail ni une information personnelle. De 3 à 24 caractères : lettres, chiffres, _ ou -.</p>
+<input id="profile-pseudonym" name="pseudonym" type="text" minlength="3" maxlength="24" autocomplete="nickname" aria-describedby="profile-help" required>
+<button class="account-action" id="profile-save" type="submit">Enregistrer mon pseudonyme</button>
+<p id="profile-status" role="status" aria-live="polite"></p>
+</form>
 </section>
 <section class="account-details" aria-label="Méthodes de connexion prévues">
 <article><span class="provider-mark">G</span><div><strong>Google</strong><p>Connexion sociale via Auth0</p></div><span class="provider-state">À configurer</span></article>
