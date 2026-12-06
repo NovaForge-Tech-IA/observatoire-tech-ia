@@ -398,7 +398,7 @@ test("moderators can approve a submission and award challenge points exactly onc
         awarded_points: 25
       }
     });
-    assert.equal(statements.length, 2);
+    assert.equal(statements.length, 3);
     assert.match(statements[0].sql, /WHERE id = \? AND status = 'submitted'/);
     assert.deepEqual(statements[0].values.slice(0, 4), ["approved", "approved", "moderator-1", statements[0].values[3]]);
     assert.match(statements[1].sql, /INSERT INTO points_ledger/);
@@ -410,8 +410,8 @@ test("moderators can approve a submission and award challenge points exactly onc
       "moderator-1",
       statements[0].values[3]
     ]);
-    assert.match(statements[2].sql, /INSERT INTO club_points_ledger/);
-    assert.match(statements[2].sql, /s\\.club_id IS NOT NULL/);
+    assert.ok(statements[2].sql.includes("INSERT INTO club_points_ledger"));
+    assert.ok(statements[2].sql.includes("s.club_id IS NOT NULL"));
   });
 });
 
@@ -459,7 +459,7 @@ test("rejecting a submission records zero awarded points and never grants ledger
     });
     assert.equal(statements.length, 3);
     assert.deepEqual(statements[0].values.slice(0, 2), ["rejected", "rejected"]);
-    assert.match(statements[2].sql, /s\\.club_id IS NOT NULL/);
+    assert.ok(statements[2].sql.includes("s.club_id IS NOT NULL"));
     assert.match(statements[1].sql, /s\.status = 'approved'/);
     assert.match(statements[1].sql, /NOT EXISTS/);
   });
