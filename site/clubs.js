@@ -208,6 +208,24 @@
       const progressBar = document.getElementById("member-progress-bar");
       progressBar.value = Number(p.progress_percent);
       progressBar.setAttribute("aria-valuetext", Number(p.progress_percent) + " % vers la division suivante");
+      const badgeDefinitions = [
+        { key: "first-challenge", title: "Premier pas", description: "Faire valider un premier défi.", unlocked: Number(p.approved_count) >= 1 },
+        { key: "regular", title: "Régulier", description: "Faire valider 3 défis.", unlocked: Number(p.approved_count) >= 3 },
+        { key: "pillar", title: "Pilier", description: "Faire valider 5 défis.", unlocked: Number(p.approved_count) >= 5 },
+        { key: "centurion", title: "Centurion", description: "Atteindre 100 points validés.", unlocked: Number(p.points) >= 100 },
+        { key: "master", title: "Maître des défis", description: "Atteindre 200 points validés.", unlocked: Number(p.points) >= 200 }
+      ];
+      const badgeGrid = document.getElementById("member-badges");
+      badgeGrid.replaceChildren();
+      for (const badge of badgeDefinitions) {
+        const card = node("article", "zy-badge-card" + (badge.unlocked ? " is-unlocked" : " is-locked"));
+        card.dataset.badge = badge.key;
+        card.append(node("span", "zy-badge-symbol", badge.unlocked ? "✓" : "·"));
+        card.append(node("strong", "", badge.title));
+        card.append(node("p", "", badge.description));
+        card.append(node("span", "zy-badge-state", badge.unlocked ? "Débloqué" : "À débloquer"));
+        badgeGrid.append(card);
+      }
       const next = document.getElementById("member-progress-next");
       next.textContent = p.next_division
         ? "Encore " + Number(p.points_to_next) + " points pour atteindre " + p.next_division.name +
