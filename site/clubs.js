@@ -101,6 +101,29 @@
       meta.append(node("span", "", "Thème : " + club.theme));
       meta.append(node("span", "", Number(club.member_count || 0) + "/" + Number(club.member_limit || 0) + " membres"));
       card.append(meta);
+      const collectivePoints = Math.max(0, Number(club.collective_points || 0));
+      const milestones = [100, 250, 500];
+      const achieved = milestones.filter(value => collectivePoints >= value);
+      const nextGoal = milestones.find(value => collectivePoints < value) || null;
+      const goal = node("section", "zy-club-goal");
+      goal.setAttribute("aria-label", "Objectif collectif du club");
+      goal.append(node("strong", "zy-club-goal-title", "Objectif collectif"));
+      goal.append(node("span", "zy-club-goal-score", collectivePoints + " points validés ensemble"));
+      const goalBar = node("progress", "zy-club-goal-bar");
+      goalBar.max = nextGoal || 500;
+      goalBar.value = Math.min(collectivePoints, goalBar.max);
+      goalBar.setAttribute("aria-label", "Progression de l’objectif collectif");
+      goal.append(goalBar);
+      const rewardText = nextGoal
+        ? "Prochaine récompense symbolique : " + nextGoal + " points (" + Math.max(0, nextGoal - collectivePoints) + " restants)."
+        : "Tous les paliers collectifs sont atteints : 100, 250 et 500 points.";
+      goal.append(node("p", "zy-club-goal-note", rewardText));
+      const rewardList = node("ul", "zy-club-goal-rewards");
+      for (const [threshold, label] of [[100, "Équipe lancée"], [250, "Équipe soudée"], [500, "Club remarquable"]]) {
+        rewardList.append(node("li", achieved.includes(threshold) ? "is-achieved" : "is-locked", (achieved.includes(threshold) ? "✓ " : "○ ") + label + " · " + threshold + " pts"));
+      }
+      goal.append(rewardList);
+      card.append(goal);
       const action = node(signedIn ? "button" : "a", "zy-club-join", signedIn ? "Rejoindre ce club" : "Se connecter pour rejoindre");
       if (signedIn) {
         action.type = "button";
