@@ -30,6 +30,20 @@ async function inspectPage(browser, route, viewport) {
       pageErrors.push("console: " + message.text() + " [" + location + "]");
     }
   });
+  if (route === "/site/index.html") {
+    await page.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/challenges?limit=50", route => route.fulfill({
+      status: 200, contentType: "application/json",
+      body: JSON.stringify({ok:true,count:1,items:[{
+        id:"public-science-observe",title:"Observer un phénomène",
+        description:"Décris une observation et distingue les faits des hypothèses.",
+        theme:"science",difficulty:"beginner",points:20
+      }]})
+    }));
+    await page.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/feedback", route => route.fulfill({
+      status: 200, contentType: "application/json",
+      body: JSON.stringify({ok:true,comments:[],rating:{count:0,average:null}})
+    }));
+  }
   if (route === "/site/clubs.html") {
     await page.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/clubs**", route => route.fulfill({
       status: 200, contentType: "application/json",
@@ -240,6 +254,85 @@ async function inspectPage(browser, route, viewport) {
       fail("Accueil : rendu des actualités non terminé (statut=" + statusText +
         ", réponse articles.json=" + articlesResponseStatus + ").");
     });
+    await page.waitForFunction(() => document.querySelector("#public-challenge-items .challenge-card h3")?.textContent === "Observer un phénomène");
+    if (await page.locator("#public-challenge-items .challenge-card").count() !== 1) {
+      fail("Défis : le catalogue public reçu par API n'est pas affiché.");
+    }
+    if (!(await page.locator("#challenge-login").isDisabled()) ||
+        await page.locator("#public-challenge-items textarea").count() !== 0) {
+      fail("Défis : un visiteur non connecté ne doit pas pouvoir soumettre une participation.");
+    }
+
+    // Parcours Auth0 simulé : soumission authentifiée puis historique privé.
+    const challengePage = await browser.newPage({ viewport });
+    await challengePage.route("**/site/auth-config.js", route => route.fulfill({
+      status: 200, contentType: "application/javascript",
+      body: 'window.ZYVERIQ_AUTH_CONFIG = Object.freeze({domain:"zyveriq.test",clientId:"test-client",audience:"https://api.test",apiBaseUrl:"https://zyveriq-api.ahmedgeu1277.workers.dev"});'
+    }));
+    await challengePage.route("https://cdn.auth0.com/**", route => route.fulfill({
+      status: 200, contentType: "application/javascript",
+      body: 'window.auth0={createAuth0Client:async()=>({isAuthenticated:async()=>true,getTokenSilently:async()=>"test-token",handleRedirectCallback:async()=>{},loginWithRedirect:async()=>{},logout:async()=>{}})};'
+    }));
+    await challengePage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/challenges?limit=50", route => route.fulfill({
+      status: 200, contentType: "application/json",
+      body: JSON.stringify({ok:true,count:1,items:[{
+        id:"public-science-observe",title:"Observer un phénomène",
+        description:"Décris une observation et distingue les faits des hypothèses.",
+        theme:"science",difficulty:"beginner",points:20
+      }]})
+    }));
+    await challengePage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/me", route => route.fulfill({
+      status: 200, contentType: "application/json",
+      body: JSON.stringify({ok:true,authenticated:true,subject:"auth0|challenge-browser-test"})
+    }));
+    await challengePage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/profile", route => route.fulfill({
+      status: 200, contentType: "application/json",
+      body: JSON.stringify({ok:true,profile:{id:"challenge-user",pseudonym:"NovaTest"}})
+    }));
+    let challengeSubmitted = false;
+    await challengePage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/me/submissions", route => route.fulfill({
+      status: 200, contentType: "application/json",
+      body: JSON.stringify({ok:true,items:challengeSubmitted?[{
+        id:"submission-test",challenge_id:"public-science-observe",challenge_title:"Observer un phénomène",
+        status:"submitted",awarded_points:0,submitted_at:"2026-12-06T12:00:00.000Z",reviewed_at:null
+      }]:[]})
+    }));
+    await challengePage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/challenges/public-science-observe/submissions", async route => {
+      if (route.request().method() !== "POST") return route.continue();
+      const payload = route.request().postDataJSON();
+      if (typeof payload.text !== "string" || payload.text.length < 30) {
+        return route.fulfill({status:400,contentType:"application/json",body:JSON.stringify({ok:false,error:"invalid_submission"})});
+      }
+      challengeSubmitted = true;
+      return route.fulfill({status:201,contentType:"application/json",body:JSON.stringify({
+        ok:true,submission:{id:"submission-test",challenge_id:"public-science-observe",status:"submitted"}
+      })});
+    });
+    await challengePage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/feedback", route => route.fulfill({
+      status:200,contentType:"application/json",body:JSON.stringify({ok:true,comments:[],rating:{count:0,average:null}})
+    }));
+    const challengeResponse = await challengePage.goto(BASE + route, {waitUntil:"domcontentloaded"});
+    if (!challengeResponse || !challengeResponse.ok()) {
+      fail("Défis : impossible d'ouvrir le parcours Auth0 simulé.");
+    } else {
+      await challengePage.waitForFunction(() =>
+        document.querySelector("#challenge-auth-status")?.textContent.includes("NovaTest") &&
+        document.querySelector("#public-challenge-items textarea")
+      );
+      await challengePage.locator("#public-challenge-items textarea").fill(
+        "J'ai observé la condensation sur un verre froid. Les gouttelettes sont visibles à l'extérieur ; l'explication par la condensation est une hypothèse à vérifier."
+      );
+      await challengePage.locator("#public-challenge-items button[type=submit]").click();
+      await challengePage.waitForFunction(() =>
+        document.querySelector("#challenge-history-items")?.textContent.includes("Observer un phénomène")
+      );
+      if (!challengeSubmitted) fail("Défis : la participation n'a pas été envoyée à l'API.");
+      if (await challengePage.locator("#challenge-history-items").textContent().then(value => !value.includes("En attente de validation"))) {
+        fail("Défis : l'historique privé ne montre pas l'état de la participation.");
+      }
+    }
+    await challengePage.close();
+
     const displayedArticles = await page.locator("#articles > .article").count();
     if (displayedArticles < 1) {
       const statusText = await page.locator("#status").textContent().catch(() => "absent");
