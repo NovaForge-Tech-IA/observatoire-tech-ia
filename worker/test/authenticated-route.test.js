@@ -331,8 +331,11 @@ test("rejecting a submission records zero awarded points and never grants ledger
     const database = {
       prepare(sql) {
         return {
+          sql,
           bind(...values) {
             return {
+              sql,
+              values,
               async first() {
                 if (sql.includes("SELECT id, role FROM users")) return { id: "admin-1", role: "admin" };
                 if (sql.includes("SELECT awarded_points FROM challenge_submissions")) return { awarded_points: 0 };
@@ -378,11 +381,16 @@ test("a previously reviewed submission cannot be reviewed or awarded twice", asy
       prepare(sql) {
         return {
           sql,
-          bind(...values) { return { sql, values }; },
-          async first() {
-            if (sql.includes("SELECT id, role FROM users")) return { id: "moderator-1", role: "moderator" };
-            if (sql.includes("SELECT awarded_points FROM challenge_submissions")) readbackCalled = true;
-            return null;
+          bind(...values) {
+            return {
+              sql,
+              values,
+              async first() {
+                if (sql.includes("SELECT id, role FROM users")) return { id: "moderator-1", role: "moderator" };
+                if (sql.includes("SELECT awarded_points FROM challenge_submissions")) readbackCalled = true;
+                return null;
+              }
+            };
           }
         };
       },
