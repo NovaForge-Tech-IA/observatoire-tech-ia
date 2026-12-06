@@ -18,7 +18,7 @@
 - Les colonnes `challenge_submissions.submission_text` et `users.role` sont absentes.
 - Les tables de commentaires/avis existent déjà.
 - Les tables `users`, `clubs`, `club_members`, `challenge_submissions`, `points_ledger`, `moderation_reports`, `feedback_comments` et `feedback_ratings` ne contiennent actuellement aucune ligne.
-- Les migrations ont été exécutées avec succès sur une base locale éphémère dans GitHub Actions : les migrations locales appliquées ; les tests Worker ont révélé des échecs et doivent être relancés après correction.
+- Les migrations ont été appliquées sur une base locale éphémère dans GitHub Actions. Un précédent passage des tests Worker a échoué ; le correctif est en cours de vérification.
 
 ## Préparation et sauvegarde
 
@@ -97,11 +97,7 @@ Appliquer uniquement après sauvegarde D1, validation de la PR et approbation ex
 
 Cette migration ajoute `challenge_submissions.club_id`, facultatif et limité à un club. L’API vérifie que le participant est membre du club au moment de l’envoi. À l’approbation, le Worker crédite séparément `points_ledger` (personnel) et `club_points_ledger` (collectif). Une participation sans club ne crédite que le membre ; un refus ne crédite personne. Aucun point ancien n’est déplacé.
 
-## Migration 0008 — attribution d’une participation à un club
 
-Cette migration ajoute `challenge_submissions.club_id`, facultatif et limité à un club. L’API vérifie que le participant est membre du club au moment de l’envoi. À l’approbation, le Worker crédite séparément `points_ledger` (personnel) et `club_points_ledger` (collectif). Une participation sans club ne crédite que le membre ; un refus ne crédite personne. Aucun point ancien n’est déplacé.
-
-## Migration 0008 — attribution d’une participation à un club
 
 Cette migration ajoute `challenge_submissions.club_id`, facultatif et limité à un club. L’API vérifie que le participant est membre du club au moment de l’envoi. À l’approbation, le Worker crédite séparément `points_ledger` (personnel) et `club_points_ledger` (collectif). Une participation sans club ne crédite que le membre ; un refus ne crédite personne. Aucun point ancien n’est déplacé.
 
