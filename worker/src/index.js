@@ -608,7 +608,7 @@ async function proposeChallenge(request, env, headers) {
     const user = await env.DB.prepare("SELECT id FROM users WHERE auth_subject = ? AND status = 'active'").bind(identity.subject).first();
     if (!user) return jsonError("profile_required", 403, headers);
     if (!(await consumeActionLimit(env, user.id, "create_proposal", 3, 86400))) {
-      return jsonError("rate_limited", 429, { ...headers, "Retry-After": "86400" });
+      return jsonError("rate_limited", 429, { ...headers, "Retry-After": String(retryAfterSeconds(86400)) });
     }
     const id = crypto.randomUUID();
     await env.DB.prepare(
