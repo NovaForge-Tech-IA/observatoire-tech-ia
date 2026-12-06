@@ -92,10 +92,12 @@
         if (!response.ok || data.ok !== true || !data.submission) {
           throw new Error("review_failed");
         }
-        feedback.textContent = decision === "approved"
+        const decisionMessage = decision === "approved"
           ? "Participation approuvée · " + Number(data.submission.awarded_points || 0) + " points attribués."
           : "Participation refusée · aucun point attribué.";
+        feedback.textContent = decisionMessage;
         await loadQueue();
+        queueStatus.textContent = decisionMessage;
       } catch {
         feedback.textContent = "La décision n’a pas pu être enregistrée. Réessaie.";
         approve.disabled = false;
