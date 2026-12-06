@@ -131,6 +131,22 @@ jobs:
             const browser = await chromium.launch({ headless: true });
             const page = await browser.newPage();
             const failures = [];
+            async function chooseLanguage(selector, lang, label) {
+              const state = await selector.evaluate((select, value) => {
+                const option = Array.from(select.options).find(item => item.value === value);
+                return { selectDisabled: select.disabled, optionFound: Boolean(option), optionDisabled: option?.disabled ?? null };
+              }, lang);
+              if (!state.optionFound || state.selectDisabled || state.optionDisabled) {
+                failures.push(label + ' : option de langue indisponible (' + lang + ', ' + JSON.stringify(state) + ').');
+                return;
+              }
+              await selector.evaluate((select, value) => {
+                select.value = value;
+                select.dispatchEvent(new Event('change', { bubbles: true }));
+              }, lang);
+              await page.waitForFunction(value => document.documentElement.lang === value, lang, { timeout: 5000 })
+                .catch(() => failures.push(label + ' : langue non appliquée : ' + lang));
+            }
             page.on('pageerror', error => failures.push('Erreur JavaScript: ' + error.message));
 
             for (const file of files) {
@@ -162,7 +178,7 @@ jobs:
               failures.push('Accueil : sélecteur de langue absent.');
             } else {
               for (const lang of ['en', 'es', 'de', 'pt', 'ar', 'zh', 'fr']) {
-                await languageSelector.selectOption(lang);
+                await chooseLanguage(languageSelector, lang, 'Accueil');
                 const actual = await page.locator('html').evaluate(el => ({lang: el.lang, dir: el.dir}));
                 if (actual.lang !== lang) failures.push('Langue non appliquée : ' + lang);
                 const expectedDir = lang === 'ar' ? 'rtl' : 'ltr';
@@ -220,19 +236,19 @@ jobs:
                         if (!mediaResponse.ok()) failures.push('Documentaire : média portugais inaccessible (' + field + ', HTTP ' + mediaResponse.status() + ').');
                       }
                     }
-                    await documentarySelector.selectOption('pt');
+                    await chooseLanguage(documentarySelector, 'pt', 'Documentaire');
                     const portugueseState = await page.locator('html').evaluate(el => el.lang);
                     if (portugueseState !== 'pt') failures.push('Documentaire : langue portugaise non appliquée.');
                   }
                 }
                 for (const lang of ['en', 'es', 'de', 'pt', 'ar', 'zh', 'fr']) {
-                  await documentarySelector.selectOption(lang);
+                  await chooseLanguage(documentarySelector, lang, 'Documentaire');
                   const actual = await page.locator('html').evaluate(el => ({lang: el.lang, dir: el.dir}));
                   if (actual.lang !== lang) failures.push('Documentaire : langue non appliquée : ' + lang);
                   const expectedDir = lang === 'ar' ? 'rtl' : 'ltr';
                   if (actual.dir !== expectedDir) failures.push('Documentaire : direction incorrecte pour ' + lang);
                 }
-                await documentarySelector.selectOption('ar');
+                await chooseLanguage(documentarySelector, 'ar', 'Documentaire');
                 await page.reload({waitUntil: 'domcontentloaded'});
                 const saved = await page.locator('html').evaluate(el => ({lang: el.lang, dir: el.dir}));
                 if (saved.lang !== 'ar' || saved.dir !== 'rtl') failures.push('Documentaire : préférence arabe non mémorisée après rechargement.');
