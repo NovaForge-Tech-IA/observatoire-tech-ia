@@ -131,10 +131,12 @@ async function clubs(request, env, headers, url) {
       const result = await env.DB.prepare(
         `SELECT c.id, c.name, c.description, c.theme, c.member_limit, c.created_at,
                 COUNT(DISTINCT m.user_id) AS member_count,
-                COALESCE(SUM(p.amount), 0) AS collective_points
+                COALESCE((
+                  SELECT SUM(cp.amount) FROM club_points_ledger cp
+                  WHERE cp.club_id = c.id
+                ), 0) AS collective_points
          FROM clubs c
          LEFT JOIN club_members m ON m.club_id = c.id
-         LEFT JOIN points_ledger p ON p.user_id = m.user_id
          WHERE c.visibility = 'public' AND c.status = 'active'
          GROUP BY c.id ORDER BY member_count DESC, c.created_at DESC LIMIT ?`
       ).bind(limit).all();
