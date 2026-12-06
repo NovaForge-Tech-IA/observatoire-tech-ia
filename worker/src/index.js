@@ -441,9 +441,12 @@ async function moderateSubmissions(request, env, headers, url, submissionId = nu
       if (Number(batch[0]?.meta?.changes || 0) !== 1) {
         return jsonError("submission_already_reviewed_or_missing", 409, headers);
       }
+      const reviewed = await env.DB.prepare(
+        "SELECT awarded_points FROM challenge_submissions WHERE id = ?"
+      ).bind(submissionId).first();
       return Response.json({
         ok: true, submission: { id: submissionId, status: data.status,
-          awarded_points: data.status === "approved" ? "challenge_points" : 0 }
+          awarded_points: Number(reviewed?.awarded_points || 0) }
       }, { headers });
     } catch (error) {
       console.error("Submission moderation failed");
