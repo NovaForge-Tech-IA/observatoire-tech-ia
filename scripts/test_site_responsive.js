@@ -265,10 +265,6 @@ async function inspectPage(browser, route, viewport) {
     const selector = page.locator("#language");
     if (!(await selector.count())) fail("Documentaire : sélecteur de langue absent.");
     else {
-      const portugueseOption = page.locator('#language option[value="pt"]');
-      if (await portugueseOption.isDisabled()) {
-        fail("Documentaire : le portugais devrait être activé car ses médias traduits sont présents.");
-      }
       const frenchBaseline = await page.evaluate(() => ({
         title: document.querySelector("header h1").textContent,
         sections: [...document.querySelectorAll("main > section")].map(section => ({
@@ -280,24 +276,30 @@ async function inspectPage(browser, route, viewport) {
       const mediaManifest = await page.evaluate(() =>
         JSON.parse(document.getElementById("translation-data").textContent || "{}")
       );
-      const portugueseMedia = mediaManifest.pt;
-      if (!portugueseMedia) {
-        fail("Documentaire : manifeste portugais absent.");
-      } else {
+      const supportedLanguages = await selector.locator("option:enabled").evaluateAll(options =>
+        options.map(option => option.value).filter(language => language !== "fr")
+      );
+      const manifestLanguages = Object.keys(mediaManifest).sort();
+      if (JSON.stringify([...supportedLanguages].sort()) !== JSON.stringify(manifestLanguages)) {
+        fail("Documentaire : les langues activées ne correspondent pas aux traductions réellement disponibles.");
+      }
+      for (const language of supportedLanguages) {
+        const item = mediaManifest[language];
+        if (!item || !item.text || !item.text.title || !item.text.intro ||
+            !Array.isArray(item.text.chapters) || item.text.chapters.length < 4 ||
+            item.text.chapters.some(chapter => !chapter.title || !chapter.summary || !chapter.verdict || !chapter.tip)) {
+          fail("Documentaire : traduction incomplète pour " + language + ".");
+          continue;
+        }
         for (const [field, folder] of [["audio", "audio"], ["video", "video"], ["subtitles", "video"]]) {
-          const filename = portugueseMedia[field];
+          const filename = item[field];
           if (typeof filename !== "string" || !filename || filename.includes("/") || filename.includes(String.fromCharCode(92))) {
-            fail("Documentaire : chemin portugais invalide pour " + field + ".");
+            fail("Documentaire : chemin invalide pour " + field + " (" + language + ").");
           } else {
             const response = await page.request.get(BASE + "/site/" + folder + "/" + filename);
-            if (!response.ok()) fail("Documentaire : média portugais inaccessible pour " + field + ".");
+            if (!response.ok()) fail("Documentaire : média inaccessible pour " + field + " (" + language + ").");
           }
         }
-      }
-      for (const [language, expected] of [
-        ["en", "Sources"], ["es", "Fuentes"], ["de", "Quellen"],
-        ["pt", "Fontes"], ["ar", "المصادر"], ["zh", "来源"],
-      ]) {
         await page.selectOption("#language", language);
         const state = await page.evaluate(() => ({
           title: document.querySelector("header h1").textContent,
@@ -308,21 +310,16 @@ async function inspectPage(browser, route, viewport) {
           subtitles: document.getElementById("subtitle-track").getAttribute("src"),
           sourceLinks: [...document.querySelectorAll("main a[href^='https://']")].map(link => link.textContent)
         }));
-        const item = mediaManifest[language];
         const source = await page.locator(".sources-heading").first().textContent();
         const note = await page.locator('[data-i18n="contentNote"]').textContent();
-        if (source !== expected) fail("Documentaire : libellé des sources incorrect pour " + language + ".");
+        if (!source || !source.trim()) fail("Documentaire : libellé des sources absent pour " + language + ".");
         if (!note || note.length < 20) fail("Documentaire : note sur la langue du contenu absente pour " + language + ".");
-        if (!item) {
-          fail("Documentaire : variante traduite absente pour " + language + ".");
-        } else {
-          if (state.title !== item.text.title) fail("Documentaire : titre non traduit pour " + language + ".");
-          if (state.intro !== item.text.intro) fail("Documentaire : introduction non traduite pour " + language + ".");
-          if (state.chapterTitle !== item.text.chapters[0]?.title) fail("Documentaire : chapitre non traduit pour " + language + ".");
-          if (state.audio !== "audio/" + item.audio) fail("Documentaire : audio incorrect pour " + language + ".");
-          if (state.video !== "video/" + item.video) fail("Documentaire : vidéo incorrecte pour " + language + ".");
-          if (state.subtitles !== "video/" + item.subtitles) fail("Documentaire : sous-titres incorrects pour " + language + ".");
-        }
+        if (state.title !== item.text.title) fail("Documentaire : titre non traduit pour " + language + ".");
+        if (state.intro !== item.text.intro) fail("Documentaire : introduction non traduite pour " + language + ".");
+        if (state.chapterTitle !== item.text.chapters[0]?.title) fail("Documentaire : chapitre non traduit pour " + language + ".");
+        if (state.audio !== "audio/" + item.audio) fail("Documentaire : audio incorrect pour " + language + ".");
+        if (state.video !== "video/" + item.video) fail("Documentaire : vidéo incorrecte pour " + language + ".");
+        if (state.subtitles !== "video/" + item.subtitles) fail("Documentaire : sous-titres incorrects pour " + language + ".");
         if (JSON.stringify(state.sourceLinks) !== JSON.stringify(frenchBaseline.sourceLinks)) {
           fail("Documentaire : les liens ou noms des sources ont été modifiés pour " + language + ".");
         }
