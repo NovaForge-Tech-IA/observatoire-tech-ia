@@ -69,7 +69,7 @@
     userLabel.textContent = "Pseudonyme : " + profile.pseudonym;
     pill.textContent = "Compte authentifié";
     heading.textContent = "Ton profil est prêt";
-    message.textContent = "Ton pseudonyme est enregistré. Les fonctions communautaires restent fermées jusqu'à leur validation finale.";
+    message.textContent = "Ton pseudonyme est enregistré. Tu peux accéder aux espaces communautaires depuis la navigation du site.";
   };
   const setSignedOut = () => {
     pill.textContent = "Prêt à se connecter";
@@ -164,7 +164,7 @@
       }
       showProfile(result.profile);
       setProfileStatus("Pseudonyme enregistré.");
-      setStatus("Ton profil est créé. Les fonctions communautaires restent en préparation.");
+      setStatus("Ton profil est créé. Tu peux maintenant découvrir les défis et les clubs depuis la navigation du site.");
     } catch (error) {
       setProfileStatus(error && error.message ? error.message : "Erreur lors de l'enregistrement.", true);
     } finally {
