@@ -47,6 +47,7 @@ Vérifier que la liste correspond aux huit fichiers ci-dessous et qu'aucune migr
 - `0006_challenge_proposals.sql`
 - `0007_club_points_ledger.sql`
 - `0008_submission_club_attribution.sql`
+- `0008_submission_club_attribution.sql`
 
 Les migrations `0001` à `0003` créent le schéma initial, les défis et les tables d'avis. Les migrations `0004` et `0005` ajoutent les colonnes et protections de modération ; `0006` ajoute les propositions de défis, `0007` crée un registre distinct pour les points collectifs et `0008` relie facultativement une participation à un seul club membre.
 
@@ -92,6 +93,10 @@ Confirmer la présence de `submission_text`, `role`, de la table `d1_migrations`
 Cette migration crée `club_points_ledger`, séparé de `points_ledger`. Le total collectif d'un club ne reprend donc plus les points personnels de ses membres. Aucun ancien point personnel n'est transféré vers un club. Tant qu'aucun flux d'attribution propre aux clubs n'est activé, le total collectif reste à zéro.
 
 Appliquer uniquement après sauvegarde D1, validation de la PR et approbation explicite du propriétaire du compte ; ne jamais exécuter sur la production dans le cadre des tests.
+
+## Migration 0008 — attribution d’une participation à un club
+
+Cette migration ajoute `challenge_submissions.club_id`, facultatif et limité à un club. L’API vérifie que le participant est membre du club au moment de l’envoi. À l’approbation, le Worker crédite séparément `points_ledger` (personnel) et `club_points_ledger` (collectif). Une participation sans club ne crédite que le membre ; un refus ne crédite personne. Aucun point ancien n’est déplacé.
 
 ## Migration 0008 — attribution d’une participation à un club
 
