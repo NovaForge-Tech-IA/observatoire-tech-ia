@@ -59,40 +59,6 @@ async function inspectPage(browser, route, viewport) {
       ] })
     }));
   }
-  if (route === "/site/clubs.html") {
-    await page.waitForFunction(() =>
-      document.querySelector("#zy-club-grid .zy-club-card") &&
-      document.querySelector("#zy-leaderboard .zy-leaderboard-row")
-    );
-    if (await page.locator("#zy-club-grid .zy-club-card h3").textContent() !== "Atelier IA") {
-      fail("Clubs : le catalogue public n'affiche pas le club reçu par API.");
-    }
-    if (await page.locator("#zy-club-grid .zy-club-goal-score").textContent() !== "125 points validés ensemble" ||
-        await page.locator("#zy-club-grid .zy-club-goal-rewards .is-achieved").count() !== 1 ||
-        await page.locator("#zy-club-grid .zy-club-goal-rewards .is-locked").count() !== 2) {
-      fail("Clubs : les paliers collectifs ne reflètent pas les points validés du groupe.");
-    }
-    if (await page.locator("#zy-leaderboard .zy-leaderboard-row").textContent() !== "#1NovaTest75 pts") {
-      fail("Clubs : le classement public ne présente pas les pseudonymes et points.");
-    }
-    if (await page.locator("#zy-club-grid input").count()) {
-      fail("Clubs : aucune donnée de compte ne doit être demandée dans le catalogue public.");
-    }
-    if (!(await page.locator("#club-create-form").isHidden()) ||
-        !(await page.locator("#club-profile-form").isHidden())) {
-      fail("Clubs : les formulaires privés doivent rester masqués sans authentification.");
-    }
-    if (!(await page.locator("#clubs-login").isDisabled()) ||
-        !(await page.locator("#clubs-signup").isDisabled())) {
-      fail("Clubs : les actions Auth0 doivent rester désactivées tant que la configuration publique est vide.");
-    }
-    if (!(await page.locator("#member-progress-section").isHidden())) {
-      fail("Progression : les statistiques personnelles ne doivent pas être visibles sans connexion.");
-    }
-    if (await page.locator("#zy-club-grid a.zy-club-join").count() !== 1) {
-      fail("Clubs : un visiteur doit recevoir un lien de connexion pour rejoindre un club.");
-    }
-
     // Deuxième parcours isolé : identité Auth0 simulée, création et adhésion via API.
     const authPage = await browser.newPage({ viewport });
     await authPage.route("**/site/auth-config.js", route => route.fulfill({
@@ -234,6 +200,40 @@ async function inspectPage(browser, route, viewport) {
     await page.close();
     return;
   }
+
+  if (route === "/site/clubs.html") {
+    await page.waitForFunction(() =>
+      document.querySelector("#zy-club-grid .zy-club-card") &&
+      document.querySelector("#zy-leaderboard .zy-leaderboard-row")
+    );
+    if (await page.locator("#zy-club-grid .zy-club-card h3").textContent() !== "Atelier IA") {
+      fail("Clubs : le catalogue public n'affiche pas le club reçu par API.");
+    }
+    if (await page.locator("#zy-club-grid .zy-club-goal-score").textContent() !== "125 points validés ensemble" ||
+        await page.locator("#zy-club-grid .zy-club-goal-rewards .is-achieved").count() !== 1 ||
+        await page.locator("#zy-club-grid .zy-club-goal-rewards .is-locked").count() !== 2) {
+      fail("Clubs : les paliers collectifs ne reflètent pas les points validés du groupe.");
+    }
+    if (await page.locator("#zy-leaderboard .zy-leaderboard-row").textContent() !== "#1NovaTest75 pts") {
+      fail("Clubs : le classement public ne présente pas les pseudonymes et points.");
+    }
+    if (await page.locator("#zy-club-grid input").count()) {
+      fail("Clubs : aucune donnée de compte ne doit être demandée dans le catalogue public.");
+    }
+    if (!(await page.locator("#club-create-form").isHidden()) ||
+        !(await page.locator("#club-profile-form").isHidden())) {
+      fail("Clubs : les formulaires privés doivent rester masqués sans authentification.");
+    }
+    if (!(await page.locator("#clubs-login").isDisabled()) ||
+        !(await page.locator("#clubs-signup").isDisabled())) {
+      fail("Clubs : les actions Auth0 doivent rester désactivées tant que la configuration publique est vide.");
+    }
+    if (!(await page.locator("#member-progress-section").isHidden())) {
+      fail("Progression : les statistiques personnelles ne doivent pas être visibles sans connexion.");
+    }
+    if (await page.locator("#zy-club-grid a.zy-club-join").count() !== 1) {
+      fail("Clubs : un visiteur doit recevoir un lien de connexion pour rejoindre un club.");
+    }
 
   const layout = await page.evaluate(() => {
     const offenders = [...document.querySelectorAll("body *")].map(el => {
