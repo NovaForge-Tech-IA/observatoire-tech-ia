@@ -122,8 +122,12 @@ test("authenticated profile owner can create a club and is added as owner", asyn
     const database = {
       prepare(sql) {
         return {
+          sql,
+          values: [],
           bind(...values) {
             return {
+              sql,
+              values,
               async first() {
                 assert.match(sql, /SELECT id FROM users WHERE auth_subject = \? AND status = 'active'/);
                 assert.deepEqual(values, ["auth0|test-user-1"]);
