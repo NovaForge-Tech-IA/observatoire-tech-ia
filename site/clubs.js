@@ -6,6 +6,7 @@
   const grid = document.getElementById("zy-club-grid");
   const clubStatus = document.getElementById("zy-club-status");
   const leaderboard = document.getElementById("zy-leaderboard");
+  const progressSection = document.getElementById("member-progress-section");
   if (!grid || !clubStatus || !leaderboard) return;
 
   const loginButton = document.getElementById("clubs-login");
@@ -62,8 +63,10 @@
     logoutButton.hidden = false;
     profileForm.hidden = true;
     createForm.hidden = false;
+    if (progressSection) progressSection.hidden = false;
     setAuthStatus("Connecté avec le pseudonyme « " + profile.pseudonym + " ». Tu peux créer un club ou rejoindre un club ouvert.");
     renderClubs(window.__zyveriqPublicClubs || []);
+    loadMemberProgress();
   }
 
   async function checkProfile() {
@@ -71,6 +74,7 @@
     if (response.status === 404) {
       profileForm.hidden = false;
       createForm.hidden = true;
+      if (progressSection) progressSection.hidden = true;
       setAuthStatus("Identité vérifiée. Crée un pseudonyme avant de participer.");
       return;
     }
@@ -178,6 +182,51 @@
       leaderboard.append(node("p", "", "Aucune donnée privée n'est affichée. Réessaie plus tard."));
     }
   }
+
+  async function loadMemberProgress() {
+    if (!signedIn || !progressSection) return;
+    const status = document.getElementById("member-progress-status");
+    status.textContent = "Chargement de ta progression…";
+    try {
+      const response = await api("/v1/me/progress");
+      const data = await response.json();
+      if (response.status === 403 && data.error === "profile_required") {
+        progressSection.hidden = true;
+        setAuthStatus("Crée un pseudonyme pour activer ton espace de progression.");
+        return;
+      }
+      if (!response.ok || data.ok !== true || !data.progress) {
+        throw new Error("progress_unavailable");
+      }
+      const p = data.progress;
+      document.getElementById("member-progress-points").textContent = Number(p.points) + " pts";
+      document.getElementById("member-progress-rank").textContent = "#" + Number(p.rank);
+      document.getElementById("member-progress-approved").textContent = Number(p.approved_count);
+      document.getElementById("member-progress-pending").textContent = Number(p.pending_count);
+      document.getElementById("member-progress-division").textContent = p.division.name;
+      document.getElementById("member-progress-percent").textContent = Number(p.progress_percent) + " %";
+      const progressBar = document.getElementById("member-progress-bar");
+      progressBar.value = Number(p.progress_percent);
+      progressBar.setAttribute("aria-valuetext", Number(p.progress_percent) + " % vers la division suivante");
+      const next = document.getElementById("member-progress-next");
+      next.textContent = p.next_division
+        ? "Encore " + Number(p.points_to_next) + " points pour atteindre " + p.next_division.name +
+          " (" + Number(p.next_division.min_points) + " points)."
+        : "Tu as atteint la division Maître. Ta progression continue dans le classement.";
+      for (const card of document.querySelectorAll(".zy-division-card")) {
+        const current = card.dataset.rank === p.division.key;
+        card.classList.toggle("is-current", current);
+        const label = card.querySelector(".zy-rank-state");
+        if (label) label.textContent = current ? "Division actuelle" : "Dès " + Number(card.dataset.minPoints) + " points";
+      }
+      status.textContent = "Progression de " + p.pseudonym + " mise à jour. Seuls les défis approuvés rapportent des points.";
+    } catch {
+      status.textContent = "Ta progression est momentanément indisponible. Réessaie plus tard.";
+      status.classList.add("zy-api-error");
+    }
+  }
+
+
 
   if (!configReady || !window.auth0 || typeof window.auth0.createAuth0Client !== "function") {
     setAuthStatus("Connexion non activée : la configuration Auth0 doit être terminée. Le catalogue reste consultable.");
