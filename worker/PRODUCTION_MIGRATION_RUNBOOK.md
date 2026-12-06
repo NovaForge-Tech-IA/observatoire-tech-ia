@@ -46,7 +46,7 @@ Les neuf fichiers présents dans la branche sont :
 8. `0008_submission_club_attribution.sql` — attribution facultative d'une participation à un seul club dont le membre fait partie.
 9. `0009_api_action_limits.sql` — stockage D1 des limites de créations communautaires par compte.
 
-Comme `d1_migrations` n'existe pas, Wrangler peut présenter les huit migrations comme non appliquées, y compris les trois premières dont les objets existent déjà. C'est cohérent avec l'état inspecté : les créations initiales utilisent `IF NOT EXISTS` et le seed utilise `INSERT OR IGNORE`. Cela ne dispense pas de contrôler le schéma avant l'exécution.
+Comme `d1_migrations` n'existe pas, Wrangler peut présenter les neuf migrations comme non appliquées, y compris les trois premières dont les objets existent déjà. C'est cohérent avec l'état inspecté : les créations initiales utilisent `IF NOT EXISTS` et le seed utilise `INSERT OR IGNORE`. Cela ne dispense pas de contrôler le schéma avant l'exécution.
 
 ## 4. Préparation et sauvegarde
 
@@ -79,7 +79,7 @@ npx wrangler d1 execute zyveriq-main --remote --config wrangler.jsonc --command 
 - le compte, la base ou l'identifiant ne correspondent pas ;
 - `role`, `submission_text` ou `club_id` sont déjà présents alors que le suivi des migrations est toujours absent ;
 - les tables initiales ou leurs colonnes diffèrent du schéma vérifié ;
-- les migrations locales ne sont pas exactement les huit fichiers listés ci-dessus ;
+- les migrations locales ne sont pas exactement les neuf fichiers listés ci-dessus ;
 - Wrangler annonce une migration inattendue ou un résultat différent de l'état attendu.
 
 Ne pas créer manuellement `d1_migrations`, ne pas marquer des migrations comme appliquées à la main et ne pas supprimer/recréer la base.
@@ -106,7 +106,7 @@ npx wrangler d1 execute zyveriq-main --remote --config wrangler.jsonc --command 
 npx wrangler d1 execute zyveriq-main --remote --config wrangler.jsonc --command "SELECT COUNT(*) AS challenges FROM challenges;"
 ```
 
-Vérifier les huit migrations dans le suivi, la présence de `users.role`, `challenge_submissions.submission_text` et `challenge_submissions.club_id`, les deux nouvelles tables et les six défis publics. Conserver les sorties de contrôle sans exposer de données personnelles.
+Vérifier les neuf migrations dans le suivi, la présence de `users.role`, `challenge_submissions.submission_text` et `challenge_submissions.club_id`, les deux nouvelles tables et les six défis publics. Conserver les sorties de contrôle sans exposer de données personnelles.
 
 
 ## 8. Limitation des créations communautaires et premier administrateur
