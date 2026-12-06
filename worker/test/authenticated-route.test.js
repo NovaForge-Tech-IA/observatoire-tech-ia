@@ -407,3 +407,44 @@ test("a previously reviewed submission cannot be reviewed or awarded twice", asy
   });
 });
 
+test("moderators can read the pending queue with participant pseudonyms and submission text", async () => {
+  await withVerifiedIdentity(async token => {
+    const queries = [];
+    const database = {
+      prepare(sql) {
+        return {
+          bind(...values) {
+            return {
+              async first() {
+                assert.match(sql, /role IN \\('moderator', 'admin'\\)/);
+                return { id: "moderator-1", role: "moderator" };
+              }
+            };
+          },
+          async all() {
+            queries.push(sql);
+            return { results: [{
+              id: "submission-1",
+              challenge_id: "challenge-1",
+              challenge_title: "Observer un phénomène",
+              participant: "Nova",
+              submission_text: "J'ai observé un phénomène et noté les faits.",
+              status: "submitted",
+              submitted_at: "2026-12-06T12:00:00.000Z"
+            }] };
+          }
+        };
+      }
+    };
+    const response = await worker.fetch(new Request("https://api.example.test/v1/moderation/submissions", {
+      headers: { Authorization: "Bearer " + token, Origin: ORIGIN }
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 200);
+    const body = await response.json();
+    assert.equal(body.items.length, 1);
+    assert.equal(body.items[0].participant, "Nova");
+    assert.equal(body.items[0].submission_text, "J'ai observé un phénomène et noté les faits.");
+    assert.match(queries[0], /WHERE s\.status = 'submitted'/);
+  });
+});
+
