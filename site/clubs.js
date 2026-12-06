@@ -36,13 +36,14 @@
     /^https:\/\//.test(API)
   );
   let authClient = null;
-  let accessToken = "";
   let signedIn = false;
   const callbackUri = window.location.origin + window.location.pathname;
 
   async function api(path, options = {}) {
     if (!authClient) throw new Error("La connexion sécurisée n'est pas initialisée.");
-    if (!accessToken) accessToken = await authClient.getTokenSilently({
+    // Always ask Auth0 for a token: the SDK returns a valid cached token or
+    // silently renews it when needed. Never keep a possibly expired token here.
+    const accessToken = await authClient.getTokenSilently({
       authorizationParams: { audience: config.audience }
     });
     return fetch(API + path, {
