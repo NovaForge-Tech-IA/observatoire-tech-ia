@@ -192,6 +192,32 @@ test("challenge catalogue fails closed when D1 is unavailable", async () => {
 });
 
 
+test("moderation queue rejects requests without a bearer token", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/moderation/submissions", {
+      headers: { Origin: ORIGIN }
+    }),
+    {}
+  );
+  assert.equal(response.status, 401);
+  assert.equal(response.headers.get("WWW-Authenticate"), "Bearer");
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+});
+
+test("submission review rejects requests without a bearer token", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/moderation/submissions/123e4567-e89b-42d3-a456-426614174000/review", {
+      method: "POST",
+      headers: { Origin: ORIGIN, "Content-Type": "application/json" },
+      body: JSON.stringify({ status: "approved" })
+    }),
+    {}
+  );
+  assert.equal(response.status, 401);
+  assert.equal(response.headers.get("WWW-Authenticate"), "Bearer");
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+});
+
 test("challenge submission endpoint rejects requests without a bearer token", async () => {
   const response = await worker.fetch(
     new Request("https://api.example.test/v1/challenges/public-science-observe/submissions", {
