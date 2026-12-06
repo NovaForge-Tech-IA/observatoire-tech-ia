@@ -34,7 +34,7 @@ Ce bookmark a été relu le 6 décembre 2026 lors du précontrôle complémentai
 
 ## 3. Migrations attendues
 
-Les huit fichiers présents dans la branche sont :
+Les neuf fichiers présents dans la branche sont :
 
 1. `0001_initial_schema.sql` — tables principales et index.
 2. `0002_seed_public_challenges.sql` — six défis publics ; insertion idempotente.
