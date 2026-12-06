@@ -14,6 +14,41 @@ function hasAudience(claim, expected) {
   return Array.isArray(claim) ? claim.includes(expected) : claim === expected;
 }
 
+const JWKS_CACHE_TTL_MS = 5 * 60 * 1000;
+const jwksCaches = new WeakMap();
+
+async function getSigningKey(jwksUrl, kid, fetcher) {
+  let cache = jwksCaches.get(fetcher);
+  if (!cache) {
+    cache = new Map();
+    jwksCaches.set(fetcher, cache);
+  }
+
+  const now = Date.now();
+  let entry = cache.get(jwksUrl);
+  if (!entry || entry.expiresAt <= now || !entry.keys.some(key => key.kid === kid)) {
+    const response = await fetcher(jwksUrl, {
+      headers: { Accept: "application/json" },
+      redirect: "error"
+    });
+    if (!response.ok) throw new Error("jwks_unavailable");
+    const jwks = await response.json();
+    if (!Array.isArray(jwks.keys) || jwks.keys.length > 20) throw new Error("invalid_jwks");
+    const keys = jwks.keys.filter(key =>
+      key && key.kty === "RSA" && key.use === "sig" &&
+      (key.alg === undefined || key.alg === "RS256") &&
+      typeof key.kid === "string" && typeof key.n === "string" && typeof key.e === "string"
+    );
+    if (!keys.length) throw new Error("invalid_jwks");
+    entry = { keys, expiresAt: now + JWKS_CACHE_TTL_MS };
+    cache.set(jwksUrl, entry);
+  }
+
+  const jwk = entry.keys.find(key => key.kid === kid);
+  if (!jwk) throw new Error("signing_key_not_found");
+  return jwk;
+}
+
 /** Verify an RS256 bearer JWT against a configured HTTPS JWKS endpoint. */
 export async function verifyBearerToken(request, env, fetcher = fetch) {
   const authorization = request.headers.get("Authorization") || "";
@@ -48,15 +83,7 @@ export async function verifyBearerToken(request, env, fetcher = fetch) {
       (claims.nbf !== undefined && (!Number.isFinite(claims.nbf) || claims.nbf > now + CLOCK_SKEW_SECONDS))
     ) throw new Error("invalid_claims");
 
-    const response = await fetcher(parsedUrl.href, { headers: { Accept: "application/json" }, redirect: "error" });
-    if (!response.ok) throw new Error("jwks_unavailable");
-    const jwks = await response.json();
-    if (!Array.isArray(jwks.keys) || jwks.keys.length > 20) throw new Error("invalid_jwks");
-    const jwk = jwks.keys.find(key =>
-      key.kid === header.kid && key.kty === "RSA" && key.use === "sig" &&
-      (key.alg === undefined || key.alg === "RS256")
-    );
-    if (!jwk) throw new Error("signing_key_not_found");
+    const jwk = await getSigningKey(parsedUrl.href, header.kid, fetcher);
 
     const publicKey = await crypto.subtle.importKey(
       "jwk", jwk, { name: "RSASSA-PKCS1-v1_5", hash: "SHA-256" }, false, ["verify"]
