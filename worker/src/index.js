@@ -389,7 +389,7 @@ async function moderateSubmissions(request, env, headers, url, submissionId = nu
     try {
       const result = await env.DB.prepare(
         `SELECT s.id, s.challenge_id, c.title AS challenge_title,
-                u.pseudonym AS participant, s.status, s.submitted_at
+                u.pseudonym AS participant, s.submission_text, s.status, s.submitted_at
          FROM challenge_submissions s
          JOIN challenges c ON c.id = s.challenge_id
          JOIN users u ON u.id = s.user_id
