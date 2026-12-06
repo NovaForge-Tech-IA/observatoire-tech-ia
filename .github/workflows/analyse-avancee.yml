@@ -246,8 +246,14 @@ jobs:
                   const expectedDir = lang === 'ar' ? 'rtl' : 'ltr';
                   if (actual.dir !== expectedDir) failures.push('Documentaire : direction incorrecte pour ' + lang);
                 }
-                const headings = await page.locator('.sources-heading').allTextContents();
-                if (headings.length !== 4 || headings.some(text => text !== 'المصادر')) failures.push('Documentaire : tous les libellés des sources ne sont pas traduits.');
+                const sourceLabels = {fr: 'Sources', en: 'Sources', es: 'Fuentes', de: 'Quellen', ar: 'المصادر', zh: '来源'};
+                for (const lang of enabledLanguages) {
+                  await chooseLanguage(documentarySelector, lang, 'Documentaire');
+                  const headings = await page.locator('.sources-heading').allTextContents();
+                  if (headings.length !== 4 || headings.some(text => text !== sourceLabels[lang])) {
+                    failures.push('Documentaire : libellés des sources incorrects pour ' + lang + '.');
+                  }
+                }
               }
             }
 
