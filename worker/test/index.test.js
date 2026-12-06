@@ -292,11 +292,40 @@ test("personal submissions endpoint rejects requests without a bearer token", as
   assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
 });
 
-test("clubs endpoint rejects requests without a bearer token", async () => {
+test("public club catalogue is readable without an account", async () => {
+  let query = "";
+  let bound = [];
+  const env = { DB: { prepare(sql) {
+    query = sql;
+    return { bind(...values) { bound = values; return { async all() { return { results: [
+      { id: "club-1", name: "Atelier IA", description: "Créer ensemble", theme: "ai",
+        member_limit: 20, member_count: 4, created_at: "2026-12-01T10:00:00.000Z",
+        owner_user_id: "private-owner-id" }
+    ] }; } }; } };
+  } } };
   const response = await worker.fetch(
-    new Request("https://api.example.test/v1/clubs", { headers: { Origin: ORIGIN } }),
-    {}
+    new Request("https://api.example.test/v1/clubs?limit=10", { headers: { Origin: ORIGIN } }), env
   );
+  assert.equal(response.status, 200);
+  assert.match(query, /visibility = 'public'/);
+  assert.deepEqual(bound, [10]);
+  assert.deepEqual(await response.json(), { ok: true, count: 1, items: [{
+    id: "club-1", name: "Atelier IA", description: "Créer ensemble", theme: "ai",
+    member_limit: 20, member_count: 4, created_at: "2026-12-01T10:00:00.000Z"
+  }] });
+});
+
+test("public club catalogue rejects invalid limits", async () => {
+  const response = await worker.fetch(new Request("https://api.example.test/v1/clubs?limit=0"), {});
+  assert.equal(response.status, 400);
+  assert.deepEqual(await response.json(), { ok: false, error: "invalid_limit" });
+});
+
+test("club creation rejects requests without a bearer token", async () => {
+  const response = await worker.fetch(new Request("https://api.example.test/v1/clubs", {
+    method: "POST", headers: { Origin: ORIGIN, "Content-Type": "application/json" },
+    body: JSON.stringify({ name: "Atelier IA", description: "", theme: "ai" })
+  }), {});
   assert.equal(response.status, 401);
   assert.equal(response.headers.get("WWW-Authenticate"), "Bearer");
   assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
