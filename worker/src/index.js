@@ -1,6 +1,7 @@
+import { verifyBearerToken } from "./auth.js";
+
 const ALLOWED_ORIGINS = new Set([
   "https://novaforge-tech-ia.github.io",
-  "https://ahmedgeu1277-tech.github.io",
   "http://127.0.0.1:4173"
 ]);
 
@@ -132,9 +133,19 @@ export default {
     if(request.method==="OPTIONS"){
       if(!ALLOWED_ORIGINS.has(origin)) return new Response(null,{status:403,headers});
       headers["Access-Control-Allow-Methods"]="GET, POST, OPTIONS";
-      headers["Access-Control-Allow-Headers"]="Content-Type";
+      headers["Access-Control-Allow-Headers"]="Authorization, Content-Type";
       headers["Access-Control-Max-Age"]="86400";
       return new Response(null,{status:204,headers});
+    }
+    if(url.pathname==="/v1/me"){
+      if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
+      const identity=await verifyBearerToken(request,env);
+      if(!identity.ok){
+        const response=jsonError(identity.error,identity.status,headers);
+        if(identity.status===401)response.headers.set("WWW-Authenticate","Bearer");
+        return response;
+      }
+      return Response.json({ok:true,authenticated:true,subject:identity.subject},{headers});
     }
     if(url.pathname==="/v1/challenges"){
       if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});

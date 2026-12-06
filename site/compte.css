@@ -20,3 +20,12 @@ body{margin:0;background:#f3f3ec;color:#24352b}
 .account-home{display:inline-flex;margin-top:20px;padding:11px 15px;border-radius:8px;background:#294b38;color:white;text-decoration:none;font-size:12px;font-weight:750}
 @media(max-width:620px){.account-page{margin-top:30px}.account-card{align-items:flex-start;padding:18px;gap:14px}.account-icon{width:48px;height:48px;border-radius:14px}.account-details{grid-template-columns:1fr}.account-status h2{font-size:22px}.zy-page-header{padding:12px 16px}}
 @media(prefers-reduced-motion:reduce){.account-page *{transition:none!important}}
+
+.account-auth{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0}
+.account-action{min-height:48px;padding:12px 16px;border:1px solid #294b38;border-radius:10px;background:#294b38;color:#fff;font:700 13px system-ui,sans-serif;cursor:pointer}
+.account-action-secondary{background:#fffefa;color:#294b38}
+.account-action:disabled{opacity:.48;cursor:not-allowed}
+.account-action[hidden]{display:none}
+#auth-user,#auth-status{grid-column:1/-1;margin:2px 0;color:#58685c;font-size:12px;line-height:1.6}
+#auth-status[role=alert]{color:#9a493d}
+@media(max-width:520px){.account-auth{grid-template-columns:1fr}}
