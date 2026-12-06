@@ -58,6 +58,11 @@
       credentials: "omit"
     });
   };
+  const setSignedIn = () => {
+    loginButton.hidden = true;
+    signupButton.hidden = true;
+    logoutButton.hidden = false;
+  };
   const showProfile = (profile) => {
     profileForm.hidden = true;
     userLabel.textContent = "Pseudonyme : " + profile.pseudonym;
