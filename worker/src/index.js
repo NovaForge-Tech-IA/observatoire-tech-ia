@@ -122,97 +122,69 @@ async function profile(request, env, headers) {
 
 
 async function clubs(request, env, headers, url) {
+  // Le catalogue public est consultable sans compte ; créer un club reste protégé.
+  if (request.method === "GET") {
+    const rawLimit = url.searchParams.get("limit");
+    const limit = rawLimit === null ? 20 : Number(rawLimit);
+    if (!Number.isInteger(limit) || limit < 1 || limit > 50) return jsonError("invalid_limit", 400, headers);
+    try {
+      const result = await env.DB.prepare(
+        `SELECT c.id, c.name, c.description, c.theme, c.member_limit, c.created_at,
+                COUNT(m.user_id) AS member_count
+         FROM clubs c LEFT JOIN club_members m ON m.club_id = c.id
+         WHERE c.visibility = 'public' AND c.status = 'active'
+         GROUP BY c.id ORDER BY member_count DESC, c.created_at DESC LIMIT ?`
+      ).bind(limit).all();
+      const items = (result.results || []).map(row => ({
+        id: row.id, name: row.name, description: row.description, theme: row.theme,
+        member_limit: row.member_limit, member_count: Number(row.member_count || 0),
+        created_at: row.created_at
+      }));
+      return Response.json({ ok: true, count: items.length, items }, { headers });
+    } catch (error) {
+      console.error("Public club catalogue query failed");
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
   const identity = await verifyBearerToken(request, env);
   if (!identity.ok) {
     const response = jsonError(identity.error, identity.status, headers);
     if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
     return response;
   }
-
   let user;
   try {
-    user = await env.DB.prepare(
-      "SELECT id FROM users WHERE auth_subject = ? AND status = 'active'"
-    ).bind(identity.subject).first();
+    user = await env.DB.prepare("SELECT id FROM users WHERE auth_subject = ? AND status = 'active'").bind(identity.subject).first();
   } catch (error) {
     console.error("Club identity lookup failed");
     return jsonError("service_unavailable", 503, headers);
   }
   if (!user) return jsonError("profile_required", 403, headers);
-
-  if (request.method === "GET") {
-    const rawLimit = url.searchParams.get("limit");
-    const limit = rawLimit === null ? 20 : Number(rawLimit);
-    if (!Number.isInteger(limit) || limit < 1 || limit > 50) {
-      return jsonError("invalid_limit", 400, headers);
-    }
-    try {
-      const result = await env.DB.prepare(
-        `SELECT c.id, c.name, c.description, c.theme, c.member_limit, c.created_at,
-                COUNT(m.user_id) AS member_count,
-                MAX(CASE WHEN mine.user_id IS NULL THEN 0 ELSE 1 END) AS is_member
-         FROM clubs c
-         LEFT JOIN club_members m ON m.club_id = c.id
-         LEFT JOIN club_members mine ON mine.club_id = c.id AND mine.user_id = ?
-         WHERE c.visibility = 'public' AND c.status = 'active'
-         GROUP BY c.id
-         ORDER BY member_count DESC, c.created_at DESC
-         LIMIT ?`
-      ).bind(user.id, limit).all();
-      const items = (result.results || []).map(row => ({
-        id: row.id, name: row.name, description: row.description, theme: row.theme,
-        member_limit: row.member_limit, member_count: Number(row.member_count || 0),
-        is_member: Number(row.is_member || 0) === 1, created_at: row.created_at
-      }));
-      return Response.json({ ok: true, count: items.length, items }, { headers });
-    } catch (error) {
-      console.error("Club catalogue query failed");
-      return jsonError("service_unavailable", 503, headers);
-    }
-  }
-
-  if (request.method !== "POST") {
-    return jsonError("method_not_allowed", 405, { ...headers, Allow: "GET, POST, OPTIONS" });
-  }
-  if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) {
-    return jsonError("content_type_required", 415, headers);
-  }
+  if (request.method !== "POST") return jsonError("method_not_allowed", 405, { ...headers, Allow: "GET, POST, OPTIONS" });
+  if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) return jsonError("content_type_required", 415, headers);
   const raw = await request.text();
   if (raw.length > 2048) return jsonError("payload_too_large", 413, headers);
   let data;
   try { data = JSON.parse(raw); } catch { return jsonError("invalid_json", 400, headers); }
-
   const name = typeof data.name === "string" ? data.name.normalize("NFC").trim() : "";
   const description = typeof data.description === "string" ? data.description.trim() : "";
   const theme = typeof data.theme === "string" ? data.theme.trim().toLowerCase() : "";
   const memberLimit = data.member_limit === undefined ? 20 : Number(data.member_limit);
-  if (name.length < 3 || name.length > 40 || /[\u0000-\u001f]/.test(name) ||
-      description.length > 300 || /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(description) ||
-      !/^[a-z0-9-]{2,24}$/.test(theme) ||
-      !Number.isInteger(memberLimit) || memberLimit < 2 || memberLimit > 50) {
-    return jsonError("invalid_club", 400, headers);
-  }
-
+  if (name.length < 3 || name.length > 40 || /[\u0000-\u001f]/.test(name) || description.length > 300 ||
+      /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(description) || !/^[a-z0-9-]{2,24}$/.test(theme) ||
+      !Number.isInteger(memberLimit) || memberLimit < 2 || memberLimit > 50) return jsonError("invalid_club", 400, headers);
   const id = crypto.randomUUID();
   try {
     await env.DB.batch([
-      env.DB.prepare(
-        "INSERT INTO clubs (id, owner_user_id, name, description, theme, visibility, join_policy, member_limit) VALUES (?, ?, ?, ?, ?, 'public', 'open', ?)"
-      ).bind(id, user.id, name, description, theme, memberLimit),
-      env.DB.prepare(
-        "INSERT INTO club_members (club_id, user_id, role) VALUES (?, ?, 'owner')"
-      ).bind(id, user.id)
+      env.DB.prepare("INSERT INTO clubs (id, owner_user_id, name, description, theme, visibility, join_policy, member_limit) VALUES (?, ?, ?, ?, ?, 'public', 'open', ?)").bind(id, user.id, name, description, theme, memberLimit),
+      env.DB.prepare("INSERT INTO club_members (club_id, user_id, role) VALUES (?, ?, 'owner')").bind(id, user.id)
     ]);
-    return Response.json({
-      ok: true,
-      club: { id, name, description, theme, member_limit: memberLimit, member_count: 1, is_member: true }
-    }, { status: 201, headers });
+    return Response.json({ ok: true, club: { id, name, description, theme, member_limit: memberLimit, member_count: 1 } }, { status: 201, headers });
   } catch (error) {
     console.error("Club creation failed");
     return jsonError("service_unavailable", 503, headers);
   }
 }
-
 async function joinClub(request, env, headers, clubId) {
   const identity = await verifyBearerToken(request, env);
   if (!identity.ok) {
