@@ -15,6 +15,8 @@
   const authStatus = document.getElementById("clubs-auth-status");
   const profileForm = document.getElementById("club-profile-form");
   const createForm = document.getElementById("club-create-form");
+  const proposalForm = document.getElementById("challenge-proposal-form");
+  const proposalStatus = document.getElementById("proposal-status");
   const profileStatus = document.getElementById("club-profile-status");
   const createStatus = document.getElementById("club-create-status");
   const node = (tag, className, value) => {
@@ -63,6 +65,7 @@
     logoutButton.hidden = false;
     profileForm.hidden = true;
     createForm.hidden = false;
+    if (proposalForm) proposalForm.hidden = false;
     if (progressSection) progressSection.hidden = false;
     setAuthStatus("Connecté avec le pseudonyme « " + profile.pseudonym + " ». Tu peux créer un club ou rejoindre un club ouvert.");
     renderClubs(window.__zyveriqPublicClubs || []);
@@ -356,6 +359,31 @@
       createForm.reset();
     } catch (error) { createStatus.textContent = error.message; }
     finally { button.disabled = false; }
+  });
+
+
+  if (proposalForm) proposalForm.addEventListener("submit", async event => {
+    event.preventDefault();
+    const button = proposalForm.querySelector("button[type=submit]");
+    button.disabled = true;
+    proposalStatus.textContent = "Envoi pour validation…";
+    const payload = {
+      title: document.getElementById("proposal-title").value.normalize("NFC").trim(),
+      description: document.getElementById("proposal-description").value.normalize("NFC").trim(),
+      theme: document.getElementById("proposal-theme").value.trim().toLowerCase(),
+      difficulty: document.getElementById("proposal-difficulty").value
+    };
+    try {
+      const response = await api("/v1/challenge-proposals", { method: "POST", body: JSON.stringify(payload) });
+      const data = await response.json();
+      if (!response.ok || data.ok !== true || !data.proposal) {
+        throw new Error(response.status === 400 ? "Vérifie le titre, la description, le thème et la difficulté." : "La proposition n’a pas pu être envoyée.");
+      }
+      proposalStatus.textContent = "Proposition envoyée. Elle restera privée jusqu’à sa validation par un modérateur.";
+      proposalForm.reset();
+    } catch (error) {
+      proposalStatus.textContent = error.message || "Envoi impossible. Réessaie.";
+    } finally { button.disabled = false; }
   });
 
   loadClubs();
