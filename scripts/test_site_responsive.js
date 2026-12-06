@@ -312,7 +312,7 @@ async function inspectPage(browser, route, viewport) {
           ok:true,proposal:{id:"323e4567-e89b-42d3-a456-426614174000",status:"approved"},
           challenge:{id:"423e4567-e89b-42d3-a456-426614174000",points:20}
         })});
-      }));
+      });
       let moderationReviewed = false;
       await moderatorPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/moderation/submissions", route => route.fulfill({
         status: 200, contentType: "application/json",
@@ -336,7 +336,7 @@ async function inspectPage(browser, route, viewport) {
         return route.fulfill({status:200,contentType:"application/json",body:JSON.stringify({
           ok:true,submission:{id:"123e4567-e89b-42d3-a456-426614174000",status:"approved",awarded_points:25}
         })});
-      }));
+      });
       const moderationResponse = await moderatorPage.goto(BASE + route, { waitUntil:"domcontentloaded" });
       if (!moderationResponse || !moderationResponse.ok()) {
         fail("Modération : impossible d'ouvrir le parcours modérateur simulé.");
