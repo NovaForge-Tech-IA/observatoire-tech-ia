@@ -59,10 +59,21 @@ async function inspectPage(browser, route, viewport) {
     if (await page.locator("#zy-club-grid input").count()) {
       fail("Clubs : aucune donnée de compte ne doit être demandée dans le catalogue public.");
     }
+    if (!(await page.locator("#club-create-form").isHidden()) ||
+        !(await page.locator("#club-profile-form").isHidden())) {
+      fail("Clubs : les formulaires privés doivent rester masqués sans authentification.");
+    }
+    if (!(await page.locator("#clubs-login").isDisabled()) ||
+        !(await page.locator("#clubs-signup").isDisabled())) {
+      fail("Clubs : les actions Auth0 doivent rester désactivées tant que la configuration publique est vide.");
+    }
+    if (await page.locator("#zy-club-grid a.zy-club-join").count() !== 1) {
+      fail("Clubs : un visiteur doit recevoir un lien de connexion pour rejoindre un club.");
+    }
   }
 
-  if (route === "/site/compte.html") {
-    // Le test de mise en page ne dépend pas du CDN Auth0 ni d'un vrai tenant.
+  if (route === "/site/compte.html" || route === "/site/clubs.html") {
+    // Le test navigateur ne dépend ni du CDN Auth0 ni d'un vrai tenant.
     await page.route("https://cdn.auth0.com/**", route => route.fulfill({
       status: 200,
       contentType: "application/javascript",
