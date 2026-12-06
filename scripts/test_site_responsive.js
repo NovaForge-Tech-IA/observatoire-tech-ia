@@ -235,6 +235,7 @@ async function inspectPage(browser, route, viewport) {
     if (await page.locator("#zy-club-grid a.zy-club-join").count() !== 1) {
       fail("Clubs : un visiteur doit recevoir un lien de connexion pour rejoindre un club.");
     }
+  }
 
   const layout = await page.evaluate(() => {
     const offenders = [...document.querySelectorAll("body *")].map(el => {
