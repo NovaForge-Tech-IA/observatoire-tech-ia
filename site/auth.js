@@ -39,11 +39,12 @@
   }
 
   let client;
-  let accessToken = "";
   const callbackUri = window.location.origin + window.location.pathname;
   const apiBase = config.apiBaseUrl.replace(/\/$/, "");
   const apiRequest = async (path, options = {}) => {
-    if (!accessToken) accessToken = await client.getTokenSilently({
+    // Ask Auth0 for a valid token on every API call. The SDK reuses a valid
+    // cached token or silently renews it; never retain an expired token here.
+    const accessToken = await client.getTokenSilently({
       authorizationParams: { audience: config.audience }
     });
     return fetch(apiBase + path, {
