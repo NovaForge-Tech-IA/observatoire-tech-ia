@@ -64,3 +64,34 @@ body{margin:0;background:#f3f3ec;color:var(--club-ink)}
 .zy-club-join:is(button){cursor:pointer}
 @media(max-width:700px){.zy-club-actions{grid-template-columns:1fr;padding:17px}.zy-club-auth{grid-template-columns:1fr 1fr}}
 @media(max-width:420px){.zy-club-auth{grid-template-columns:1fr}}
+
+
+/* Progression personnelle : chiffres calculés par l'API, visibles uniquement après connexion. */
+.zy-member-progress{margin:28px 0;padding:22px;border:1px solid var(--club-line);border-radius:15px;background:#fffefa}
+.zy-member-progress[hidden]{display:none}
+.zy-member-progress>.zy-section-heading{margin-bottom:8px}
+.zy-progress-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}
+.zy-progress-stats article{min-width:0;padding:14px;border:1px solid var(--club-line);border-radius:10px;background:#fafbf8}
+.zy-progress-stats span{display:block;color:var(--club-muted);font-size:11px}
+.zy-progress-stats strong{display:block;margin-top:7px;color:var(--club-ink);font-size:24px;letter-spacing:-.04em}
+.zy-progress-level{padding:16px;border:1px solid var(--club-line);border-radius:11px;background:#fafbf8}
+.zy-progress-level-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.zy-progress-level-heading h3{margin:5px 0 0;font:500 22px Georgia,serif;color:var(--club-ink)}
+.zy-progress-caption{color:var(--club-muted);font-size:9px;font-weight:850;letter-spacing:.14em}
+.zy-progress-level-heading>strong{font-size:14px;color:#476a50}
+.zy-progress-level progress{display:block;width:100%;height:12px;margin:14px 0 9px;overflow:hidden;border:0;border-radius:20px;background:#e8ece5;accent-color:#537a5b}
+.zy-progress-level progress::-webkit-progress-bar{border-radius:20px;background:#e8ece5}
+.zy-progress-level progress::-webkit-progress-value{border-radius:20px;background:#537a5b}
+.zy-progress-level progress::-moz-progress-bar{border-radius:20px;background:#537a5b}
+.zy-progress-level>p{margin:0;font-size:12px;line-height:1.6}
+.zy-division-card.is-current{border-color:#64866a;box-shadow:0 0 0 2px #64866a22,0 6px 18px #2431280b}
+.zy-division-card.is-current .zy-rank-state{background:#e8f1e7;color:#365b3d}
+@media(max-width:700px){.zy-progress-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.zy-member-progress{padding:16px}}
+@media(prefers-color-scheme:dark){
+ .zy-member-progress,.zy-progress-stats article,.zy-progress-level{background:#252d3b;border-color:#424d60}
+ .zy-progress-stats strong,.zy-progress-level-heading h3{color:#f2f5fc}
+ .zy-progress-level progress,.zy-progress-level progress::-webkit-progress-bar{background:#414b5b}
+ .zy-progress-level progress::-webkit-progress-value,.zy-progress-level progress::-moz-progress-bar{background:#8da98d}
+ .zy-division-card.is-current{border-color:#8da98d}
+ .zy-division-card.is-current .zy-rank-state{background:#344a3b;color:#d4ead4}
+}
