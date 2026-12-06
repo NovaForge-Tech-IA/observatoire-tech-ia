@@ -119,7 +119,6 @@
       if (response.status === 403) {
         authorized = false;
         clearQueue();
-        logout.hidden = true;
         message("Ce compte n’a pas de rôle de modération. Aucun contenu n’a été affiché.", true);
         return;
       }
