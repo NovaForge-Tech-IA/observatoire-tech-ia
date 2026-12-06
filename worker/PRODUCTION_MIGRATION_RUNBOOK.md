@@ -44,6 +44,7 @@ Les huit fichiers présents dans la branche sont :
 6. `0006_challenge_proposals.sql` — propositions de défis en attente de modération.
 7. `0007_club_points_ledger.sql` — registre séparé des points collectifs.
 8. `0008_submission_club_attribution.sql` — attribution facultative d'une participation à un seul club dont le membre fait partie.
+9. `0009_api_action_limits.sql` — stockage D1 des limites de créations communautaires par compte.
 
 Comme `d1_migrations` n'existe pas, Wrangler peut présenter les huit migrations comme non appliquées, y compris les trois premières dont les objets existent déjà. C'est cohérent avec l'état inspecté : les créations initiales utilisent `IF NOT EXISTS` et le seed utilise `INSERT OR IGNORE`. Cela ne dispense pas de contrôler le schéma avant l'exécution.
 
@@ -107,7 +108,23 @@ npx wrangler d1 execute zyveriq-main --remote --config wrangler.jsonc --command 
 
 Vérifier les huit migrations dans le suivi, la présence de `users.role`, `challenge_submissions.submission_text` et `challenge_submissions.club_id`, les deux nouvelles tables et les six défis publics. Conserver les sorties de contrôle sans exposer de données personnelles.
 
-## 8. Limites de cette préparation
+
+## 8. Limitation des créations communautaires et premier administrateur
+
+La migration `0009_api_action_limits.sql` ajoute une table de compteurs atomiques par compte et type d'action. Le Worker limite actuellement :
+- création de clubs : 2 par compte et par fenêtre de 24 heures ;
+- propositions de défis : 3 par compte et par fenêtre de 24 heures.
+
+Les réponses dépassant la limite renvoient HTTP 429 et un en-tête `Retry-After`. Ces limites ralentissent les abus depuis un même compte ; elles ne remplacent pas une règle Cloudflare de limitation de débit au niveau réseau contre la création de comptes multiples ou les attaques distribuées.
+
+Pour attribuer le premier rôle administrateur, le Worker accepte un secret Cloudflare nommé `INITIAL_ADMIN_AUTH_SUBJECT`. Sa valeur doit être exactement le claim `sub` du fournisseur d'identité du compte administrateur initial. Lors de sa première requête à une route de modération, une mise à jour SQL atomique n'accorde le rôle `admin` que si :
+- le compte correspondant existe et est actif ;
+- il possède encore le rôle `member` ;
+- aucun compte ne possède déjà le rôle `admin` ou `moderator`.
+
+Après avoir vérifié que le bon compte a reçu le rôle administrateur, supprimer immédiatement ce secret Cloudflare. Ne jamais placer sa valeur dans Git, dans `wrangler.jsonc`, dans un ticket ou dans Box. Ne pas configurer ce secret ni exécuter la migration en production sans validation explicite du propriétaire du compte et supervision de l'adulte responsable.
+
+## 9. Limites de cette préparation
 
 - Aucun SQL d'écriture n'a été exécuté sur la production pendant cet audit.
 - Aucune migration n'a été appliquée.
@@ -118,7 +135,7 @@ Vérifier les huit migrations dans le suivi, la présence de `users.role`, `chal
 - Ces migrations ne configurent pas Auth0 et ne rendent pas les emails de connexion/récupération opérationnels. L'authentification doit être configurée et testée séparément avant d'annoncer le service comme prêt.
 - Aucun retour arrière SQL automatique n'est fourni. Une restauration Time Travel est une opération distincte, destructive pour les écritures postérieures au point choisi, et nécessite une décision explicite et un accompagnement adulte.
 
-## 9. Documentation officielle
+## 10. Documentation officielle
 
 - Migrations D1 : https://developers.cloudflare.com/d1/reference/migrations/
 - Commandes Wrangler D1 : https://developers.cloudflare.com/d1/wrangler-commands/
