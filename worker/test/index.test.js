@@ -309,8 +309,8 @@ test("public club catalogue is readable without an account", async () => {
   assert.equal(response.status, 200);
   assert.match(query, /visibility = 'public'/);
   assert.match(query, /FROM club_points_ledger cp/);
-  assert.match(query, /cp\\.club_id = c\\.id/);
-  assert.doesNotMatch(query, /JOIN points_ledger p ON p\\.user_id = m\\.user_id/);
+  assert.ok(query.includes("cp.club_id = c.id"));
+  assert.ok(!query.includes("JOIN points_ledger p ON p.user_id = m.user_id"));
   assert.deepEqual(bound, [10]);
   assert.deepEqual(await response.json(), { ok: true, count: 1, items: [{
     id: "club-1", name: "Atelier IA", description: "Créer ensemble", theme: "ai",
