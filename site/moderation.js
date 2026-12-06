@@ -10,7 +10,11 @@
   const queueStatus = document.getElementById("moderation-queue-status");
   const queue = document.getElementById("moderation-queue");
   const refresh = document.getElementById("moderation-refresh");
-  if (!login || !logout || !authStatus || !queueSection || !queueStatus || !queue || !refresh) return;
+  const proposalSection = document.getElementById("challenge-proposal-section");
+  const proposalStatus = document.getElementById("proposal-queue-status");
+  const proposalQueue = document.getElementById("proposal-queue");
+  const proposalRefresh = document.getElementById("proposal-refresh");
+  if (!login || !logout || !authStatus || !queueSection || !queueStatus || !queue || !refresh || !proposalSection || !proposalStatus || !proposalQueue || !proposalRefresh) return;
 
   const callbackUri = window.location.origin + window.location.pathname;
   const configReady = Boolean(
@@ -29,6 +33,8 @@
   function clearQueue() {
     queue.replaceChildren();
     queueSection.hidden = true;
+    proposalQueue.replaceChildren();
+    proposalSection.hidden = true;
   }
   async function api(path, options = {}) {
     const token = await client.getTokenSilently({
@@ -142,6 +148,84 @@
       refresh.disabled = false;
     }
   }
+
+  async function loadProposalQueue() {
+    if (!authorized) return;
+    proposalRefresh.disabled = true;
+    proposalStatus.textContent = "Chargement des propositions…";
+    proposalQueue.replaceChildren();
+    try {
+      const response = await api("/v1/moderation/challenge-proposals");
+      const data = await response.json();
+      if (response.status === 403) {
+        authorized = false;
+        clearQueue();
+        message("Ce compte n’a pas de rôle de modération.", true);
+        return;
+      }
+      if (!response.ok || data.ok !== true || !Array.isArray(data.items)) throw new Error("proposal_queue_unavailable");
+      proposalSection.hidden = false;
+      if (!data.items.length) {
+        proposalStatus.textContent = "Aucune proposition en attente.";
+        return;
+      }
+      proposalStatus.textContent = data.items.length + " proposition(s) à examiner.";
+      for (const item of data.items) {
+        const card = document.createElement("article");
+        card.className = "zy-moderation-card";
+        const title = document.createElement("h3");
+        title.textContent = item.title || "Défi proposé";
+        const proposer = document.createElement("p");
+        proposer.textContent = "Proposé par : " + (item.proposer || "Membre");
+        const description = document.createElement("p");
+        description.className = "zy-moderation-text";
+        description.textContent = item.description || "";
+        const meta = document.createElement("p");
+        meta.textContent = "Thème : " + item.theme + " · Difficulté : " + item.difficulty + " · Récompense prévue : 20 points";
+        const actions = document.createElement("div");
+        actions.className = "zy-moderation-actions";
+        const approve = document.createElement("button");
+        approve.type = "button";
+        approve.textContent = "Approuver et publier";
+        const reject = document.createElement("button");
+        reject.type = "button";
+        reject.className = "zy-moderation-reject";
+        reject.textContent = "Refuser";
+        const status = document.createElement("p");
+        status.setAttribute("role", "status");
+        const review = async decision => {
+          if (!window.confirm(decision === "approved" ? "Publier ce défi pendant 30 jours avec 20 points ?" : "Refuser cette proposition ?")) return;
+          approve.disabled = true;
+          reject.disabled = true;
+          status.textContent = "Enregistrement…";
+          try {
+            const result = await api("/v1/moderation/challenge-proposals/" + encodeURIComponent(item.id) + "/review", {
+              method: "POST", body: JSON.stringify({ status: decision })
+            });
+            const payload = await result.json();
+            if (result.status === 409) throw new Error("Cette proposition a déjà été examinée.");
+            if (!result.ok || payload.ok !== true) throw new Error("Décision impossible.");
+            status.textContent = decision === "approved"
+              ? "Défi publié pour 30 jours. Il est visible dans le catalogue."
+              : "Proposition refusée. Aucun défi publié.";
+            await loadProposalQueue();
+          } catch (error) {
+            status.textContent = error.message || "Impossible d’enregistrer la décision.";
+            approve.disabled = false;
+            reject.disabled = false;
+          }
+        };
+        approve.addEventListener("click", () => review("approved"));
+        reject.addEventListener("click", () => review("rejected"));
+        actions.append(approve, reject);
+        card.append(title, proposer, description, meta, actions, status);
+        proposalQueue.append(card);
+      }
+    } catch {
+      proposalStatus.textContent = "Les propositions sont momentanément indisponibles.";
+    } finally { proposalRefresh.disabled = false; }
+  }
+
   async function initialize() {
     if (!configReady || !window.auth0 || typeof window.auth0.createAuth0Client !== "function") {
       login.disabled = true;
@@ -179,6 +263,7 @@
       authorized = true;
       message("Identité vérifiée. Vérification du rôle de modération…");
       await loadQueue();
+      await loadProposalQueue();
       if (authorized) message("Compte connecté. Les actions sont vérifiées par le serveur.");
     } catch {
       authorized = false;
@@ -209,6 +294,7 @@
       message("Déconnexion impossible. Réessaie.", true);
     }
   });
-  refresh.addEventListener("click", loadQueue);
+  refresh.addEventListener("click", () => { loadQueue(); loadProposalQueue(); });
+  proposalRefresh.addEventListener("click", loadProposalQueue);
   initialize();
 })();
