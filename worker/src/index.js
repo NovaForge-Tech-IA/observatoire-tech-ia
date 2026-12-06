@@ -518,6 +518,112 @@ async function moderateSubmissions(request, env, headers, url, submissionId = nu
   });
 }
 
+
+async function proposeChallenge(request, env, headers) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+  if (request.method !== "POST") return jsonError("method_not_allowed", 405, { ...headers, Allow: "POST, OPTIONS" });
+  if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) return jsonError("content_type_required", 415, headers);
+  const raw = await request.text();
+  if (raw.length > 5000) return jsonError("payload_too_large", 413, headers);
+  let data;
+  try { data = JSON.parse(raw); } catch { return jsonError("invalid_json", 400, headers); }
+  const title = typeof data.title === "string" ? data.title.normalize("NFC").trim() : "";
+  const description = typeof data.description === "string" ? data.description.normalize("NFC").trim() : "";
+  const theme = typeof data.theme === "string" ? data.theme.trim().toLowerCase() : "";
+  const difficulty = typeof data.difficulty === "string" ? data.difficulty : "";
+  if (title.length < 5 || title.length > 70 || description.length < 30 || description.length > 600 ||
+      !/^[a-z0-9-]{2,24}$/.test(theme) ||
+      !["beginner", "intermediate", "advanced"].includes(difficulty) ||
+      /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(title + description)) {
+    return jsonError("invalid_challenge_proposal", 400, headers);
+  }
+  try {
+    const user = await env.DB.prepare("SELECT id FROM users WHERE auth_subject = ? AND status = 'active'").bind(identity.subject).first();
+    if (!user) return jsonError("profile_required", 403, headers);
+    const id = crypto.randomUUID();
+    await env.DB.prepare(
+      "INSERT INTO challenge_proposals (id, user_id, title, description, theme, difficulty, status) VALUES (?, ?, ?, ?, ?, ?, 'pending')"
+    ).bind(id, user.id, title, description, theme, difficulty).run();
+    return Response.json({ ok: true, proposal: { id, status: "pending" } }, { status: 201, headers });
+  } catch (error) {
+    console.error("Challenge proposal creation failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
+async function moderateChallengeProposals(request, env, headers, proposalId = null) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+  let moderator;
+  try {
+    moderator = await env.DB.prepare(
+      "SELECT id, role FROM users WHERE auth_subject = ? AND status = 'active' AND role IN ('moderator', 'admin')"
+    ).bind(identity.subject).first();
+  } catch (error) {
+    console.error("Challenge proposal moderator lookup failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+  if (!moderator) return jsonError("moderator_required", 403, headers);
+
+  if (!proposalId && request.method === "GET") {
+    try {
+      const result = await env.DB.prepare(
+        `SELECT p.id, p.title, p.description, p.theme, p.difficulty, p.created_at,
+                u.pseudonym AS proposer
+         FROM challenge_proposals p JOIN users u ON u.id = p.user_id
+         WHERE p.status = 'pending' ORDER BY p.created_at ASC LIMIT 50`
+      ).all();
+      return Response.json({ ok: true, items: result.results || [] }, { headers });
+    } catch (error) {
+      console.error("Challenge proposal queue lookup failed");
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
+  if (proposalId && request.method === "POST") {
+    if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) return jsonError("content_type_required", 415, headers);
+    const raw = await request.text();
+    if (raw.length > 1024) return jsonError("payload_too_large", 413, headers);
+    let data;
+    try { data = JSON.parse(raw); } catch { return jsonError("invalid_json", 400, headers); }
+    if (!["approved", "rejected"].includes(data.status)) return jsonError("invalid_review_status", 400, headers);
+    const now = new Date().toISOString();
+    const challengeId = crypto.randomUUID();
+    const endsAt = new Date(Date.now() + 30 * 24 * 60 * 60 * 1000).toISOString();
+    try {
+      const batch = await env.DB.batch([
+        env.DB.prepare(
+          "UPDATE challenge_proposals SET status = ?, reviewed_by = ?, reviewed_at = ? WHERE id = ? AND status = 'pending'"
+        ).bind(data.status, moderator.id, now, proposalId),
+        env.DB.prepare(
+          `INSERT INTO challenges (id, title, description, theme, difficulty, points, starts_at, ends_at, status)
+           SELECT ?, title, description, theme, difficulty, 20, ?, ?, 'open'
+           FROM challenge_proposals
+           WHERE id = ? AND status = 'approved' AND reviewed_by = ? AND reviewed_at = ?`
+        ).bind(challengeId, now, endsAt, proposalId, moderator.id, now)
+      ]);
+      if (Number(batch[0]?.meta?.changes || 0) !== 1) return jsonError("proposal_already_reviewed_or_missing", 409, headers);
+      return Response.json({
+        ok: true,
+        proposal: { id: proposalId, status: data.status },
+        challenge: data.status === "approved" ? { id: challengeId, points: 20, starts_at: now, ends_at: endsAt } : null
+      }, { headers });
+    } catch (error) {
+      console.error("Challenge proposal review failed");
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
+  return jsonError("method_not_allowed", 405, { ...headers, Allow: proposalId ? "POST, OPTIONS" : "GET, OPTIONS" });
+}
+
 async function fingerprint(request, env) {
   if (!env.FEEDBACK_HASH_SECRET) return null;
   const ip = request.headers.get("CF-Connecting-IP");
@@ -614,6 +720,10 @@ export default {
       }
       return Response.json({ok:true,authenticated:true,subject:identity.subject},{headers});
     }
+    if(url.pathname==="/v1/challenge-proposals") return proposeChallenge(request,env,headers);
+    if(url.pathname==="/v1/moderation/challenge-proposals") return moderateChallengeProposals(request,env,headers);
+    const proposalReviewMatch=url.pathname.match(/^\/v1\/moderation\/challenge-proposals\/([0-9a-f-]{36})\/review$/i);
+    if(proposalReviewMatch) return moderateChallengeProposals(request,env,headers,proposalReviewMatch[1]);
     if(url.pathname==="/v1/moderation/submissions") return moderateSubmissions(request,env,headers,url);
     const reviewMatch=url.pathname.match(/^\/v1\/moderation\/submissions\/([0-9a-f-]{36})\/review$/i);
     if(reviewMatch) return moderateSubmissions(request,env,headers,url,reviewMatch[1]);
