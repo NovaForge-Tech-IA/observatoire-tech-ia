@@ -113,3 +113,14 @@ body{margin:0;background:#f3f3ec;color:var(--club-ink)}
 @media(max-width:850px){.zy-badge-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:520px){.zy-badge-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-color-scheme:dark){.zy-badge-card{background:#252d3b;border-color:#424d60}.zy-badge-card strong{color:#f2f5fc}.zy-badge-card.is-unlocked{background:#293c32;border-color:#658c6c}.zy-badge-card.is-unlocked .zy-badge-state{color:#c4e3c7}.zy-badge-symbol{background:#344a3b;color:#d4ead4}.zy-badge-card.is-locked .zy-badge-symbol{background:#414957;color:#bac2ce}}
+
+/* Objectifs collectifs : paliers symboliques calculés sur les points validés des membres. */
+.zy-club-goal{display:grid;gap:7px;margin:12px 0;padding:12px;border:1px solid var(--club-line);border-radius:12px;background:#f7f8f3}
+.zy-club-goal-title{font-size:12px;color:var(--club-ink)}
+.zy-club-goal-score{font-size:11px;font-weight:800;color:var(--club-ink)}
+.zy-club-goal-bar{width:100%;height:8px;accent-color:#62866a}
+.zy-club-goal-note{margin:0;color:var(--club-muted);font-size:10px;line-height:1.5}
+.zy-club-goal-rewards{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.zy-club-goal-rewards li{padding:5px 7px;border-radius:20px;background:#e9eae5;color:#777d74;font-size:9px;font-weight:750}
+.zy-club-goal-rewards li.is-achieved{background:#e2eee1;color:#365b3d}
+@media(prefers-color-scheme:dark){.zy-club-goal{background:#252d3b;border-color:#424d60}.zy-club-goal-title,.zy-club-goal-score{color:#f2f5fc}.zy-club-goal-rewards li{background:#414957;color:#bac2ce}.zy-club-goal-rewards li.is-achieved{background:#344a3b;color:#d4ead4}}
