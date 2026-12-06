@@ -291,16 +291,16 @@ async function inspectPage(browser, route, viewport) {
         status: 200, contentType: "application/json",
         body: JSON.stringify({ok:true,authenticated:true,subject:"auth0|moderator-browser-test"})
       }));
+      let proposalReviewed = false;
       await moderatorPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/moderation/challenge-proposals", route => route.fulfill({
         status: 200, contentType: "application/json",
-        body: JSON.stringify({ok:true,items:[{
+        body: JSON.stringify({ok:true,items:proposalReviewed?[]:[{
           id:"323e4567-e89b-42d3-a456-426614174000",title:"Défi collectif test",
           description:"Créer un prototype simple et expliquer les étapes de réalisation.",
           theme:"creation",difficulty:"beginner",proposer:"NovaProposerTest",
           created_at:"2026-12-06T12:00:00.000Z"
         }]})
       }));
-      let proposalReviewed = false;
       await moderatorPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/moderation/challenge-proposals/323e4567-e89b-42d3-a456-426614174000/review", async route => {
         if (route.request().method() !== "POST") return route.continue();
         const payload = route.request().postDataJSON();
