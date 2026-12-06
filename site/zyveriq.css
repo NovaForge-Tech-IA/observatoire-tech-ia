@@ -133,3 +133,28 @@ aside{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;back
 /* Statut transparent du site en développement. */
 .alpha-badge{display:inline-flex;align-items:center;padding:7px 10px;border:1px solid #d8c99f;border-radius:999px;background:#f7f1df;color:#725d2e;font-size:10px;font-weight:800;letter-spacing:.04em;white-space:nowrap}
 @media(max-width:600px){.alpha-badge{font-size:9px;padding:6px 8px}}
+
+
+/* Défis communautaires : soumission authentifiée et historique privé. */
+.challenge-account{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:14px 0;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.challenge-account h3,.challenge-history h3{margin:0 0 6px;font-size:15px}
+.challenge-account p,.challenge-history p{margin:0;color:var(--muted);font-size:12px;line-height:1.6}
+.challenge-account-actions{display:flex;gap:8px;flex-wrap:wrap}
+.challenge-account-actions button:disabled{opacity:.55;cursor:not-allowed}
+.challenge-profile-form{display:grid;gap:9px;max-width:520px;padding:15px;margin:12px 0;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.challenge-profile-form label{font-size:12px;font-weight:700}
+.challenge-profile-form input,.challenge-submission-form textarea{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--panel2);color:var(--text);font:inherit}
+.challenge-profile-form p{margin:0;font-size:12px;color:var(--muted)}
+.challenge-card .challenge-submission-form{display:grid;gap:8px;margin-top:12px}
+.challenge-submission-form label{font-size:11px;font-weight:700;color:var(--muted)}
+.challenge-submission-form textarea{min-height:110px;resize:vertical;font-size:12px;line-height:1.5}
+.challenge-submission-form button{align-self:start}
+.challenge-submission-form button:disabled{opacity:.55;cursor:wait}
+.challenge-submission-status{font-size:11px;color:var(--muted);line-height:1.5}
+.challenge-history{margin-top:22px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.challenge-history-item{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:12px}
+.challenge-history-item:last-child{border-bottom:0}
+.challenge-history-item strong{display:block;margin-bottom:4px}
+.challenge-history-item small{color:var(--muted)}
+.challenge-status-approved{color:#8bc49a}.challenge-status-rejected{color:#e39a9a}
+@media(max-width:600px){.challenge-account{align-items:flex-start}.challenge-account-actions{width:100%}.challenge-account-actions .btn{flex:1}.challenge-history-item{display:block}}
