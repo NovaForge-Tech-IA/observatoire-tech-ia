@@ -6,7 +6,7 @@
 const { chromium } = require("playwright");
 
 const BASE = process.env.SITE_BASE_URL || "http://127.0.0.1:4173";
-const PAGES = ["/site/index.html", "/site/documentaire-test.html", "/site/methode.html", "/site/atelier.html", "/site/compte.html"];
+const PAGES = ["/site/index.html", "/site/documentaire-test.html", "/site/methode.html", "/site/atelier.html", "/site/compte.html", "/site/clubs.html"];
 const failures = [];
 
 function fail(message) { failures.push(message); }
@@ -30,6 +30,37 @@ async function inspectPage(browser, route, viewport) {
       pageErrors.push("console: " + message.text() + " [" + location + "]");
     }
   });
+  if (route === "/site/clubs.html") {
+    await page.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/clubs**", route => route.fulfill({
+      status: 200, contentType: "application/json",
+      body: JSON.stringify({ ok: true, count: 1, items: [{
+        id: "club-test", name: "Atelier IA", description: "Créer ensemble",
+        theme: "ai", member_limit: 20, member_count: 4
+      }] })
+    }));
+    await page.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/leaderboard**", route => route.fulfill({
+      status: 200, contentType: "application/json",
+      body: JSON.stringify({ ok: true, count: 1, items: [
+        { rank: 1, pseudonym: "NovaTest", points: 75 }
+      ] })
+    }));
+  }
+  if (route === "/site/clubs.html") {
+    await page.waitForFunction(() =>
+      document.querySelector("#zy-club-grid .zy-club-card") &&
+      document.querySelector("#zy-leaderboard .zy-leaderboard-row")
+    );
+    if (await page.locator("#zy-club-grid .zy-club-card h3").textContent() !== "Atelier IA") {
+      fail("Clubs : le catalogue public n'affiche pas le club reçu par API.");
+    }
+    if (await page.locator("#zy-leaderboard .zy-leaderboard-row").textContent() !== "#1NovaTest75 pts") {
+      fail("Clubs : le classement public ne présente pas les pseudonymes et points.");
+    }
+    if (await page.locator("#zy-club-grid input").count()) {
+      fail("Clubs : aucune donnée de compte ne doit être demandée dans le catalogue public.");
+    }
+  }
+
   if (route === "/site/compte.html") {
     // Le test de mise en page ne dépend pas du CDN Auth0 ni d'un vrai tenant.
     await page.route("https://cdn.auth0.com/**", route => route.fulfill({
