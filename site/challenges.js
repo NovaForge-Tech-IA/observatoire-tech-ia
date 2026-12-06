@@ -104,7 +104,7 @@
       ownSubmissions = data.items;
       historyStatus.textContent = "";
       renderHistory();
-      render(items);
+      applyFilter();
     } catch {
       historyStatus.textContent = language().apiError;
     }
