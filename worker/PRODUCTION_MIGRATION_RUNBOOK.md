@@ -14,11 +14,11 @@
 
 - Les tables principales existent déjà.
 - Les six défis publics existent déjà.
-- La table `d1_migrations` n'existe pas encore : Wrangler peut donc considérer les seven fichiers comme non appliqués.
+- La table `d1_migrations` n'existe pas encore : Wrangler peut donc considérer les sept fichiers comme non appliqués.
 - Les colonnes `challenge_submissions.submission_text` et `users.role` sont absentes.
 - Les tables de commentaires/avis existent déjà.
 - Les tables `users`, `clubs`, `club_members`, `challenge_submissions`, `points_ledger`, `moderation_reports`, `feedback_comments` et `feedback_ratings` ne contiennent actuellement aucune ligne.
-- Les migrations ont été exécutées avec succès sur une base locale éphémère dans GitHub Actions : les seven migrations appliquées et les tests Worker réussis.
+- Les migrations ont été exécutées avec succès sur une base locale éphémère dans GitHub Actions : les sept migrations appliquées et les tests Worker réussis.
 
 ## Préparation et sauvegarde
 
@@ -37,7 +37,7 @@ Depuis le dossier `worker/`, avec la version Wrangler 4 du projet :
 npx wrangler d1 migrations list zyveriq-main --remote --config wrangler.jsonc
 ```
 
-Vérifier que la liste correspond aux seven fichiers ci-dessous et qu'aucune migration inattendue n'est présente :
+Vérifier que la liste correspond aux sept fichiers ci-dessous et qu'aucune migration inattendue n'est présente :
 
 - `0001_initial_schema.sql`
 - `0002_seed_public_challenges.sql`
@@ -47,9 +47,9 @@ Vérifier que la liste correspond aux seven fichiers ci-dessous et qu'aucune mig
 - `0006_challenge_proposals.sql`
 - `0007_club_points_ledger.sql`
 
-Les trois premières migrations recréent les tables/index manquants de façon idempotente et insèrent les défis avec `INSERT OR IGNORE`. Les deux dernières ajoutent les colonnes manquantes et l'index anti-double-attribution.
+Les migrations `0001` à `0003` créent le schéma initial, les défis et les tables d'avis. Les migrations `0004` et `0005` ajoutent les colonnes et protections de modération ; `0006` ajoute les propositions de défis et `0007` crée un registre distinct pour les points collectifs des clubs.
 
-**Arrêter la procédure** si les colonnes `submission_text` ou `role` sont déjà présentes, si le schéma diffère de l'état inspecté, ou si la liste des seven migrations ne correspond pas à cet état.
+**Arrêter la procédure** si les colonnes `submission_text` ou `role` sont déjà présentes, si le schéma diffère de l'état inspecté, ou si la liste des sept migrations ne correspond pas à cet état.
 
 ## Exécution — uniquement après autorisation explicite
 
@@ -57,7 +57,7 @@ Les trois premières migrations recréent les tables/index manquants de façon i
 npx wrangler d1 migrations apply zyveriq-main --remote --config wrangler.jsonc
 ```
 
-Lire attentivement le résumé Wrangler et confirmer manuellement uniquement si la base affichée est bien `zyveriq-main` et si les seven migrations attendues sont celles qui seront appliquées. Ne pas utiliser `--yes` ni lancer cette commande automatiquement en CI.
+Lire attentivement le résumé Wrangler et confirmer manuellement uniquement si la base affichée est bien `zyveriq-main` et si les sept migrations attendues sont celles qui seront appliquées. Ne pas utiliser `--yes` ni lancer cette commande automatiquement en CI.
 
 ## Vérifications après migration
 
@@ -85,6 +85,12 @@ Confirmer la présence de `submission_text`, `role`, de la table `d1_migrations`
 - https://developers.cloudflare.com/d1/wrangler-commands/
 - https://developers.cloudflare.com/d1/best-practices/import-export-data/
 
+
+## Migration 0007 — registre des points collectifs des clubs
+
+Cette migration crée `club_points_ledger`, séparé de `points_ledger`. Le total collectif d'un club ne reprend donc plus les points personnels de ses membres. Aucun ancien point personnel n'est transféré vers un club. Tant qu'aucun flux d'attribution propre aux clubs n'est activé, le total collectif reste à zéro.
+
+Appliquer uniquement après sauvegarde D1, validation de la PR et approbation explicite du propriétaire du compte ; ne jamais exécuter sur la production dans le cadre des tests.
 
 ## Migration 0006 — propositions de défis communautaires
 
