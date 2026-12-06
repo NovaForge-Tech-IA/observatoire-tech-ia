@@ -160,6 +160,12 @@ async function inspectPage(browser, route, viewport) {
           await authPage.locator("#member-progress-percent").textContent() !== "30 %") {
         fail("Progression : les points, le rang ou les compteurs personnels sont incorrects.");
       }
+      if (await authPage.locator("#member-badges .zy-badge-card").count() !== 5 ||
+          await authPage.locator('#member-badges [data-badge="first-challenge"].is-unlocked').count() !== 1 ||
+          await authPage.locator('#member-badges [data-badge="regular"].is-locked').count() !== 1 ||
+          await authPage.locator('#member-badges [data-badge="centurion"].is-locked').count() !== 1) {
+        fail("Badges : les récompenses ne correspondent pas aux défis approuvés et aux points validés.");
+      }
       if (!(await authPage.locator('.zy-division-card[data-rank="argent"]').evaluate(el => el.classList.contains("is-current")))) {
         fail("Progression : la division actuelle n'est pas mise en évidence.");
       }
