@@ -23,8 +23,8 @@
   if (!status || !box || !refresh || !themeSelect) return;
 
   const labels = {
-    fr: { loading:"Chargement des défis publics…", error:"Catalogue indisponible. Réessaie plus tard.", empty:"Aucun défi public ouvert pour le moment.", refresh:"Actualiser", points:"points", available:"Défi public", lang:"Les descriptions du catalogue sont actuellement en français.", filter:"Filtrer par thème", all:"Tous les thèmes", count:"{visible} / {total} défis publics", submit:"Envoyer ma participation", textLabel:"Décris ta participation (30 à 5 000 caractères)", login:"Connecte-toi pour participer.", pending:"Participation envoyée. Elle attend une vérification par la modération.", duplicate:"Tu as déjà envoyé une participation pour ce défi.", profile:"Crée d’abord ton pseudonyme pour participer.", history:"Mes participations", submitted:"En attente de validation", approved:"Validée", rejected:"Refusée", pointsEarned:"points attribués", noHistory:"Tu n’as pas encore envoyé de participation.", authReady:"Connecte-toi pour envoyer une participation et suivre tes validations.", authOff:"Connexion indisponible : la configuration Auth0 n’est pas terminée.", loggedIn:"Compte connecté. Tu peux participer aux défis publics.", profileReady:"Pseudonyme enregistré. Tu peux maintenant participer.", loginError:"La connexion n’a pas pu démarrer. Réessaie plus tard.", apiError:"Le service est momentanément indisponible. Réessaie plus tard." },
-    en: { loading:"Loading public challenges…", error:"Catalogue unavailable. Try again later.", empty:"No public challenges are currently open.", refresh:"Refresh", points:"points", available:"Public challenge", lang:"Challenge descriptions are currently available in French.", filter:"Filter by theme", all:"All themes", count:"{visible} / {total} public challenges", submit:"Send my submission", textLabel:"Describe your submission (30 to 5,000 characters)", login:"Sign in to participate.", pending:"Submission sent. It is waiting for moderator review.", duplicate:"You have already submitted this challenge.", profile:"Create your public pseudonym before participating.", history:"My submissions", submitted:"Awaiting review", approved:"Approved", rejected:"Rejected", pointsEarned:"points awarded", noHistory:"You have not submitted anything yet.", authReady:"Sign in to submit your work and track reviews.", authOff:"Sign-in unavailable: Auth0 is not configured.", loggedIn:"Account connected. You can participate in public challenges.", profileReady:"Pseudonym saved. You can now participate.", loginError:"Could not start sign-in. Try again later.", apiError:"The service is temporarily unavailable. Try again later." }
+    fr: { loading:"Chargement des défis publics…", error:"Catalogue indisponible. Réessaie plus tard.", empty:"Aucun défi public ouvert pour le moment.", refresh:"Actualiser", points:"points", available:"Défi public", lang:"Les descriptions du catalogue sont actuellement en français.", filter:"Filtrer par thème", all:"Tous les thèmes", count:"{visible} / {total} défis publics", submit:"Envoyer ma participation", textLabel:"Décris ta participation (30 à 5 000 caractères)", login:"Connecte-toi pour participer.", pending:"Participation envoyée. Elle attend une vérification par la modération.", duplicate:"Tu as déjà envoyé une participation pour ce défi.", profile:"Crée d’abord ton pseudonyme pour participer.", history:"Mes participations", clubLabel:"Attribuer les points à un club (facultatif)", noClub:"Points personnels uniquement", clubNotMember:"Tu dois être membre du club choisi.", submitted:"En attente de validation", approved:"Validée", rejected:"Refusée", pointsEarned:"points attribués", noHistory:"Tu n’as pas encore envoyé de participation.", authReady:"Connecte-toi pour envoyer une participation et suivre tes validations.", authOff:"Connexion indisponible : la configuration Auth0 n’est pas terminée.", loggedIn:"Compte connecté. Tu peux participer aux défis publics.", profileReady:"Pseudonyme enregistré. Tu peux maintenant participer.", loginError:"La connexion n’a pas pu démarrer. Réessaie plus tard.", apiError:"Le service est momentanément indisponible. Réessaie plus tard." },
+    en: { loading:"Loading public challenges…", error:"Catalogue unavailable. Try again later.", empty:"No public challenges are currently open.", refresh:"Refresh", points:"points", available:"Public challenge", lang:"Challenge descriptions are currently available in French.", filter:"Filter by theme", all:"All themes", count:"{visible} / {total} public challenges", submit:"Send my submission", textLabel:"Describe your submission (30 to 5,000 characters)", login:"Sign in to participate.", pending:"Submission sent. It is waiting for moderator review.", duplicate:"You have already submitted this challenge.", profile:"Create your public pseudonym before participating.", history:"My submissions", clubLabel:"Attribute points to a club (optional)", noClub:"Personal points only", clubNotMember:"You must be a member of the selected club.", submitted:"Awaiting review", approved:"Approved", rejected:"Rejected", pointsEarned:"points awarded", noHistory:"You have not submitted anything yet.", authReady:"Sign in to submit your work and track reviews.", authOff:"Sign-in unavailable: Auth0 is not configured.", loggedIn:"Account connected. You can participate in public challenges.", profileReady:"Pseudonym saved. You can now participate.", loginError:"Could not start sign-in. Try again later.", apiError:"The service is temporarily unavailable. Try again later." }
   };
   const language = () => labels[document.documentElement.lang] || labels.fr;
   const configReady = Boolean(
@@ -39,6 +39,7 @@
   let signedIn = false;
   let profileReady = false;
   let ownSubmissions = [];
+  let myClubs = [];
   const callbackUri = window.location.origin + window.location.pathname;
   const node = (tag, className, value) => {
     const element = document.createElement(tag);
@@ -135,10 +136,21 @@
         textarea.minLength = 30;
         textarea.maxLength = 5000;
         textarea.name = "submission";
+        const clubLabel = node("label", "", language().clubLabel);
+        const clubSelect = node("select", "challenge-club-select");
+        clubSelect.name = "club_id";
+        const personalOption = node("option", "", language().noClub);
+        personalOption.value = "";
+        clubSelect.append(personalOption);
+        for (const club of myClubs) {
+          const option = node("option", "", club.name);
+          option.value = club.id;
+          clubSelect.append(option);
+        }
         const submit = node("button", "", language().submit);
         submit.type = "submit";
         const feedback = node("span", "challenge-submission-status", "");
-        form.append(label, textarea, submit, feedback);
+        form.append(label, textarea, clubLabel, clubSelect, submit, feedback);
         form.addEventListener("submit", async event => {
           event.preventDefault();
           const text = textarea.value.normalize("NFC").trim();
@@ -151,9 +163,13 @@
           feedback.textContent = "Envoi…";
           try {
             const response = await api("/v1/challenges/" + encodeURIComponent(item.id) + "/submissions", {
-              method: "POST", body: JSON.stringify({ text })
+              method: "POST", body: JSON.stringify({ text, ...(clubSelect.value ? { club_id: clubSelect.value } : {}) })
             });
             const result = await response.json();
+            if (response.status === 403 && result.error === "club_membership_required") {
+              feedback.textContent = language().clubNotMember;
+              return;
+            }
             if (response.status === 409 && result.error === "already_submitted") {
               feedback.textContent = language().duplicate;
               await loadHistory();
@@ -228,6 +244,12 @@
       themeSelect.disabled = false;
     }
   }
+  async function loadMyClubs() {
+    const response = await api("/v1/me/clubs");
+    const data = await response.json();
+    if (!response.ok || data.ok !== true || !Array.isArray(data.items)) throw new Error("clubs_unavailable");
+    myClubs = data.items.filter(club => club && typeof club.id === "string" && typeof club.name === "string");
+  }
   async function loadProfile() {
     const response = await api("/v1/profile");
     if (response.status === 404) {
@@ -244,6 +266,7 @@
     profileReady = true;
     updateAuthControls();
     setAuthStatus(language().loggedIn + " (" + data.profile.pseudonym + ")");
+    await loadMyClubs();
     await loadHistory();
     applyFilter();
   }
