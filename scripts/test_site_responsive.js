@@ -6,7 +6,7 @@
 const { chromium } = require("playwright");
 
 const BASE = process.env.SITE_BASE_URL || "http://127.0.0.1:4173";
-const PAGES = ["/site/index.html", "/site/documentaire-test.html", "/site/methode.html", "/site/atelier.html"];
+const PAGES = ["/site/index.html", "/site/documentaire-test.html", "/site/methode.html", "/site/atelier.html", "/site/compte.html"];
 const failures = [];
 
 function fail(message) { failures.push(message); }
@@ -30,6 +30,14 @@ async function inspectPage(browser, route, viewport) {
       pageErrors.push("console: " + message.text() + " [" + location + "]");
     }
   });
+  if (route === "/site/compte.html") {
+    // Le test de mise en page ne dépend pas du CDN Auth0 ni d'un vrai tenant.
+    await page.route("https://cdn.auth0.com/**", route => route.fulfill({
+      status: 200,
+      contentType: "application/javascript",
+      body: "/* Auth0 neutralisé pour le test hors ligne */"
+    }));
+  }
   const response = await page.goto(BASE + route, { waitUntil: "domcontentloaded" });
   if (!response || !response.ok()) {
     fail(route + " : chargement HTTP impossible (" + (response ? response.status() : "sans réponse") + ")");
@@ -62,6 +70,24 @@ async function inspectPage(browser, route, viewport) {
       layout.document + "px de contenu). Éléments : " + JSON.stringify(layout.offenders));
   }
   if (!layout.title.trim()) fail(route + " : titre de page absent.");
+
+  if (route === "/site/compte.html") {
+    if (await page.locator("#auth-login").count() !== 1 ||
+        await page.locator("#auth-signup").count() !== 1 ||
+        await page.locator("#auth-logout").count() !== 1) {
+      fail("Compte : commandes de connexion absentes.");
+    }
+    if (await page.locator("#profile-form").count() !== 1 ||
+        await page.locator("#profile-pseudonym").count() !== 1) {
+      fail("Compte : formulaire de création du pseudonyme absent.");
+    }
+    if (!(await page.locator("#profile-form").isHidden())) {
+      fail("Compte : le formulaire de pseudonyme doit rester masqué avant authentification.");
+    }
+    if (await page.locator('input[type="password"]').count()) {
+      fail("Compte : aucun mot de passe ne doit être collecté directement par ZYVERIQ.");
+    }
+  }
 
   if (route === "/site/methode.html") {
     const selector = page.locator("#language");
