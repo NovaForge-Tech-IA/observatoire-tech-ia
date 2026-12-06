@@ -53,6 +53,14 @@ jobs:
               browser = p.chromium.launch()
               page = browser.new_page()
               errors = []
+              page.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/clubs*", lambda route: route.fulfill(
+                  status=200, content_type="application/json",
+                  body='{"ok":true,"count":0,"items":[]}'
+              ))
+              page.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/leaderboard*", lambda route: route.fulfill(
+                  status=200, content_type="application/json",
+                  body='{"ok":true,"count":0,"items":[]}'
+              ))
               page.on("pageerror", lambda error: errors.append(str(error)))
               page.on("console", lambda message: errors.append("console: " + message.text) if message.type == "error" else None)
               for width in (390, 768, 1280):
