@@ -458,6 +458,10 @@ async function inspectPage(browser, route, viewport) {
       status: 200, contentType: "application/json",
       body: JSON.stringify({ok:true,authenticated:true,subject:"auth0|challenge-browser-test"})
     }));
+    await challengePage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/me/clubs", route => route.fulfill({
+      status: 200, contentType: "application/json",
+      body: JSON.stringify({ok:true,items:[{id:"123e4567-e89b-42d3-a456-426614174000",name:"Atelier test"}]})
+    }));
     await challengePage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/profile", route => route.fulfill({
       status: 200, contentType: "application/json",
       body: JSON.stringify({ok:true,profile:{id:"challenge-user",pseudonym:"NovaTest"}})
@@ -473,7 +477,7 @@ async function inspectPage(browser, route, viewport) {
     await challengePage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/challenges/public-science-observe/submissions", async route => {
       if (route.request().method() !== "POST") return route.continue();
       const payload = route.request().postDataJSON();
-      if (typeof payload.text !== "string" || payload.text.length < 30) {
+      if (typeof payload.text !== "string" || payload.text.length < 30 || (payload.club_id && payload.club_id !== "123e4567-e89b-42d3-a456-426614174000")) {
         return route.fulfill({status:400,contentType:"application/json",body:JSON.stringify({ok:false,error:"invalid_submission"})});
       }
       challengeSubmitted = true;
