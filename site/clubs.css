@@ -95,3 +95,21 @@ body{margin:0;background:#f3f3ec;color:var(--club-ink)}
  .zy-division-card.is-current{border-color:#8da98d}
  .zy-division-card.is-current .zy-rank-state{background:#344a3b;color:#d4ead4}
 }
+
+/* Badges personnels calculés à partir des validations et points confirmés par l’API. */
+.zy-badges-panel{margin-top:18px}
+.zy-badges-panel h3{margin:0 0 5px;font:500 21px Georgia,serif;color:var(--club-ink)}
+.zy-badges-panel>p{margin:0 0 12px;font-size:12px;line-height:1.6}
+.zy-badge-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+.zy-badge-card{display:flex;min-width:0;min-height:145px;flex-direction:column;align-items:flex-start;gap:7px;padding:12px;border:1px solid var(--club-line);border-radius:11px;background:#fafbf8}
+.zy-badge-symbol{display:grid;width:30px;height:30px;place-items:center;border-radius:50%;background:#e5eee4;color:#365b3d;font-size:17px;font-weight:900}
+.zy-badge-card strong{font-size:12px;color:var(--club-ink)}
+.zy-badge-card p{flex:1;margin:0;color:var(--club-muted);font-size:10px;line-height:1.5}
+.zy-badge-state{font-size:9px;font-weight:850;letter-spacing:.04em;text-transform:uppercase}
+.zy-badge-card.is-unlocked{border-color:#9bb99a;background:#f2f7ef}
+.zy-badge-card.is-unlocked .zy-badge-state{color:#365b3d}
+.zy-badge-card.is-locked{opacity:.68}
+.zy-badge-card.is-locked .zy-badge-symbol{background:#e9e9e5;color:#777d74}
+@media(max-width:850px){.zy-badge-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.zy-badge-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-color-scheme:dark){.zy-badge-card{background:#252d3b;border-color:#424d60}.zy-badge-card strong{color:#f2f5fc}.zy-badge-card.is-unlocked{background:#293c32;border-color:#658c6c}.zy-badge-card.is-unlocked .zy-badge-state{color:#c4e3c7}.zy-badge-symbol{background:#344a3b;color:#d4ead4}.zy-badge-card.is-locked .zy-badge-symbol{background:#414957;color:#bac2ce}}
