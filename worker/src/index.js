@@ -366,6 +366,95 @@ async function leaderboard(url, env, headers) {
   }
 }
 
+
+async function moderateSubmissions(request, env, headers, url, submissionId = null) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+  let moderator;
+  try {
+    moderator = await env.DB.prepare(
+      "SELECT id, role FROM users WHERE auth_subject = ? AND status = 'active' AND role IN ('moderator', 'admin')"
+    ).bind(identity.subject).first();
+  } catch (error) {
+    console.error("Moderator identity lookup failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+  if (!moderator) return jsonError("moderator_required", 403, headers);
+
+  if (!submissionId && request.method === "GET") {
+    try {
+      const result = await env.DB.prepare(
+        `SELECT s.id, s.challenge_id, c.title AS challenge_title,
+                u.pseudonym AS participant, s.status, s.submitted_at
+         FROM challenge_submissions s
+         JOIN challenges c ON c.id = s.challenge_id
+         JOIN users u ON u.id = s.user_id
+         WHERE s.status = 'submitted'
+         ORDER BY s.submitted_at ASC LIMIT 50`
+      ).all();
+      return Response.json({ ok: true, items: result.results || [] }, { headers });
+    } catch (error) {
+      console.error("Moderation queue lookup failed");
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
+
+  if (submissionId && request.method === "POST") {
+    if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) {
+      return jsonError("content_type_required", 415, headers);
+    }
+    const raw = await request.text();
+    if (raw.length > 1024) return jsonError("payload_too_large", 413, headers);
+    let data;
+    try { data = JSON.parse(raw); } catch { return jsonError("invalid_json", 400, headers); }
+    if (!["approved", "rejected"].includes(data.status)) {
+      return jsonError("invalid_review_status", 400, headers);
+    }
+    const now = new Date().toISOString();
+    try {
+      const batch = await env.DB.batch([
+        env.DB.prepare(
+          `UPDATE challenge_submissions
+           SET status = ?, awarded_points = CASE WHEN ? = 'approved'
+             THEN (SELECT points FROM challenges WHERE challenges.id = challenge_submissions.challenge_id)
+             ELSE 0 END,
+             reviewed_by = ?, reviewed_at = ?
+           WHERE id = ? AND status = 'submitted'`
+        ).bind(data.status, data.status, moderator.id, now, submissionId),
+        env.DB.prepare(
+          `INSERT INTO points_ledger (id, user_id, amount, reason, reference_id)
+           SELECT ?, s.user_id, c.points, 'challenge_approved', s.id
+           FROM challenge_submissions s
+           JOIN challenges c ON c.id = s.challenge_id
+           WHERE s.id = ? AND s.status = 'approved'
+             AND s.reviewed_by = ? AND s.reviewed_at = ?
+             AND NOT EXISTS (
+               SELECT 1 FROM points_ledger p
+               WHERE p.reason = 'challenge_approved' AND p.reference_id = s.id
+             ) AND c.points > 0`
+        ).bind(crypto.randomUUID(), submissionId, moderator.id, now)
+      ]);
+      if (Number(batch[0]?.meta?.changes || 0) !== 1) {
+        return jsonError("submission_already_reviewed_or_missing", 409, headers);
+      }
+      return Response.json({
+        ok: true, submission: { id: submissionId, status: data.status,
+          awarded_points: data.status === "approved" ? "challenge_points" : 0 }
+      }, { headers });
+    } catch (error) {
+      console.error("Submission moderation failed");
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
+  return jsonError("method_not_allowed", 405, {
+    ...headers, Allow: submissionId ? "POST, OPTIONS" : "GET, OPTIONS"
+  });
+}
+
 async function fingerprint(request, env) {
   if (!env.FEEDBACK_HASH_SECRET) return null;
   const ip = request.headers.get("CF-Connecting-IP");
@@ -462,6 +551,9 @@ export default {
       }
       return Response.json({ok:true,authenticated:true,subject:identity.subject},{headers});
     }
+    if(url.pathname==="/v1/moderation/submissions") return moderateSubmissions(request,env,headers,url);
+    const reviewMatch=url.pathname.match(/^\/v1\/moderation\/submissions\/([0-9a-f-]{36})\/review$/i);
+    if(reviewMatch) return moderateSubmissions(request,env,headers,url,reviewMatch[1]);
     if(url.pathname==="/v1/me/submissions") return myChallengeSubmissions(request,env,headers);
     if(url.pathname==="/v1/leaderboard"){
       if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
