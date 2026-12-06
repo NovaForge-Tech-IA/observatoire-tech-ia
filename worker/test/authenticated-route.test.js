@@ -627,27 +627,23 @@ test("only moderators can approve a proposal and approval creates a public chall
     const statements = [];
     const database = {
       prepare(sql) {
-        return { sql, values: [], bind(...values) { return { sql, values }; } };
+        return {
+          sql,
+          bind(...values) {
+            return {
+              sql, values,
+              async first() {
+                assert.match(sql, /role IN \('moderator', 'admin'\)/);
+                return { id: "moderator-1", role: "moderator" };
+              }
+            };
+          }
+        };
       },
       async batch(queries) {
         statements.push(...queries);
         return [{ meta: { changes: 1 } }, { meta: { changes: 1 } }];
       }
-    };
-    database.prepare = (sql => {
-      const original = database.prepare.bind(database);
-      return original(sql);
-    })(database.prepare);
-    const wrappedPrepare = database.prepare;
-    database.prepare = sql => {
-      const q = wrappedPrepare(sql);
-      return { ...q, bind(...values) { return {
-        sql, values,
-        async first() {
-          assert.match(sql, /role IN \('moderator', 'admin'\)/);
-          return { id: "moderator-1", role: "moderator" };
-        }
-      }; } };
     };
     const proposalId = "123e4567-e89b-42d3-a456-426614174000";
     const response = await worker.fetch(new Request(
