@@ -75,6 +75,15 @@
 <label for="club-member-limit">Nombre maximum de membres</label><input id="club-member-limit" name="member_limit" type="number" min="2" max="50" value="20" required>
 <button type="submit">Créer le club</button><p id="club-create-status" role="status" aria-live="polite"></p>
 </form>
+<form id="challenge-proposal-form" class="zy-club-form" hidden>
+<h3>Proposer un défi collectif</h3>
+<p class="zy-muted">Ta proposition sera examinée par un modérateur. Elle ne sera pas publiée avant son approbation.</p>
+<label for="proposal-title">Titre (5 à 70 caractères)</label><input id="proposal-title" maxlength="70" minlength="5" required>
+<label for="proposal-description">Description (30 à 600 caractères)</label><textarea id="proposal-description" maxlength="600" minlength="30" rows="4" required></textarea>
+<label for="proposal-theme">Thème (lettres minuscules, chiffres et tirets)</label><input id="proposal-theme" pattern="[a-z0-9-]{2,24}" maxlength="24" required>
+<label for="proposal-difficulty">Difficulté</label><select id="proposal-difficulty" required><option value="beginner">Débutant</option><option value="intermediate">Intermédiaire</option><option value="advanced">Avancé</option></select>
+<button type="submit">Envoyer la proposition</button><p id="proposal-status" role="status" aria-live="polite"></p>
+</form>
 </section>
 <section class="zy-club-list" aria-labelledby="clubs-list-title">
 <div class="zy-section-heading"><div><p class="zy-eyebrow">COMMUNAUTÉ</p><h2 id="clubs-list-title">Clubs publics</h2></div><a class="zy-account-link" href="./compte.html">Compte Zyveriq</a></div>
