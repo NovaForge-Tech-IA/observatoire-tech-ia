@@ -514,8 +514,9 @@ async function inspectPage(browser, route, viewport) {
       );
       if (!challengeSubmitted) fail("Défis : la participation n'a pas été envoyée à l'API.");
       if (!challengeClubAttributed) fail("Club choice was not sent with the submission.");
-      if (await challengePage.locator("#challenge-history-items").textContent().then(value => !value.includes("En attente de validation"))) {
-        fail("Défis : l'historique privé ne montre pas l'état de la participation.");
+      const historyText = await challengePage.locator("#challenge-history-items").textContent();
+      if (!historyText.includes("En attente de validation")) {
+        fail("Défis : l'historique privé ne montre pas l'état de la participation. Contenu reçu : " + JSON.stringify(historyText));
       }
     }
     await challengePage.close();
