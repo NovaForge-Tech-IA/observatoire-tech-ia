@@ -312,6 +312,90 @@ async function myChallengeSubmissions(request, env, headers) {
   }
 }
 
+const MEMBER_DIVISIONS = [
+  { key: "bronze", name: "Bronze", min_points: 0 },
+  { key: "argent", name: "Argent", min_points: 40 },
+  { key: "or", name: "Or", min_points: 90 },
+  { key: "diamant", name: "Diamant", min_points: 140 },
+  { key: "maitre", name: "Maître", min_points: 200 }
+];
+
+async function memberProgress(request, env, headers) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+  if (request.method !== "GET") {
+    return jsonError("method_not_allowed", 405, { ...headers, Allow: "GET, OPTIONS" });
+  }
+  try {
+    const result = await env.DB.prepare(
+      `WITH scores AS (
+         SELECT u.id, u.pseudonym, u.pseudonym_normalized,
+                COALESCE(SUM(p.amount), 0) AS points
+         FROM users u
+         LEFT JOIN points_ledger p ON p.user_id = u.id
+         WHERE u.status = 'active'
+         GROUP BY u.id, u.pseudonym, u.pseudonym_normalized
+       )
+       SELECT mine.pseudonym, mine.points,
+              (SELECT COUNT(*) + 1 FROM scores other
+               WHERE other.points > mine.points
+                  OR (other.points = mine.points
+                      AND other.pseudonym_normalized < mine.pseudonym_normalized)) AS rank,
+              (SELECT COUNT(*) FROM challenge_submissions s
+               WHERE s.user_id = mine.id AND s.status = 'approved') AS approved_count,
+              (SELECT COUNT(*) FROM challenge_submissions s
+               WHERE s.user_id = mine.id AND s.status = 'submitted') AS pending_count,
+              (SELECT COUNT(*) FROM challenge_submissions s
+               WHERE s.user_id = mine.id AND s.status = 'rejected') AS rejected_count,
+              (SELECT COUNT(*) FROM challenge_submissions s
+               WHERE s.user_id = mine.id) AS total_submissions
+       FROM scores mine
+       WHERE mine.id = (
+         SELECT id FROM users WHERE auth_subject = ? AND status = 'active'
+       )`
+    ).bind(identity.subject).first();
+    if (!result) return jsonError("profile_required", 403, headers);
+
+    const points = Math.max(0, Number(result.points || 0));
+    let divisionIndex = 0;
+    for (let index = 1; index < MEMBER_DIVISIONS.length; index += 1) {
+      if (points >= MEMBER_DIVISIONS[index].min_points) divisionIndex = index;
+    }
+    const division = MEMBER_DIVISIONS[divisionIndex];
+    const nextDivision = MEMBER_DIVISIONS[divisionIndex + 1] || null;
+    const pointsToNext = nextDivision ? Math.max(0, nextDivision.min_points - points) : 0;
+    const progressPercent = nextDivision
+      ? Math.min(100, Math.max(0, Math.round(
+          ((points - division.min_points) / (nextDivision.min_points - division.min_points)) * 100
+        )))
+      : 100;
+
+    return Response.json({
+      ok: true,
+      progress: {
+        pseudonym: result.pseudonym,
+        points,
+        rank: Number(result.rank || 1),
+        approved_count: Number(result.approved_count || 0),
+        pending_count: Number(result.pending_count || 0),
+        rejected_count: Number(result.rejected_count || 0),
+        total_submissions: Number(result.total_submissions || 0),
+        division,
+        next_division: nextDivision,
+        points_to_next: pointsToNext,
+        progress_percent: progressPercent
+      }
+    }, { headers });
+  } catch (error) {
+    console.error("Member progress lookup failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
 async function leaderboard(url, env, headers) {
   const rawLimit = url.searchParams.get("limit");
   const limit = rawLimit === null ? 20 : Number(rawLimit);
@@ -529,6 +613,7 @@ export default {
     if(url.pathname==="/v1/moderation/submissions") return moderateSubmissions(request,env,headers,url);
     const reviewMatch=url.pathname.match(/^\/v1\/moderation\/submissions\/([0-9a-f-]{36})\/review$/i);
     if(reviewMatch) return moderateSubmissions(request,env,headers,url,reviewMatch[1]);
+    if(url.pathname==="/v1/me/progress") return memberProgress(request,env,headers);
     if(url.pathname==="/v1/me/submissions") return myChallengeSubmissions(request,env,headers);
     if(url.pathname==="/v1/leaderboard"){
       if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
