@@ -130,14 +130,18 @@ async function clubs(request, env, headers, url) {
     try {
       const result = await env.DB.prepare(
         `SELECT c.id, c.name, c.description, c.theme, c.member_limit, c.created_at,
-                COUNT(m.user_id) AS member_count
-         FROM clubs c LEFT JOIN club_members m ON m.club_id = c.id
+                COUNT(DISTINCT m.user_id) AS member_count,
+                COALESCE(SUM(p.amount), 0) AS collective_points
+         FROM clubs c
+         LEFT JOIN club_members m ON m.club_id = c.id
+         LEFT JOIN points_ledger p ON p.user_id = m.user_id
          WHERE c.visibility = 'public' AND c.status = 'active'
          GROUP BY c.id ORDER BY member_count DESC, c.created_at DESC LIMIT ?`
       ).bind(limit).all();
       const items = (result.results || []).map(row => ({
         id: row.id, name: row.name, description: row.description, theme: row.theme,
         member_limit: row.member_limit, member_count: Number(row.member_count || 0),
+        collective_points: Math.max(0, Number(row.collective_points || 0)),
         created_at: row.created_at
       }));
       return Response.json({ ok: true, count: items.length, items }, { headers });
