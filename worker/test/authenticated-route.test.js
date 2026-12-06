@@ -91,3 +91,138 @@ test("validly shaped token fails closed when the JWKS endpoint is unavailable", 
     globalThis.fetch = originalFetch;
   }
 });
+
+
+async function withVerifiedIdentity(run) {
+  const { token, jwk } = await signedToken();
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async (url) => {
+    assert.equal(String(url), JWKS_URL);
+    return Response.json({ keys: [jwk] });
+  };
+  try {
+    return await run(token);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+}
+
+function authenticatedEnv(database) {
+  return {
+    AUTH_ISSUER: ISSUER,
+    AUTH_AUDIENCE: AUDIENCE,
+    AUTH_JWKS_URL: JWKS_URL,
+    DB: database
+  };
+}
+
+test("authenticated profile owner can create a club and is added as owner", async () => {
+  await withVerifiedIdentity(async token => {
+    const statements = [];
+    const database = {
+      prepare(sql) {
+        return {
+          bind(...values) {
+            return {
+              async first() {
+                assert.match(sql, /SELECT id FROM users WHERE auth_subject = \? AND status = 'active'/);
+                assert.deepEqual(values, ["auth0|test-user-1"]);
+                return { id: "user-1" };
+              }
+            };
+          }
+        };
+      },
+      async batch(queries) {
+        for (const query of queries) statements.push(query);
+        return [{ meta: { changes: 1 } }, { meta: { changes: 1 } }];
+      }
+    };
+    const response = await worker.fetch(new Request("https://api.example.test/v1/clubs", {
+      method: "POST",
+      headers: { Authorization: "Bearer " + token, "Content-Type": "application/json", Origin: ORIGIN },
+      body: JSON.stringify({ name: "Atelier IA", description: "Créer ensemble", theme: "ai", member_limit: 12 })
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 201);
+    const body = await response.json();
+    assert.equal(body.ok, true);
+    assert.equal(body.club.name, "Atelier IA");
+    assert.equal(body.club.member_count, 1);
+    assert.equal(statements.length, 2);
+    assert.match(statements[0].sql, /INSERT INTO clubs/);
+    assert.deepEqual(statements[0].values.slice(1), ["user-1", "Atelier IA", "Créer ensemble", "ai", 12]);
+    assert.match(statements[1].sql, /INSERT INTO club_members/);
+    assert.deepEqual(statements[1].values.slice(1), ["user-1"]);
+  });
+});
+
+test("authenticated member can join an open public club within its capacity", async () => {
+  await withVerifiedIdentity(async token => {
+    const calls = [];
+    const database = {
+      prepare(sql) {
+        return {
+          bind(...values) {
+            calls.push({ sql, values });
+            return {
+              async first() {
+                if (sql.includes("FROM users")) return { id: "user-2" };
+                if (sql.includes("FROM clubs")) return {
+                  id: "123e4567-e89b-42d3-a456-426614174000",
+                  visibility: "public", join_policy: "open", member_limit: 10, status: "active"
+                };
+                if (sql.includes("FROM club_members")) return null;
+                throw new Error("Unexpected query");
+              },
+              async run() {
+                return { meta: { changes: 1 } };
+              }
+            };
+          }
+        };
+      }
+    };
+    const clubId = "123e4567-e89b-42d3-a456-426614174000";
+    const response = await worker.fetch(new Request("https://api.example.test/v1/clubs/" + clubId + "/join", {
+      method: "POST", headers: { Authorization: "Bearer " + token, Origin: ORIGIN }
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 201);
+    assert.deepEqual(await response.json(), { ok: true, joined: true, club_id: clubId });
+    const insert = calls.at(-1);
+    assert.match(insert.sql, /SELECT \?, \?, 'member'/);
+    assert.match(insert.sql, /COUNT\(\*\)/);
+    assert.match(insert.sql, /member_limit/);
+    assert.deepEqual(insert.values, [clubId, "user-2", clubId, clubId]);
+  });
+});
+
+test("authenticated member cannot join a full club", async () => {
+  await withVerifiedIdentity(async token => {
+    const database = {
+      prepare(sql) {
+        return {
+          bind() {
+            return {
+              async first() {
+                if (sql.includes("FROM users")) return { id: "user-2" };
+                if (sql.includes("FROM clubs")) return {
+                  id: "123e4567-e89b-42d3-a456-426614174000",
+                  visibility: "public", join_policy: "open", member_limit: 2, status: "active"
+                };
+                if (sql.includes("FROM club_members")) return null;
+                throw new Error("Unexpected query");
+              },
+              async run() { return { meta: { changes: 0 } }; }
+            };
+          }
+        };
+      }
+    };
+    const response = await worker.fetch(new Request(
+      "https://api.example.test/v1/clubs/123e4567-e89b-42d3-a456-426614174000/join",
+      { method: "POST", headers: { Authorization: "Bearer " + token } }
+    ), authenticatedEnv(database));
+    assert.equal(response.status, 409);
+    assert.deepEqual(await response.json(), { ok: false, error: "club_full_or_unavailable" });
+  });
+});
