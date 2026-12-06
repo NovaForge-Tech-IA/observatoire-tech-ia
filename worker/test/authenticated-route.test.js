@@ -258,6 +258,94 @@ test("regular members cannot read the moderation queue", async () => {
   });
 });
 
+
+test("members can list only their own active clubs for challenge attribution", async () => {
+  await withVerifiedIdentity(async token => {
+    const database = {
+      prepare(sql) {
+        return { sql, bind(...values) { return {
+          sql, values,
+          async first() {
+            if (sql.includes("SELECT id FROM users")) return { id: "member-1" };
+            throw new Error("Unexpected first query");
+          },
+          async all() {
+            assert.match(sql, /FROM club_members m JOIN clubs c/);
+            assert.deepEqual(values, ["member-1"]);
+            return { results: [{ id: "club-1", name: "Atelier IA" }] };
+          }
+        }; } };
+      }
+    };
+    const response = await worker.fetch(new Request("https://api.example.test/v1/me/clubs", {
+      headers: { Authorization: "Bearer " + token }
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 200);
+    assert.deepEqual(await response.json(), { ok: true, items: [{ id: "club-1", name: "Atelier IA" }] });
+  });
+});
+
+test("challenge submissions verify club membership and store one selected club", async () => {
+  await withVerifiedIdentity(async token => {
+    const statements = [];
+    const clubId = "123e4567-e89b-42d3-a456-426614174000";
+    const database = {
+      prepare(sql) {
+        return { sql, bind(...values) { return {
+          sql, values,
+          async first() {
+            if (sql.includes("SELECT id FROM users")) return { id: "member-1" };
+            if (sql.includes("SELECT m.club_id FROM club_members")) {
+              assert.deepEqual(values, [clubId, "member-1"]);
+              return { club_id: clubId };
+            }
+            if (sql.includes("SELECT id FROM challenges")) return { id: "challenge-1" };
+            throw new Error("Unexpected first query: " + sql);
+          },
+          async run() { statements.push({ sql, values }); return { meta: { changes: 1 } }; }
+        }; } };
+      }
+    };
+    const response = await worker.fetch(new Request("https://api.example.test/v1/challenges/challenge-1/submissions", {
+      method: "POST",
+      headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
+      body: JSON.stringify({ text: "Voici une participation suffisamment détaillée pour le test.", club_id: clubId })
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 201);
+    assert.equal(statements.length, 1);
+    assert.match(statements[0].sql, /submission_text, club_id, status/);
+    assert.equal(statements[0].values[4], clubId);
+    assert.equal((await response.json()).submission.club_id, clubId);
+  });
+});
+
+test("challenge submissions reject a club when the participant is not a member", async () => {
+  await withVerifiedIdentity(async token => {
+    let insertCalled = false;
+    const database = {
+      prepare(sql) {
+        return { sql, bind(...values) { return {
+          sql, values,
+          async first() {
+            if (sql.includes("SELECT id FROM users")) return { id: "member-1" };
+            if (sql.includes("SELECT m.club_id FROM club_members")) return null;
+            throw new Error("The challenge lookup must not run for a non-member.");
+          },
+          async run() { insertCalled = true; return { meta: { changes: 1 } }; }
+        }; } };
+      }
+    };
+    const response = await worker.fetch(new Request("https://api.example.test/v1/challenges/challenge-1/submissions", {
+      method: "POST",
+      headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
+      body: JSON.stringify({ text: "Voici une participation suffisamment détaillée pour le test.", club_id: "123e4567-e89b-42d3-a456-426614174000" })
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 403);
+    assert.deepEqual(await response.json(), { ok: false, error: "club_membership_required" });
+    assert.equal(insertCalled, false);
+  });
+});
+
 test("moderators can approve a submission and award challenge points exactly once", async () => {
   await withVerifiedIdentity(async token => {
     const statements = [];
@@ -286,7 +374,7 @@ test("moderators can approve a submission and award challenge points exactly onc
       },
       async batch(queries) {
         statements.push(...queries);
-        return [{ meta: { changes: 1 } }, { meta: { changes: 1 } }];
+        return [{ meta: { changes: 1 } }, { meta: { changes: 1 } }, { meta: { changes: 1 } }];
       }
     };
     const response = await worker.fetch(new Request(
@@ -322,6 +410,8 @@ test("moderators can approve a submission and award challenge points exactly onc
       "moderator-1",
       statements[0].values[3]
     ]);
+    assert.match(statements[2].sql, /INSERT INTO club_points_ledger/);
+    assert.match(statements[2].sql, /s\\.club_id IS NOT NULL/);
     assert.match(statements[2].sql, /INSERT INTO club_points_ledger/);
     assert.match(statements[2].sql, /s\\.club_id IS NOT NULL/);
   });
