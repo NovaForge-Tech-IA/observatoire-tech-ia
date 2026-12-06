@@ -240,6 +240,29 @@ async function joinClub(request, env, headers, clubId) {
 }
 
 
+async function myClubs(request, env, headers) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+  if (request.method !== "GET") return jsonError("method_not_allowed", 405, { ...headers, Allow: "GET, OPTIONS" });
+  try {
+    const user = await env.DB.prepare("SELECT id FROM users WHERE auth_subject = ? AND status = 'active'").bind(identity.subject).first();
+    if (!user) return jsonError("profile_required", 403, headers);
+    const result = await env.DB.prepare(
+      `SELECT c.id, c.name FROM club_members m JOIN clubs c ON c.id = m.club_id
+       WHERE m.user_id = ? AND c.status = 'active'
+       ORDER BY c.name COLLATE NOCASE ASC LIMIT 50`
+    ).bind(user.id).all();
+    return Response.json({ ok: true, items: result.results || [] }, { headers });
+  } catch (error) {
+    console.error("Member club list failed");
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
 async function submitChallenge(request, env, headers, challengeId) {
   const identity = await verifyBearerToken(request, env);
   if (!identity.ok) {
@@ -258,8 +281,11 @@ async function submitChallenge(request, env, headers, challengeId) {
   let data;
   try { data = JSON.parse(raw); } catch { return jsonError("invalid_json", 400, headers); }
   const submissionText = typeof data.text === "string" ? data.text.normalize("NFC").trim() : "";
+  const clubId = data.club_id === undefined || data.club_id === null || data.club_id === ""
+    ? null : (typeof data.club_id === "string" ? data.club_id.trim() : "");
   if (submissionText.length < 30 || submissionText.length > 5000 ||
-      /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(submissionText)) {
+      /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(submissionText) ||
+      (clubId !== null && !/^[0-9a-f-]{36}$/i.test(clubId))) {
     return jsonError("invalid_submission", 400, headers);
   }
   try {
@@ -267,18 +293,23 @@ async function submitChallenge(request, env, headers, challengeId) {
       "SELECT id FROM users WHERE auth_subject = ? AND status = 'active'"
     ).bind(identity.subject).first();
     if (!user) return jsonError("profile_required", 403, headers);
-
+    if (clubId) {
+      const membership = await env.DB.prepare(
+        `SELECT m.club_id FROM club_members m JOIN clubs c ON c.id = m.club_id
+         WHERE m.club_id = ? AND m.user_id = ? AND c.status = 'active'`
+      ).bind(clubId, user.id).first();
+      if (!membership) return jsonError("club_membership_required", 403, headers);
+    }
     const now = new Date().toISOString();
     const challenge = await env.DB.prepare(
       "SELECT id FROM challenges WHERE id = ? AND status = 'open' AND starts_at <= ? AND ends_at >= ?"
     ).bind(challengeId, now, now).first();
     if (!challenge) return jsonError("challenge_not_open", 404, headers);
-
     const id = crypto.randomUUID();
     await env.DB.prepare(
-      "INSERT INTO challenge_submissions (id, challenge_id, user_id, submission_text, status) VALUES (?, ?, ?, ?, 'submitted')"
-    ).bind(id, challengeId, user.id, submissionText).run();
-    return Response.json({ ok: true, submission: { id, challenge_id: challengeId, status: "submitted" } }, { status: 201, headers });
+      "INSERT INTO challenge_submissions (id, challenge_id, user_id, submission_text, club_id, status) VALUES (?, ?, ?, ?, ?, 'submitted')"
+    ).bind(id, challengeId, user.id, submissionText, clubId).run();
+    return Response.json({ ok: true, submission: { id, challenge_id: challengeId, club_id: clubId, status: "submitted" } }, { status: 201, headers });
   } catch (error) {
     if (/UNIQUE constraint failed: challenge_submissions\.challenge_id, challenge_submissions\.user_id/i.test(String(error?.message || ""))) {
       return jsonError("already_submitted", 409, headers);
@@ -498,6 +529,14 @@ async function moderateSubmissions(request, env, headers, url, submissionId = nu
                SELECT 1 FROM points_ledger p
                WHERE p.reason = 'challenge_approved' AND p.reference_id = s.id
              ) AND c.points > 0`
+        ).bind(crypto.randomUUID(), submissionId, moderator.id, now),
+        env.DB.prepare(
+          `INSERT INTO club_points_ledger (id, club_id, user_id, amount, reason, reference_id)
+           SELECT ?, s.club_id, s.user_id, c.points, 'challenge_approved', s.id
+           FROM challenge_submissions s
+           JOIN challenges c ON c.id = s.challenge_id
+           WHERE s.id = ? AND s.status = 'approved' AND s.club_id IS NOT NULL
+             AND s.reviewed_by = ? AND s.reviewed_at = ? AND c.points > 0`
         ).bind(crypto.randomUUID(), submissionId, moderator.id, now)
       ]);
       if (Number(batch[0]?.meta?.changes || 0) !== 1) {
@@ -731,6 +770,7 @@ export default {
     if(reviewMatch) return moderateSubmissions(request,env,headers,url,reviewMatch[1]);
     if(url.pathname==="/v1/me/progress") return memberProgress(request,env,headers);
     if(url.pathname==="/v1/me/submissions") return myChallengeSubmissions(request,env,headers);
+    if(url.pathname==="/v1/me/clubs") return myClubs(request,env,headers);
     if(url.pathname==="/v1/leaderboard"){
       if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
       return leaderboard(url,env,headers);
