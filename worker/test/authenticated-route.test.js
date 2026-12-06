@@ -139,7 +139,7 @@ test("authenticated profile owner can create a club and is added as owner", asyn
       },
       async batch(queries) {
         for (const query of queries) statements.push(query);
-        return [{ meta: { changes: 1 } }, { meta: { changes: 1 } }];
+        return [{ meta: { changes: 1 } }, { meta: { changes: 1 } }, { meta: { changes: 1 } }];
       }
     };
     const response = await worker.fetch(new Request("https://api.example.test/v1/clubs", {
@@ -322,6 +322,8 @@ test("moderators can approve a submission and award challenge points exactly onc
       "moderator-1",
       statements[0].values[3]
     ]);
+    assert.match(statements[2].sql, /INSERT INTO club_points_ledger/);
+    assert.match(statements[2].sql, /s\\.club_id IS NOT NULL/);
   });
 });
 
@@ -347,7 +349,7 @@ test("rejecting a submission records zero awarded points and never grants ledger
       },
       async batch(queries) {
         statements.push(...queries);
-        return [{ meta: { changes: 1 } }, { meta: { changes: 0 } }];
+        return [{ meta: { changes: 1 } }, { meta: { changes: 0 } }, { meta: { changes: 0 } }];
       }
     };
     const response = await worker.fetch(new Request(
@@ -367,8 +369,9 @@ test("rejecting a submission records zero awarded points and never grants ledger
         awarded_points: 0
       }
     });
-    assert.equal(statements.length, 2);
+    assert.equal(statements.length, 3);
     assert.deepEqual(statements[0].values.slice(0, 2), ["rejected", "rejected"]);
+    assert.match(statements[2].sql, /s\\.club_id IS NOT NULL/);
     assert.match(statements[1].sql, /s\.status = 'approved'/);
     assert.match(statements[1].sql, /NOT EXISTS/);
   });
@@ -395,8 +398,8 @@ test("a previously reviewed submission cannot be reviewed or awarded twice", asy
         };
       },
       async batch(queries) {
-        assert.equal(queries.length, 2);
-        return [{ meta: { changes: 0 } }, { meta: { changes: 0 } }];
+        assert.equal(queries.length, 3);
+        return [{ meta: { changes: 0 } }, { meta: { changes: 0 } }, { meta: { changes: 0 } }];
       }
     };
     const response = await worker.fetch(new Request(
@@ -633,7 +636,7 @@ test("a proposal already reviewed cannot be published again", async () => {
             return {
               sql, values,
               async first() {
-                assert.match(sql, /role IN \\('moderator', 'admin'\\)/);
+                assert.ok(sql.includes("role IN ('moderator', 'admin')"));
                 return { id: "moderator-1", role: "moderator" };
               }
             };
