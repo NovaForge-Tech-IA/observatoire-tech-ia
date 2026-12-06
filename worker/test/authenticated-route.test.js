@@ -622,6 +622,49 @@ test("challenge proposals reject invalid fields before touching the database", a
   });
 });
 
+test("a proposal already reviewed cannot be published again", async () => {
+  await withVerifiedIdentity(async token => {
+    let statements = [];
+    const database = {
+      prepare(sql) {
+        return {
+          sql,
+          bind(...values) {
+            return {
+              sql, values,
+              async first() {
+                assert.match(sql, /role IN \\('moderator', 'admin'\\)/);
+                return { id: "moderator-1", role: "moderator" };
+              }
+            };
+          }
+        };
+      },
+      async batch(queries) {
+        statements = queries;
+        // The pending -> approved transition has already happened on an earlier request.
+        return [{ meta: { changes: 0 } }, { meta: { changes: 0 } }];
+      }
+    };
+    const proposalId = "123e4567-e89b-42d3-a456-426614174000";
+    const response = await worker.fetch(new Request(
+      "https://api.example.test/v1/moderation/challenge-proposals/" + proposalId + "/review",
+      {
+        method: "POST",
+        headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
+        body: JSON.stringify({ status: "approved" })
+      }
+    ), authenticatedEnv(database));
+    assert.equal(response.status, 409);
+    assert.deepEqual(await response.json(), {
+      ok: false, error: "proposal_already_reviewed_or_missing"
+    });
+    assert.equal(statements.length, 2);
+    assert.match(statements[1].sql, /published_challenge_id = \\?/);
+    assert.equal(statements[1].values[4], statements[1].values[0]);
+  });
+});
+
 test("only moderators can approve a proposal and approval creates a public challenge", async () => {
   await withVerifiedIdentity(async token => {
     const statements = [];
