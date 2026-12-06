@@ -412,8 +412,6 @@ test("moderators can approve a submission and award challenge points exactly onc
     ]);
     assert.match(statements[2].sql, /INSERT INTO club_points_ledger/);
     assert.match(statements[2].sql, /s\\.club_id IS NOT NULL/);
-    assert.match(statements[2].sql, /INSERT INTO club_points_ledger/);
-    assert.match(statements[2].sql, /s\\.club_id IS NOT NULL/);
   });
 });
 
