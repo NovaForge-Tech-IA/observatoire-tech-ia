@@ -526,3 +526,41 @@ test("member progress is private and requires an existing active profile", async
   });
 });
 
+test("public leaderboard returns ordered pseudonyms and points without private account fields", async () => {
+  let query = "";
+  const database = {
+    prepare(sql) {
+      query = sql;
+      return {
+        bind(limit) {
+          assert.equal(limit, 20);
+          return {
+            async all() {
+              return { results: [
+                { pseudonym: "Nova", points: 95, email: "private@example.test", auth_subject: "private-subject" },
+                { pseudonym: "Pixel", points: 40, email: "hidden@example.test", auth_subject: "hidden-subject" }
+              ] };
+            }
+          };
+        }
+      };
+    }
+  };
+  const response = await worker.fetch(new Request("https://api.example.test/v1/leaderboard?limit=20", {
+    headers: { Origin: ORIGIN }
+  }), { DB: database });
+  assert.equal(response.status, 200);
+  assert.match(query, /LEFT JOIN points_ledger/);
+  assert.match(query, /ORDER BY points DESC, u\.pseudonym_normalized ASC/);
+  const body = await response.json();
+  assert.deepEqual(body, {
+    ok: true,
+    count: 2,
+    items: [
+      { rank: 1, pseudonym: "Nova", points: 95 },
+      { rank: 2, pseudonym: "Pixel", points: 40 }
+    ]
+  });
+  assert.equal(response.headers.get("Cache-Control"), "no-store");
+});
+
