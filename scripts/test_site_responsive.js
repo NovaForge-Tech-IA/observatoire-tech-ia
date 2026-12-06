@@ -81,6 +81,9 @@ async function inspectPage(browser, route, viewport) {
         !(await page.locator("#clubs-signup").isDisabled())) {
       fail("Clubs : les actions Auth0 doivent rester désactivées tant que la configuration publique est vide.");
     }
+    if (!(await page.locator("#member-progress-section").isHidden())) {
+      fail("Progression : les statistiques personnelles ne doivent pas être visibles sans connexion.");
+    }
     if (await page.locator("#zy-club-grid a.zy-club-join").count() !== 1) {
       fail("Clubs : un visiteur doit recevoir un lien de connexion pour rejoindre un club.");
     }
@@ -113,6 +116,16 @@ async function inspectPage(browser, route, viewport) {
     await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/leaderboard?limit=20", route => route.fulfill({
       status: 200, contentType: "application/json", body: JSON.stringify({ok:true,count:0,items:[]})
     }));
+    await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/me/progress", route => route.fulfill({
+      status: 200, contentType: "application/json",
+      body: JSON.stringify({ok:true,progress:{
+        pseudonym:"NovaTest",points:55,rank:4,approved_count:2,pending_count:1,
+        rejected_count:1,total_submissions:4,
+        division:{key:"argent",name:"Argent",min_points:40},
+        next_division:{key:"or",name:"Or",min_points:90},
+        points_to_next:35,progress_percent:30
+      }})
+    }));
     await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/clubs", async route => {
       if (route.request().method() !== "POST") return route.continue();
       const payload = route.request().postDataJSON();
@@ -136,6 +149,23 @@ async function inspectPage(browser, route, viewport) {
         !document.querySelector("#club-create-form")?.hidden &&
         document.querySelector("#zy-club-grid .zy-club-card button.zy-club-join")
       );
+      await authPage.waitForFunction(() =>
+        !document.querySelector("#member-progress-section")?.hidden &&
+        document.querySelector("#member-progress-division")?.textContent === "Argent"
+      );
+      if (await authPage.locator("#member-progress-points").textContent() !== "55 pts" ||
+          await authPage.locator("#member-progress-rank").textContent() !== "#4" ||
+          await authPage.locator("#member-progress-approved").textContent() !== "2" ||
+          await authPage.locator("#member-progress-pending").textContent() !== "1" ||
+          await authPage.locator("#member-progress-percent").textContent() !== "30 %") {
+        fail("Progression : les points, le rang ou les compteurs personnels sont incorrects.");
+      }
+      if (!(await authPage.locator('.zy-division-card[data-rank="argent"]').evaluate(el => el.classList.contains("is-current")))) {
+        fail("Progression : la division actuelle n'est pas mise en évidence.");
+      }
+      if (!(await authPage.locator("#member-progress-next").textContent()).includes("35 points")) {
+        fail("Progression : le nombre de points restant avant la division suivante est incorrect.");
+      }
       await authPage.locator("#club-name").fill("Club créé test");
       await authPage.locator("#club-description").fill("Création vérifiée par le test navigateur.");
       await authPage.locator("#club-theme").fill("ai");
