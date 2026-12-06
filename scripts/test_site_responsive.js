@@ -6,7 +6,7 @@
 const { chromium } = require("playwright");
 
 const BASE = process.env.SITE_BASE_URL || "http://127.0.0.1:4173";
-const PAGES = ["/site/index.html", "/site/documentaire-test.html", "/site/methode.html", "/site/atelier.html", "/site/compte.html", "/site/clubs.html"];
+const PAGES = ["/site/index.html", "/site/documentaire-test.html", "/site/methode.html", "/site/atelier.html", "/site/compte.html", "/site/clubs.html", "/site/moderation.html"];
 const failures = [];
 
 function fail(message) { failures.push(message); }
@@ -151,7 +151,7 @@ async function inspectPage(browser, route, viewport) {
     await authPage.close();
   }
 
-  if (route === "/site/compte.html" || route === "/site/clubs.html") {
+  if (route === "/site/compte.html" || route === "/site/clubs.html" || route === "/site/moderation.html") {
     // Le test navigateur ne dépend ni du CDN Auth0 ni d'un vrai tenant.
     await page.route("https://cdn.auth0.com/**", route => route.fulfill({
       status: 200,
@@ -191,6 +191,20 @@ async function inspectPage(browser, route, viewport) {
       layout.document + "px de contenu). Éléments : " + JSON.stringify(layout.offenders));
   }
   if (!layout.title.trim()) fail(route + " : titre de page absent.");
+
+  if (route === "/site/moderation.html") {
+    if (await page.locator("#moderation-login").count() !== 1 ||
+        !(await page.locator("#moderation-login").isDisabled())) {
+      fail("Modération : la connexion doit rester désactivée tant qu'Auth0 n'est pas configuré.");
+    }
+    if (!(await page.locator("#moderation-queue-section").isHidden())) {
+      fail("Modération : la file privée doit rester masquée sans authentification.");
+    }
+    const moderationStatus = await page.locator("#moderation-auth-status").textContent();
+    if (!moderationStatus.includes("pas encore configurée")) {
+      fail("Modération : l'état de configuration de l'authentification n'est pas expliqué.");
+    }
+  }
 
   if (route === "/site/compte.html") {
     if (await page.locator("#auth-login").count() !== 1 ||
