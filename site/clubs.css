@@ -27,3 +27,19 @@ body{margin:0;background:#f3f3ec;color:var(--club-ink)}
 @media(max-width:620px){.zy-page{margin-top:28px}.zy-division-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.zy-division-card p{min-height:0}.zy-leaderboard{grid-template-columns:1fr;padding:17px}.zy-page-header{padding:12px 16px}}
 @media(max-width:380px){.zy-division-grid{grid-template-columns:1fr}.zy-division-card{display:grid;grid-template-columns:46px 1fr;column-gap:12px;align-items:center}.zy-rank-symbol{grid-row:span 2;margin:0}.zy-division-card h3{align-self:end}.zy-division-card p{grid-column:2;min-height:0}.zy-rank-state{grid-column:2;justify-self:start}}
 @media(prefers-reduced-motion:reduce){.zy-page *{scroll-behavior:auto!important;transition:none!important}}
+
+.zy-club-list{margin-top:38px}
+.zy-account-link{display:inline-flex;padding:9px 13px;border:1px solid var(--club-line);border-radius:9px;background:var(--club-card);color:#476a50;text-decoration:none;font-size:12px;font-weight:750}
+.zy-club-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.zy-club-card{min-width:0;padding:17px;border:1px solid var(--club-line);border-radius:13px;background:var(--club-card)}
+.zy-club-card h3{margin:0 0 7px;font:500 21px Georgia,serif}
+.zy-club-card p{margin:0;color:var(--club-muted);font-size:12px;line-height:1.65;overflow-wrap:anywhere}
+.zy-club-meta{display:flex;justify-content:space-between;gap:8px;margin-top:13px;color:var(--club-muted);font-size:11px}
+.zy-club-join{display:inline-flex;margin-top:13px;padding:8px 11px;border:1px solid var(--club-line);border-radius:8px;background:#f0f3ed;color:#3d6547;text-decoration:none;font-size:11px;font-weight:800}
+.zy-api-error{color:#8b493c!important}
+.zy-leaderboard-list{display:grid;gap:8px;list-style:none;padding:0;margin:0}
+.zy-leaderboard-row{display:grid;grid-template-columns:42px 1fr auto;align-items:center;gap:10px;padding:10px;border:1px solid var(--club-line);border-radius:9px;background:#fafbf8;font-size:12px}
+.zy-leaderboard-rank{color:#68806a;font-weight:850}
+.zy-leaderboard-points{font-weight:800;white-space:nowrap}
+@media(max-width:700px){.zy-club-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.zy-club-grid{grid-template-columns:1fr}}
