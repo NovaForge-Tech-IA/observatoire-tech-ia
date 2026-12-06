@@ -467,6 +467,7 @@ async function inspectPage(browser, route, viewport) {
       body: JSON.stringify({ok:true,profile:{id:"challenge-user",pseudonym:"NovaTest"}})
     }));
     let challengeSubmitted = false;
+    let challengeClubAttributed = false;
     await challengePage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/me/submissions", route => route.fulfill({
       status: 200, contentType: "application/json",
       body: JSON.stringify({ok:true,items:challengeSubmitted?[{
@@ -481,6 +482,7 @@ async function inspectPage(browser, route, viewport) {
         return route.fulfill({status:400,contentType:"application/json",body:JSON.stringify({ok:false,error:"invalid_submission"})});
       }
       challengeSubmitted = true;
+      challengeClubAttributed = payload.club_id === "123e4567-e89b-42d3-a456-426614174000";
       return route.fulfill({status:201,contentType:"application/json",body:JSON.stringify({
         ok:true,submission:{id:"submission-test",challenge_id:"public-science-observe",status:"submitted"}
       })});
@@ -496,6 +498,7 @@ async function inspectPage(browser, route, viewport) {
         document.querySelector("#challenge-auth-status")?.textContent.includes("NovaTest") &&
         document.querySelector("#public-challenge-items textarea")
       );
+      await challengePage.locator("#public-challenge-items select[name=club_id]").selectOption("123e4567-e89b-42d3-a456-426614174000");
       await challengePage.locator("#public-challenge-items textarea").fill(
         "J'ai observé la condensation sur un verre froid. Les gouttelettes sont visibles à l'extérieur ; l'explication par la condensation est une hypothèse à vérifier."
       );
@@ -504,6 +507,7 @@ async function inspectPage(browser, route, viewport) {
         document.querySelector("#challenge-history-items")?.textContent.includes("Observer un phénomène")
       );
       if (!challengeSubmitted) fail("Défis : la participation n'a pas été envoyée à l'API.");
+      if (!challengeClubAttributed) fail("Club choice was not sent with the submission.");
       if (await challengePage.locator("#challenge-history-items").textContent().then(value => !value.includes("En attente de validation"))) {
         fail("Défis : l'historique privé ne montre pas l'état de la participation.");
       }
