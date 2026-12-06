@@ -44,6 +44,7 @@ body{margin:0;background:#f3f3ec;color:var(--club-ink)}
 @media(max-width:850px){.zy-division-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.zy-club-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.zy-club-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.zy-division-grid{grid-template-columns:minmax(0,1fr)}}
 
 .zy-club-actions{display:grid;grid-template-columns:1fr minmax(250px,.8fr);gap:20px;align-items:start;margin:34px 0;padding:22px;border:1px solid var(--club-line);border-radius:15px;background:#fffefa}
 .zy-club-actions h2{margin:0;font:500 clamp(24px,4vw,32px)/1.1 Georgia,serif}
