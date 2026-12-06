@@ -1,0 +1,84 @@
+# Zyveriq — procédure de migration D1 en production
+
+> **Statut : préparée, non exécutée.** Ne lancer aucune commande de migration sans validation explicite du propriétaire du projet et de l'adulte responsable du compte Cloudflare.
+
+## Cible vérifiée
+
+- Base : `zyveriq-main`
+- Environnement : D1 production
+- Identifiant D1 : `b11a746c-626a-4389-ae31-4d53d4de8cd9`
+- Configuration : `worker/wrangler.jsonc`
+- Répertoire des migrations : `worker/migrations/`
+
+## État observé en lecture seule le 6 décembre 2026
+
+- Les tables principales existent déjà.
+- Les six défis publics existent déjà.
+- La table `d1_migrations` n'existe pas encore : Wrangler peut donc considérer les cinq fichiers comme non appliqués.
+- Les colonnes `challenge_submissions.submission_text` et `users.role` sont absentes.
+- Les tables de commentaires/avis existent déjà.
+- Les tables `users`, `clubs`, `club_members`, `challenge_submissions`, `points_ledger`, `moderation_reports`, `feedback_comments` et `feedback_ratings` ne contiennent actuellement aucune ligne.
+- Les migrations ont été exécutées avec succès sur une base locale éphémère dans GitHub Actions : 16 commandes SQL exécutées et 29 tests Worker réussis.
+
+## Préparation et sauvegarde
+
+1. Vérifier le compte et la base cible avec `npx wrangler whoami` et `npx wrangler d1 info zyveriq-main --config wrangler.jsonc`.
+2. Consulter la documentation D1 Time Travel et vérifier que la base utilise le stockage production.
+3. Capturer et conserver le bookmark courant avec `npx wrangler d1 time-travel info zyveriq-main --config wrangler.jsonc`. Le bookmark relevé lors du contrôle initial est conservé dans le journal d'exécution de cette tâche ; en relever un nouveau immédiatement avant la migration.
+4. Ne pas effectuer de restauration Time Travel pendant cette procédure. Une restauration remplace les données de la base.
+
+D1 Time Travel est activé automatiquement sur les bases compatibles. La rétention annoncée par Cloudflare dépend du forfait (7 jours sur Workers Free, 30 jours sur Workers Paid). La procédure d'application des migrations crée également une sauvegarde selon la documentation Wrangler.
+
+## Précontrôle obligatoire
+
+Depuis le dossier `worker/`, avec la version Wrangler 4 du projet :
+
+```sh
+npx wrangler d1 migrations list zyveriq-main --remote --config wrangler.jsonc
+```
+
+Vérifier que la liste correspond aux cinq fichiers ci-dessous et qu'aucune migration inattendue n'est présente :
+
+- `0001_initial_schema.sql`
+- `0002_seed_public_challenges.sql`
+- `0003_public_feedback.sql`
+- `0004_challenge_submission_text.sql`
+- `0005_moderation_roles.sql`
+
+Les trois premières migrations recréent les tables/index manquants de façon idempotente et insèrent les défis avec `INSERT OR IGNORE`. Les deux dernières ajoutent les colonnes manquantes et l'index anti-double-attribution.
+
+**Arrêter la procédure** si les colonnes `submission_text` ou `role` sont déjà présentes, si le schéma diffère de l'état inspecté, ou si la liste des migrations ne correspond pas à cet état.
+
+## Exécution — uniquement après autorisation explicite
+
+```sh
+npx wrangler d1 migrations apply zyveriq-main --remote --config wrangler.jsonc
+```
+
+Lire attentivement le résumé Wrangler et confirmer manuellement uniquement si la base affichée est bien `zyveriq-main` et si les cinq migrations attendues sont celles qui seront appliquées. Ne pas utiliser `--yes` ni lancer cette commande automatiquement en CI.
+
+## Vérifications après migration
+
+```sh
+npx wrangler d1 execute zyveriq-main --remote --config wrangler.jsonc --command "PRAGMA table_info(challenge_submissions);"
+npx wrangler d1 execute zyveriq-main --remote --config wrangler.jsonc --command "PRAGMA table_info(users);"
+npx wrangler d1 execute zyveriq-main --remote --config wrangler.jsonc --command "SELECT COUNT(*) AS challenges FROM challenges;"
+npx wrangler d1 execute zyveriq-main --remote --config wrangler.jsonc --command "SELECT name FROM sqlite_master WHERE type='table' AND name='d1_migrations';"
+```
+
+Confirmer la présence de `submission_text`, `role`, de la table `d1_migrations` et des six défis. Vérifier aussi la liste des migrations appliquées avec `migrations list --remote`.
+
+## Limites et retour arrière
+
+- Aucun retour arrière SQL automatique n'est prévu dans les fichiers de migration.
+- En cas d'incident, arrêter les écritures et diagnostiquer avant toute action.
+- Time Travel permet une restauration à un état antérieur, mais cette opération remplace la base entière et doit être décidée séparément après sauvegarde/évaluation des écritures intervenues depuis.
+- Ne pas supprimer ni recréer la base pour corriger une migration.
+- L'export SQL complet peut rendre la base indisponible pendant l'opération selon la documentation Cloudflare ; ne pas le lancer sans fenêtre de maintenance et accord explicite.
+
+## Références officielles
+
+- https://developers.cloudflare.com/d1/reference/migrations/
+- https://developers.cloudflare.com/d1/reference/time-travel/
+- https://developers.cloudflare.com/d1/wrangler-commands/
+- https://developers.cloudflare.com/d1/best-practices/import-export-data/
