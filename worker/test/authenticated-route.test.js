@@ -132,6 +132,10 @@ test("authenticated profile owner can create a club and is added as owner", asyn
                 assert.match(sql, /SELECT id FROM users WHERE auth_subject = \? AND status = 'active'/);
                 assert.deepEqual(values, ["auth0|test-user-1"]);
                 return { id: "user-1" };
+              },
+              async run() {
+                assert.match(sql, /INSERT INTO api_action_limits/);
+                return { meta: { changes: 1 } };
               }
             };
           }
@@ -667,6 +671,7 @@ test("active members can submit a private challenge proposal for moderation", as
             return { id: "member-1" };
           },
           async run() {
+            if (sql.includes("api_action_limits")) return { meta: { changes: 1 } };
             assert.match(sql, /INSERT INTO challenge_proposals/);
             inserted = values;
             return { meta: { changes: 1 } };
