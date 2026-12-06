@@ -456,3 +456,73 @@ test("moderators can read the pending queue with participant pseudonyms and subm
   });
 });
 
+test("members receive private progress, rank, submission counts and the correct division", async () => {
+  await withVerifiedIdentity(async token => {
+    let querySeen = false;
+    const database = {
+      prepare(sql) {
+        return {
+          bind(...values) {
+            assert.deepEqual(values, ["auth0|test-user-1"]);
+            return {
+              async first() {
+                querySeen = true;
+                assert.match(sql, /WITH scores AS/);
+                assert.match(sql, /points_ledger/);
+                assert.match(sql, /challenge_submissions/);
+                assert.match(sql, /pseudonym_normalized/);
+                return {
+                  pseudonym: "Nova",
+                  points: 55,
+                  rank: 4,
+                  approved_count: 2,
+                  pending_count: 1,
+                  rejected_count: 1,
+                  total_submissions: 4
+                };
+              }
+            };
+          }
+        };
+      }
+    };
+    const response = await worker.fetch(new Request("https://api.example.test/v1/me/progress", {
+      headers: { Authorization: "Bearer " + token, Origin: ORIGIN }
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 200);
+    const body = await response.json();
+    assert.equal(querySeen, true);
+    assert.deepEqual(body, {
+      ok: true,
+      progress: {
+        pseudonym: "Nova",
+        points: 55,
+        rank: 4,
+        approved_count: 2,
+        pending_count: 1,
+        rejected_count: 1,
+        total_submissions: 4,
+        division: { key: "argent", name: "Argent", min_points: 40 },
+        next_division: { key: "or", name: "Or", min_points: 90 },
+        points_to_next: 35,
+        progress_percent: 30
+      }
+    });
+  });
+});
+
+test("member progress is private and requires an existing active profile", async () => {
+  await withVerifiedIdentity(async token => {
+    const database = {
+      prepare() {
+        return { bind() { return { async first() { return null; } }; } };
+      }
+    };
+    const response = await worker.fetch(new Request("https://api.example.test/v1/me/progress", {
+      headers: { Authorization: "Bearer " + token }
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 403);
+    assert.deepEqual(await response.json(), { ok: false, error: "profile_required" });
+  });
+});
+
