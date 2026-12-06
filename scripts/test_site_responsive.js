@@ -59,6 +59,7 @@ async function inspectPage(browser, route, viewport) {
       ] })
     }));
   }
+  if (route === "/site/clubs.html") {
     // Deuxième parcours isolé : identité Auth0 simulée, création et adhésion via API.
     const authPage = await browser.newPage({ viewport });
     await authPage.route("**/site/auth-config.js", route => route.fulfill({
