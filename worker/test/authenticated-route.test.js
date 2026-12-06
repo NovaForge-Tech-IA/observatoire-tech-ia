@@ -230,3 +230,180 @@ test("authenticated member cannot join a full club", async () => {
     assert.deepEqual(await response.json(), { ok: false, error: "club_full_or_unavailable" });
   });
 });
+
+test("regular members cannot read the moderation queue", async () => {
+  await withVerifiedIdentity(async token => {
+    let batchCalled = false;
+    const database = {
+      prepare(sql) {
+        return {
+          bind() {
+            return {
+              async first() {
+                assert.match(sql, /role IN \\('moderator', 'admin'\\)/);
+                return null;
+              }
+            };
+          }
+        };
+      },
+      async batch() { batchCalled = true; throw new Error("must not batch"); }
+    };
+    const response = await worker.fetch(new Request("https://api.example.test/v1/moderation/submissions", {
+      headers: { Authorization: "Bearer " + token, Origin: ORIGIN }
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 403);
+    assert.deepEqual(await response.json(), { ok: false, error: "moderator_required" });
+    assert.equal(batchCalled, false);
+  });
+});
+
+test("moderators can approve a submission and award challenge points exactly once", async () => {
+  await withVerifiedIdentity(async token => {
+    const statements = [];
+    const database = {
+      prepare(sql) {
+        return {
+          sql,
+          values: [],
+          bind(...values) {
+            return {
+              sql,
+              values,
+              async first() {
+                if (sql.includes("SELECT id, role FROM users")) {
+                  return { id: "moderator-1", role: "moderator" };
+                }
+                if (sql.includes("SELECT awarded_points FROM challenge_submissions")) {
+                  assert.deepEqual(values, ["submission-1"]);
+                  return { awarded_points: 25 };
+                }
+                throw new Error("Unexpected first query: " + sql);
+              }
+            };
+          }
+        };
+      },
+      async batch(queries) {
+        statements.push(...queries);
+        return [{ meta: { changes: 1 } }, { meta: { changes: 1 } }];
+      }
+    };
+    const response = await worker.fetch(new Request(
+      "https://api.example.test/v1/moderation/submissions/123e4567-e89b-42d3-a456-426614174000/review",
+      {
+        method: "POST",
+        headers: {
+          Authorization: "Bearer " + token,
+          "Content-Type": "application/json",
+          Origin: ORIGIN
+        },
+        body: JSON.stringify({ status: "approved" })
+      }
+    ), authenticatedEnv(database));
+    assert.equal(response.status, 200);
+    assert.deepEqual(await response.json(), {
+      ok: true,
+      submission: {
+        id: "123e4567-e89b-42d3-a456-426614174000",
+        status: "approved",
+        awarded_points: 25
+      }
+    });
+    assert.equal(statements.length, 2);
+    assert.match(statements[0].sql, /WHERE id = \\? AND status = 'submitted'/);
+    assert.deepEqual(statements[0].values.slice(0, 4), ["approved", "approved", "moderator-1", statements[0].values[3]]);
+    assert.match(statements[1].sql, /INSERT INTO points_ledger/);
+    assert.match(statements[1].sql, /s\.status = 'approved'/);
+    assert.match(statements[1].sql, /NOT EXISTS/);
+    assert.match(statements[1].sql, /challenge_approved/);
+    assert.deepEqual(statements[1].values.slice(1), [
+      "123e4567-e89b-42d3-a456-426614174000",
+      "moderator-1",
+      statements[0].values[3]
+    ]);
+  });
+});
+
+test("rejecting a submission records zero awarded points and never grants ledger points", async () => {
+  await withVerifiedIdentity(async token => {
+    const statements = [];
+    const database = {
+      prepare(sql) {
+        return {
+          bind(...values) {
+            return {
+              async first() {
+                if (sql.includes("SELECT id, role FROM users")) return { id: "admin-1", role: "admin" };
+                if (sql.includes("SELECT awarded_points FROM challenge_submissions")) return { awarded_points: 0 };
+                throw new Error("Unexpected first query");
+              }
+            };
+          }
+        };
+      },
+      async batch(queries) {
+        statements.push(...queries);
+        return [{ meta: { changes: 1 } }, { meta: { changes: 0 } }];
+      }
+    };
+    const response = await worker.fetch(new Request(
+      "https://api.example.test/v1/moderation/submissions/123e4567-e89b-42d3-a456-426614174000/review",
+      {
+        method: "POST",
+        headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
+        body: JSON.stringify({ status: "rejected" })
+      }
+    ), authenticatedEnv(database));
+    assert.equal(response.status, 200);
+    assert.deepEqual(await response.json(), {
+      ok: true,
+      submission: {
+        id: "123e4567-e89b-42d3-a456-426614174000",
+        status: "rejected",
+        awarded_points: 0
+      }
+    });
+    assert.equal(statements.length, 2);
+    assert.deepEqual(statements[0].values.slice(0, 2), ["rejected", "rejected"]);
+    assert.match(statements[1].sql, /s\.status = 'approved'/);
+    assert.match(statements[1].sql, /NOT EXISTS/);
+  });
+});
+
+test("a previously reviewed submission cannot be reviewed or awarded twice", async () => {
+  await withVerifiedIdentity(async token => {
+    let readbackCalled = false;
+    const database = {
+      prepare(sql) {
+        return {
+          sql,
+          bind(...values) { return { sql, values }; },
+          async first() {
+            if (sql.includes("SELECT id, role FROM users")) return { id: "moderator-1", role: "moderator" };
+            if (sql.includes("SELECT awarded_points FROM challenge_submissions")) readbackCalled = true;
+            return null;
+          }
+        };
+      },
+      async batch(queries) {
+        assert.equal(queries.length, 2);
+        return [{ meta: { changes: 0 } }, { meta: { changes: 0 } }];
+      }
+    };
+    const response = await worker.fetch(new Request(
+      "https://api.example.test/v1/moderation/submissions/123e4567-e89b-42d3-a456-426614174000/review",
+      {
+        method: "POST",
+        headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
+        body: JSON.stringify({ status: "approved" })
+      }
+    ), authenticatedEnv(database));
+    assert.equal(response.status, 409);
+    assert.deepEqual(await response.json(), {
+      ok: false, error: "submission_already_reviewed_or_missing"
+    });
+    assert.equal(readbackCalled, false);
+  });
+});
+
