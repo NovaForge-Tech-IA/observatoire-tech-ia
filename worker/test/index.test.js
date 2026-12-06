@@ -311,7 +311,7 @@ test("public club catalogue is readable without an account", async () => {
   assert.deepEqual(bound, [10]);
   assert.deepEqual(await response.json(), { ok: true, count: 1, items: [{
     id: "club-1", name: "Atelier IA", description: "Créer ensemble", theme: "ai",
-    member_limit: 20, member_count: 4, created_at: "2026-12-01T10:00:00.000Z"
+    member_limit: 20, member_count: 4, collective_points: 0, created_at: "2026-12-01T10:00:00.000Z"
   }] });
 });
 
