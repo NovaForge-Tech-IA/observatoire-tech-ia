@@ -289,9 +289,18 @@ html{scroll-behavior:smooth;scroll-padding-top:18px}
 
 <section id="public-challenge-catalog" class="challenge-section" aria-labelledby="public-challenge-title">
  <div class="sectionhead"><div><h2 id="public-challenge-title">Défis publics Zyveriq</h2><p id="public-challenge-description">Catalogue partagé, chargé depuis l’API publique.</p></div><button type="button" class="btn" id="public-challenge-refresh">Actualiser</button></div>
+ <div class="challenge-account" aria-labelledby="challenge-account-title">
+  <div><h3 id="challenge-account-title">Participer avec un compte</h3><p id="challenge-auth-status" role="status" aria-live="polite">Le catalogue est public. Connecte-toi pour envoyer une participation et suivre tes validations.</p></div>
+  <div class="challenge-account-actions"><button type="button" class="btn" id="challenge-login" disabled>Se connecter</button><button type="button" class="btn" id="challenge-signup" disabled>Créer un compte</button><button type="button" class="btn" id="challenge-logout" hidden>Se déconnecter</button></div>
+ </div>
+ <form id="challenge-profile-form" class="challenge-profile-form" hidden>
+  <label for="challenge-pseudonym">Choisis un pseudonyme public (3 à 24 caractères)</label><input id="challenge-pseudonym" minlength="3" maxlength="24" autocomplete="nickname" required>
+  <button type="submit" class="btn primary" id="challenge-profile-save">Enregistrer mon pseudonyme</button><p id="challenge-profile-status" role="status" aria-live="polite"></p>
+ </form>
  <div class="public-challenge-toolbar"><label for="public-challenge-theme" id="public-challenge-theme-label">Filtrer par thème</label><select id="public-challenge-theme"><option value="">Tous les thèmes</option></select></div>
  <p id="public-challenge-status" class="notice" role="status" aria-live="polite">Chargement des défis publics…</p>
  <div id="public-challenge-items" class="challenge-grid"></div>
+ <section class="challenge-history" aria-labelledby="challenge-history-title" hidden id="challenge-history-section"><h3 id="challenge-history-title">Mes participations</h3><p id="challenge-history-status" role="status" aria-live="polite"></p><div id="challenge-history-items"></div></section>
 </section>
 <section id="avis" class="feedback-section" aria-labelledby="feedback-title">
  <div class="sectionhead"><div><h2 id="feedback-title">Avis de la communauté</h2><p>Une note et un commentaire pour aider à améliorer Zyveriq.</p></div></div>
@@ -596,6 +605,9 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || ["localho
 </script>
 
 <script src="./zyveriq-motion.js" defer></script>
+<script src="https://cdn.auth0.com/js/auth0-spa-js/2.31/auth0-spa-js.production.js" defer></script>
+<script src="./auth-config.js" defer></script>
+<script src="./challenges.js" defer></script>
 
 <script>
 "use strict";
