@@ -43,6 +43,23 @@ test("accepts a correctly signed token with expected issuer and audience", async
   }), c.env, c.fetcher);
   assert.deepEqual(result, { ok: true, subject: "provider-user-123" });
 });
+
+test("reuses cached JWKS keys for repeated verification in the same isolate", async () => {
+  const c = await setup();
+  let fetchCount = 0;
+  const fetcher = async (...args) => {
+    fetchCount += 1;
+    return c.fetcher(...args);
+  };
+  for (let i = 0; i < 2; i += 1) {
+    const result = await verifyBearerToken(new Request("https://api.example.test/v1/me", {
+      headers: { Authorization: "Bearer " + await c.token() }
+    }), c.env, fetcher);
+    assert.equal(result.ok, true);
+  }
+  assert.equal(fetchCount, 1);
+});
+
 test("rejects a token with the wrong audience", async () => {
   const c = await setup();
   const result = await verifyBearerToken(new Request("https://api.example.test/v1/me", {
