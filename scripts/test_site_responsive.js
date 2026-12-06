@@ -101,7 +101,7 @@ async function inspectPage(browser, route, viewport) {
     }));
     await authPage.route("https://cdn.auth0.com/**", route => route.fulfill({
       status: 200, contentType: "application/javascript",
-      body: 'window.auth0={createAuth0Client:async()=>({isAuthenticated:async()=>true,getTokenSilently:async()=>"test-token",handleRedirectCallback:async()=>{},loginWithRedirect:async()=>{},logout:async()=>{}})};'
+      body: 'window.__zyveriqTokenRequests=0;window.auth0={createAuth0Client:async()=>({isAuthenticated:async()=>true,getTokenSilently:async()=>{window.__zyveriqTokenRequests+=1;return "test-token-"+window.__zyveriqTokenRequests;},handleRedirectCallback:async()=>{},loginWithRedirect:async()=>{},logout:async()=>{}})};'
     }));
     await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/me", route => route.fulfill({
       status: 200, contentType: "application/json",
@@ -201,6 +201,10 @@ async function inspectPage(browser, route, viewport) {
       }
       await authPage.locator("#zy-club-grid .zy-club-card button.zy-club-join").first().click();
       await authPage.waitForFunction(() => document.querySelector("#zy-club-grid .zy-club-card button.zy-club-join")?.textContent === "Tu as rejoint ce club");
+      const tokenRequests = await authPage.evaluate(() => window.__zyveriqTokenRequests);
+      if (tokenRequests < 4) {
+        fail("Auth0 : chaque appel API protégé doit demander un jeton valide au SDK, sans réutiliser un ancien jeton en mémoire.");
+      }
       if (await authPage.locator("#challenge-proposal-form").isHidden()) {
         fail("Défis : le formulaire de proposition doit apparaître après connexion.");
       } else {
