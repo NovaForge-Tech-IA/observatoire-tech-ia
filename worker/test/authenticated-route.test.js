@@ -416,7 +416,7 @@ test("moderators can read the pending queue with participant pseudonyms and subm
           bind(...values) {
             return {
               async first() {
-                assert.match(sql, /role IN \\('moderator', 'admin'\\)/);
+                assert.match(sql, /role IN \('moderator', 'admin'\)/);
                 return { id: "moderator-1", role: "moderator" };
               }
             };
