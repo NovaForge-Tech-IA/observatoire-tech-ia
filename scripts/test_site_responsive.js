@@ -131,6 +131,19 @@ async function inspectPage(browser, route, viewport) {
         points_to_next:35,progress_percent:30
       }})
     }));
+    let challengeProposalSent = false;
+    await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/challenge-proposals", async route => {
+      if (route.request().method() !== "POST") return route.continue();
+      const payload = route.request().postDataJSON();
+      if (payload.title !== "Défi collectif test" || payload.theme !== "creation" ||
+          payload.difficulty !== "beginner" || !payload.description.includes("prototype")) {
+        return route.fulfill({status:400,contentType:"application/json",body:JSON.stringify({ok:false,error:"invalid_challenge_proposal"})});
+      }
+      challengeProposalSent = true;
+      return route.fulfill({status:201,contentType:"application/json",body:JSON.stringify({
+        ok:true,proposal:{id:"323e4567-e89b-42d3-a456-426614174000",status:"pending"}
+      })});
+    });
     await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/clubs", async route => {
       if (route.request().method() !== "POST") return route.continue();
       const payload = route.request().postDataJSON();
@@ -188,6 +201,17 @@ async function inspectPage(browser, route, viewport) {
       }
       await authPage.locator("#zy-club-grid .zy-club-card button.zy-club-join").first().click();
       await authPage.waitForFunction(() => document.querySelector("#zy-club-grid .zy-club-card button.zy-club-join")?.textContent === "Tu as rejoint ce club");
+      if (await authPage.locator("#challenge-proposal-form").isHidden()) {
+        fail("Défis : le formulaire de proposition doit apparaître après connexion.");
+      } else {
+        await authPage.locator("#proposal-title").fill("Défi collectif test");
+        await authPage.locator("#proposal-description").fill("Créer un prototype simple et expliquer les étapes de réalisation.");
+        await authPage.locator("#proposal-theme").fill("creation");
+        await authPage.locator("#proposal-difficulty").selectOption("beginner");
+        await authPage.locator("#challenge-proposal-form button[type=submit]").click();
+        await authPage.waitForFunction(() => document.querySelector("#proposal-status")?.textContent.includes("restera privée"));
+        if (!challengeProposalSent) fail("Défis : la proposition n'a pas été envoyée à l'API.");
+      }
     }
     await authPage.close();
   }
@@ -261,6 +285,28 @@ async function inspectPage(browser, route, viewport) {
         status: 200, contentType: "application/json",
         body: JSON.stringify({ok:true,authenticated:true,subject:"auth0|moderator-browser-test"})
       }));
+      await moderatorPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/moderation/challenge-proposals", route => route.fulfill({
+        status: 200, contentType: "application/json",
+        body: JSON.stringify({ok:true,items:[{
+          id:"323e4567-e89b-42d3-a456-426614174000",title:"Défi collectif test",
+          description:"Créer un prototype simple et expliquer les étapes de réalisation.",
+          theme:"creation",difficulty:"beginner",proposer:"NovaProposerTest",
+          created_at:"2026-12-06T12:00:00.000Z"
+        }]})
+      }));
+      let proposalReviewed = false;
+      await moderatorPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/moderation/challenge-proposals/323e4567-e89b-42d3-a456-426614174000/review", async route => {
+        if (route.request().method() !== "POST") return route.continue();
+        const payload = route.request().postDataJSON();
+        if (payload.status !== "approved") {
+          return route.fulfill({status:400,contentType:"application/json",body:JSON.stringify({ok:false,error:"invalid_review_status"})});
+        }
+        proposalReviewed = true;
+        return route.fulfill({status:200,contentType:"application/json",body:JSON.stringify({
+          ok:true,proposal:{id:"323e4567-e89b-42d3-a456-426614174000",status:"approved"},
+          challenge:{id:"423e4567-e89b-42d3-a456-426614174000",points:20}
+        })});
+      }));
       let moderationReviewed = false;
       await moderatorPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/moderation/submissions", route => route.fulfill({
         status: 200, contentType: "application/json",
@@ -292,6 +338,20 @@ async function inspectPage(browser, route, viewport) {
         await moderatorPage.waitForFunction(() =>
           document.querySelector("#moderation-queue .zy-moderation-card")?.textContent.includes("NovaModeratorTest")
         );
+        await moderatorPage.waitForFunction(() =>
+          document.querySelector("#proposal-queue .zy-moderation-card")?.textContent.includes("NovaProposerTest")
+        );
+        if (await moderatorPage.locator("#challenge-proposal-section").isHidden()) {
+          fail("Modération : la file des propositions de défis reste masquée pour un modérateur.");
+        }
+        const proposalCard = moderatorPage.locator("#proposal-queue .zy-moderation-card").first();
+        if (!(await proposalCard.textContent()).includes("Défi collectif test")) {
+          fail("Modération : la proposition de défi n'est pas affichée.");
+        }
+        await proposalCard.locator("button").first().click();
+        await moderatorPage.waitForFunction(() => document.querySelector("#proposal-queue-status")?.textContent.includes("Aucune proposition"));
+        if (!proposalReviewed) fail("Modération : l'approbation de la proposition n'a pas été envoyée à l'API.");
+
         await moderatorPage.locator(".zy-moderation-card button").first().click();
         await moderatorPage.waitForFunction(() =>
           document.querySelector("#moderation-queue-status")?.textContent.includes("25 points attribués")
