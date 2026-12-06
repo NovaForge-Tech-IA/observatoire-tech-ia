@@ -240,7 +240,7 @@ test("regular members cannot read the moderation queue", async () => {
           bind() {
             return {
               async first() {
-                assert.match(sql, /role IN \\('moderator', 'admin'\\)/);
+                assert.match(sql, /role IN \('moderator', 'admin'\)/);
                 return null;
               }
             };
@@ -275,7 +275,7 @@ test("moderators can approve a submission and award challenge points exactly onc
                   return { id: "moderator-1", role: "moderator" };
                 }
                 if (sql.includes("SELECT awarded_points FROM challenge_submissions")) {
-                  assert.deepEqual(values, ["submission-1"]);
+                  assert.deepEqual(values, ["123e4567-e89b-42d3-a456-426614174000"]);
                   return { awarded_points: 25 };
                 }
                 throw new Error("Unexpected first query: " + sql);
@@ -311,7 +311,7 @@ test("moderators can approve a submission and award challenge points exactly onc
       }
     });
     assert.equal(statements.length, 2);
-    assert.match(statements[0].sql, /WHERE id = \\? AND status = 'submitted'/);
+    assert.match(statements[0].sql, /WHERE id = \? AND status = 'submitted'/);
     assert.deepEqual(statements[0].values.slice(0, 4), ["approved", "approved", "moderator-1", statements[0].values[3]]);
     assert.match(statements[1].sql, /INSERT INTO points_ledger/);
     assert.match(statements[1].sql, /s\.status = 'approved'/);
