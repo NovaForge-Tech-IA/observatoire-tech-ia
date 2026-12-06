@@ -122,7 +122,7 @@ async function inspectPage(browser, route, viewport) {
           description:payload.description,theme:payload.theme,member_limit:12,member_count:1}
       })});
     });
-    await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/clubs/123e4567-e89b-42d3-a456-426614174000/join", route => route.fulfill({
+    await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/clubs/*/join", route => route.fulfill({
       status:201,contentType:"application/json",
       body:JSON.stringify({ok:true,joined:true,club_id:"123e4567-e89b-42d3-a456-426614174000"})
     }));
