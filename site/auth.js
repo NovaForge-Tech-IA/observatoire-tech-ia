@@ -110,7 +110,7 @@ import LogtoClient from "https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm"
     if (!client || busy) return;
     setBusy(true);
     try {
-      await client.signIn(redirectUri, { extraParams: { screen_hint: "register" } });
+      await client.signIn({ redirectUri, firstScreen: "register" });
     } catch {
       setBusy(false);
       setStatus("Impossible de démarrer la création du compte. Réessaie plus tard.", true);

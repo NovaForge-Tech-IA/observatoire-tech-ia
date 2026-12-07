@@ -23,6 +23,7 @@ Conserver temporairement l'ancienne URI `https://novaforge-tech-ia.github.io/obs
 - Le flux SPA utilise les mécanismes OIDC/PKCE du SDK Logto.
 - Les mots de passe sont saisis uniquement sur l'interface hébergée par Logto.
 - Le SDK gère le retour sur `compte.html`, la session et la déconnexion.
+- Le bouton de création de compte demande `firstScreen: 'register'` au SDK Logto.
 - L'interface n'affiche pas d'adresse e-mail ni de jeton.
 
 ## API Cloudflare — étape distincte non terminée
