@@ -1,60 +1,48 @@
 # Configuration Logto — Zyveriq
 
-## Application navigateur
+## Application SPA et API resource
 
-L'application Logto **ZYVERIQ** est une SPA (client public). Les paramètres connus sont intégrés dans `site/auth-config.js` :
 - Endpoint : `https://1669gw.logto.app/`
 - Application ID : `qq99i86exo8gmfriu34r3`
+- API resource identifier à créer dans Logto : `https://zyveriq-api.ahmedgeu1277.workers.dev`
+- Le même identifiant est utilisé comme audience côté Worker (`AUTH_AUDIENCE`).
+- Aucun secret client n'est utilisé dans l'application SPA.
 
-Ces valeurs sont publiques. Aucun secret client ne doit être ajouté au navigateur ou au dépôt.
+## URI à autoriser
 
-## URI à autoriser dans Logto
+Ajouter exactement les URI de redirection et de déconnexion suivantes :
+- `https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/index.html`
+- `https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/compte.html`
+- `https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/clubs.html`
+- `https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/moderation.html`
 
-La page de compte gère le retour de connexion. Ajouter exactement :
-- URI de redirection : `https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/compte.html`
-- URI après déconnexion : `https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/compte.html`
-- Origine autorisée : `https://novaforge-tech-ia.github.io`
+Origine autorisée : `https://novaforge-tech-ia.github.io`.
 
-Conserver temporairement l'ancienne URI `https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/index.html` si elle a déjà été enregistrée. Ne pas utiliser de joker. Ne pas ajouter de domaines inconnus.
+Ne pas utiliser de joker. Conserver temporairement l'ancienne URI d'accueil déjà enregistrée si elle est encore utilisée.
 
 ## Flux navigateur
 
-- Le site utilise le SDK officiel `@logto/browser` version 3.1.2 via jsDelivr.
-- Le flux SPA utilise les mécanismes OIDC/PKCE du SDK Logto.
+Le site utilise `@logto/browser@3.1.2` via jsDelivr et le fichier partagé `site/logto-auth.js`.
+- Connexion : `firstScreen: "sign_in"`.
+- Inscription : `firstScreen: "register"`.
+- Retour OIDC/PKCE traité par le SDK sur la page qui a lancé la connexion.
+- Les jetons d'accès sont demandés pour la ressource API ci-dessus via `getAccessToken(resource)`.
 - Les mots de passe sont saisis uniquement sur l'interface hébergée par Logto.
-- Le SDK gère le retour sur `compte.html`, la session et la déconnexion.
-- Le bouton de création de compte demande `firstScreen: 'register'` au SDK Logto.
-- L'interface n'affiche pas d'adresse e-mail ni de jeton.
 
-## API Cloudflare — étape distincte non terminée
+## Configuration Worker nécessaire
 
-Le Worker sait vérifier des jetons RS256 et ES384 via JWKS HTTPS. Pour connecter réellement le compte à l'API :
-1. Créer une ressource API dans Logto avec un identifiant stable.
-2. Ajouter cette ressource au client navigateur.
-3. Renseigner exactement son identifiant dans `AUTH_AUDIENCE` côté Worker.
-4. Renseigner `AUTH_ISSUER` et `AUTH_JWKS_URL` à partir de la découverte OIDC réelle.
-5. Tester un jeton émis pour cette ressource, puis tester les refus (mauvaise audience, jeton expiré, absence de jeton).
-6. Configurer les variables Cloudflare sans les publier dans Git.
+La découverte OIDC doit confirmer les valeurs exactes :
+- `AUTH_ISSUER` : `https://1669gw.logto.app/oidc`
+- `AUTH_JWKS_URL` : `https://1669gw.logto.app/oidc/jwks`
+- `AUTH_AUDIENCE` : `https://zyveriq-api.ahmedgeu1277.workers.dev`
 
-Aucune audience API n'est inventée dans le code. Tant que cette étape n'est pas faite, la connexion Logto peut établir une session, mais aucune fonction protégée ne doit être activée.
+Le Worker Cloudflare possède déjà le binding D1 `DB`, mais les variables d'authentification ne sont pas encore configurées. Les définir seulement après création et vérification de la ressource API.
 
-## Fournisseurs et e-mails
+## État Cloudflare observé en lecture seule
 
-Google, Microsoft, Apple et l'e-mail ne sont disponibles que si les connecteurs et politiques correspondants sont activés et vérifiés dans le tenant. Les messages de bienvenue et la récupération de compte dépendent des modèles et du fournisseur d'e-mail configurés dans Logto. Tester la livraison avant toute ouverture publique.
+- Worker `zyveriq-api`, sous-domaine `ahmedgeu1277`.
+- D1 `zyveriq-main` : schéma initial et 6 défis publics.
+- Les migrations communautaires 0004 à 0009 ne sont pas appliquées.
+- Les variables `AUTH_ISSUER`, `AUTH_AUDIENCE`, `AUTH_JWKS_URL` ne sont pas configurées.
 
-## Références officielles
-
-- Démarrage Vanilla JS : https://docs.logto.io/quick-starts/vanilla-js
-- Validation des jetons : https://docs.logto.io/authorization/validate-access-tokens
-- Clés de signature : https://docs.logto.io/developers/signing-keys
-
-## État de livraison
-
-Le frontend Logto est préparé dans cette branche. Il ne sera considéré opérationnel qu'après :
-- enregistrement des URI exactes dans Logto ;
-- exécution du test réel de connexion/déconnexion ;
-- création et validation de la ressource API ;
-- configuration du Worker ;
-- revue des protections et de la politique de données.
-
-Aucune fusion, migration D1, modification des variables de production, déploiement Cloudflare ou publication publique n'est effectuée par ce changement.
+Aucune migration, modification de secret, publication GitHub Pages ou mise à jour Cloudflare ne doit être effectuée automatiquement. Suivre `PRODUCTION_MIGRATION_RUNBOOK.md` et obtenir une validation humaine explicite avant toute écriture en production.

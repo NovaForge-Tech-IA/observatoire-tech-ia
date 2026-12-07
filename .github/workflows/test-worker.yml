@@ -25,6 +25,14 @@ jobs:
         uses: actions/setup-node@v6
         with:
           node-version: "22"
+      - name: Appliquer les migrations D1 dans une base locale éphémère
+        working-directory: worker
+        run: npx --yes wrangler@4 d1 migrations apply zyveriq-main --local --config wrangler.jsonc
+
+      - name: Vérifier le catalogue créé par les migrations
+        working-directory: worker
+        run: npx --yes wrangler@4 d1 execute zyveriq-main --local --config wrangler.jsonc --command "SELECT COUNT(*) AS seeded_challenges FROM challenges;"
+
       - name: Exécuter les tests du Worker
         working-directory: worker
         run: npm test
