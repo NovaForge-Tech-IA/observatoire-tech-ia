@@ -64,10 +64,12 @@ async function inspectPage(browser, route, viewport) {
     const authPage = await browser.newPage({ viewport });
     await authPage.route("**/auth-config.js", route => route.fulfill({
       status: 200, contentType: "application/javascript",
+      headers: { "Access-Control-Allow-Origin": "*" },
       body: 'window.ZYVERIQ_AUTH_CONFIG = Object.freeze({endpoint:"https://logto.test",appId:"test-client",apiResource:"https://zyveriq-api.ahmedgeu1277.workers.dev",apiBaseUrl:"https://zyveriq-api.ahmedgeu1277.workers.dev"});'
     }));
     await authPage.route("https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm", route => route.fulfill({
       status: 200, contentType: "application/javascript",
+      headers: { "Access-Control-Allow-Origin": "*" },
       body: 'export default class LogtoClient { constructor(config){window.__zyveriqLogtoConfig=config;window.__zyveriqTokenRequests=0;this.isAuthenticated=true;} async handleSignInCallback(){} async getAccessToken(resource){if(resource!=="https://zyveriq-api.ahmedgeu1277.workers.dev") throw new Error("wrong_resource");window.__zyveriqTokenRequests++;return "test-token-"+window.__zyveriqTokenRequests;} async signIn(){} async signOut(){} }'
     }));
     await authPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/me", route => route.fulfill({
@@ -191,11 +193,13 @@ async function inspectPage(browser, route, viewport) {
     // Les parcours visiteurs ne doivent jamais contacter le vrai tenant Logto.
     await page.route("**/auth-config.js", route => route.fulfill({
       status: 200, contentType: "application/javascript",
+      headers: { "Access-Control-Allow-Origin": "*" },
       body: 'window.ZYVERIQ_AUTH_CONFIG = Object.freeze({endpoint:"",appId:"",apiResource:"",apiBaseUrl:""});'
     }));
     await page.route("https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm", route => route.fulfill({
       status: 200,
       contentType: "application/javascript",
+      headers: { "Access-Control-Allow-Origin": "*" },
       body: 'export default class LogtoClient { constructor(){this.isAuthenticated=false;} async handleSignInCallback(){} async getAccessToken(){throw new Error("not_authenticated");} async signIn(){} async signOut(){} }'
     }));
   }
@@ -285,10 +289,12 @@ async function inspectPage(browser, route, viewport) {
       await moderatorPage.addInitScript(() => { window.confirm = () => true; });
       await moderatorPage.route("**/auth-config.js", route => route.fulfill({
         status: 200, contentType: "application/javascript",
+      headers: { "Access-Control-Allow-Origin": "*" },
         body: 'window.ZYVERIQ_AUTH_CONFIG = Object.freeze({endpoint:"https://logto.test",appId:"test-client",apiResource:"https://zyveriq-api.ahmedgeu1277.workers.dev",apiBaseUrl:"https://zyveriq-api.ahmedgeu1277.workers.dev"});'
       }));
       await moderatorPage.route("https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm", route => route.fulfill({
         status: 200, contentType: "application/javascript",
+      headers: { "Access-Control-Allow-Origin": "*" },
         body: 'export default class LogtoClient { constructor(config){window.__zyveriqLogtoConfig=config;window.__zyveriqTokenRequests=0;this.isAuthenticated=true;} async handleSignInCallback(){} async getAccessToken(resource){if(resource!=="https://zyveriq-api.ahmedgeu1277.workers.dev") throw new Error("wrong_resource");window.__zyveriqTokenRequests++;return "test-token-"+window.__zyveriqTokenRequests;} async signIn(){} async signOut(){} }'
       }));
       await moderatorPage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/me", route => route.fulfill({
@@ -450,10 +456,12 @@ async function inspectPage(browser, route, viewport) {
     const challengePage = await browser.newPage({ viewport });
     await challengePage.route("**/auth-config.js", route => route.fulfill({
       status: 200, contentType: "application/javascript",
+      headers: { "Access-Control-Allow-Origin": "*" },
       body: 'window.ZYVERIQ_AUTH_CONFIG = Object.freeze({endpoint:"https://logto.test",appId:"test-client",apiResource:"https://zyveriq-api.ahmedgeu1277.workers.dev",apiBaseUrl:"https://zyveriq-api.ahmedgeu1277.workers.dev"});'
     }));
     await challengePage.route("https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm", route => route.fulfill({
       status: 200, contentType: "application/javascript",
+      headers: { "Access-Control-Allow-Origin": "*" },
       body: 'export default class LogtoClient { constructor(config){window.__zyveriqLogtoConfig=config;window.__zyveriqTokenRequests=0;this.isAuthenticated=true;} async handleSignInCallback(){} async getAccessToken(resource){if(resource!=="https://zyveriq-api.ahmedgeu1277.workers.dev") throw new Error("wrong_resource");window.__zyveriqTokenRequests++;return "test-token-"+window.__zyveriqTokenRequests;} async signIn(){} async signOut(){} }'
     }));
     await challengePage.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/challenges?limit=50", route => route.fulfill({

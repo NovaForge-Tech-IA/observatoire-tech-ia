@@ -73,7 +73,7 @@ jobs:
                   body='window.ZYVERIQ_AUTH_CONFIG = Object.freeze({endpoint:"",appId:"",apiResource:"",apiBaseUrl:""});'
               ))
               page.route("https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm", lambda route: route.fulfill(
-                  status=200, content_type="application/javascript",
+                  status=200, content_type="application/javascript", headers={"Access-Control-Allow-Origin": "*"},
                   body='export default class LogtoClient { constructor(){this.isAuthenticated=false;} async handleSignInCallback(){} async getAccessToken(){throw new Error("not_authenticated");} async signIn(){} async signOut(){} }'
               ))
               page.route("https://zyveriq-api.ahmedgeu1277.workers.dev/v1/clubs*", lambda route: route.fulfill(
