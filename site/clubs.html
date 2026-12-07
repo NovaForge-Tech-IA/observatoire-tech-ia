@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f1f0e9">
-<meta name="description" content="Découvrir les divisions et le fonctionnement prévu des clubs Zyveriq.">
+<meta name="description" content="Suivre sa progression, ses points, ses défis validés et le classement communautaire Zyveriq.">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./zyveriq.css"><link rel="stylesheet" href="./clubs.css">
 <title>Zyveriq — Clubs</title>
@@ -11,27 +11,86 @@
 <body>
 <header class="zy-page-header">
 <a class="brand-lockup" href="./index.html" aria-label="Zyveriq — accueil"><img class="brand-mark" src="./logo.svg" alt=""><span class="brand-word">ZYVERIQ</span></a>
-<a class="zy-back-link" href="./espace.html">Centre de pilotage</a>
+<a class="zy-back-link" href="./index.html">Accueil</a>
 </header>
 <main class="zy-page">
 <p class="zy-eyebrow">COMMUNAUTÉ · APERÇU</p>
 <h1>Les clubs Zyveriq</h1>
-<p class="zy-lead">Des espaces pour apprendre, créer et progresser ensemble. Les divisions ci-dessous présentent le système prévu ; elles ne donnent pas encore de points ni de classement réel.</p>
-<div class="zy-status" role="status"><span class="zy-status-dot"></span><div><strong>Préparation en cours</strong><span>Les inscriptions et les classements en ligne ne sont pas encore ouverts.</span></div></div>
+<p class="zy-lead">Des espaces pour apprendre, créer et progresser ensemble. Les points sont attribués après validation des participations. Ta progression et ton rang sont calculés automatiquement.</p>
+<div class="zy-status" role="status"><span class="zy-status-dot"></span><div><strong>Progression communautaire</strong><span>Les points ne sont comptés qu’après validation. Les participations en attente ne modifient pas encore ton niveau.</span></div></div>
+<section id="member-progress-section" class="zy-member-progress" hidden aria-labelledby="member-progress-title">
+<div class="zy-section-heading"><div><p class="zy-eyebrow">ESPACE PERSONNEL</p><h2 id="member-progress-title">Ma progression</h2></div></div>
+<p id="member-progress-status" class="zy-muted" role="status" aria-live="polite">Connecte-toi pour consulter ta progression.</p>
+<div class="zy-progress-stats">
+<article><span>Points validés</span><strong id="member-progress-points">—</strong></article>
+<article><span>Rang général</span><strong id="member-progress-rank">—</strong></article>
+<article><span>Défis validés</span><strong id="member-progress-approved">—</strong></article>
+<article><span>En attente</span><strong id="member-progress-pending">—</strong></article>
+</div>
+<div class="zy-progress-level">
+<div class="zy-progress-level-heading"><div><span class="zy-progress-caption">DIVISION ACTUELLE</span><h3 id="member-progress-division">—</h3></div><strong id="member-progress-percent">0 %</strong></div>
+<progress id="member-progress-bar" max="100" value="0" aria-label="Progression vers la division suivante"></progress>
+<p id="member-progress-next" class="zy-muted"></p>
+</div>
+<div class="zy-badges-panel" aria-labelledby="member-badges-title">
+<h3 id="member-badges-title">Mes badges</h3>
+<p class="zy-muted">Les badges se débloquent automatiquement grâce aux défis approuvés et aux points réellement validés.</p>
+<div id="member-badges" class="zy-badge-grid" aria-live="polite"></div>
+</div>
+</section>
 <section aria-labelledby="divisions-title">
-<div class="zy-section-heading"><div><p class="zy-eyebrow">PROGRESSION PRÉVUE</p><h2 id="divisions-title">Cinq divisions</h2></div></div>
+<div class="zy-section-heading"><div><p class="zy-eyebrow">DIVISIONS ET SEUILS</p><h2 id="divisions-title">Cinq divisions</h2><p class="zy-muted">Les seuils sont calculés automatiquement à partir des points validés.</p></div></div>
 <div class="zy-division-grid">
-<article class="zy-division-card" data-rank="bronze"><span class="zy-rank-index">01</span><div class="zy-rank-symbol" aria-hidden="true">B</div><h3>Bronze</h3><p>Découvrir les clubs et participer aux premières activités.</p><span class="zy-rank-state">Niveau prévu</span></article>
-<article class="zy-division-card" data-rank="argent"><span class="zy-rank-index">02</span><div class="zy-rank-symbol" aria-hidden="true">A</div><h3>Argent</h3><p>Développer ses habitudes et contribuer régulièrement.</p><span class="zy-rank-state">Niveau prévu</span></article>
-<article class="zy-division-card" data-rank="or"><span class="zy-rank-index">03</span><div class="zy-rank-symbol" aria-hidden="true">O</div><h3>Or</h3><p>Partager des créations et aider les autres membres.</p><span class="zy-rank-state">Niveau prévu</span></article>
-<article class="zy-division-card" data-rank="diamant"><span class="zy-rank-index">04</span><div class="zy-rank-symbol" aria-hidden="true">D</div><h3>Diamant</h3><p>Approfondir ses projets et participer à des défis collectifs.</p><span class="zy-rank-state">Niveau prévu</span></article>
-<article class="zy-division-card" data-rank="maitre"><span class="zy-rank-index">05</span><div class="zy-rank-symbol" aria-hidden="true">M</div><h3>Maître</h3><p>Reconnaître une contribution durable à la communauté.</p><span class="zy-rank-state">Niveau prévu</span></article>
+<article class="zy-division-card" data-rank="bronze" data-min-points="0"><span class="zy-rank-index">01</span><div class="zy-rank-symbol" aria-hidden="true">B</div><h3>Bronze</h3><p>Découvrir les clubs et participer aux premières activités.</p><span class="zy-rank-state">Dès 0 point</span></article>
+<article class="zy-division-card" data-rank="argent" data-min-points="40"><span class="zy-rank-index">02</span><div class="zy-rank-symbol" aria-hidden="true">A</div><h3>Argent</h3><p>Développer ses habitudes et contribuer régulièrement.</p><span class="zy-rank-state">Dès 40 points</span></article>
+<article class="zy-division-card" data-rank="or" data-min-points="90"><span class="zy-rank-index">03</span><div class="zy-rank-symbol" aria-hidden="true">O</div><h3>Or</h3><p>Partager des créations et aider les autres membres.</p><span class="zy-rank-state">Dès 90 points</span></article>
+<article class="zy-division-card" data-rank="diamant" data-min-points="140"><span class="zy-rank-index">04</span><div class="zy-rank-symbol" aria-hidden="true">D</div><h3>Diamant</h3><p>Approfondir ses projets et participer à des défis collectifs.</p><span class="zy-rank-state">Dès 140 points</span></article>
+<article class="zy-division-card" data-rank="maitre" data-min-points="200"><span class="zy-rank-index">05</span><div class="zy-rank-symbol" aria-hidden="true">M</div><h3>Maître</h3><p>Reconnaître une contribution durable à la communauté.</p><span class="zy-rank-state">Dès 200 points</span></article>
 </div></section>
 <section class="zy-leaderboard" aria-labelledby="leaderboard-title">
-<div><p class="zy-eyebrow">CLASSEMENT</p><h2 id="leaderboard-title">Tableau des membres</h2><p class="zy-muted">Aucun classement n'est affiché : les comptes, les points vérifiés côté serveur et la modération doivent être prêts avant l'ouverture.</p></div>
-<div class="zy-empty-state"><span aria-hidden="true">—</span><strong>Classement indisponible</strong><p>La progression actuelle des défis reste enregistrée localement sur chaque appareil.</p></div>
+<div><p class="zy-eyebrow">CLASSEMENT</p><h2 id="leaderboard-title">Tableau des membres</h2><p class="zy-muted">Le classement public affiche uniquement les pseudonymes et les points attribués après validation des défis.</p></div>
+<div class="zy-empty-state" id="zy-leaderboard" aria-live="polite"><span aria-hidden="true">…</span><strong>Chargement du classement</strong><p>Les points vérifiés seront affichés ici lorsqu’il y aura des membres actifs.</p></div>
 </section>
-<p class="zy-page-footnote">Cette page est une présentation statique. Elle ne crée pas de club, n'enregistre aucune inscription et ne collecte aucune donnée personnelle.</p>
+<section class="zy-club-actions" aria-labelledby="club-actions-title">
+<div><p class="zy-eyebrow">PARTICIPER</p><h2 id="club-actions-title">Créer ou rejoindre un club</h2>
+<p class="zy-muted">La connexion sécurisée est nécessaire pour créer un club ou y adhérer. Le catalogue reste public.</p></div>
+<div class="zy-club-auth">
+<button type="button" id="clubs-login" disabled>Se connecter</button>
+<button type="button" id="clubs-signup" disabled>Créer un compte</button>
+<button type="button" id="clubs-logout" hidden>Se déconnecter</button>
+<p id="clubs-auth-status" role="status" aria-live="polite">Connexion sécurisée en préparation.</p>
+</div>
+<form id="club-profile-form" class="zy-club-form" hidden>
+<h3>Créer ton profil public</h3>
+<label for="club-pseudonym">Pseudonyme (3 à 24 caractères)</label>
+<input id="club-pseudonym" name="pseudonym" minlength="3" maxlength="24" autocomplete="nickname" required>
+<button type="submit">Enregistrer mon pseudonyme</button>
+<p id="club-profile-status" role="status" aria-live="polite"></p>
+</form>
+<form id="club-create-form" class="zy-club-form" hidden>
+<h3>Nouveau club</h3>
+<label for="club-name">Nom du club</label><input id="club-name" name="name" minlength="3" maxlength="40" required>
+<label for="club-description">Description (facultative)</label><textarea id="club-description" name="description" maxlength="300" rows="3"></textarea>
+<label for="club-theme">Thème (lettres minuscules, chiffres et tirets)</label><input id="club-theme" name="theme" pattern="[a-z0-9-]{2,24}" maxlength="24" placeholder="intelligence-artificielle" required>
+<label for="club-member-limit">Nombre maximum de membres</label><input id="club-member-limit" name="member_limit" type="number" min="2" max="50" value="20" required>
+<button type="submit">Créer le club</button><p id="club-create-status" role="status" aria-live="polite"></p>
+</form>
+<form id="challenge-proposal-form" class="zy-club-form" hidden>
+<h3>Proposer un défi collectif</h3>
+<p class="zy-muted">Ta proposition sera examinée par un modérateur. Elle ne sera pas publiée avant son approbation.</p>
+<label for="proposal-title">Titre (5 à 70 caractères)</label><input id="proposal-title" maxlength="70" minlength="5" required>
+<label for="proposal-description">Description (30 à 600 caractères)</label><textarea id="proposal-description" maxlength="600" minlength="30" rows="4" required></textarea>
+<label for="proposal-theme">Thème (lettres minuscules, chiffres et tirets)</label><input id="proposal-theme" pattern="[a-z0-9-]{2,24}" maxlength="24" required>
+<label for="proposal-difficulty">Difficulté</label><select id="proposal-difficulty" required><option value="beginner">Débutant</option><option value="intermediate">Intermédiaire</option><option value="advanced">Avancé</option></select>
+<button type="submit">Envoyer la proposition</button><p id="proposal-status" role="status" aria-live="polite"></p>
+</form>
+</section>
+<section class="zy-club-list" aria-labelledby="clubs-list-title">
+<div class="zy-section-heading"><div><p class="zy-eyebrow">COMMUNAUTÉ</p><h2 id="clubs-list-title">Clubs publics</h2></div><a class="zy-account-link" href="./compte.html">Compte Zyveriq</a></div>
+<p class="zy-muted" id="zy-club-status" role="status" aria-live="polite">Chargement du catalogue public…</p>
+<div class="zy-club-grid" id="zy-club-grid" aria-live="polite"></div>
+</section>
+<p class="zy-page-footnote">Le catalogue public ne révèle aucune identité privée. Les actions de création et d'adhésion restent protégées par une authentification vérifiée.</p>
 </main>
-<script src="./zyveriq-motion.js" defer></script><script src="./navigation.js" defer></script>
+<script src="https://cdn.auth0.com/js/auth0-spa-js/2.31/auth0-spa-js.production.js" defer></script><script src="./auth-config.js" defer></script><script src="./clubs.js" defer></script><script src="./zyveriq-motion.js" defer></script><script src="./navigation.js" defer></script>
 </body></html>
