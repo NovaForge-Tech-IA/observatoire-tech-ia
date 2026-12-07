@@ -1,70 +1,59 @@
 # Configuration Logto — Zyveriq
 
-## Décision
+## Application navigateur
 
-Logto est le fournisseur d'identité retenu pour la suite de l'intégration. Ce document prépare la configuration ; il ne signifie pas que le parcours de connexion du site est déjà connecté ou opérationnel.
+L'application Logto **ZYVERIQ** est une SPA (client public). Les paramètres connus sont intégrés dans `site/auth-config.js` :
+- Endpoint : `https://1669gw.logto.app/`
+- Application ID : `qq99i86exo8gmfriu34r3`
 
-Le site statique utilise une application SPA Logto. Les mots de passe ne sont jamais collectés par Zyveriq : la connexion, les fournisseurs sociaux et les flux de compte sont gérés par Logto.
+Ces valeurs sont publiques. Aucun secret client ne doit être ajouté au navigateur ou au dépôt.
 
-## Valeurs publiques nécessaires
+## URI à autoriser dans Logto
 
-Dans Logto Console :
+La page de compte gère le retour de connexion. Ajouter exactement :
+- URI de redirection : `https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/compte.html`
+- URI après déconnexion : `https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/compte.html`
+- Origine autorisée : `https://novaforge-tech-ia.github.io`
 
-1. Créer une application **Single Page Application (SPA)** nommée `ZYVERIQ`.
-2. Dans les paramètres de l'application, relever l'endpoint du tenant et l'Application ID.
-3. Créer une ressource API (API resource) pour le Worker Zyveriq. Utiliser exactement le même identifiant de ressource dans l'application et dans `AUTH_AUDIENCE`.
-4. Ajouter les URI de redirection exactes du site après que l'URL de production a été confirmée. Ne pas utiliser de joker.
-5. Ajouter les URI de déconnexion autorisées exactes.
-6. Activer uniquement les méthodes de connexion réellement souhaitées et disponibles dans le tenant.
+Conserver temporairement l'ancienne URI `https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/index.html` si elle a déjà été enregistrée. Ne pas utiliser de joker. Ne pas ajouter de domaines inconnus.
 
-Ne jamais transmettre de clé privée, secret client, mot de passe, code de vérification ou jeton dans un ticket GitHub ou une conversation.
+## Flux navigateur
 
-## Découverte OIDC
+- Le site utilise le SDK officiel `@logto/browser` version 3.1.2 via jsDelivr.
+- Le flux SPA utilise les mécanismes OIDC/PKCE du SDK Logto.
+- Les mots de passe sont saisis uniquement sur l'interface hébergée par Logto.
+- Le SDK gère le retour sur `compte.html`, la session et la déconnexion.
+- L'interface n'affiche pas d'adresse e-mail ni de jeton.
 
-À partir de l'endpoint affiché par Logto, la découverte OIDC se trouve à :
+## API Cloudflare — étape distincte non terminée
 
-```text
-https://<endpoint-du-tenant>/oidc/.well-known/openid-configuration
-```
+Le Worker sait vérifier des jetons RS256 et ES384 via JWKS HTTPS. Pour connecter réellement le compte à l'API :
+1. Créer une ressource API dans Logto avec un identifiant stable.
+2. Ajouter cette ressource au client navigateur.
+3. Renseigner exactement son identifiant dans `AUTH_AUDIENCE` côté Worker.
+4. Renseigner `AUTH_ISSUER` et `AUTH_JWKS_URL` à partir de la découverte OIDC réelle.
+5. Tester un jeton émis pour cette ressource, puis tester les refus (mauvaise audience, jeton expiré, absence de jeton).
+6. Configurer les variables Cloudflare sans les publier dans Git.
 
-La réponse fournit notamment :
+Aucune audience API n'est inventée dans le code. Tant que cette étape n'est pas faite, la connexion Logto peut établir une session, mais aucune fonction protégée ne doit être activée.
 
-- `issuer` : valeur attendue pour `AUTH_ISSUER`.
-- `jwks_uri` : valeur attendue pour `AUTH_JWKS_URL`.
+## Fournisseurs et e-mails
 
-Le point JWKS Logto est généralement `https://<endpoint-du-tenant>/oidc/jwks`. Utiliser les valeurs de la découverte OIDC du tenant, plutôt que de les deviner.
-
-## Validation des jetons côté Worker
-
-Le Worker vérifie côté serveur :
-
-- la signature cryptographique via le JWKS HTTPS ;
-- l'algorithme explicitement autorisé (RS256 ou ES384) et la correspondance avec le type de clé ;
-- l'émetteur, l'audience, le sujet et l'expiration ;
-- le type de jeton JWT attendu.
-
-Logto utilise par défaut des clés EC ; ses clés peuvent être configurées pour RSA. Le code de validation prend donc en charge ES384 (P-384) et RS256. Cette prise en charge technique ne remplace pas un test de bout en bout avec le vrai tenant.
-
-## Variables du Worker
-
-À configurer dans les paramètres Cloudflare du Worker, uniquement après revue :
-
-- `AUTH_ISSUER` : valeur exacte `issuer` de la découverte OIDC.
-- `AUTH_AUDIENCE` : identifiant exact de la ressource API créée dans Logto.
-- `AUTH_JWKS_URL` : valeur exacte `jwks_uri` de la découverte OIDC.
-
-Ces valeurs sont des paramètres d'identification, pas des secrets. Ne pas les mettre en production avant d'avoir validé l'application SPA, les URI autorisées et les tests.
-
-## État actuel et limites
-
-- Le support serveur ES384/RS256 est préparé dans cette branche avec des tests automatisés.
-- Le frontend existant de cette branche contient encore l'ancien adaptateur Auth0 : il doit être remplacé par le SDK officiel `@logto/browser` avant tout test de connexion Logto.
-- L'endpoint, l'Application ID et l'identifiant de ressource du vrai tenant ne sont pas encore connus du dépôt.
-- Aucun secret, migration D1, déploiement Cloudflare, fusion ou ouverture de l'inscription publique n'a été effectué.
-- Aucun compte communautaire ni rôle local ne doit être créé avant la liaison sécurisée entre l'identité Logto et le profil D1.
+Google, Microsoft, Apple et l'e-mail ne sont disponibles que si les connecteurs et politiques correspondants sont activés et vérifiés dans le tenant. Les messages de bienvenue et la récupération de compte dépendent des modèles et du fournisseur d'e-mail configurés dans Logto. Tester la livraison avant toute ouverture publique.
 
 ## Références officielles
 
 - Démarrage Vanilla JS : https://docs.logto.io/quick-starts/vanilla-js
 - Validation des jetons : https://docs.logto.io/authorization/validate-access-tokens
 - Clés de signature : https://docs.logto.io/developers/signing-keys
+
+## État de livraison
+
+Le frontend Logto est préparé dans cette branche. Il ne sera considéré opérationnel qu'après :
+- enregistrement des URI exactes dans Logto ;
+- exécution du test réel de connexion/déconnexion ;
+- création et validation de la ressource API ;
+- configuration du Worker ;
+- revue des protections et de la politique de données.
+
+Aucune fusion, migration D1, modification des variables de production, déploiement Cloudflare ou publication publique n'est effectuée par ce changement.

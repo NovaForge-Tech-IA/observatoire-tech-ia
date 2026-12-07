@@ -6,7 +6,7 @@
 const { chromium } = require("playwright");
 
 const BASE = process.env.SITE_BASE_URL || "http://127.0.0.1:4173";
-const PAGES = ["/site/index.html", "/site/documentaire-test.html", "/site/methode.html", "/site/atelier.html"];
+const PAGES = ["/site/index.html", "/site/documentaire-test.html", "/site/methode.html", "/site/atelier.html", "/site/compte.html"];
 const failures = [];
 
 function fail(message) { failures.push(message); }
@@ -81,6 +81,18 @@ async function inspectPage(browser, route, viewport) {
     }
     if (await page.locator('a[href="./index.html"]').count() !== 2) {
       fail("Méthode : les liens de retour à l'accueil sont absents.");
+    }
+  }
+
+  if (route === "/site/compte.html") {
+    for (const selector of ["#auth-login", "#auth-signup", "#auth-logout", "#auth-status"]) {
+      if (await page.locator(selector).count() !== 1) fail("Compte : élément d'authentification absent : " + selector);
+    }
+    if (await page.locator('input[type="password"]').count()) {
+      fail("Compte : le site ne doit jamais collecter directement un mot de passe.");
+    }
+    if (!page.locator('script[type="module"][src="./auth.js"]').count()) {
+      fail("Compte : module Logto absent.");
     }
   }
 
