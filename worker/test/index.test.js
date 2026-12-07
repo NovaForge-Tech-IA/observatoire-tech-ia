@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import worker from "../src/index.js";
 
-const ORIGIN = "https://ahmedgeu1277-tech.github.io";
+const ORIGIN = "https://novaforge-tech-ia.github.io";
 const LOCAL_TEST_ORIGIN = "http://127.0.0.1:4173";
 
 function envWithDatabase(result = { ok: 1 }) {
@@ -89,6 +89,7 @@ test("preflight accepts only the configured site origin", async () => {
   assert.equal(allowed.status, 204);
   assert.equal(allowed.headers.get("Access-Control-Allow-Origin"), ORIGIN);
   assert.equal(allowed.headers.get("Access-Control-Allow-Methods"), "GET, POST, OPTIONS");
+  assert.match(allowed.headers.get("Access-Control-Allow-Headers") || "", /Authorization/);
 
   const local = await worker.fetch(
     new Request("https://api.example.test/health", {
@@ -188,4 +189,24 @@ test("challenge catalogue fails closed when D1 is unavailable", async () => {
     ok: false,
     error: "service_unavailable"
   });
+});
+
+
+test("identity endpoint rejects requests without a bearer token", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/me", { headers: { Origin: ORIGIN } }),
+    {}
+  );
+  assert.equal(response.status, 401);
+  assert.equal(response.headers.get("WWW-Authenticate"), "Bearer");
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+});
+
+test("identity endpoint rejects unsupported methods", async () => {
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/me", { method: "POST" }),
+    {}
+  );
+  assert.equal(response.status, 405);
+  assert.equal(response.headers.get("Allow"), "GET, OPTIONS");
 });

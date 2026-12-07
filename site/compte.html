@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f1f0e9">
-<meta name="description" content="État de préparation des comptes Zyveriq et des moyens de connexion.">
+<meta name="description" content="Connexion et espace personnel Zyveriq, gérés de manière sécurisée par Logto.">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./zyveriq.css"><link rel="stylesheet" href="./compte.css">
 <title>Zyveriq — Compte</title>
@@ -15,19 +15,28 @@
 </header>
 <main class="account-page">
 <p class="account-eyebrow">ESPACE PERSONNEL</p><h1>Ton compte Zyveriq</h1>
-<p class="account-lead">L'accès personnel sera ouvert lorsque la connexion et la protection des comptes auront été testées de bout en bout.</p>
+<p class="account-lead" id="auth-description">Connecte-toi via Logto. Zyveriq ne demande et ne stocke jamais ton mot de passe.</p>
 <section class="account-card" aria-labelledby="account-status-title">
 <div class="account-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 21c.7-4 3-6 7-6s6.3 2 7 6"/></svg></div>
-<div class="account-status"><span class="account-pill">En préparation</span><h2 id="account-status-title">Connexion pas encore activée</h2><p>Aucun compte ne peut être créé ou connecté depuis cette page pour le moment.</p></div>
+<div class="account-status"><span class="account-pill" id="account-pill">Initialisation…</span><h2 id="account-status-title">Connexion sécurisée</h2><p id="account-status-message">Vérification de la configuration Logto…</p></div>
 </section>
-<section class="account-details" aria-label="État des moyens de connexion">
-<article><span class="provider-mark">G</span><div><strong>Google</strong><p>Non configuré</p></div><span class="provider-state">Indisponible</span></article>
-<article><span class="provider-mark">A</span><div><strong>Apple</strong><p>Non configuré</p></div><span class="provider-state">Indisponible</span></article>
-<article><span class="provider-mark">M</span><div><strong>Microsoft</strong><p>Non configuré</p></div><span class="provider-state">Indisponible</span></article>
-<article><span class="provider-mark">@</span><div><strong>E-mail</strong><p>Vérification et récupération à développer</p></div><span class="provider-state">Indisponible</span></article>
+<section class="account-auth" aria-label="Connexion et inscription">
+<button class="account-action" id="auth-login" type="button" disabled>Se connecter</button>
+<button class="account-action account-action-secondary" id="auth-signup" type="button" disabled>Créer un compte</button>
+<button class="account-action account-action-secondary" id="auth-logout" type="button" hidden disabled>Se déconnecter</button>
+<p id="auth-user" role="status" aria-live="polite"></p>
+<p id="auth-status" role="status" aria-live="polite">Initialisation de la connexion…</p>
 </section>
-<aside class="account-privacy"><strong>Protection avant ouverture</strong><p>La page ne demande ni adresse e-mail ni mot de passe. Aucun identifiant n'est envoyé ou enregistré. L'ouverture nécessitera une authentification serveur, une récupération sécurisée, des règles de confidentialité et des tests de sécurité.</p></aside>
+<section class="account-details" aria-label="Méthodes de connexion">
+<article><span class="provider-mark">G</span><div><strong>Google</strong><p>Disponible si le fournisseur est activé dans Logto</p></div><span class="provider-state">Selon configuration</span></article>
+<article><span class="provider-mark">A</span><div><strong>Apple</strong><p>Disponible si le fournisseur est activé et éligible</p></div><span class="provider-state">Selon configuration</span></article>
+<article><span class="provider-mark">M</span><div><strong>Microsoft</strong><p>Disponible si le fournisseur est activé dans Logto</p></div><span class="provider-state">Selon configuration</span></article>
+<article><span class="provider-mark">@</span><div><strong>E-mail</strong><p>Connexion, vérification et récupération gérées par Logto si activées</p></div><span class="provider-state">Selon configuration</span></article>
+</section>
+<aside class="account-privacy"><strong>Protection des données</strong><p>Les mots de passe sont saisis uniquement sur la page sécurisée Logto. Cette connexion ne donne pas automatiquement accès aux clubs, classements ou données personnelles : l'API doit encore être configurée et testée séparément.</p></aside>
 <a class="account-home" href="./index.html">Retour à l'accueil</a>
 </main>
+<script src="./auth-config.js"></script>
+<script type="module" src="./auth.js"></script>
 <script src="./zyveriq-motion.js" defer></script><script src="./navigation.js" defer></script>
 </body></html>
