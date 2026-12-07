@@ -68,7 +68,7 @@ jobs:
               page = browser.new_page()
               errors = []
               # Keep this smoke test independent of the real Logto tenant.
-              page.route("**/auth-config.js", lambda route: route.fulfill(
+              page.route(base + "/auth-config.js", lambda route: route.fulfill(
                   status=200, content_type="application/javascript",
                   body='window.ZYVERIQ_AUTH_CONFIG = Object.freeze({endpoint:"",appId:"",apiResource:"",apiBaseUrl:""});'
               ))
