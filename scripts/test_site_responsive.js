@@ -62,7 +62,7 @@ async function inspectPage(browser, route, viewport) {
   if (route === "/site/clubs.html") {
     // Deuxième parcours isolé : identité Logto simulée, création et adhésion via API.
     const authPage = await browser.newPage({ viewport });
-    await authPage.route("**/site/auth-config.js", route => route.fulfill({
+    await authPage.route("**/auth-config.js", route => route.fulfill({
       status: 200, contentType: "application/javascript",
       body: 'window.ZYVERIQ_AUTH_CONFIG = Object.freeze({endpoint:"https://logto.test",appId:"test-client",apiResource:"https://zyveriq-api.ahmedgeu1277.workers.dev",apiBaseUrl:"https://zyveriq-api.ahmedgeu1277.workers.dev"});'
     }));
@@ -189,11 +189,15 @@ async function inspectPage(browser, route, viewport) {
 
   if (["/site/index.html", "/site/compte.html", "/site/clubs.html", "/site/moderation.html"].includes(route)) {
     // Les parcours visiteurs ne doivent jamais contacter le vrai tenant Logto.
-    await page.route("**/site/auth-config.js", route => route.fulfill({
+    await page.route("**/auth-config.js", route => route.fulfill({
       status: 200, contentType: "application/javascript",
       body: 'window.ZYVERIQ_AUTH_CONFIG = Object.freeze({endpoint:"",appId:"",apiResource:"",apiBaseUrl:""});'
     }));
-    await page.route("https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm", route => route.abort());
+    await page.route("https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm", route => route.fulfill({
+      status: 200,
+      contentType: "application/javascript",
+      body: 'export default class LogtoClient { constructor(){this.isAuthenticated=false;} async handleSignInCallback(){} async getAccessToken(){throw new Error("not_authenticated");} async signIn(){} async signOut(){} }'
+    }));
   }
   const response = await page.goto(BASE + route, { waitUntil: "domcontentloaded" });
   if (!response || !response.ok()) {
@@ -279,7 +283,7 @@ async function inspectPage(browser, route, viewport) {
     if (viewport.width === 390) {
       const moderatorPage = await browser.newPage({ viewport });
       await moderatorPage.addInitScript(() => { window.confirm = () => true; });
-      await moderatorPage.route("**/site/auth-config.js", route => route.fulfill({
+      await moderatorPage.route("**/auth-config.js", route => route.fulfill({
         status: 200, contentType: "application/javascript",
         body: 'window.ZYVERIQ_AUTH_CONFIG = Object.freeze({endpoint:"https://logto.test",appId:"test-client",apiResource:"https://zyveriq-api.ahmedgeu1277.workers.dev",apiBaseUrl:"https://zyveriq-api.ahmedgeu1277.workers.dev"});'
       }));
@@ -444,7 +448,7 @@ async function inspectPage(browser, route, viewport) {
 
     // Parcours Logto simulé : soumission authentifiée puis historique privé.
     const challengePage = await browser.newPage({ viewport });
-    await challengePage.route("**/site/auth-config.js", route => route.fulfill({
+    await challengePage.route("**/auth-config.js", route => route.fulfill({
       status: 200, contentType: "application/javascript",
       body: 'window.ZYVERIQ_AUTH_CONFIG = Object.freeze({endpoint:"https://logto.test",appId:"test-client",apiResource:"https://zyveriq-api.ahmedgeu1277.workers.dev",apiBaseUrl:"https://zyveriq-api.ahmedgeu1277.workers.dev"});'
     }));
