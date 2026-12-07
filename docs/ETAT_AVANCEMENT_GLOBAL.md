@@ -421,3 +421,44 @@ Aucun nouveau score global n'est attribué : une seule amélioration fonctionnel
 - Le service worker ne met plus cette page en cache ; le cache PWA est renouvelé lors du prochain chargement.
 - La décision vaut pour les versions futures : aucune ville 2D ou 3D ne fait partie du périmètre du produit.
 - Les mentions historiques antérieures de la ville dans ce document décrivent d'anciennes versions et ne représentent plus une fonction disponible.
+
+
+## Audit complémentaire — 1er au 5 décembre 2026
+
+Contrôle du dépôt et des branches effectué le 5 décembre 2026. Cette note distingue les éléments présents dans une branche de ceux qui sont déjà intégrés à `main`.
+
+- **Accueil animé :** une première scène Canvas pilotée par le défilement existait dans `feat/zyveriq-reliability-v2`, mais pas dans `main`. Elle est reprise dans la branche de contrôle `feat/zyveriq-security-gates`. Elle reste une animation Canvas 2D, pas une séquence 3D photoréaliste.
+- **Contrôles automatisés :** ajoutés dans la branche de sécurité : tests Worker, compilation syntaxique Python, contrôle navigateur Playwright, CodeQL et revue des dépendances. Sur le premier passage du 5 décembre, les tests Worker, Python et CodeQL ont réussi ; Playwright a échoué car les pages Clubs et Compte manquaient. Le résultat doit être revérifié après leur ajout.
+- **Clubs et compte :** les pages statiques et leurs styles sont maintenant ajoutés comme aperçu. Elles n'activent ni inscription, ni connexion, ni création de club, ni classement mondial.
+- **Authentification :** une base de vérification JWT RS256 existe déjà dans la branche et la PR #32 (`feat/zyveriq-worker-auth-foundation`). Les tests de cette PR ont réussi, mais la PR n'est pas fusionnée et ne fournit pas l'inscription, la récupération de compte, la gestion de session ni un fournisseur d'identité configuré. Ne pas dupliquer cette brique ni prétendre que les comptes sont actifs.
+- **Sécurité post-quantique :** objectif de migration hybride TLS 1.3 au 1er mars 2027 ; aucun changement de configuration Cloudflare ou de cryptographie applicative n'est effectué par cette note. HMAC-SHA-256 existant n'est pas RSA et n'est pas remplacé arbitrairement.
+- **Publication :** aucune fusion, aucun déploiement, aucune migration de production et aucune ouverture de communauté n'ont été effectués. Les contrôles et pages restent en revue dans une branche isolée.
+
+
+### Correction du contrôle de disponibilité — 5 décembre 2026
+
+- Les exécutions du contrôle de production échouaient toutes sur HTTP 404 parce que le script et le workflow utilisaient encore l'ancien hôte `ahmedgeu1277-tech.github.io`.
+- Le journal officiel du déploiement GitHub Pages du 5 décembre confirme l'URL de publication : `https://novaforge-tech-ia.github.io/observatoire-tech-ia/`.
+- L'URL du README, la valeur par défaut du script de surveillance et la variable du workflow sont corrigées dans la branche `feat/zyveriq-security-gates`.
+- Cette correction n'est pas encore active sur `main` et doit être vérifiée par une nouvelle exécution après fusion/déploiement autorisés.
+
+- **Correction complémentaire du contrôle de production :** le build Jekyll publie les fichiers de l'application sous le sous-chemin public `/site/` (par exemple `_site/site/index.html`). Le moniteur doit donc utiliser comme base `https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/`, puis des chemins relatifs comme `index.html` et `audio/...`. Le domaine et ce sous-chemin sont corrigés dans le script, le workflow, le README et les métadonnées de la page.
+
+- **Revue GitHub des dépendances :** l'action officielle `dependency-review-action` a été testée le 5 décembre, mais GitHub a répondu que la fonction n'est pas prise en charge car le Dependency Graph du dépôt est désactivé. Le workflow dédié a été retiré pour ne pas laisser un contrôle systématiquement rouge. Les contrôles existants Ruff, Bandit, pip-audit, Gitleaks et CodeQL restent en place. L'activation du Dependency Graph nécessite un réglage dans les paramètres de sécurité du dépôt.
+
+- **Résultat de vérification du chemin publié :** le build Jekyll du 5 décembre montre explicitement `_site/site/index.html`, `_site/site/documentaire-test.html` et `_site/site/audio/...`. Le moniteur conserve donc le chemin `/site/` et ne corrige que l'ancien nom d'hôte.
+
+- **Validation de l'URL de l'application :** le premier test de production a montré que la racine du dépôt répondait avec une page Jekyll générique de 547 octets, tandis que les fichiers de l'application sont sous `/site/`. L'URL publique de l'application est donc `https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/`. Le contrôle de production est réaligné sur cette base.
+
+
+## Vérification finale automatisée — 5 décembre 2026
+
+Commit contrôlé : `85de51cf1d` sur `feat/zyveriq-security-gates`.
+
+- **Tests Python :** 291 tests exécutés, tous réussis.
+- **Smoke test des pages essentielles :** Accueil, Clubs et Compte chargés à 390, 768 et 1280 px ; navigation à sept entrées, cinq divisions visibles, aucun formulaire de compte factice, pas de débordement horizontal et aucune erreur JavaScript.
+- **Test du site publié :** 179 requêtes de contrôle, 0 erreur. Les pages, le catalogue, les audios, la vidéo documentaire et les médias traduits, dont le portugais, répondent en HTTP 200.
+- **Contrôle navigateur complet :** 10 pages HTML testées ; parcours responsive et fonctionnalités existantes validés.
+- **Sécurité/qualité :** CodeQL JavaScript/TypeScript réussi, CodeQL Python réussi, Gitleaks réussi, Ruff/Bandit réussis.
+- **Limites :** aucune revue par Claude/Mistral ou autre IA externe n'a été exécutée ; aucun connecteur de ces services n'était disponible. Les validations ci-dessus sont celles des outils automatisés GitHub et Playwright.
+- **État Git :** PR #89 toujours en brouillon, non fusionnée. `main` n'a pas été modifiée et aucun déploiement n'a été lancé depuis cette branche. Les pages Clubs et Compte restent des aperçus ; l'authentification réelle et les fonctions communautaires restent à terminer.
