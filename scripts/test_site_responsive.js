@@ -30,6 +30,26 @@ async function inspectPage(browser, route, viewport) {
       pageErrors.push("console: " + message.text() + " [" + location + "]");
     }
   });
+  if (route === "/site/compte.html") {
+    await page.route("https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm", route => route.fulfill({
+      status: 200,
+      contentType: "application/javascript",
+      body: `export default class LogtoClient {
+        constructor(config) {
+          window.__zyveriqLogtoConfig = config;
+          window.__zyveriqLogtoCalls = [];
+          this.isAuthenticated = false;
+        }
+        async handleSignInCallback(url) { window.__zyveriqLogtoCallback = url; }
+        async getIdTokenClaims() { return { name: "Compte de test" }; }
+        async signIn(options) {
+          window.__zyveriqLogtoCalls.push(options);
+          throw new Error("Simulation du transfert vers Logto");
+        }
+        async signOut(uri) { window.__zyveriqLogtoSignOut = uri; }
+      }`
+    }));
+  }
   const response = await page.goto(BASE + route, { waitUntil: "domcontentloaded" });
   if (!response || !response.ok()) {
     fail(route + " : chargement HTTP impossible (" + (response ? response.status() : "sans réponse") + ")");
@@ -91,8 +111,22 @@ async function inspectPage(browser, route, viewport) {
     if (await page.locator('input[type="password"]').count()) {
       fail("Compte : le site ne doit jamais collecter directement un mot de passe.");
     }
-    if (!page.locator('script[type="module"][src="./auth.js"]').count()) {
+    if (await page.locator('script[type="module"][src="./auth.js"]').count() !== 1) {
       fail("Compte : module Logto absent.");
+    }
+    await page.waitForFunction(() =>
+      document.querySelector("#auth-status")?.textContent.includes("Logto est prêt")
+    , { timeout: 8000 }).catch(() => fail("Compte : initialisation du SDK Logto non terminée."));
+    if (await page.locator("#auth-login").isDisabled() || await page.locator("#auth-signup").isDisabled()) {
+      fail("Compte : les actions de connexion restent désactivées après initialisation.");
+    } else {
+      await page.locator("#auth-login").click();
+      await page.locator("#auth-signup").click();
+      const calls = await page.evaluate(() => window.__zyveriqLogtoCalls || []);
+      if (calls.length !== 2 || typeof calls[0] !== "string" ||
+          calls[1]?.firstScreen !== "register" || !calls[1]?.redirectUri?.endsWith("/site/compte.html")) {
+        fail("Compte : les actions de connexion/inscription n'utilisent pas les paramètres Logto attendus.");
+      }
     }
   }
 
