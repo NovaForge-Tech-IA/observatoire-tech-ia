@@ -1,5 +1,83 @@
 [
   {
+    "id": "20261207T185842-0b0b24f2",
+    "date": "2026-12-07T18:58+00:00",
+    "theme": "Innovation et IA dans le gaming et au-delà",
+    "title": "Blizzard, Epic et l’IA : un panorama incertain",
+    "summary": "Les images publiées par IGN France montrent une évolution visuelle des jeux de la Blizzard Arcade Collection, mais aucune donnée ne précise l’impact de l’IA sur leur développement. Tim Sweeney a déclaré que Epic « mise tout sur l’IA », tandis que les accusations concernant son utilisation dans Fortnite restent non vérifiées, laissant planer une incertitude quant à l’étendue réelle de cette technologie.",
+    "verdict": "Les sources consultées ne confirment pas l’usage concret de l’IA dans les titres mentionnés, mais indiquent une volonté déclarée d’intégrer cette technologie.",
+    "tip": "Il faudra surveiller les communiqués officiels d’Epic et de Blizzard pour clarifier l’ampleur de l’IA dans leurs projets.",
+    "sources": [
+      {
+        "title": "Images des trois jeux de la Blizzard Arcade Collection",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 07 Dec 2026 18:28:14 +0000",
+        "description": "",
+        "url": "https://fr.ign.com/gallery/94557/screens--blizzard-arcade-collection",
+        "source_type": "media"
+      },
+      {
+        "title": "Tim Sweeney affirme qu’Epic « mise tout sur l’IA », alors que les accusations concernant son utilisation dans Fortnite se multiplient",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 07 Dec 2026 17:55:03 +0000",
+        "description": "On ignore dans quelle mesure cette technologie a été utilisée pour la version actuelle du jeu.",
+        "url": "https://fr.ign.com/fortnite/94553/tim-sweeney-affirme-quepic-mise-tout-sur-lia-alors-que-les-accusations-concernant-son-utilisation-da",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Innovation and AI in gaming and beyond",
+        "title": "Blizzard, Epic and AI: an uncertain panorama",
+        "summary": "The images published by IGN France show a visual evolution of Blizzard Arcade Collection games, but no data specifies the impact of AI on their development. Tim Sweeney stated that Epic is \"putting everything on AI\", while accusations regarding its use in Fortnite remain unverified, leaving uncertainty about the real extent of this technology.",
+        "verdict": "The consulted sources do not confirm concrete use of AI in the mentioned titles, but indicate a declared willingness to integrate this technology.",
+        "tip": "Keep an eye on official statements from Epic and Blizzard to clarify the scope of AI in their projects.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261207T185842-0b0b24f2-en.mp3"
+      },
+      "es": {
+        "theme": "Innovación y IA en los videojuegos y más allá",
+        "title": "Blizzard, Epic y la IA: un panorama incierto",
+        "summary": "Las imágenes publicadas por IGN France muestran una evolución visual de los juegos de la Blizzard Arcade Collection, pero no hay datos que especifiquen el impacto de la IA en su desarrollo. Tim Sweeney afirmó que Epic está \"poniendo todo en IA\", mientras que las acusaciones sobre su uso en Fortnite siguen sin verificarse, dejando una incertidumbre sobre el alcance real de esta tecnología.",
+        "verdict": "Las fuentes consultadas no confirman el uso concreto de la IA en los títulos mencionados, pero indican una voluntad declarada de integrar esta tecnología.",
+        "tip": "Manténgase atento a los comunicados oficiales de Epic y Blizzard para aclarar el alcance de la IA en sus proyectos.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261207T185842-0b0b24f2-es.mp3"
+      },
+      "de": {
+        "theme": "Innovation und KI im Gaming und darüber hinaus",
+        "title": "Blizzard, Epic und KI: ein unsicheres Panorama",
+        "summary": "Die von IGN France veröffentlichten Bilder zeigen eine visuelle Entwicklung der Spiele der Blizzard Arcade Collection, aber keine Daten geben den Einfluss von KI auf deren Entwicklung an. Tim Sweeney erklärte, dass Epic \"alles auf KI setzt\", während die Anschuldigungen bezüglich seiner Nutzung in Fortnite nicht verifiziert sind, was eine Unsicherheit über das tatsächliche Ausmaß dieser Technologie hinterlässt.",
+        "verdict": "Die konsultierten Quellen bestätigen nicht die konkrete Nutzung von KI in den genannten Titeln, weisen jedoch auf den erklärten Willen hin, diese Technologie zu integrieren.",
+        "tip": "Behalten Sie die offiziellen Mitteilungen von Epic und Blizzard im Auge, um das Ausmaß der KI in ihren Projekten zu klären.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261207T185842-0b0b24f2-de.mp3"
+      },
+      "pt": {
+        "theme": "Inovação e IA em jogos e além",
+        "title": "Blizzard, Epic e IA: um panorama incerto",
+        "summary": "As imagens publicadas pela IGN France mostram uma evolução visual dos jogos da Blizzard Arcade Collection, mas nenhum dado especifica o impacto da IA em seu desenvolvimento. Tim Sweeney afirmou que a Epic está \"colocando tudo na IA\", enquanto as acusações sobre seu uso em Fortnite permanecem não verificadas, deixando uma incerteza quanto à extensão real dessa tecnologia.",
+        "verdict": "As fontes consultadas não confirmam o uso concreto da IA nos títulos mencionados, mas indicam uma vontade declarada de integrar essa tecnologia.",
+        "tip": "Fique atento aos comunicados oficiais da Epic e da Blizzard para esclarecer a extensão da IA em seus projetos.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261207T185842-0b0b24f2-pt.mp3"
+      },
+      "ar": {
+        "theme": "الابتكار والذكاء الاصطناعي في الألعاب وما بعدها",
+        "title": "بلزارد، إيبك والذكاء الاصطناعي: منظور غير مؤكد",
+        "summary": "الصور التي نشرتها IGN France تُظهر تطورًا بصريًا لألعاب Blizzard Arcade Collection، لكن لا توجد بيانات تحدد تأثير الذكاء الاصطناعي على تطويرها. قال تيم سويفيلي إن إيبك \"يضع كل شيء على الذكاء الاصطناعي\"، بينما لا تزال الاتهامات المتعلقة باستخدامه في فورتنايت غير مؤكدة، مما يترك عدم يقين حول مدى هذه التقنية.",
+        "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد الاستخدام الفعلي للذكاء الاصطناعي في العناوين المذكورة، لكنها تشير إلى رغبة معلنة في دمج هذه التقنية.",
+        "tip": "تابع البيانات الرسمية من إيبك وبلزارد لتوضيح مدى الذكاء الاصطناعي في مشاريعهم.",
+        "ai_notice": "تم كتابة المقال بمساعدة groq استنادًا إلى المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261207T185842-0b0b24f2-ar.mp3"
+      }
+    },
+    "audio_url": "audio/20261207T185842-0b0b24f2.mp3"
+  },
+  {
     "id": "20261207T100616-4a5d1174",
     "date": "2026-12-07T10:06+00:00",
     "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
@@ -2202,93 +2280,6 @@
         "tip": "اقرأ المقال الأصلي وابحث عن بيان صحفي رسمي قبل مشاركة المعلومات.",
         "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261128T210042-58e7949d-ar.mp3"
-      }
-    }
-  },
-  {
-    "id": "20261128T203531-1ba5b3c9",
-    "date": "2026-11-28T20:35+00:00",
-    "theme": "Innovation et IA dans le gaming et au-delà",
-    "title": "Innovation et IA dans le gaming et au-delà : détails insuffisants dans les sources",
-    "summary": "Les résultats récupérés signalent une actualité liée à Innovation et IA dans le gaming et au-delà, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
-    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
-    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
-    "sources": [
-      {
-        "title": "KONKR Pocket ADVANCE ICE Blue : ce qui change (et ce qui reste identique) avec cette édition limitée",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 28 Nov 2026 17:00:23 +0000",
-        "description": "La GBA Glacier revisitée.",
-        "url": "https://fr.ign.com/ayaneo-konkr-pocket-advance/94322/konkr-pocket-advance-ice-blue-ce-qui-change-et-ce-qui-reste-identique-avec-cette-edition-limitee",
-        "source_type": "media"
-      },
-      {
-        "title": "Perdre ses six étoiles dans GTA 6 est censé être impossible, ce qui n'empêche pas les fans de tout tenter pour y arriver",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 28 Nov 2026 10:57:51 +0000",
-        "description": "Et quand on dit tout.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94323/perdre-ses-six-etoiles-dans-gta-6-est-cense-etre-impossible-ce-qui-nempeche-pas-les-fans-de-tout-ten",
-        "source_type": "media"
-      },
-      {
-        "title": "TRIMUI Brick Hammer Pro U : la console portable Android en série limitée enfin disponible",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 28 Nov 2026 05:11:27 +0000",
-        "description": "Du métal sous Android 15.",
-        "url": "https://fr.ign.com/trimui-brick-hammer-pro-u/94320/trimui-brick-hammer-pro-u-la-console-portable-android-en-serie-limitee-enfin-disponible",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261128T203531-1ba5b3c9.mp3",
-    "translations": {
-      "en": {
-        "theme": "Innovation and AI in gaming and beyond",
-        "title": "Innovation and AI in gaming and beyond: insufficient details in sources",
-        "summary": "The retrieved results indicate news related to innovation and AI in gaming and beyond, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or modalities of the announcement. Refer to the original article and the organization’s press release before accepting details.",
-        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
-        "tip": "Read the original article and look for an official press release before sharing the information.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261128T203531-1ba5b3c9-en.mp3"
-      },
-      "es": {
-        "theme": "Innovación y IA en los videojuegos y más allá",
-        "title": "Innovación y IA en los videojuegos y más allá: detalles insuficientes en las fuentes",
-        "summary": "Los resultados recuperados indican noticias relacionadas con la innovación y la IA en los videojuegos y más allá, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes datos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
-        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
-        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261128T203531-1ba5b3c9-es.mp3"
-      },
-      "de": {
-        "theme": "Innovation und KI im Gaming und darüber hinaus",
-        "title": "Innovation und KI im Gaming und darüber hinaus: unzureichende Details in den Quellen",
-        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu Innovation und KI im Gaming und darüber hinaus hin, aber die verfügbaren Auszüge wiedergeben hauptsächlich die Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details akzeptieren.",
-        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
-        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261128T203531-1ba5b3c9-de.mp3"
-      },
-      "pt": {
-        "theme": "Inovação e IA em jogos e além",
-        "title": "Inovação e IA em jogos e além: detalhes insuficientes nas fontes",
-        "summary": "Os resultados recuperados indicam notícias relacionadas à inovação e IA em jogos e além, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem informações suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar detalhes.",
-        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
-        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261128T203531-1ba5b3c9-pt.mp3"
-      },
-      "ar": {
-        "theme": "الابتكار والذكاء الاصطناعي في الألعاب وما بعدها",
-        "title": "الابتكار والذكاء الاصطناعي في الألعاب وما بعدها: تفاصيل غير كافية في المصادر",
-        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالابتكار والذكاء الاصطناعي في الألعاب وما بعدها، لكن المقتطفات المتاحة تعيد بشكل أساسي العناوين ولا توفر معلومات كافية لتأكيد نطاق أو تأثير أو طُرُق الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل قبول التفاصيل.",
-        "verdict": "المقتطفات المسترجعة غير كافية لتأكيد التفاصيل.",
-        "tip": "اقرأ المقال الأصلي وابحث عن بيان صحفي رسمي قبل مشاركة المعلومات.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261128T203531-1ba5b3c9-ar.mp3"
       }
     }
   }
