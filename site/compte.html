@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f1f0e9">
-<meta name="description" content="Connexion et espace personnel Zyveriq, gérés de manière sécurisée par Logto.">
+<meta name="description" content="État de préparation des comptes Zyveriq et des moyens de connexion.">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./zyveriq.css"><link rel="stylesheet" href="./compte.css">
 <title>Zyveriq — Compte</title>
@@ -15,28 +15,34 @@
 </header>
 <main class="account-page">
 <p class="account-eyebrow">ESPACE PERSONNEL</p><h1>Ton compte Zyveriq</h1>
-<p class="account-lead" id="auth-description">Connecte-toi via Logto. Zyveriq ne demande et ne stocke jamais ton mot de passe.</p>
+<p class="account-lead" id="auth-description">L'espace personnel ouvrira après la configuration du fournisseur d'identité et la validation des tests. La consultation publique reste accessible sans compte.</p>
 <section class="account-card" aria-labelledby="account-status-title">
 <div class="account-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 21c.7-4 3-6 7-6s6.3 2 7 6"/></svg></div>
-<div class="account-status"><span class="account-pill" id="account-pill">Initialisation…</span><h2 id="account-status-title">Connexion sécurisée</h2><p id="account-status-message">Vérification de la configuration Logto…</p></div>
+<div class="account-status"><span class="account-pill" id="account-pill">Configuration requise</span><h2 id="account-status-title">Connexion sécurisée en préparation</h2><p id="account-status-message">Les boutons resteront désactivés tant que les identifiants publics Auth0 ne sont pas configurés. Aucun mot de passe n'est demandé sur cette page.</p></div>
 </section>
 <section class="account-auth" aria-label="Connexion et inscription">
 <button class="account-action" id="auth-login" type="button" disabled>Se connecter</button>
 <button class="account-action account-action-secondary" id="auth-signup" type="button" disabled>Créer un compte</button>
-<button class="account-action account-action-secondary" id="auth-logout" type="button" hidden disabled>Se déconnecter</button>
+<button class="account-action account-action-secondary" id="auth-logout" type="button" hidden>Se déconnecter</button>
 <p id="auth-user" role="status" aria-live="polite"></p>
 <p id="auth-status" role="status" aria-live="polite">Initialisation de la connexion…</p>
+<form class="profile-form" id="profile-form" hidden>
+<label for="profile-pseudonym">Choisis ton pseudonyme public</label>
+<p id="profile-help">Utilise un pseudo, pas ton vrai nom, ton adresse e-mail ni une information personnelle. De 3 à 24 caractères : lettres, chiffres, _ ou -.</p>
+<input id="profile-pseudonym" name="pseudonym" type="text" minlength="3" maxlength="24" autocomplete="nickname" aria-describedby="profile-help" required>
+<button class="account-action" id="profile-save" type="submit">Enregistrer mon pseudonyme</button>
+<p id="profile-status" role="status" aria-live="polite"></p>
+</form>
 </section>
-<section class="account-details" aria-label="Méthodes de connexion">
-<article><span class="provider-mark">G</span><div><strong>Google</strong><p>Disponible si le fournisseur est activé dans Logto</p></div><span class="provider-state">Selon configuration</span></article>
-<article><span class="provider-mark">A</span><div><strong>Apple</strong><p>Disponible si le fournisseur est activé et éligible</p></div><span class="provider-state">Selon configuration</span></article>
-<article><span class="provider-mark">M</span><div><strong>Microsoft</strong><p>Disponible si le fournisseur est activé dans Logto</p></div><span class="provider-state">Selon configuration</span></article>
-<article><span class="provider-mark">@</span><div><strong>E-mail</strong><p>Connexion, vérification et récupération gérées par Logto si activées</p></div><span class="provider-state">Selon configuration</span></article>
+<section class="account-details" aria-label="Méthodes de connexion prévues">
+<article><span class="provider-mark">G</span><div><strong>Google</strong><p>Connexion sociale via Auth0</p></div><span class="provider-state">À configurer</span></article>
+<article><span class="provider-mark">A</span><div><strong>Apple</strong><p>Activation après configuration Apple requise</p></div><span class="provider-state">En attente</span></article>
+<article><span class="provider-mark">M</span><div><strong>Microsoft</strong><p>Connexion sociale via Auth0</p></div><span class="provider-state">À configurer</span></article>
+<article><span class="provider-mark">@</span><div><strong>E-mail et mot de passe</strong><p>Inscription, vérification et récupération gérées par Auth0</p></div><span class="provider-state">À configurer</span></article>
 </section>
-<aside class="account-privacy"><strong>Protection des données</strong><p>Les mots de passe sont saisis uniquement sur la page sécurisée Logto. Cette connexion ne donne pas automatiquement accès aux clubs, classements ou données personnelles : l'API doit encore être configurée et testée séparément.</p></aside>
+<aside class="account-privacy"><strong>Protection avant ouverture</strong><p>Les mots de passe sont saisis uniquement sur la page sécurisée Auth0, jamais sur ZYVERIQ. Le Worker vérifie le jeton d'accès destiné à l'API. Les fonctions communautaires resteront fermées tant que les permissions et la protection des données ne seront pas testées.</p></aside>
 <a class="account-home" href="./index.html">Retour à l'accueil</a>
 </main>
-<script src="./auth-config.js"></script>
-<script type="module" src="./auth.js"></script>
+<script src="./auth-config.js" defer></script><script src="./logto-auth.js" defer></script><script src="./auth.js" defer></script>
 <script src="./zyveriq-motion.js" defer></script><script src="./navigation.js" defer></script>
 </body></html>

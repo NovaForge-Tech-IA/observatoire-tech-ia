@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f1f0e9">
+<meta name="description" content="Espace privé de modération des participations aux défis Zyveriq.">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./zyveriq.css">
+<title>Zyveriq — Modération</title>
+</head>
+<body>
+<header class="zy-page-header">
+<a class="brand-lockup" href="./index.html" aria-label="Zyveriq — accueil"><img class="brand-mark" src="./logo.svg" alt=""><span class="brand-word">ZYVERIQ</span></a>
+<a class="zy-back-link" href="./index.html#challenges">Retour aux défis</a>
+</header>
+<main class="zy-page">
+<p class="zy-eyebrow">COMMUNAUTÉ · ACCÈS RESTREINT</p>
+<h1>Modération des défis</h1>
+<p class="zy-lead">Examine les participations en attente. Seuls les comptes auxquels un rôle de modération a été attribué peuvent accéder à cette file.</p>
+<section class="zy-moderation-auth" aria-labelledby="moderation-auth-title">
+<div><h2 id="moderation-auth-title">Compte modérateur</h2><p id="moderation-auth-status" role="status" aria-live="polite">Vérification de la configuration de connexion…</p></div>
+<div class="zy-moderation-actions">
+<button type="button" id="moderation-login" disabled>Se connecter</button>
+<button type="button" id="moderation-logout" hidden>Se déconnecter</button>
+</div>
+</section>
+<section id="moderation-queue-section" class="zy-moderation-queue" hidden aria-labelledby="moderation-queue-title">
+<div class="zy-section-heading"><div><p class="zy-eyebrow">À EXAMINER</p><h2 id="moderation-queue-title">Participations en attente</h2></div><button type="button" id="moderation-refresh">Actualiser</button></div>
+<p id="moderation-queue-status" role="status" aria-live="polite"></p>
+<div id="moderation-queue" class="zy-moderation-list"></div>
+</section>
+<section id="challenge-proposal-section" class="zy-moderation-queue" hidden aria-labelledby="challenge-proposal-title">
+<div class="zy-section-heading"><div><p class="zy-eyebrow">PROPOSITIONS COMMUNAUTAIRES</p><h2 id="challenge-proposal-title">Défis proposés par les membres</h2></div><button type="button" id="proposal-refresh">Actualiser</button></div>
+<p id="proposal-queue-status" role="status" aria-live="polite"></p>
+<div id="proposal-queue" class="zy-moderation-list"></div>
+</section>
+<p class="zy-page-footnote">Une approbation attribue les points prévus par le défi. Une participation ne peut être examinée qu’une seule fois. Les textes des participations ne sont pas publiés dans le catalogue public.</p>
+</main>
+<script src="./auth-config.js" defer></script><script src="./logto-auth.js" defer></script>
+<script src="./moderation.js" defer></script>
+<script src="./zyveriq-motion.js" defer></script>
+<script src="./navigation.js" defer></script>
+</body></html>
