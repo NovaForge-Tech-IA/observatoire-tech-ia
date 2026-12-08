@@ -39,7 +39,7 @@ test("health responds with connected database and safe headers", async () => {
     service: "Zyveriq API",
     status: "online",
     database: "connected",
-    version: "0.3.0"
+    version: "1.0.0"
   });
 });
 
@@ -88,7 +88,7 @@ test("preflight accepts only the configured site origin", async () => {
   );
   assert.equal(allowed.status, 204);
   assert.equal(allowed.headers.get("Access-Control-Allow-Origin"), ORIGIN);
-  assert.equal(allowed.headers.get("Access-Control-Allow-Methods"), "GET, POST, OPTIONS");
+  assert.equal(allowed.headers.get("Access-Control-Allow-Methods"), "GET, POST, PATCH, OPTIONS");
 
   const local = await worker.fetch(
     new Request("https://api.example.test/health", {
