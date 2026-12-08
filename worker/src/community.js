@@ -1,5 +1,4 @@
 const encoder = new TextEncoder();
-const RESOURCE = "https://zyveriq-api.novaforge-tech-ia.workers.dev";
 let jwksCache = { expires: 0, keys: [] };
 
 const fail = (error, status, headers) => Response.json({ ok: false, error }, { status, headers });
@@ -63,7 +62,8 @@ async function profile(claims, env) {
   }
   if (!user) throw new Error("profile_unavailable");
   const now = new Date().toISOString();
-  const sanction = await env.DB.prepare("SELECT id FROM sanctions WHERE user_id=? AND active=1 AND starts_at<=? AND (ends_at IS NULL OR ends_at>?) LIMIT 1").bind(user.id, now, now).first();
+  const sanction = await env.DB.prepare("SELECT id FROM sanctions WHERE user_id=? AND active=1 AND sanction_type IN ('temporary_ban','permanent_ban') AND starts_at<=? AND (ends_at IS NULL OR ends_at>?) LIMIT 1").bind(user.id, now, now).first();
+  if (user.status === "suspended" && !sanction) { await env.DB.prepare("UPDATE users SET status = ? WHERE id = ? AND status = ?").bind("active", user.id, "suspended").run(); user.status = "active"; }
   if (user.status !== "active" || sanction) throw new Error("account_restricted");
   return user;
 }
