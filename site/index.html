@@ -221,6 +221,7 @@ html{scroll-behavior:smooth;scroll-padding-top:18px}
 @media(prefers-reduced-motion:reduce){.zy-home-card,.zy-cube,.zy-media-core,.zy-prism,.zy-card-visual .zy-orbit{animation:none!important;transition:none!important}.zy-home-card:hover{transform:none!important}}
 </style>
 <link rel="stylesheet" href="./unslop.css">
+ <script type="module" src="./auth-guard.js"></script>
 </head>
 <body>
 <div class="shell">
@@ -596,7 +597,16 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || ["localho
 
 <script src="./zyveriq-motion.js" defer></script>
 
-<script>
+<script type="module">
+const RESOURCE="https://zyveriq-api.novaforge-tech-ia.workers.dev";
+const localE2E=location.hostname==="127.0.0.1"&&location.port==="4173";
+let accessToken="";
+if(!localE2E){
+ const {default:LogtoClient}=await import("https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm");
+ const authClient=new LogtoClient({endpoint:"https://1669gw.logto.app",appId:"qq99i86exo8gmfriu34r3",resources:[RESOURCE]},true);
+ if(!(await authClient.isAuthenticated())) throw new Error("account_required");
+ accessToken=await authClient.getAccessToken(RESOURCE);
+}
 "use strict";
 (async()=>{
  const endpoint="https://zyveriq-api.ahmedgeu1277.workers.dev/v1/challenges";
@@ -607,13 +617,13 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || ["localho
  const themeLabel=document.getElementById("public-challenge-theme-label");
  let allItems=[];
  const labels={
-  fr:{loading:"Chargement des défis publics…",error:"Catalogue indisponible. Réessaie plus tard.",empty:"Aucun défi public ouvert pour le moment.",refresh:"Actualiser",points:"points",available:"Défi public · lecture seule",lang:"Les descriptions du catalogue sont actuellement en français.",filter:"Filtrer par thème",all:"Tous les thèmes",count:"{visible} / {total} défis publics"},
-  en:{loading:"Loading public challenges…",error:"Catalogue unavailable. Try again later.",empty:"No public challenges are currently open.",refresh:"Refresh",points:"points",available:"Public challenge · read-only",lang:"Challenge descriptions are currently available in French.",filter:"Filter by theme",all:"All themes",count:"{visible} / {total} public challenges"},
-  es:{loading:"Cargando retos públicos…",error:"Catálogo no disponible. Inténtalo más tarde.",empty:"No hay retos públicos abiertos.",refresh:"Actualizar",points:"puntos",available:"Reto público · solo lectura",lang:"Las descripciones están disponibles actualmente en francés.",filter:"Filtrar por tema",all:"Todos los temas",count:"{visible} / {total} retos públicos"},
-  de:{loading:"Öffentliche Aufgaben werden geladen…",error:"Katalog nicht verfügbar. Bitte später erneut versuchen.",empty:"Derzeit sind keine öffentlichen Aufgaben offen.",refresh:"Aktualisieren",points:"Punkte",available:"Öffentliche Aufgabe · schreibgeschützt",lang:"Die Aufgabenbeschreibungen sind derzeit auf Französisch.",filter:"Nach Thema filtern",all:"Alle Themen",count:"{visible} / {total} öffentliche Aufgaben"},
-  pt:{loading:"A carregar desafios públicos…",error:"Catálogo indisponível. Tenta novamente mais tarde.",empty:"Não há desafios públicos abertos.",refresh:"Atualizar",points:"pontos",available:"Desafio público · apenas leitura",lang:"As descrições estão atualmente disponíveis em francês.",filter:"Filtrar por tema",all:"Todos os temas",count:"{visible} / {total} desafios públicos"},
-  ar:{loading:"جارٍ تحميل التحديات العامة…",error:"الكتالوج غير متاح. حاول لاحقاً.",empty:"لا توجد تحديات عامة مفتوحة حالياً.",refresh:"تحديث",points:"نقاط",available:"تحدٍ عام · للقراءة فقط",lang:"أوصاف التحديات متاحة حالياً بالفرنسية.",filter:"تصفية حسب الموضوع",all:"جميع الموضوعات",count:"{visible} من {total} تحديات عامة"},
-  zh:{loading:"正在加载公开挑战…",error:"目录暂不可用，请稍后重试。",empty:"目前没有开放的公开挑战。",refresh:"刷新",points:"积分",available:"公开挑战 · 只读",lang:"挑战说明目前仅提供法语版本。",filter:"按主题筛选",all:"所有主题",count:"{visible} / {total} 个公开挑战"}
+  fr:{loading:"Chargement des défis publics…",error:"Catalogue indisponible. Réessaie plus tard.",empty:"Aucun défi public ouvert pour le moment.",refresh:"Actualiser",points:"points",available:"Défi réservé aux membres · lecture seule",lang:"Les descriptions du catalogue sont actuellement en français.",filter:"Filtrer par thème",all:"Tous les thèmes",count:"{visible} / {total} défis publics"},
+  en:{loading:"Loading public challenges…",error:"Catalogue unavailable. Try again later.",empty:"No public challenges are currently open.",refresh:"Refresh",points:"points",available:"Member challenge · read-only",lang:"Challenge descriptions are currently available in French.",filter:"Filter by theme",all:"All themes",count:"{visible} / {total} public challenges"},
+  es:{loading:"Cargando retos públicos…",error:"Catálogo no disponible. Inténtalo más tarde.",empty:"No hay retos públicos abiertos.",refresh:"Actualizar",points:"puntos",available:"Reto para miembros · solo lectura",lang:"Las descripciones están disponibles actualmente en francés.",filter:"Filtrar por tema",all:"Todos los temas",count:"{visible} / {total} retos públicos"},
+  de:{loading:"Öffentliche Aufgaben werden geladen…",error:"Katalog nicht verfügbar. Bitte später erneut versuchen.",empty:"Derzeit sind keine öffentlichen Aufgaben offen.",refresh:"Aktualisieren",points:"Punkte",available:"Mitgliederaufgabe · schreibgeschützt",lang:"Die Aufgabenbeschreibungen sind derzeit auf Französisch.",filter:"Nach Thema filtern",all:"Alle Themen",count:"{visible} / {total} öffentliche Aufgaben"},
+  pt:{loading:"A carregar desafios públicos…",error:"Catálogo indisponível. Tenta novamente mais tarde.",empty:"Não há desafios públicos abertos.",refresh:"Atualizar",points:"pontos",available:"Desafio para membros · apenas leitura",lang:"As descrições estão atualmente disponíveis em francês.",filter:"Filtrar por tema",all:"Todos os temas",count:"{visible} / {total} desafios públicos"},
+  ar:{loading:"جارٍ تحميل التحديات العامة…",error:"الكتالوج غير متاح. حاول لاحقاً.",empty:"لا توجد تحديات عامة مفتوحة حالياً.",refresh:"تحديث",points:"نقاط",available:"تحدٍ للأعضاء · للقراءة فقط",lang:"أوصاف التحديات متاحة حالياً بالفرنسية.",filter:"تصفية حسب الموضوع",all:"جميع الموضوعات",count:"{visible} من {total} تحديات عامة"},
+  zh:{loading:"正在加载公开挑战…",error:"目录暂不可用，请稍后重试。",empty:"目前没有开放的公开挑战。",refresh:"刷新",points:"积分",available:"会员挑战 · 只读",lang:"挑战说明目前仅提供法语版本。",filter:"按主题筛选",all:"所有主题",count:"{visible} / {total} 个公开挑战"}
  };
  const language=()=>labels[document.documentElement.lang]||labels.fr;
  function render(items){
@@ -647,7 +657,7 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || ["localho
  async function load(){
   button.disabled=true;themeSelect.disabled=true;status.textContent=language().loading;
   try{
-   const response=await fetch(endpoint,{headers:{Accept:"application/json"},cache:"no-store",signal:AbortSignal.timeout(8000)});
+   const response=await fetch(endpoint,{headers:{Accept:"application/json",...(accessToken?{Authorization:"Bearer "+accessToken}:{})},cache:"no-store",signal:AbortSignal.timeout(8000)});
    if(!response.ok)throw new Error("HTTP "+response.status);
    const payload=await response.json();
    if(!payload||payload.ok!==true||!Array.isArray(payload.items)||payload.items.length>50)throw new Error("Invalid API response");

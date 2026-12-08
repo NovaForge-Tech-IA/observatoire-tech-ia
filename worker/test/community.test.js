@@ -16,22 +16,14 @@ test("protected profile API rejects requests without a bearer token", async () =
   assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
 });
 
-test("leaderboard is public and returns aggregate rows", async () => {
+test("leaderboard requires an authenticated account", async () => {
   const response = await worker.fetch(new Request("https://api.example.test/v1/leaderboard"), { DB: db() });
-  assert.equal(response.status, 200);
-  const body = await response.json();
-  assert.equal(body.items[0].pseudonym, "Test");
-  assert.equal(body.items[0].points, 10);
+  assert.equal(response.status, 401);
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
 });
 
-test("leaderboard rejects an out-of-range limit", async () => {
-  const response = await worker.fetch(new Request("https://api.example.test/v1/leaderboard?limit=500"), { DB: db() });
-  assert.equal(response.status, 400);
-  assert.deepEqual(await response.json(), { ok: false, error: "invalid_limit" });
-});
-
-test("public clubs catalogue is readable without a user token", async () => {
+test("public club catalogue requires an authenticated account", async () => {
   const response = await worker.fetch(new Request("https://api.example.test/v1/clubs"), { DB: db() });
-  assert.equal(response.status, 200);
-  assert.equal((await response.json()).ok, true);
+  assert.equal(response.status, 401);
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
 });

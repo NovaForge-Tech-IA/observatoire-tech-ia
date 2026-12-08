@@ -67,6 +67,21 @@ async function profile(claims, env) {
   if (user.status !== "active" || sanction) throw new Error("account_restricted");
   return user;
 }
+export async function requireUser(request, env) {
+  const claims = await verify(request, env);
+  if (!claims) return { ok: false, error: "unauthorized", status: 401 };
+  try {
+    const user = await profile(claims, env);
+    return { ok: true, claims, user };
+  } catch (error) {
+    return {
+      ok: false,
+      error: error.message === "account_restricted" ? "account_restricted" : "profile_unavailable",
+      status: error.message === "account_restricted" ? 403 : 503
+    };
+  }
+}
+
 async function limited(env, subject, route, maximum, seconds = 60) {
   const start = Math.floor(Date.now() / (seconds * 1000)) * seconds;
   const row = await env.DB.prepare("INSERT INTO api_rate_limits(subject,route,window_start,request_count) VALUES(?,?,?,1) ON CONFLICT(subject,route,window_start) DO UPDATE SET request_count=request_count+1 RETURNING request_count")
@@ -207,11 +222,14 @@ async function moderation(request,url,claims,user,env,headers) {
 }
 
 export async function handleCommunity(request, env, headers, url) {
-  if (url.pathname === "/v1/clubs" && request.method === "GET") {
-    try { return await clubs(request,url,null,env,headers); } catch { return fail("service_unavailable",503,headers); }
-  }
-  if (url.pathname === "/v1/leaderboard" && request.method === "GET") {
-    try { return await leaderboard(url,env,headers); } catch { return fail("service_unavailable",503,headers); }
+  if ((url.pathname === "/v1/clubs" || url.pathname === "/v1/leaderboard") && request.method === "GET") {
+    const auth = await requireUser(request, env);
+    if (!auth.ok) return fail(auth.error, auth.status, headers);
+    try {
+      return url.pathname === "/v1/clubs"
+        ? await clubs(request,url,auth.user,env,headers)
+        : await leaderboard(url,env,headers);
+    } catch { return fail("service_unavailable",503,headers); }
   }
   const prefixes = ["/v1/me","/v1/submissions","/v1/challenges/","/v1/clubs","/v1/reports","/v1/moderation"];
   if (!prefixes.some(prefix => url.pathname === prefix || url.pathname.startsWith(prefix))) return null;
