@@ -4,13 +4,13 @@ Média indépendant consacré à l'actualité de la technologie, de l'intelligen
 
 ## Site public
 
-https://ahmedgeu1277-tech.github.io/observatoire-tech-ia/
+https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/index.html
 
 Le site présente des articles et des documentaires issus de sources publiques. Les contenus générés avec l'aide de l'IA peuvent comporter des erreurs : consultez les sources originales avant de prendre une décision.
 
 ## Centre de pilotage public
 
-La page [Centre de pilotage](https://ahmedgeu1277-tech.github.io/observatoire-tech-ia/espace.html) regroupe les accès aux outils publics et propose un contrôle depuis le navigateur des pages, articles, audios et médias documentaires réellement publiés. Ce contrôle est ponctuel : il ne remplace pas la surveillance GitHub Actions.
+La page [Centre de pilotage](https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/espace.html) regroupe les accès aux outils publics et propose un contrôle depuis le navigateur des pages, articles, audios et médias documentaires réellement publiés. Ce contrôle est ponctuel : il ne remplace pas la surveillance GitHub Actions.
 
 ## Fonctionnalités actuellement présentes
 
@@ -66,7 +66,7 @@ Le tableau de bord privé fonctionne sur l'ordinateur qui exécute Python ; il n
 
 1. Installez Python 3 et Git, puis ouvrez un terminal.
 2. Clonez le dépôt et entrez dans son dossier :
-   `git clone https://github.com/ahmedgeu1277-tech/observatoire-tech-ia.git`
+   `git clone https://github.com/NovaForge-Tech-IA/observatoire-tech-ia.git`
    puis `cd observatoire-tech-ia`.
 3. Créez un environnement Python isolé :
    `python3 -m venv .venv`
