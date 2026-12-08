@@ -219,6 +219,97 @@ html{scroll-behavior:smooth;scroll-padding-top:18px}
 @keyframes zy-orbit-turn{from{transform:rotateX(65deg) rotateZ(-24deg)}to{transform:rotateX(65deg) rotateZ(336deg)}}
 @media(max-width:900px){.featuregrid.zy-home-cards{grid-template-columns:1fr!important}.zy-home-card{min-height:300px!important}.zy-home-card .zy-card-visual{height:96px}}
 @media(prefers-reduced-motion:reduce){.zy-home-card,.zy-cube,.zy-media-core,.zy-prism,.zy-card-visual .zy-orbit{animation:none!important;transition:none!important}.zy-home-card:hover{transform:none!important}}
+
+/* Interface grand public Zyveriq : priorité à la lecture et aux actions simples. */
+:root{color-scheme:light;--bg:#f7f7f8;--panel:#fff;--line:#e7e7e9;--text:#202124;--muted:#6b6d72;--cyan:#242629;--violet:#777;--green:#26734d}
+html,body{background:#f7f7f8;color:#202124}
+.shell{grid-template-columns:220px minmax(0,1fr);background:#f7f7f8}
+aside{background:#fff;border-right:1px solid #e8e8ea;padding:20px 14px}
+.brand-lockup{display:flex;align-items:center;gap:10px;padding:8px 10px 26px}
+.brand-mark{width:30px;height:30px;object-fit:contain}
+.brand-word{font-size:15px;font-weight:750;letter-spacing:.11em;color:#202124}
+.navlabel{font-size:10px;color:#8a8c91;letter-spacing:.1em;padding:8px 12px}
+.nav{display:flex;flex-direction:column;gap:4px}
+.nav a{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;color:#55585e;font-size:13px;font-weight:550}
+.nav a svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.nav a:hover,.nav a.active{background:#f0f1f2;color:#202124;box-shadow:none}
+.nav a.active{font-weight:700}
+.nav a[href="./atelier.html"],.nav a[href="./editeur.html"],.nav a[href="./methode.html"],.nav a[href="./espace.html"],.nav .nav-divider{display:none}
+.sidebottom{display:none}
+main{max-width:1160px;padding:22px clamp(20px,4vw,56px) 70px}
+.topbar{border:0;padding:0 0 15px;margin-bottom:12px}
+.crumb{font-size:12px;color:#777}
+.alpha-badge{font-size:10px!important;background:#eef5ef!important;color:#39734e!important;border:1px solid #dceade!important;border-radius:20px!important;padding:7px 10px!important}
+.live{display:none}
+.hero{display:block;background:transparent;border:0;border-radius:0;box-shadow:none;padding:36px 0 24px;margin:0 0 18px}
+.hero:after{display:none}
+.hero .eyebrow{font-size:11px;letter-spacing:.12em;color:#777}
+.hero h1{font-family:inherit;font-size:clamp(34px,5vw,52px);font-weight:720;letter-spacing:-.055em;line-height:1.08;max-width:760px;margin:12px 0}
+.hero p{font-size:15px;line-height:1.75;color:#65676c;max-width:650px}
+.hero-actions{margin-top:22px;gap:9px}
+.hero-actions .btn{min-height:42px;border-radius:9px;padding:11px 16px;font-size:13px;font-weight:650}
+.hero-actions .btn:nth-child(n+3){display:none}
+.btn{background:#fff;color:#252629;border:1px solid #dedfe2;box-shadow:none;border-radius:9px}
+.btn.primary{background:#202124;color:#fff;border:1px solid #202124}
+.btn:hover{transform:translateY(-1px);box-shadow:0 4px 12px #0000000c}
+.zy-home-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 34px!important}
+.zy-home-card{min-height:0;padding:18px;border:1px solid #e6e6e8;border-radius:14px;background:#fff;box-shadow:none}
+.zy-home-card .zy-card-visual{height:92px;margin:-2px -2px 14px;border-radius:10px;background:#f3f4f5;display:grid;place-items:center}
+.zy-home-card h3{font-family:inherit;font-size:17px;font-weight:680;letter-spacing:-.02em;color:#252629}
+.zy-home-card p{font-size:12px;line-height:1.65;color:#696b70}
+.zy-card-link{display:inline-flex;gap:8px;align-items:center;font-size:12px;font-weight:650;color:#242629!important;text-decoration:none!important;margin-top:8px}
+.sectionhead{margin:28px 0 14px}
+.sectionhead h2{font-family:inherit;font-size:21px;font-weight:700;letter-spacing:-.035em;color:#202124}
+.sectionhead p{font-size:12px;color:#777}
+.article-tools{background:#fff;border:1px solid #e6e6e8;border-radius:12px;padding:10px}
+.article-tools input,.article-tools select{background:#fff;border:1px solid #e1e2e4;color:#252629;border-radius:8px}
+.article{background:#fff;border:1px solid #e6e6e8;border-radius:13px;box-shadow:none}
+.article h3{font-family:inherit;font-size:17px;font-weight:680;color:#202124}
+.article p{color:#62646a;line-height:1.7}
+.article .meta{color:#777}
+.feature,.challenge-card,.challenge-rank{background:#fff;border:1px solid #e6e6e8;border-radius:13px;box-shadow:none}
+.feature h3,.challenge-card h3{font-family:inherit;font-weight:680}
+.feature p,.challenge-card p{color:#666;line-height:1.7}
+.challenge-card button,.challenge-footer button,.challenge-footer .challenge-import-label{background:#f2f3f4;color:#242629;border:1px solid #e0e1e3;border-radius:8px}
+.challenge-rank{background:#f8f8f9}
+.notice{background:#f7f4eb;color:#75633b;border:1px solid #ece4d0;border-radius:10px}
+footer{color:#92949a}
+#quick-search-wrap{display:flex;align-items:center;gap:10px;max-width:570px;margin:20px 0 0;padding:7px 12px;border:1px solid #dedfe2;border-radius:12px;background:#fff;box-shadow:0 2px 8px #00000008}
+#quick-search-wrap svg{width:18px;height:18px;stroke:#777;fill:none;stroke-width:2}
+#quick-search{border:0;outline:0;min-width:0;flex:1;background:transparent;color:#202124;font:inherit;font-size:14px;padding:8px 0}
+#quick-search::placeholder{color:#8b8d92}
+#quick-search-wrap button{border:0;border-radius:8px;background:#202124;color:#fff;padding:9px 13px;font:inherit;font-size:12px;font-weight:650;cursor:pointer}
+@media(max-width:900px){
+ .shell{display:block}
+ aside{position:fixed;z-index:20;top:auto;bottom:0;left:0;right:0;height:auto;padding:7px 8px calc(7px + env(safe-area-inset-bottom));border:0;border-top:1px solid #e6e6e8;background:#fff;box-shadow:0 -4px 18px #0000000a}
+ .brand-lockup,.navlabel{display:none}
+ .nav{display:flex;flex-direction:row;justify-content:space-around;gap:2px;overflow:visible;margin:0}
+ .nav a{display:flex!important;flex:1;flex-direction:column;justify-content:center;gap:4px;padding:7px 3px;border-radius:8px;font-size:10px;white-space:nowrap}
+ .nav a svg{display:block;width:19px;height:19px}
+ .nav a[href="./atelier.html"],.nav a[href="./editeur.html"],.nav a[href="./methode.html"],.nav a[href="./espace.html"],.nav .nav-divider{display:none!important}
+ main{padding:18px 18px calc(100px + env(safe-area-inset-bottom))}
+ .topbar{margin-bottom:4px}
+ .zy-home-cards{grid-template-columns:1fr}
+ .zy-home-card{display:grid;grid-template-columns:86px minmax(0,1fr);column-gap:13px;align-items:start}
+ .zy-home-card .zy-card-visual{grid-row:1/5;width:86px;height:86px;margin:0}
+ .zy-home-card .eyebrow,.zy-home-card h3,.zy-home-card p,.zy-home-card .zy-card-link{grid-column:2}
+ .zy-home-card h3{margin:4px 0}
+ .zy-home-card p{margin:2px 0}
+}
+@media(max-width:560px){
+ .hero{padding:24px 0 18px}
+ .hero h1{font-size:36px}
+ .hero p{font-size:14px}
+ .hero-actions .btn{flex:1 1 auto}
+ .top-actions{gap:7px}
+ .language-label{display:none}
+ #language{max-width:108px}
+ .articlegrid{grid-template-columns:1fr}
+ .sectionhead h2{font-size:19px}
+ #quick-search-wrap{max-width:none}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
 </style>
 <link rel="stylesheet" href="./unslop.css">
  <script type="module" src="./auth-guard.js"></script>
@@ -245,7 +336,7 @@ html{scroll-behavior:smooth;scroll-padding-top:18px}
 </aside>
 <main id="accueil">
 <div class="topbar"><div class="crumb" data-i18n="crumb">Zyveriq / MÉDIA PUBLIC</div><div class="top-actions"><span class="alpha-badge" title="Site public — les fonctions nécessitant un compte ne sont pas encore proposées">SITE PUBLIC · MÉDIAS EN LIGNE</span><button class="btn install-app" id="install-app" type="button" data-i18n="installApp" hidden>Installer l’application</button><label class="language-label" for="language" data-i18n="languageLabel">Langue</label><select id="language" aria-label="Language"><option value="fr">Français</option><option value="en">English</option><option value="es">Español</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ar">العربية</option><option value="zh">中文</option></select><div class="live"><span class="dot"></span><span data-i18n="live">PUBLICATIONS AUTOMATISÉES</span></div></div></div>
-<section class="hero"><div><div class="eyebrow" data-i18n="eyebrow">TECHNOLOGIE · IA · JEUX VIDÉO</div><h1 data-i18n="heroTitle">Comprendre ce qui change.<br>Distinguer l’essentiel.</h1><p data-i18n="heroDescription">Un média indépendant qui suit l’actualité technologique, l’intelligence artificielle, le gaming, le matériel et la cybersécurité. Les publications présentent leurs sources afin de permettre aux lecteurs de vérifier les informations.</p></div><div class="hero-actions" aria-label="Actions principales">
+<section class="hero"><div><div class="eyebrow" data-i18n="eyebrow">TECHNOLOGIE · IA · JEUX VIDÉO</div><h1 data-i18n="heroTitle">Comprendre ce qui change.<br>Distinguer l’essentiel.</h1><p data-i18n="heroDescription">Un média indépendant qui suit l’actualité technologique, l’intelligence artificielle, le gaming, le matériel et la cybersécurité. Les publications présentent leurs sources afin de permettre aux lecteurs de vérifier les informations.</p><form id="quick-search-wrap" role="search" aria-label="Recherche rapide"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="quick-search" type="search" placeholder="Rechercher un sujet, une actualité, une vidéo…" autocomplete="off"><button type="submit">Rechercher</button></form></div><div class="hero-actions" aria-label="Actions principales">
 <a class="btn primary" href="./compte.html" data-i18n="createAccount">Créer mon compte →</a>
 <a class="btn" href="./communaute.html" data-i18n="openCommunity">Ouvrir la communauté</a>
 <a class="btn" href="#challenges" data-i18n="openChallenges">Faire un défi</a>
@@ -742,4 +833,7 @@ if(!localE2E){
 })();
 </script>
 
+<script>
+(()=>{const form=document.getElementById("quick-search-wrap"),input=document.getElementById("quick-search"),target=document.getElementById("article-search");if(!form||!input||!target)return;form.addEventListener("submit",event=>{event.preventDefault();target.value=input.value.trim();target.dispatchEvent(new Event("input",{bubbles:true}));document.getElementById("publications")?.scrollIntoView({behavior:"smooth"});target.focus({preventScroll:true});});input.addEventListener("input",()=>{if(!input.value){target.value="";target.dispatchEvent(new Event("input",{bubbles:true}));}});})();
+</script>
 </body></html>
