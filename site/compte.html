@@ -61,11 +61,13 @@ import LogtoClient from "https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm"
 
 const config = {
   endpoint: "https://1669gw.logto.app",
-  appId: "qq99i86exo8gmfriu34r3"
+  appId: "qq99i86exo8gmfriu34r3",
+  resources: ["https://zyveriq-api.novaforge-tech-ia.workers.dev"]
 };
 const client = new LogtoClient(config, true);
 const redirectUri = new URL("./compte.html", window.location.href).href;
 const homeUri = new URL("./index.html", window.location.href).href;
+const apiBase = "https://zyveriq-api.ahmedgeu1277.workers.dev";
 const el = (id) => document.getElementById(id);
 const copy = {
  fr:{eyebrow:"Espace personnel",title:"Ton compte Zyveriq",lead:"Connecte-toi avec le service sécurisé Zyveriq. Tu seras redirigé vers Logto pour t'authentifier, puis ramené ici.",login:"Se connecter / créer un compte",logout:"Se déconnecter",checking:"Vérification de la connexion…",connected:"Connexion confirmée",description:"Ton identité a été vérifiée par Logto. Les fonctions communautaires seront activées après la mise en service de l'API de compte.",security:"Sécurité : Zyveriq ne te demandera jamais ton mot de passe ni un code de vérification dans un message. La connexion est gérée par Logto.",back:"← Retour au site",failed:"La connexion n'a pas pu être vérifiée. Réessaie.",loading:"Ouverture du service de connexion…"},
@@ -90,8 +92,12 @@ async function render(){
  el("profile").style.display=authenticated?"block":"none";
  if(authenticated){
    const claims=await client.getIdTokenClaims();
-   el("profile-title").textContent=language().connected;
-   el("profile-description").textContent=language().description;
+   const token=await client.getAccessToken("https://zyveriq-api.novaforge-tech-ia.workers.dev");
+   const response=await fetch(apiBase+"/v1/me",{headers:{Authorization:"Bearer "+token}});
+   if(!response.ok) throw new Error("account_api_unavailable");
+   const account=await response.json();
+   el("profile-title").textContent=account.profile.pseudonym;
+   el("profile-description").textContent=language().description+" Points : "+account.profile.points+" · Clubs : "+account.profile.clubs;
    setStatus(claims?.name ? claims.name : language().connected);
  }else{
    setStatus(language().checking);
