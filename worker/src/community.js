@@ -144,7 +144,7 @@ async function clubs(request, url, user, env, headers) {
     ]);
     return ok({ club: { id,name,description,theme,visibility:"public",join_policy:policy } }, 201, headers);
   }
-  const join = url.pathname.match(/^\\/v1\\/clubs\\/([0-9a-f-]{36})\\/join$/i);
+  const join = url.pathname.match(/^\/v1\/clubs\/([0-9a-f-]{36})\/join$/i);
   if (join && request.method === "POST") {
     if (!await limited(env,user.id,"club_join",10,3600)) return fail("rate_limited",429,headers);
     const club = await env.DB.prepare("SELECT id,visibility,join_policy,member_limit FROM clubs WHERE id=? AND status='active'").bind(join[1]).first();
@@ -157,14 +157,14 @@ async function clubs(request, url, user, env, headers) {
     if (!inserted.meta?.changes) return fail("club_full",409,headers);
     return ok({ membership_status: status }, 201, headers);
   }
-  const pending = url.pathname.match(/^\\/v1\\/clubs\\/([0-9a-f-]{36})\\/members\\/pending$/i);
+  const pending = url.pathname.match(/^\/v1\/clubs\/([0-9a-f-]{36})\/members\/pending$/i);
   if (pending && request.method === "GET") {
     const role = await env.DB.prepare("SELECT role FROM club_members WHERE club_id=? AND user_id=? AND membership_status='active'").bind(pending[1],user.id).first();
     if (!role || !["owner","moderator"].includes(role.role)) return fail("forbidden",403,headers);
     const rows = await env.DB.prepare("SELECT u.id,u.pseudonym,m.joined_at FROM club_members m JOIN users u ON u.id=m.user_id WHERE m.club_id=? AND m.membership_status='pending' ORDER BY m.joined_at ASC LIMIT 50").bind(pending[1]).all();
     return ok({items:rows.results || []},200,headers);
   }
-  const approve = url.pathname.match(/^\\/v1\\/clubs\\/([0-9a-f-]{36})\\/members\\/([0-9a-f-]{36})\\/approve$/i);
+  const approve = url.pathname.match(/^\/v1\/clubs\/([0-9a-f-]{36})\/members\/([0-9a-f-]{36})\/approve$/i);
   if (approve && request.method === "POST") {
     const role = await env.DB.prepare("SELECT role FROM club_members WHERE club_id=? AND user_id=? AND membership_status='active'").bind(approve[1],user.id).first();
     if (!role || !["owner","moderator"].includes(role.role)) return fail("forbidden",403,headers);
