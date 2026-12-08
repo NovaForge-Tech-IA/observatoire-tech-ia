@@ -14,7 +14,7 @@ test("health accepts the renamed Pages origin and keeps security headers",async(
  assert.equal(response.status,200);
  assert.equal(response.headers.get("Access-Control-Allow-Origin"),ORIGIN);
  assert.equal(response.headers.get("X-Content-Type-Options"),"nosniff");
- assert.equal((await response.json()).version,"0.3.0");
+ assert.equal((await response.json()).version,"1.0.0");
 });
 test("legacy origin remains allowed during migration",async()=>{
  const response=await worker.fetch(new Request("https://api.example.test/health",{headers:{Origin:LEGACY_ORIGIN}}),envWithDatabase());
