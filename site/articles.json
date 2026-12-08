@@ -1727,44 +1727,53 @@
         "summary": "On Steam, Red Dead Redemption 2 reaches a new peak of players while awaiting the official port of GTA 6, according to IGN France. Meanwhile, Disney’s latest game, Hexed, generates only 57 million dollars at launch, placing it among the weakest performances currently. The figures come from press articles and may change. Readers interested in consumption trends and video game revenues will find this data relevant.",
         "verdict": "The data indicate strong interest in Rockstar titles on PC, but a mixed commercial reception for new Disney games.",
         "tip": "Monitor Steam updates and Disney financial reports to confirm the evolution of these figures.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
         "audio_url": "audio/20261130T093935-199fb891-en.mp3"
       },
       "es": {
         "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
         "title": "Red Dead Redemption 2 domina Steam mientras Hexed cae en la taquilla",
-        "summary": "En Steam, Red Dead Redemption 2 alcanza un nuevo pico de jugadores mientras espera el port oficial de GTA 6, según IGN France. Mientras tanto, el último juego de Disney, Hexed, genera solo 57 millones de dólares en su lanzamiento, situándolo entre las peores actuaciones actuales. Los números provienen de artículos de prensa y podrían cambiar. Los lectores interesados en las tendencias de consumo y los ingresos de los videojuegos encontrarán estos datos relevantes.",
+        "summary": "En Steam, Red Dead Redemption 2 alcanza un nuevo pico de jugadores mientras espera el port oficial de GTA 6, según IGN France. Mientras tanto, el último juego de Disney, Hexed, genera solo 57 millones de dólares en su lanzamiento, situándolo entre los peores rendimientos actuales. Los números provienen de artículos de prensa y podrían cambiar. Los lectores interesados en las tendencias de consumo y los ingresos de los videojuegos encontrarán estos datos relevantes.",
         "verdict": "Los datos indican un fuerte interés en los títulos de Rockstar en PC, pero una recepción comercial mixta para los nuevos juegos de Disney.",
         "tip": "Supervisa las actualizaciones de Steam y los informes financieros de Disney para confirmar la evolución de estos números.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para encontrar el contexto completo.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
         "audio_url": "audio/20261130T093935-199fb891-es.mp3"
       },
       "de": {
         "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
         "title": "Red Dead Redemption 2 dominiert Steam, während Hexed an der Kinokasse fällt",
-        "summary": "Auf Steam erreicht Red Dead Redemption 2 einen neuen Höchststand an Spielern, während auf die offizielle Portierung von GTA 6 gewartet wird, laut IGN France. Gleichzeitig generiert Disney’s neuestes Spiel Hexed bei der Veröffentlichung nur 57 Millionen Dollar, was es zu einer der schwächsten Leistungen derzeit macht. Die Zahlen stammen aus Presseartikeln und könnten sich ändern. Leser, die an Konsumtrends und Videospielerlösen interessiert sind, werden diese Daten als relevant empfinden.",
-        "verdict": "Die Daten deuten auf ein starkes Interesse an Rockstar-Titeln auf dem PC hin, aber auf eine gemischte kommerzielle Aufnahme neuer Disney-Spiele.",
+        "summary": "Auf Steam erreicht Red Dead Redemption 2 einen neuen Höchststand an Spielern, während auf die offizielle Portierung von GTA 6 gewartet wird, laut IGN France. Gleichzeitig generiert Disney’s neuestes Spiel Hexed bei der Veröffentlichung nur 57 Millionen Dollar, was es zu einer der schwächsten Leistungen derzeit macht. Die Zahlen stammen aus Presseartikeln und könnten sich ändern. Leser, die sich für Konsumtrends und Videospielumsätze interessieren, finden diese Daten relevant.",
+        "verdict": "Die Daten deuten auf ein starkes Interesse an Rockstar-Titeln für PC hin, aber auf eine gemischte kommerzielle Aufnahme neuer Disney-Spiele.",
         "tip": "Behalte Steam-Updates und Disney-Finanzberichte im Auge, um die Entwicklung dieser Zahlen zu bestätigen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links, um den vollständigen Kontext zu finden.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
         "audio_url": "audio/20261130T093935-199fb891-de.mp3"
       },
       "pt": {
         "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
-        "title": "Red Dead Redemption 2 domina Steam enquanto Hexed cai no bilheteiro",
-        "summary": "No Steam, Red Dead Redemption 2 atinge um novo pico de jogadores enquanto aguarda a portabilidade oficial de GTA 6, segundo IGN France. Enquanto isso, o último jogo da Disney, Hexed, gera apenas 57 milhões de dólares no lançamento, colocando-o entre as performances mais fracas atualmente. Os números vêm de artigos de imprensa e podem mudar. Leitores interessados em tendências de consumo e receitas de videogames encontrarão esses dados relevantes.",
-        "verdict": "Os dados indicam forte interesse em títulos da Rockstar no PC, mas recepção comercial mista para novos jogos da Disney.",
+        "title": "Red Dead Redemption 2 domina Steam enquanto Hexed cai no bilheteria",
+        "summary": "No Steam, Red Dead Redemption 2 atinge um novo pico de jogadores enquanto aguarda a portagem oficial de GTA 6, segundo IGN France. Enquanto isso, o último jogo da Disney, Hexed, gera apenas 57 milhões de dólares na estreia, colocando-o entre as performances mais fracas atualmente. Os números vêm de artigos de imprensa e podem mudar. Leitores interessados em tendências de consumo e receitas de videogames encontrarão esses dados relevantes.",
+        "verdict": "Os dados indicam forte interesse em títulos da Rockstar no PC, mas recepção comercial mista para os novos jogos da Disney.",
         "tip": "Acompanhe as atualizações do Steam e os relatórios financeiros da Disney para confirmar a evolução desses números.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
         "audio_url": "audio/20261130T093935-199fb891-pt.mp3"
       },
       "ar": {
         "theme": "التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
-        "title": "Red Dead Redemption 2 يهيمن على Steam بينما يسقط Hexed في شباك التذاكر",
-        "summary": "على Steam، يصل Red Dead Redemption 2 إلى قمة جديدة من اللاعبين في انتظار النسخة الرسمية من GTA 6، وفقًا لـ IGN France. في الوقت نفسه، ينتج أحدث لعبة من Disney، Hexed، فقط 57 مليون دولار عند الإطلاق، مما يضعها بين أدنى الأداءات في الوقت الحالي. الأرقام تأتي من مقالات صحفية وقد تتغير. القرّاء المهتمون باتجاهات الاستهلاك وإيرادات ألعاب الفيديو سيجدون هذه البيانات ذات صلة.",
-        "verdict": "تشير البيانات إلى اهتمام قوي بعناوين Rockstar على الكمبيوتر الشخصي، لكن استقبال تجاري متنوع للعبات الجديدة من Disney.",
+        "title": "Red Dead Redemption 2 يهيمن على Steam بينما يتراجع Hexed في شباك التذاكر",
+        "summary": "على Steam، يصل Red Dead Redemption 2 إلى قمة جديدة من اللاعبين في انتظار النسخة الرسمية من GTA 6، وفقًا لـ IGN France. في الوقت نفسه، لا يحقق أحدث لعبة من Disney، Hexed، سوى 57 مليون دولار عند صدورها، مما يضعها بين أدنى الأداءات في الوقت الحالي. الأرقام تأتي من مقالات صحفية وقد تتغير. القرّاء المهتمون باتجاهات الاستهلاك وإيرادات ألعاب الفيديو سيجدون هذه البيانات ذات صلة.",
+        "verdict": "تشير البيانات إلى اهتمام قوي بعناوين Rockstar على الكمبيوتر الشخصي، لكن استقبال تجاري متباين للعبات الجديدة من Disney.",
         "tip": "راقب تحديثات Steam وتقارير Disney المالية لتأكيد تطور هذه الأرقام.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261130T093935-199fb891-ar.mp3"
+      },
+      "zh": {
+        "theme": "技术、人工智能与电子游戏——一般备份监测",
+        "title": "Red Dead Redemption 2 在 Steam 上占据主导，Hexed 在票房上下滑",
+        "summary": "在 Steam 上，Red Dead Redemption 2 达到新的玩家峰值，等待 GTA 6 官方移植，IGN France 报道。与此同时，迪士尼最新游戏 Hexed 在发行时仅产生 5700 万美元，成为目前表现最差的游戏之一。数据来自新闻文章，可能会变化。对消费趋势和电子游戏收入感兴趣的读者会发现这些数据具有参考价值。",
+        "verdict": "数据表明 PC 上对 Rockstar 标题的兴趣强劲，但新迪士尼游戏的商业接受度混合。",
+        "tip": "关注 Steam 更新和迪士尼财务报告，以确认这些数字的变化。",
+        "ai_notice": "文章使用 groq 帮助撰写，基于所示来源。请查看链接获取完整背景。",
+        "audio_url": "audio/20261130T093935-199fb891-zh.mp3"
       }
     }
   },
@@ -1898,7 +1907,7 @@
       "es": {
         "theme": "Path of Exile 2 — lanzamiento completo anunciado el 11 de diciembre de 2026",
         "title": "Path of Exile 2: detalles insuficientes en las fuentes",
-        "summary": "Los resultados recuperados indican una noticia relacionada con Path of Exile 2, pero los fragmentos disponibles contienen principalmente títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o los detalles de la anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar los detalles.",
+        "summary": "Los resultados recuperados indican una noticia relacionada con Path of Exile 2, pero los fragmentos disponibles contienen principalmente títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o los detalles de la anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
         "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
         "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
         "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
@@ -1907,7 +1916,7 @@
       "de": {
         "theme": "Path of Exile 2 — vollständige Veröffentlichung am 11. Dezember 2026 angekündigt",
         "title": "Path of Exile 2: unzureichende Details in den Quellen",
-        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu Path of Exile 2 hin, aber die verfügbaren Auszüge enthalten hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Stellungnahme der Organisation, bevor Sie Details akzeptieren.",
+        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu Path of Exile 2 hin, aber die verfügbaren Auszüge enthalten hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Stellungnahme der Organisation, bevor Sie Details übernehmen.",
         "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
         "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Mitteilung, bevor Sie die Information teilen.",
         "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
@@ -1916,20 +1925,29 @@
       "pt": {
         "theme": "Path of Exile 2 — lançamento completo anunciado em 11 de dezembro de 2026",
         "title": "Path of Exile 2: detalhes insuficientes nas fontes",
-        "summary": "Os resultados recuperados indicam uma notícia relacionada ao Path of Exile 2, mas os trechos disponíveis contêm principalmente títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou os detalhes do anúncio. Consulte o artigo original e a declaração da organização antes de aceitar os detalhes.",
+        "summary": "Os resultados recuperados indicam uma notícia relacionada ao Path of Exile 2, mas os trechos disponíveis contêm principalmente títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou os detalhes do anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar detalhes.",
         "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
-        "tip": "Leia o artigo original e procure uma declaração oficial antes de compartilhar a informação.",
+        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
         "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
         "audio_url": "audio/20261129T184408-aa6f2ed8-pt.mp3"
       },
       "ar": {
-        "theme": "مسار الهروب 2 — الإطلاق الكامل المعلن في 11 ديسمبر 2026",
-        "title": "مسار الهروب 2: تفاصيل غير كافية في المصادر",
-        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بمسار الهروب 2، لكن المقتطفات المتاحة تتضمن في الغالب العناوين ولا توفر عناصر كافية لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي وبيان المنظمة المعنية قبل اعتماد التفاصيل.",
-        "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
+        "theme": "Path of Exile 2 — الإطلاق الكامل المعلن في 11 ديسمبر 2026",
+        "title": "Path of Exile 2: تفاصيل غير كافية في المصادر",
+        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بـ Path of Exile 2، لكن المقتطفات المتاحة تتضمن في الغالب العناوين ولا توفر عناصر كافية لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي وبيان المنظمة قبل اعتماد التفاصيل.",
+        "verdict": "المقتطفات المسترجعة غير كافية لتأكيد التفاصيل.",
         "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
         "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261129T184408-aa6f2ed8-ar.mp3"
+      },
+      "zh": {
+        "theme": "Path of Exile 2 — 2026年12月11日宣布完整发布",
+        "title": "Path of Exile 2：来源信息不足",
+        "summary": "检索结果显示与 Path of Exile 2 相关的新闻，但可用摘录主要包含标题，未提供足够信息来确认公告的范围、影响或细节。在接受细节之前，请参阅原始文章和相关组织的声明。",
+        "verdict": "检索摘录不足以确认细节。",
+        "tip": "在分享信息前阅读原始文章并寻找官方声明。",
+        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261129T184408-aa6f2ed8-zh.mp3"
       }
     }
   },
@@ -1969,7 +1987,7 @@
         "title": "Warhammer 40,000: Dawn of War IV: detalles insuficientes en las fuentes",
         "summary": "Los resultados recuperados indican una noticia relacionada con Warhammer 40,000: Dawn of War IV, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes datos para confirmar el alcance, los efectos o los detalles del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar los detalles.",
         "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
-        "tip": "Lea el artículo original y busque una declaración oficial antes de compartir la información.",
+        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
         "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
         "audio_url": "audio/20261129T183818-47e79e61-es.mp3"
       },
@@ -1985,10 +2003,10 @@
       "pt": {
         "theme": "Warhammer 40,000: Dawn of War IV — lançamento anunciado para dezembro de 2026",
         "title": "Warhammer 40,000: Dawn of War IV: detalhes insuficientes nas fontes",
-        "summary": "Os resultados recuperados indicam uma notícia relacionada a Warhammer 40,000: Dawn of War IV, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem informações suficientes para confirmar o escopo, os efeitos ou os detalhes do anúncio. Consulte o artigo original e a declaração da organização antes de aceitar os detalhes.",
+        "summary": "Os resultados recuperados indicam uma notícia relacionada a Warhammer 40,000: Dawn of War IV, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem informações suficientes para confirmar o escopo, os efeitos ou os detalhes da anúncio. Consulte o artigo original e a declaração da organização antes de aceitar os detalhes.",
         "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
         "tip": "Leia o artigo original e procure uma declaração oficial antes de compartilhar a informação.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para obter o contexto completo.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
         "audio_url": "audio/20261129T183818-47e79e61-pt.mp3"
       },
       "ar": {
@@ -1999,6 +2017,15 @@
         "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
         "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261129T183818-47e79e61-ar.mp3"
+      },
+      "zh": {
+        "theme": "Warhammer 40,000: Dawn of War IV — 2026年12月发布已宣布",
+        "title": "Warhammer 40,000: Dawn of War IV：来源信息不足",
+        "summary": "检索到的结果表明与 Warhammer 40,000: Dawn of War IV 相关的新闻，但可用摘录主要复制标题，未提供足够信息来确认公告的范围、影响或细节。在接受细节之前，请查看原始文章和相关组织的声明。",
+        "verdict": "检索到的摘录不足以确认细节。",
+        "tip": "在分享信息之前，请阅读原始文章并寻找官方声明。",
+        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261129T183818-47e79e61-zh.mp3"
       }
     }
   },
@@ -2150,7 +2177,7 @@
       "es": {
         "theme": "Hardware y smartphones",
         "title": "Hardware y smartphones: detalles insuficientes en las fuentes",
-        "summary": "Los resultados recuperados indican noticias relacionadas con Hardware y smartphones, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes datos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización concerniente antes de aceptar detalles.",
+        "summary": "Los resultados recuperados indican noticias relacionadas con Hardware y smartphones, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes datos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización involucrada antes de aceptar detalles.",
         "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
         "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
         "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
@@ -2182,6 +2209,15 @@
         "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
         "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
         "audio_url": "audio/20261129T143801-4d060050-ar.mp3"
+      },
+      "zh": {
+        "theme": "硬件与智能手机",
+        "title": "硬件与智能手机：来源信息不足",
+        "summary": "检索结果显示与硬件与智能手机相关的新闻，但可用摘录主要复现标题，未提供足够信息以确认公告的范围、影响或细节。在接受细节前，请查阅原始文章和相关组织的声明。",
+        "verdict": "检索摘录不足以确认细节。",
+        "tip": "在分享信息前请阅读原始文章并寻找官方声明。",
+        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261129T143801-4d060050-zh.mp3"
       }
     }
   },
@@ -2217,49 +2253,58 @@
     "audio_url": "audio/20261129T141601-ac9e35c1.mp3",
     "translations": {
       "en": {
-        "theme": "Game engines and creation software",
-        "title": "Unity releases video guide and ebook on ROAS, but effectiveness unverified",
-        "summary": "Unity has launched a video series and an ebook detailing the setup of advertising campaigns and ROAS analysis, while highlighting that data fragmentation prevents seeing the full player journey. The proposed solutions, such as Unity Vector and MMP/GA/IAP integration, appear promising, but no concrete usage data has yet been published to confirm their effectiveness. Readers interested in game acquisition and monetization will therefore need to wait for real-world experience reports.",
-        "verdict": "The consulted sources do not confirm the real effectiveness of Unity's tools for ROAS, due to lack of published usage data.",
+        "theme": "Game Engines and Development Software",
+        "title": "Unity Releases Video Guide and eBook on ROAS, Effectiveness Unverified",
+        "summary": "Unity has launched a video series and eBook detailing the setup of advertising campaigns and ROAS analysis, while noting that data fragmentation prevents seeing the full player journey. The proposed solutions, such as Unity Vector and MMP/GA/IAP integration, appear promising, but no concrete usage data has yet been published to confirm their effectiveness. Readers interested in game acquisition and monetization will therefore need to wait for real-world experience reports.",
+        "verdict": "The consulted sources do not confirm the real effectiveness of Unity tools for ROAS, due to lack of published usage data.",
         "tip": "Monitor future case studies or user reports to assess the real impact of these solutions.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
         "audio_url": "audio/20261129T141601-ac9e35c1-en.mp3"
       },
       "es": {
-        "theme": "Motores y software de creación de juegos",
-        "title": "Unity publica guía en video y ebook sobre ROAS, pero su eficacia no está verificada",
-        "summary": "Unity ha lanzado una serie de videos y un ebook que detallan la configuración de campañas publicitarias y el análisis del ROAS, destacando que la fragmentación de datos impide ver el recorrido completo del jugador. Las soluciones propuestas, como Unity Vector e integración MMP/GA/IAP, parecen prometedoras, pero aún no se han publicado datos de uso concretos para confirmar su efectividad. Los lectores interesados en la adquisición y monetización de juegos deberán esperar comentarios de experiencia real.",
-        "verdict": "Las fuentes consultadas no confirman la efectividad real de las herramientas de Unity para el ROAS, debido a la falta de datos de uso publicados.",
+        "theme": "Motores y software de desarrollo de juegos",
+        "title": "Unity publica guía en video y eBook sobre ROAS, pero su eficacia no está verificada",
+        "summary": "Unity ha lanzado una serie de videos y un eBook que detallan la configuración de campañas publicitarias y el análisis del ROAS, señalando que la fragmentación de datos impide ver el recorrido completo del jugador. Las soluciones propuestas, como Unity Vector e integración MMP/GA/IAP, parecen prometedoras, pero aún no se han publicado datos de uso concretos para confirmar su efectividad. Los lectores interesados en la adquisición y monetización de juegos deberán esperar informes de experiencia real.",
+        "verdict": "Las fuentes consultadas no confirman la efectividad real de las herramientas Unity para el ROAS, debido a la falta de datos de uso publicados.",
         "tip": "Supervisa futuros estudios de caso o informes de usuarios para evaluar el impacto real de estas soluciones.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para encontrar el contexto completo.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
         "audio_url": "audio/20261129T141601-ac9e35c1-es.mp3"
       },
       "de": {
-        "theme": "Spiele-Engines und Erstellungssoftware",
-        "title": "Unity veröffentlicht Videoanleitung und Ebook zum ROAS, aber Wirksamkeit nicht überprüft",
-        "summary": "Unity hat eine Videoserie und ein Ebook veröffentlicht, die die Einrichtung von Werbekampagnen und die ROAS-Analyse detailliert beschreiben, wobei betont wird, dass Datenfragmentierung die vollständige Spielerreise verhindert. Die vorgeschlagenen Lösungen, wie Unity Vector und die Integration von MMP/GA/IAP, wirken vielversprechend, aber es wurden noch keine konkreten Nutzungsdaten veröffentlicht, um ihre Wirksamkeit zu bestätigen. Leser, die sich für die Akquisition und Monetarisierung von Spielen interessieren, müssen daher auf reale Erfahrungsberichte warten.",
+        "theme": "Spiele-Engines und Entwicklungssoftware",
+        "title": "Unity veröffentlicht Videoanleitung und eBook zum ROAS, Wirksamkeit nicht verifiziert",
+        "summary": "Unity hat eine Videoserie und ein eBook veröffentlicht, die die Einrichtung von Werbekampagnen und die ROAS-Analyse detaillieren, wobei betont wird, dass Datenfragmentierung die vollständige Spielerreise verhindert. Die vorgeschlagenen Lösungen, wie Unity Vector und die Integration von MMP/GA/IAP, wirken vielversprechend, jedoch wurden noch keine konkreten Nutzungsdaten veröffentlicht, um ihre Wirksamkeit zu bestätigen. Leser, die sich für die Akquisition und Monetarisierung von Spielen interessieren, müssen daher auf reale Erfahrungsberichte warten.",
         "verdict": "Die konsultierten Quellen bestätigen nicht die tatsächliche Wirksamkeit der Unity-Tools für ROAS, da keine veröffentlichten Nutzungsdaten vorliegen.",
         "tip": "Beobachte zukünftige Fallstudien oder Nutzerberichte, um die reale Wirkung dieser Lösungen zu bewerten.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links, um den vollständigen Kontext zu finden.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
         "audio_url": "audio/20261129T141601-ac9e35c1-de.mp3"
       },
       "pt": {
-        "theme": "Motores e softwares de criação de jogos",
-        "title": "Unity lança guia em vídeo e ebook sobre ROAS, mas eficácia não verificada",
-        "summary": "Unity lançou uma série de vídeos e um ebook detalhando a configuração de campanhas publicitárias e a análise de ROAS, destacando que a fragmentação de dados impede a visualização completa da jornada do jogador. As soluções propostas, como Unity Vector e a integração MMP/GA/IAP, parecem promissoras, mas ainda não foram publicadas dados de uso concretos para confirmar sua eficácia. Os leitores interessados em aquisição e monetização de jogos terão que esperar por relatos de experiência real.",
-        "verdict": "As fontes consultadas não confirmam a real eficácia das ferramentas Unity para ROAS, devido à falta de dados de uso publicados.",
+        "theme": "Motores e softwares de desenvolvimento de jogos",
+        "title": "Unity lança guia em vídeo e eBook sobre ROAS, mas eficácia não verificada",
+        "summary": "Unity lançou uma série de vídeos e um eBook detalhando a configuração de campanhas publicitárias e a análise de ROAS, ressaltando que a fragmentação de dados impede a visualização completa da jornada do jogador. As soluções propostas, como Unity Vector e a integração MMP/GA/IAP, parecem promissoras, mas ainda não foram publicadas dados de uso concretos para confirmar sua eficácia. Os leitores interessados em aquisição e monetização de jogos precisarão esperar por relatos de experiência real.",
+        "verdict": "As fontes consultadas não confirmam a eficácia real das ferramentas Unity para ROAS, devido à falta de dados de uso publicados.",
         "tip": "Acompanhe futuros estudos de caso ou relatórios de usuários para avaliar o impacto real dessas soluções.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
         "audio_url": "audio/20261129T141601-ac9e35c1-pt.mp3"
       },
       "ar": {
-        "theme": "محركات وبرمجيات إنشاء الألعاب",
-        "title": "يوتيلي تنشر دليل فيديو وإيبوك حول ROAS، لكن فعاليته غير مؤكدة",
-        "summary": "أطلقت يوتيلي سلسلة فيديو وإيبوك يوضحان إعداد حملات إعلانية وتحليل ROAS، مع التأكيد على أن تجزئة البيانات تمنع رؤية مسار اللاعب بالكامل. الحلول المقترحة، مثل Unity Vector وتكامل MMP/GA/IAP، تبدو واعدة، لكن لم تُنشر بيانات استخدام ملموسة بعد لتأكيد فعاليتها. سيحتاج القراء المهتمون بالحصول على ألعاب وتحقيق إيرادات إلى انتظار تقارير تجربة واقعية.",
+        "theme": "محركات وبرمجيات تطوير الألعاب",
+        "title": "يوتيلي تطلق دليل فيديو وإيبوك حول ROAS، لكن فعاليته غير مؤكدة",
+        "summary": "أطلقت يوتيلي سلسلة فيديو وإيبوك يوضحان إعداد حملات إعلانية وتحليل ROAS، مع التأكيد على أن تجزئة البيانات تمنع رؤية مسار اللاعب الكامل. الحلول المقترحة، مثل Unity Vector وتكامل MMP/GA/IAP، تبدو واعدة، لكن لم تُنشر بيانات استخدام ملموسة بعد لتأكيد فعاليتها. سيحتاج القراء المهتمون بالحصول على ألعاب وتحقيق إيرادات إلى انتظار تقارير تجربة واقعية.",
         "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد فعالية أدوات يوتيلي للـ ROAS، بسبب عدم وجود بيانات استخدام منشورة.",
         "tip": "راقب دراسات الحالة المستقبلية أو تقارير المستخدمين لتقييم الأثر الحقيقي لهذه الحلول.",
-        "ai_notice": "المقال مكتوب بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
+        "ai_notice": "المقال مكتوب بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261129T141601-ac9e35c1-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏引擎与开发软件",
+        "title": "Unity发布ROAS视频指南和电子书，效果未验证",
+        "summary": "Unity推出了一系列视频和电子书，详细说明了广告活动的设置和ROAS分析，并指出数据碎片化阻碍了完整玩家旅程的可视化。所提出的解决方案，如Unity Vector和MMP/GA/IAP集成，看似有前景，但尚未公布具体使用数据以确认其有效性。对游戏获取和变现感兴趣的读者需要等待真实经验报告。",
+        "verdict": "所查阅的来源未能确认Unity工具在ROAS方面的真实有效性，缺乏已发布的使用数据。",
+        "tip": "关注未来的案例研究或用户报告，以评估这些解决方案的实际影响。",
+        "ai_notice": "文章在所列来源的帮助下由groq撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261129T141601-ac9e35c1-zh.mp3"
       }
     }
   },
