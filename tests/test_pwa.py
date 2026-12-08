@@ -17,7 +17,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v14"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v15"', worker)
 
     def test_manifest_is_valid_and_scoped_to_site(self):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
@@ -166,7 +166,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('accountPage.searchParams.set("returnTo", requestedPath)', guard)
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
         self.assertIn('"./auth-guard.js"', worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v14"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v15"', worker)
 
     def test_local_browser_mode_does_not_call_protected_challenge_api(self):
         home = (SITE / "index.html").read_text(encoding="utf-8")
