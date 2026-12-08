@@ -6,20 +6,21 @@ const client = new LogtoClient({
   appId: "qq99i86exo8gmfriu34r3",
   resources: ["https://zyveriq-api.novaforge-tech-ia.workers.dev"]
 }, true);
-
-const accountPage = new URL("./compte.html", location.href);
-const requestedPath = location.pathname + location.search + location.hash;
-
-try {
-  if (!(await client.isAuthenticated())) {
+window.zyveriqAuthReady = (async () => {
+  const accountPage = new URL("./compte.html", location.href);
+  const requestedPath = location.pathname + location.search + location.hash;
+  try {
+    if (!(await client.isAuthenticated())) {
+      sessionStorage.setItem("zyveriq:returnTo", requestedPath);
+      accountPage.searchParams.set("returnTo", requestedPath);
+      location.replace(accountPage.href);
+    }
+  } catch (error) {
+    console.error("Zyveriq account gate unavailable", error);
     sessionStorage.setItem("zyveriq:returnTo", requestedPath);
     accountPage.searchParams.set("returnTo", requestedPath);
+    accountPage.searchParams.set("authError", "unavailable");
     location.replace(accountPage.href);
   }
-} catch (error) {
-  console.error("Zyveriq account gate unavailable", error);
-  sessionStorage.setItem("zyveriq:returnTo", requestedPath);
-  accountPage.searchParams.set("returnTo", requestedPath);
-  accountPage.searchParams.set("authError", "unavailable");
-  location.replace(accountPage.href);
-}
+  return client;
+})();
