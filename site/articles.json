@@ -1,5 +1,45 @@
 [
   {
+    "id": "20261208T185028-97f42d40",
+    "date": "2026-12-08T18:50+00:00",
+    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
+    "title": "Nouveaux trailers et adaptation en série : ce que nous savons",
+    "summary": "Les trailers publiés par IGN France annoncent la sortie prochaine d’Ancestors : The Humankind Odyssey sur PS5, Xbox Series X|S, Nintendo Switch 2 et PC, ainsi que celle de Rewinding Cadence, un RPG à boucle temporelle prévu uniquement pour PC. Aucun communiqué officiel n’indique encore de date de lancement, laissant planer une incertitude sur la disponibilité réelle des titres. En parallèle, South of Midnight est cité comme source d’inspiration pour une série produite par Higher Ground, mais les détails de production et de diffusion restent à confirmer.",
+    "verdict": "Les informations proviennent de sources médiatiques (IGN France) et ne constituent pas des annonces officielles de l’éditeur. Les dates de sortie ne sont pas confirmées par l’éditeur.",
+    "tip": "Pour connaître la date de sortie officielle, surveillez les communiqués des éditeurs Panache Digital Games et du studio de Rewinding Cadence.",
+    "sources": [
+      {
+        "title": "Ancestors: The Humankind Odyssey - Trailer de lancement officiel",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 08 Dec 2026 17:53:10 +0000",
+        "description": "Découvrez la bande-annonce de lancement d’Ancestors: The Humankind Odyssey, un jeu de survie en monde ouvert développé par Panache Digital Games. Les joueurs pourront profiter de nouvelles fonctionnalités avec cette version destinée aux consoles actuelles, notamment des ajouts, des améliorations, des optimisations de confort de jeu et bien plus encore. Explorez l'évolution de l'humanité dans Ancestors: The Humankind Odyssey, désormais disponible sur PlayStation 5 (PS5), Xbox Series X|S, Nintendo Switch 2 et PC (Steam et Epic Games Store). Découvrez la bande-annonce de lancement d’Ancestors: The Humankind Odyssey, un jeu de survie en monde ouvert développé par Panache Digital Games. Les joueu",
+        "url": "https://fr.ign.com/ancestors-the-humankind-odyssey/94588/ancestors-the-humankind-odyssey-trailer-de-lancement-officiel",
+        "source_type": "media"
+      },
+      {
+        "title": "Rewinding Cadence - Trailer d'annonce officiel",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 08 Dec 2026 17:49:57 +0000",
+        "description": "Découvrez la bande-annonce de Rewinding Cadence, un RPG en monde ouvert axé sur l'histoire et basé sur une boucle temporelle, dans lequel chaque mort réécrit le cours des événements. Rewinding Cadence sera disponible sur PC. Dans Rewinding Cadence, les joueurs incarnent le Recursor, un héros prophétisé qui revient d'entre les morts et revit sans cesse le même cycle. Accompagné de l’Eidolon mystérieux, Ori, le Recursor tire les leçons de chaque échec, découvre de nouveaux indices et cherche un moyen de changer le destin.",
+        "url": "https://fr.ign.com/rewinding-cadence/94587/rewinding-cadence-trailer-dannonce-officiel",
+        "source_type": "media"
+      },
+      {
+        "title": "« South of Midnight » va être adapté en série par Higher Ground, le studio de Barack et Michelle Obama",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 08 Dec 2026 17:49:55 +0000",
+        "description": "La série sera dirigée par le réalisateur du futur film Children of Blood and Bone.",
+        "url": "https://fr.ign.com/south-of-midnight/94591/south-of-midnight-va-etre-adapte-en-serie-par-higher-ground-le-studio-de-barack-et-michelle-obama",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "audio_url": "audio/20261208T185028-97f42d40.mp3"
+  },
+  {
     "id": "20261208T184829-0aedf2b2",
     "date": "2026-12-08T18:48+00:00",
     "theme": "Moteurs et logiciels de création de jeux",
@@ -2298,110 +2338,5 @@
       }
     },
     "audio_url": "audio/20261129T174328-22f4e018.mp3"
-  },
-  {
-    "id": "20261129T143801-4d060050",
-    "date": "2026-11-29T14:38+00:00",
-    "theme": "Matériel et smartphones",
-    "title": "Matériel et smartphones : détails insuffisants dans les sources",
-    "summary": "Les résultats récupérés signalent une actualité liée à Matériel et smartphones, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
-    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
-    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
-    "sources": [
-      {
-        "title": "Quand la technologie s'inspire des atomes: l'informatique quantique prend forme",
-        "publisher": "Orange Actualités",
-        "domain": "news.google.com",
-        "published": "Wed, 25 Nov 2026 12:16:28 GMT",
-        "description": "Quand la technologie s'inspire des atomes: l'informatique quantique prend forme    Orange Actualités",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS0lwS1pZSEJVYnJZVUowWTBIbkFLUWpTNV8xTUpwMHl6cG9abnl6cFl6Y0lHSUhIUHJsc2FOUkZIaWI0LVZDUHpmTHRIRGNaRWZwYmhrQVlILTIxYnFEblNOcnpFRERUNkhSRFZodzh0VTVlajU2VDVQLVFnOGdGV202c0doUjRITjYwUUY0OWdUWE9IdGQ5OWhmQ1U5anI2RHItUEFmM1FVNlE2cTdvVWQxYmtUQUNnaUM3ZEExQXVtbGdLbXlrSFJ3?oc=5",
-        "source_type": "media"
-      },
-      {
-        "title": "Samsung Recompose : changer l'angle des photos avec l'IA",
-        "publisher": "KarloBag.eu",
-        "domain": "news.google.com",
-        "published": "Sat, 28 Nov 2026 09:27:42 GMT",
-        "description": "Samsung Recompose : changer l'angle des photos avec l'IA    KarloBag.eu",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObHZOempqclpKR1cwUW9NVWV4Mi1zX0hhVzJxeXlzM2o4eTE1Njh5RVQ1Rl9VMHFzOUVaaFZScUZMRktaSi1Xa0RyQUdrWTJVSnZzUkpjdlctR3c5ZDZQaXVZa19hTUplX3NSRmR3S2hhVE0xcEZjcVEtUWJFS3FKb0pmdTNGZmJIdGxQTzV1SlJvZFNUWFBobVVVVkJGWXNHaVBfTmpybmRlQXVTWjNzQnduQVNLN1hkY0pCRlJZcw?oc=5",
-        "source_type": "media"
-      },
-      {
-        "title": "Les meilleures offres des avant-premières du Black Friday",
-        "publisher": "L'Éclaireur Fnac",
-        "domain": "news.google.com",
-        "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-        "description": "Les meilleures offres des avant-premières du Black Friday    L'Éclaireur Fnac",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbmdXdFBKc2txM0tueFRqOUs0Q09yMG1XRTJuaExLYUV4d1RHN2hrNUMwYmI4ZmdhRUNyRElSbkRWX2s5SV9LUDRfRUdzNnlsUFRZR2plaFZ0bDBvM1BrLXBXQjg1YzBYQXUwT04ybk5EZVdCWGl5WGlZRzNPZmR0enFyTzhSQnQzQzJRdkFVd2NLRlJ5VGoyeGJ0eWtFRFQ4M2NwQWV4QQ?oc=5",
-        "source_type": "media"
-      },
-      {
-        "title": "Black Friday Fnac et Darty : voici les meilleures offres tech à ne pas manquer",
-        "publisher": "Numerama",
-        "domain": "news.google.com",
-        "published": "Fri, 27 Nov 2026 10:02:40 GMT",
-        "description": "Black Friday Fnac et Darty : voici les meilleures offres tech à ne pas manquer    Numerama",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWDBkUlhfempJd3NTS0pwT1hJU1pidzJvaGl2RGxUNGxNMXpCWnlIa1hDMjRfOGhqbFQyR0hVRTdSYWg3Zl9TRjh0RUd6NW51TXZfYk9GblowSkV4QWtKRWk3bUZiMk5EWlV2QS1PV3J4NTBQTmg3bEtfbnZzNjRCQVlGOGVCLXI5WGNEUTBxZjkyVFAxMzM2OUd4SXdxUXpNZzYwWnFOM0xPQ012UzBSQ0dBbVAySFN5cXpv?oc=5",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261129T143801-4d060050.mp3",
-    "translations": {
-      "en": {
-        "theme": "Hardware and smartphones",
-        "title": "Hardware and smartphones: insufficient details in sources",
-        "summary": "The retrieved results indicate news related to Hardware and smartphones, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or modalities of the announcement. Refer to the original article and the concerned organization’s statement before accepting details.",
-        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
-        "tip": "Read the original article and look for an official statement before sharing the information.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261129T143801-4d060050-en.mp3"
-      },
-      "es": {
-        "theme": "Hardware y smartphones",
-        "title": "Hardware y smartphones: detalles insuficientes en las fuentes",
-        "summary": "Los resultados recuperados indican noticias relacionadas con Hardware y smartphones, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes datos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización involucrada antes de aceptar detalles.",
-        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
-        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261129T143801-4d060050-es.mp3"
-      },
-      "de": {
-        "theme": "Hardware und Smartphones",
-        "title": "Hardware und Smartphones: unzureichende Details in den Quellen",
-        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten im Zusammenhang mit Hardware und Smartphones hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Stellungnahme der betroffenen Organisation, bevor Sie Details akzeptieren.",
-        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
-        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Stellungnahme, bevor Sie die Information teilen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261129T143801-4d060050-de.mp3"
-      },
-      "pt": {
-        "theme": "Hardware e smartphones",
-        "title": "Hardware e smartphones: detalhes insuficientes nas fontes",
-        "summary": "Os resultados recuperados indicam notícias relacionadas a Hardware e smartphones, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem informações suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização envolvida antes de aceitar detalhes.",
-        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
-        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261129T143801-4d060050-pt.mp3"
-      },
-      "ar": {
-        "theme": "الأجهزة والهواتف الذكية",
-        "title": "الأجهزة والهواتف الذكية: تفاصيل غير كافية في المصادر",
-        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالأجهزة والهواتف الذكية، لكن المقتطفات المتاحة تعيد في الغالب العناوين ولا توفر معلومات كافية لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي وبيان المنظمة المعنية قبل قبول التفاصيل.",
-        "verdict": "المقتطفات المسترجعة غير كافية لتأكيد التفاصيل.",
-        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
-        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261129T143801-4d060050-ar.mp3"
-      },
-      "zh": {
-        "theme": "硬件与智能手机",
-        "title": "硬件与智能手机：来源信息不足",
-        "summary": "检索结果显示与硬件与智能手机相关的新闻，但可用摘录主要复现标题，未提供足够信息以确认公告的范围、影响或细节。在接受细节前，请查阅原始文章和相关组织的声明。",
-        "verdict": "检索摘录不足以确认细节。",
-        "tip": "在分享信息前请阅读原始文章并寻找官方声明。",
-        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
-        "audio_url": "audio/20261129T143801-4d060050-zh.mp3"
-      }
-    }
   }
 ]
