@@ -2,6 +2,13 @@ name: Traduction progressive des archives publiques
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "translation_quality.py"
+      - "traduire_archives.py"
+      - "tests/test_translation_quality.py"
+      - ".github/workflows/traduire-archives.yml"
   schedule:
     - cron: "30 2,14 * * *"
 
