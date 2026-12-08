@@ -19,7 +19,7 @@
     onHome ? "#challenges" : "./index.html#challenges",
     "./atelier.html",
     "./espace.html",
-    "./compte.html"
+    "./compte.html",
     "./communaute.html"
   ];
   const icons = [
