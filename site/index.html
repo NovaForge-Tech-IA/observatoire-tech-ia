@@ -597,7 +597,11 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || ["localho
 
 <script src="./zyveriq-motion.js" defer></script>
 
-<script>
+<script type="module">
+import LogtoClient from "https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm";
+const RESOURCE="https://zyveriq-api.novaforge-tech-ia.workers.dev";
+const authClient=new LogtoClient({endpoint:"https://1669gw.logto.app",appId:"qq99i86exo8gmfriu34r3",resources:[RESOURCE]},true);
+const accessToken=await authClient.getAccessToken(RESOURCE);
 "use strict";
 (async()=>{
  const endpoint="https://zyveriq-api.ahmedgeu1277.workers.dev/v1/challenges";
@@ -648,7 +652,7 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || ["localho
  async function load(){
   button.disabled=true;themeSelect.disabled=true;status.textContent=language().loading;
   try{
-   const response=await fetch(endpoint,{headers:{Accept:"application/json"},cache:"no-store",signal:AbortSignal.timeout(8000)});
+   const response=await fetch(endpoint,{headers:{Accept:"application/json",Authorization:"Bearer "+accessToken},cache:"no-store",signal:AbortSignal.timeout(8000)});
    if(!response.ok)throw new Error("HTTP "+response.status);
    const payload=await response.json();
    if(!payload||payload.ok!==true||!Array.isArray(payload.items)||payload.items.length>50)throw new Error("Invalid API response");
