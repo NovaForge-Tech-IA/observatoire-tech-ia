@@ -67,14 +67,14 @@ function item(container,title,description,extra) {
  if(extra)node.append(extra);container.append(node);return node;
 }
 async function loadLeaderboard(){
- try{const response=await fetch(API+"/v1/leaderboard?limit=20");const data=await response.json();if(!response.ok)throw Error();
+ try{const response=await fetch(API+"/v1/leaderboard?limit=20",{headers:{Authorization:"Bearer "+token}});const data=await response.json();if(!response.ok)throw Error();
  const box=$("leaderboard");box.replaceChildren();
  if(!data.items?.length){box.textContent="Le classement apparaîtra après les premiers défis validés.";return;}
  data.items.forEach((row,index)=>{const line=document.createElement("div");line.className="item";const name=document.createElement("strong");name.textContent=(index+1)+". "+row.pseudonym;const points=document.createElement("p");points.textContent=row.points+" points";line.append(name,points);box.append(line);});
  }catch{$("leaderboard").textContent="Classement temporairement indisponible.";}
 }
 async function loadChallenges(){
- const response=await fetch(API+"/v1/challenges?limit=30");const data=await response.json();if(!response.ok)throw Error("Défis indisponibles.");
+ const response=await fetch(API+"/v1/challenges?limit=30",{headers:{Authorization:"Bearer "+token}});const data=await response.json();if(!response.ok)throw Error("Défis indisponibles.");
  const box=$("challenges");box.replaceChildren();
  if(!data.items?.length){box.textContent="Aucun défi ouvert pour le moment.";return;}
  for(const challenge of data.items){
@@ -83,7 +83,7 @@ async function loadChallenges(){
  }
 }
 async function loadClubs(){
- const response=await fetch(API+"/v1/clubs");const data=await response.json();if(!response.ok)throw Error("Clubs indisponibles.");
+ const response=await fetch(API+"/v1/clubs",{headers:{Authorization:"Bearer "+token}});const data=await response.json();if(!response.ok)throw Error("Clubs indisponibles.");
  const box=$("clubs");box.replaceChildren();
  if(!data.items?.length){box.textContent="Aucun club public pour le moment.";}
  for(const club of data.items){
@@ -125,10 +125,10 @@ async function loadModeration(){
  $("moderation-card").classList.toggle("hidden",!permitted);
 }
 async function init(){
- await Promise.all([loadLeaderboard(),loadChallenges(),loadClubs()]);
  const authenticated=await client.isAuthenticated();
- if(!authenticated){$("auth-needed").style.display="block";status("Mode public : consulte le classement et les défis. Connecte-toi pour participer.");return;}
+ if(!authenticated){$("auth-needed").style.display="block";status("Compte obligatoire : crée un compte ou connecte-toi pour accéder à la communauté.");return;}
  token=await client.getAccessToken(RESOURCE);
+ await Promise.all([loadLeaderboard(),loadChallenges(),loadClubs()]);
  const data=await api("/v1/me");$("profile-data").textContent=data.profile.pseudonym+" · "+data.profile.points+" points · "+data.profile.clubs+" clubs";
  $("pseudonym").value=data.profile.pseudonym;$("profile-form").classList.remove("hidden");$("club-form").classList.remove("hidden");$("report-form").classList.remove("hidden");$("report-hint").classList.add("hidden");
  await Promise.all([loadSubmissions(),loadChallenges(),loadClubs(),loadModeration()]);
