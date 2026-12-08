@@ -1,4 +1,4 @@
-import { handleCommunity } from "./community.js";
+import { handleCommunity, requireUser } from "./community.js";
 const ALLOWED_ORIGINS = new Set([
   "https://novaforge-tech-ia.github.io",
   "https://ahmedgeu1277-tech.github.io",
@@ -23,7 +23,9 @@ function jsonError(error, status, headers) {
   return Response.json({ ok: false, error }, { status, headers });
 }
 
-async function listChallenges(url, env, headers) {
+async function listChallenges(request, url, env, headers) {
+  const auth = await requireUser(request, env);
+  if (!auth.ok) return jsonError(auth.error, auth.status, headers);
   const rawLimit = url.searchParams.get("limit");
   const limit = rawLimit === null ? 20 : Number(rawLimit);
   if (!Number.isInteger(limit) || limit < 1 || limit > 50) {
@@ -139,7 +141,7 @@ export default {
     }
     if(url.pathname==="/v1/challenges"){
       if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
-      return listChallenges(url,env,headers);
+      return listChallenges(request,url,env,headers);
     }
     if(url.pathname==="/v1/feedback") return feedback(request,env,headers);
     const communityResponse = await handleCommunity(request, env, headers, url);
