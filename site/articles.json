@@ -1,5 +1,45 @@
 [
   {
+    "id": "20261208T190335-3a177b97",
+    "date": "2026-12-08T19:03+00:00",
+    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
+    "title": "Nouveautés à venir : deux jeux et une série en préparation",
+    "summary": "Les derniers trailers publiés par IGN France annoncent que *Ancestors : The Humankind Odyssey* et *Rewinding Cadence* seront disponibles sur les consoles actuelles et le PC, bien que les dates précises restent inconnues. Parallèlement, le jeu *South of Midnight* est annoncé comme série par Higher Ground, studio fondé par Barack et Michelle Obama, mais aucune confirmation officielle de production n’a encore été publiée. Les fans attendent donc des précisions sur les échéances et les détails de la série.",
+    "verdict": "Les informations proviennent de sources médiatiques fiables (IGN France) mais aucune date de sortie ou confirmation de production officielle n’est disponible à ce jour.",
+    "tip": "Suivez les communiqués officiels des éditeurs pour les mises à jour sur les dates de sortie et la production de la série.",
+    "sources": [
+      {
+        "title": "Ancestors: The Humankind Odyssey - Trailer de lancement officiel",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 08 Dec 2026 17:53:10 +0000",
+        "description": "Découvrez la bande-annonce de lancement d’Ancestors: The Humankind Odyssey, un jeu de survie en monde ouvert développé par Panache Digital Games. Les joueurs pourront profiter de nouvelles fonctionnalités avec cette version destinée aux consoles actuelles, notamment des ajouts, des améliorations, des optimisations de confort de jeu et bien plus encore. Explorez l'évolution de l'humanité dans Ancestors: The Humankind Odyssey, désormais disponible sur PlayStation 5 (PS5), Xbox Series X|S, Nintendo Switch 2 et PC (Steam et Epic Games Store). Découvrez la bande-annonce de lancement d’Ancestors: The Humankind Odyssey, un jeu de survie en monde ouvert développé par Panache Digital Games. Les joueu",
+        "url": "https://fr.ign.com/ancestors-the-humankind-odyssey/94588/ancestors-the-humankind-odyssey-trailer-de-lancement-officiel",
+        "source_type": "media"
+      },
+      {
+        "title": "Rewinding Cadence - Trailer d'annonce officiel",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 08 Dec 2026 17:49:57 +0000",
+        "description": "Découvrez la bande-annonce de Rewinding Cadence, un RPG en monde ouvert axé sur l'histoire et basé sur une boucle temporelle, dans lequel chaque mort réécrit le cours des événements. Rewinding Cadence sera disponible sur PC. Dans Rewinding Cadence, les joueurs incarnent le Recursor, un héros prophétisé qui revient d'entre les morts et revit sans cesse le même cycle. Accompagné de l’Eidolon mystérieux, Ori, le Recursor tire les leçons de chaque échec, découvre de nouveaux indices et cherche un moyen de changer le destin.",
+        "url": "https://fr.ign.com/rewinding-cadence/94587/rewinding-cadence-trailer-dannonce-officiel",
+        "source_type": "media"
+      },
+      {
+        "title": "« South of Midnight » va être adapté en série par Higher Ground, le studio de Barack et Michelle Obama",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 08 Dec 2026 17:49:55 +0000",
+        "description": "La série sera dirigée par le réalisateur du futur film Children of Blood and Bone.",
+        "url": "https://fr.ign.com/south-of-midnight/94591/south-of-midnight-va-etre-adapte-en-serie-par-higher-ground-le-studio-de-barack-et-michelle-obama",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "audio_url": "audio/20261208T190335-3a177b97.mp3"
+  },
+  {
     "id": "20261208T185028-97f42d40",
     "date": "2026-12-08T18:50+00:00",
     "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
@@ -2251,92 +2291,5 @@
         "audio_url": "audio/20261129T183818-47e79e61-zh.mp3"
       }
     }
-  },
-  {
-    "id": "20261129T174328-22f4e018",
-    "date": "2026-11-29T17:43+00:00",
-    "theme": "Sécurité numérique",
-    "title": "Sécurité numérique : détails insuffisants dans les sources",
-    "summary": "Les résultats récupérés signalent une actualité liée à Sécurité numérique, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
-    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
-    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
-    "sources": [
-      {
-        "title": "Les agents ia révolutionnent l’audit et la cybersécurité des applications web",
-        "publisher": "La Revue Tech",
-        "domain": "news.google.com",
-        "published": "Fri, 27 Nov 2026 12:16:00 GMT",
-        "description": "Les agents ia révolutionnent l’audit et la cybersécurité des applications web    La Revue Tech",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaXo3QmhweVFmSHREUDVKRGlMS3hZa1d5U2d0bG5ydGN0NHJLUFJBYUkzcnVKanZ0d01yNXlLRmFDSnJ2eVRSVFV2Q3dxbDVUZWJvLXpzN0NjTG9xeVBZNzdfWHpLc01uR1RXZUw3RlNKOFZBMmpoTTJ0QUhnT3RRb0NmWlQ4Q1l1U1g2eTU2bmUxQzJlQjJMdXVFb2ZhanFqZ0VB?oc=5",
-        "source_type": "media"
-      },
-      {
-        "title": "PHP2SHELL : Comment l’ia rend les failles de sécurité plus faciles a exploiter",
-        "publisher": "pandasecurity.com",
-        "domain": "news.google.com",
-        "published": "Wed, 25 Nov 2026 10:24:53 GMT",
-        "description": "PHP2SHELL : Comment l’ia rend les failles de sécurité plus faciles a exploiter    pandasecurity.com",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTkFMQ3ZhQW14aEVOQ2l5SVR6UVBlQjhEdlRPblM5akhMaC0yc3VnZmdwRF9GMy1kQXVMY05wUG1MakxEYzUybW1SNF9hVGo3QV9Senlaa3dJTmo1aW9qa2ZZMWdGenZ4Q1ZoR0JrWTFFU2RBdVllZ25aNkVKWFVTZnN2Q2lqOUttX2FLUGU2Y0pzb3NDZlRlRFlhVQ?oc=5",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Digital security",
-        "title": "Digital security: insufficient details in sources",
-        "summary": "The retrieved results indicate a news item related to Digital security, but the available excerpts mainly reproduce the headlines and do not provide enough information to confirm the scope, effects, or modalities of the announcement. Refer to the original article and the organization’s statement before accepting details.",
-        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
-        "tip": "Read the original article and look for an official statement before sharing the information.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261129T174328-22f4e018-en.mp3"
-      },
-      "es": {
-        "theme": "Seguridad digital",
-        "title": "Seguridad digital: detalles insuficientes en las fuentes",
-        "summary": "Los resultados recuperados indican una noticia relacionada con Seguridad digital, pero los fragmentos disponibles reproducen principalmente los titulares y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
-        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
-        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261129T174328-22f4e018-es.mp3"
-      },
-      "de": {
-        "theme": "Digitale Sicherheit",
-        "title": "Digitale Sicherheit: unzureichende Details in den Quellen",
-        "summary": "Die abgerufenen Ergebnisse deuten auf eine Nachricht im Zusammenhang mit Digitale Sicherheit hin, aber die verfügbaren Auszüge wiedergeben hauptsächlich die Überschriften und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Stellungnahme der Organisation, bevor Sie Details akzeptieren.",
-        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
-        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Stellungnahme, bevor Sie die Information teilen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261129T174328-22f4e018-de.mp3"
-      },
-      "pt": {
-        "theme": "Segurança digital",
-        "title": "Segurança digital: detalhes insuficientes nas fontes",
-        "summary": "Os resultados recuperados indicam uma notícia relacionada à Segurança digital, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar detalhes.",
-        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
-        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261129T174328-22f4e018-pt.mp3"
-      },
-      "ar": {
-        "theme": "الأمان الرقمي",
-        "title": "الأمان الرقمي: تفاصيل غير كافية في المصادر",
-        "summary": "تشير النتائج المسترجعة إلى خبر متعلق بالأمان الرقمي، لكن المقتطفات المتاحة تعيد في الغالب العناوين ولا توفر ما يكفي من المعلومات لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي وبيان المنظمة المعنية قبل اعتماد التفاصيل.",
-        "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
-        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
-        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261129T174328-22f4e018-ar.mp3"
-      },
-      "zh": {
-        "theme": "数字安全",
-        "title": "数字安全：来源细节不足",
-        "summary": "检索到的结果表明与数字安全相关的新闻，但可用摘录主要复制标题，未提供足够信息来确认公告的范围、影响或方式。在接受细节之前，请参阅原始文章和相关组织的声明。",
-        "verdict": "检索到的摘录不足以确认细节。",
-        "tip": "阅读原始文章并寻找官方声明后再分享信息。",
-        "ai_notice": "文章由 groq 根据所示来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261129T174328-22f4e018-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261129T174328-22f4e018.mp3"
   }
 ]
