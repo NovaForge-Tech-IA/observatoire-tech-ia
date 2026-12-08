@@ -103,7 +103,7 @@ async function render(){
  el("sign-in").hidden=authenticated;
  el("sign-out").hidden=!authenticated;
  el("profile").style.display=authenticated?"block":"none";
- el("continue-link").hidden=!authenticated;
+ el("continue-link").hidden=true;
  if(authenticated){
    const claims=await client.getIdTokenClaims();
    const token=await client.getAccessToken("https://zyveriq-api.novaforge-tech-ia.workers.dev");
@@ -118,6 +118,7 @@ async function render(){
    el("continue-link").href = safeTarget.origin === location.origin &&
      safeTarget.pathname.startsWith(sitePrefix) && !safeTarget.pathname.endsWith("/compte.html")
        ? safeTarget.pathname + safeTarget.search + safeTarget.hash : homeUri;
+   el("continue-link").hidden=false;
    setStatus(claims?.name ? claims.name : language().connected);
  }else{
    el("continue-link").hidden=true;
