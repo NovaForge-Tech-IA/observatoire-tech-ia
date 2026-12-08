@@ -682,3 +682,7 @@ Sources : https://www.youtube.com/shorts/7X54wHxotOQ ; https://www.youtube.com/w
 [2026-12-08T18:23+00:00] Gaming et jeux vidéo — Gaming et jeux vidéo : détails chiffrés non confirmés
 Les sources consultées mentionnent Gaming et jeux vidéo, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.
 Sources : https://fr.ign.com/ancestors-the-humankind-odyssey/94588/ancestors-the-humankind-odyssey-trailer-de-lancement-officiel ; https://fr.ign.com/rewinding-cadence/94587/rewinding-cadence-trailer-dannonce-officiel ; https://fr.ign.com/south-of-midnight/94591/south-of-midnight-va-etre-adapte-en-serie-par-higher-ground-le-studio-de-barack-et-michelle-obama
+
+[2026-12-08T18:48+00:00] Moteurs et logiciels de création de jeux — Unity Spark facilite la création rapide de jeux, mais son impact sur la qualité reste à vérifier
+Unity Spark permet de concevoir des jeux en quelques heures, comme le montre Egor qui a créé un jeu viking pour sa compagne. Le blog souligne l’importance du son pour les débutants, sans détailler comment ces conseils améliorent l’expérience. Les utilisateurs peuvent ainsi lancer des projets rapidement, mais la valeur ajoutée en termes de gameplay n’est pas encore démontrée.
+Sources : https://unity.com/blog/egor-viking-game-unity-spark ; https://unity.com/blog/game-audio-for-beginners

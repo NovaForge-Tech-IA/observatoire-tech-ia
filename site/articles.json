@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261208T184829-0aedf2b2",
+    "date": "2026-12-08T18:48+00:00",
+    "theme": "Moteurs et logiciels de création de jeux",
+    "title": "Unity Spark facilite la création rapide de jeux, mais son impact sur la qualité reste à vérifier",
+    "summary": "Unity Spark permet de concevoir des jeux en quelques heures, comme le montre Egor qui a créé un jeu viking pour sa compagne. Le blog souligne l’importance du son pour les débutants, sans détailler comment ces conseils améliorent l’expérience. Les utilisateurs peuvent ainsi lancer des projets rapidement, mais la valeur ajoutée en termes de gameplay n’est pas encore démontrée.",
+    "verdict": "Les sources consultées ne confirment pas l’impact réel de Unity Spark sur la qualité du gameplay.",
+    "tip": "Pour approfondir, consultez les retours d’utilisateurs et les études de cas publiées par Unity.",
+    "sources": [
+      {
+        "title": "Egor missed his wife, so he built her a Viking game with Unity Spark",
+        "publisher": "Unity",
+        "domain": "unity.com",
+        "published": "Tue, 08 Dec 2026 00:00:00 GMT",
+        "description": "Egor missed his wife on a long trip, so he used Unity Spark to build her a Viking game with her as the hero. Here is why he made it and how.",
+        "url": "https://unity.com/blog/egor-viking-game-unity-spark",
+        "source_type": "source_editeur"
+      },
+      {
+        "title": "Game audio for beginners: sound effects and music",
+        "publisher": "Unity",
+        "domain": "unity.com",
+        "published": "Mon, 07 Dec 2026 00:00:00 GMT",
+        "description": "New to making games? Learn how sound effects and music shape the way a game feels, and what to plan before you build with Unity Spark.",
+        "url": "https://unity.com/blog/game-audio-for-beginners",
+        "source_type": "source_editeur"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Game engines and creation software",
+        "title": "Unity Spark enables rapid game creation, but its impact on quality remains to be verified",
+        "summary": "Unity Spark allows designing games in a few hours, as Egor demonstrates by creating a Viking game for his partner. The blog highlights the importance of sound for beginners, without detailing how these tips improve the experience. Users can thus launch projects quickly, but the added value in terms of gameplay has not yet been demonstrated.",
+        "verdict": "The consulted sources do not confirm the real impact of Unity Spark on gameplay quality.",
+        "tip": "To delve deeper, consult user feedback and case studies published by Unity.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261208T184829-0aedf2b2-en.mp3"
+      },
+      "es": {
+        "theme": "Motores y software de creación de juegos",
+        "title": "Unity Spark facilita la creación rápida de juegos, pero su impacto en la calidad sigue por comprobar",
+        "summary": "Unity Spark permite diseñar juegos en pocas horas, como demuestra Egor al crear un juego vikingo para su pareja. El blog destaca la importancia del sonido para principiantes, sin detallar cómo estos consejos mejoran la experiencia. Los usuarios pueden lanzar proyectos rápidamente, pero el valor añadido en términos de jugabilidad aún no se ha demostrado.",
+        "verdict": "Las fuentes consultadas no confirman el impacto real de Unity Spark en la calidad del juego.",
+        "tip": "Para profundizar, consulte los comentarios de usuarios y los estudios de caso publicados por Unity.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261208T184829-0aedf2b2-es.mp3"
+      },
+      "de": {
+        "theme": "Spiele-Engines und Erstellungssoftware",
+        "title": "Unity Spark erleichtert die schnelle Spieleentwicklung, aber seine Wirkung auf die Qualität bleibt zu prüfen",
+        "summary": "Unity Spark ermöglicht die Gestaltung von Spielen in wenigen Stunden, wie Egor demonstriert, indem er ein Wikinger-Spiel für seine Partnerin erstellt. Der Blog hebt die Bedeutung von Sound für Anfänger hervor, ohne zu erläutern, wie diese Tipps das Erlebnis verbessern. Benutzer können Projekte schnell starten, aber der Mehrwert in Bezug auf Gameplay wurde noch nicht nachgewiesen.",
+        "verdict": "Die konsultierten Quellen bestätigen nicht die tatsächliche Wirkung von Unity Spark auf die Spielqualität.",
+        "tip": "Um tiefer einzutauchen, konsultieren Sie Nutzerfeedback und von Unity veröffentlichte Fallstudien.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261208T184829-0aedf2b2-de.mp3"
+      },
+      "pt": {
+        "theme": "Motores e softwares de criação de jogos",
+        "title": "Unity Spark facilita a criação rápida de jogos, mas seu impacto na qualidade ainda precisa ser verificado",
+        "summary": "Unity Spark permite projetar jogos em poucas horas, como demonstra Egor ao criar um jogo viking para sua parceira. O blog destaca a importância do som para iniciantes, sem detalhar como essas dicas melhoram a experiência. Os usuários podem lançar projetos rapidamente, mas o valor agregado em termos de gameplay ainda não foi demonstrado.",
+        "verdict": "As fontes consultadas não confirmam o impacto real do Unity Spark na qualidade do gameplay.",
+        "tip": "Para aprofundar, consulte os comentários de usuários e os estudos de caso publicados pela Unity.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261208T184829-0aedf2b2-pt.mp3"
+      },
+      "ar": {
+        "theme": "محركات وبرامج إنشاء الألعاب",
+        "title": "يُسهل Unity Spark إنشاء الألعاب بسرعة، لكن تأثيره على الجودة لا يزال بحاجة إلى التحقق",
+        "summary": "يتيح Unity Spark تصميم الألعاب في غضون ساعات قليلة، كما يوضح إيغور من خلال إنشاءه لعبة فيكينية لشريكةه. يبرز المدونة أهمية الصوت للمبتدئين، دون توضيح كيف تُحسّن هذه النصائح التجربة. يمكن للمستخدمين إطلاق المشاريع بسرعة، لكن القيمة المضافة من حيث اللعب لم تُظهر بعد.",
+        "verdict": "المصادر التي تم استشارتها لا تؤكد التأثير الحقيقي لـ Unity Spark على جودة اللعب.",
+        "tip": "للتعمق، راجع تعليقات المستخدمين ودراسات الحالة المنشورة من قبل Unity.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261208T184829-0aedf2b2-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏引擎与创作软件",
+        "title": "Unity Spark 方便快速创建游戏，但其对质量的影响仍待验证",
+        "summary": "Unity Spark 允许在数小时内设计游戏，正如 Egor 通过为其伴侣创建一款维京游戏所示。博客强调声音对初学者的重要性，却未说明这些建议如何提升体验。用户可以快速启动项目，但在游戏玩法方面的增值尚未得到证明。",
+        "verdict": "所参考的来源并未确认 Unity Spark 对游戏玩法质量的真实影响。",
+        "tip": "如需深入了解，请查阅 Unity 发布的用户反馈和案例研究。",
+        "ai_notice": "文章在 groq 的帮助下根据所示来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261208T184829-0aedf2b2-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261208T184829-0aedf2b2.mp3"
+  },
+  {
     "id": "20261208T182321-96bacc44",
     "date": "2026-12-08T18:23+00:00",
     "theme": "Gaming et jeux vidéo",
@@ -2314,93 +2401,6 @@
         "tip": "在分享信息前请阅读原始文章并寻找官方声明。",
         "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
         "audio_url": "audio/20261129T143801-4d060050-zh.mp3"
-      }
-    }
-  },
-  {
-    "id": "20261129T141601-ac9e35c1",
-    "date": "2026-11-29T14:16+00:00",
-    "theme": "Moteurs et logiciels de création de jeux",
-    "title": "Unity publie guide vidéo et ebook sur le ROAS, mais efficacité non vérifiée",
-    "summary": "Unity a lancé une série vidéo et un ebook détaillant la mise en place de campagnes publicitaires et l’analyse du ROAS, tout en soulignant que la fragmentation des données empêche de voir l’ensemble du parcours joueur. Les solutions proposées, comme Unity Vector et l’intégration MMP/GA/IAP, semblent prometteuses, mais aucune donnée d’usage concrète n’a encore été publiée pour confirmer leur efficacité. Les lecteurs intéressés par l’acquisition et la monétisation de jeux devront donc attendre des retours d’expérience réels.",
-    "verdict": "Les sources consultées ne confirment pas l’efficacité réelle des outils Unity pour le ROAS, faute de données d’usage publiées.",
-    "tip": "Surveillez les futures études de cas ou rapports d’utilisateurs pour évaluer l’impact réel de ces solutions.",
-    "sources": [
-      {
-        "title": "From first campaign to ROAS: your step-by-step guide to user acquisition with Unity Ads",
-        "publisher": "Unity",
-        "domain": "unity.com",
-        "published": "Fri, 27 Nov 2026 00:00:00 GMT",
-        "description": "Step-by-step guide to user acquisition (UA) with Unity Ads: set up a campaign, build playable ads, and analyze ROAS in a free video series and ebook.",
-        "url": "https://unity.com/from-first-campaign-to-roas-your-step-by-step-guide-to-user-acquisition-with-unity-ads",
-        "source_type": "source_editeur"
-      },
-      {
-        "title": "Is your data telling you the whole story?",
-        "publisher": "Unity",
-        "domain": "unity.com",
-        "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-        "description": "Data fragmentation hides the full player picture. See what it costs UA and monetization teams and which MMP, GA and IAP signals to connect to Unity Vector.",
-        "url": "https://unity.com/blog/data-fragmentation-ua-monetization-unity-vector",
-        "source_type": "source_editeur"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261129T141601-ac9e35c1.mp3",
-    "translations": {
-      "en": {
-        "theme": "Game Engines and Development Software",
-        "title": "Unity Releases Video Guide and eBook on ROAS, Effectiveness Unverified",
-        "summary": "Unity has launched a video series and eBook detailing the setup of advertising campaigns and ROAS analysis, while noting that data fragmentation prevents seeing the full player journey. The proposed solutions, such as Unity Vector and MMP/GA/IAP integration, appear promising, but no concrete usage data has yet been published to confirm their effectiveness. Readers interested in game acquisition and monetization will therefore need to wait for real-world experience reports.",
-        "verdict": "The consulted sources do not confirm the real effectiveness of Unity tools for ROAS, due to lack of published usage data.",
-        "tip": "Monitor future case studies or user reports to assess the real impact of these solutions.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
-        "audio_url": "audio/20261129T141601-ac9e35c1-en.mp3"
-      },
-      "es": {
-        "theme": "Motores y software de desarrollo de juegos",
-        "title": "Unity publica guía en video y eBook sobre ROAS, pero su eficacia no está verificada",
-        "summary": "Unity ha lanzado una serie de videos y un eBook que detallan la configuración de campañas publicitarias y el análisis del ROAS, señalando que la fragmentación de datos impide ver el recorrido completo del jugador. Las soluciones propuestas, como Unity Vector e integración MMP/GA/IAP, parecen prometedoras, pero aún no se han publicado datos de uso concretos para confirmar su efectividad. Los lectores interesados en la adquisición y monetización de juegos deberán esperar informes de experiencia real.",
-        "verdict": "Las fuentes consultadas no confirman la efectividad real de las herramientas Unity para el ROAS, debido a la falta de datos de uso publicados.",
-        "tip": "Supervisa futuros estudios de caso o informes de usuarios para evaluar el impacto real de estas soluciones.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261129T141601-ac9e35c1-es.mp3"
-      },
-      "de": {
-        "theme": "Spiele-Engines und Entwicklungssoftware",
-        "title": "Unity veröffentlicht Videoanleitung und eBook zum ROAS, Wirksamkeit nicht verifiziert",
-        "summary": "Unity hat eine Videoserie und ein eBook veröffentlicht, die die Einrichtung von Werbekampagnen und die ROAS-Analyse detaillieren, wobei betont wird, dass Datenfragmentierung die vollständige Spielerreise verhindert. Die vorgeschlagenen Lösungen, wie Unity Vector und die Integration von MMP/GA/IAP, wirken vielversprechend, jedoch wurden noch keine konkreten Nutzungsdaten veröffentlicht, um ihre Wirksamkeit zu bestätigen. Leser, die sich für die Akquisition und Monetarisierung von Spielen interessieren, müssen daher auf reale Erfahrungsberichte warten.",
-        "verdict": "Die konsultierten Quellen bestätigen nicht die tatsächliche Wirksamkeit der Unity-Tools für ROAS, da keine veröffentlichten Nutzungsdaten vorliegen.",
-        "tip": "Beobachte zukünftige Fallstudien oder Nutzerberichte, um die reale Wirkung dieser Lösungen zu bewerten.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261129T141601-ac9e35c1-de.mp3"
-      },
-      "pt": {
-        "theme": "Motores e softwares de desenvolvimento de jogos",
-        "title": "Unity lança guia em vídeo e eBook sobre ROAS, mas eficácia não verificada",
-        "summary": "Unity lançou uma série de vídeos e um eBook detalhando a configuração de campanhas publicitárias e a análise de ROAS, ressaltando que a fragmentação de dados impede a visualização completa da jornada do jogador. As soluções propostas, como Unity Vector e a integração MMP/GA/IAP, parecem promissoras, mas ainda não foram publicadas dados de uso concretos para confirmar sua eficácia. Os leitores interessados em aquisição e monetização de jogos precisarão esperar por relatos de experiência real.",
-        "verdict": "As fontes consultadas não confirmam a eficácia real das ferramentas Unity para ROAS, devido à falta de dados de uso publicados.",
-        "tip": "Acompanhe futuros estudos de caso ou relatórios de usuários para avaliar o impacto real dessas soluções.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261129T141601-ac9e35c1-pt.mp3"
-      },
-      "ar": {
-        "theme": "محركات وبرمجيات تطوير الألعاب",
-        "title": "يوتيلي تطلق دليل فيديو وإيبوك حول ROAS، لكن فعاليته غير مؤكدة",
-        "summary": "أطلقت يوتيلي سلسلة فيديو وإيبوك يوضحان إعداد حملات إعلانية وتحليل ROAS، مع التأكيد على أن تجزئة البيانات تمنع رؤية مسار اللاعب الكامل. الحلول المقترحة، مثل Unity Vector وتكامل MMP/GA/IAP، تبدو واعدة، لكن لم تُنشر بيانات استخدام ملموسة بعد لتأكيد فعاليتها. سيحتاج القراء المهتمون بالحصول على ألعاب وتحقيق إيرادات إلى انتظار تقارير تجربة واقعية.",
-        "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد فعالية أدوات يوتيلي للـ ROAS، بسبب عدم وجود بيانات استخدام منشورة.",
-        "tip": "راقب دراسات الحالة المستقبلية أو تقارير المستخدمين لتقييم الأثر الحقيقي لهذه الحلول.",
-        "ai_notice": "المقال مكتوب بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261129T141601-ac9e35c1-ar.mp3"
-      },
-      "zh": {
-        "theme": "游戏引擎与开发软件",
-        "title": "Unity发布ROAS视频指南和电子书，效果未验证",
-        "summary": "Unity推出了一系列视频和电子书，详细说明了广告活动的设置和ROAS分析，并指出数据碎片化阻碍了完整玩家旅程的可视化。所提出的解决方案，如Unity Vector和MMP/GA/IAP集成，看似有前景，但尚未公布具体使用数据以确认其有效性。对游戏获取和变现感兴趣的读者需要等待真实经验报告。",
-        "verdict": "所查阅的来源未能确认Unity工具在ROAS方面的真实有效性，缺乏已发布的使用数据。",
-        "tip": "关注未来的案例研究或用户报告，以评估这些解决方案的实际影响。",
-        "ai_notice": "文章在所列来源的帮助下由groq撰写。请查看链接获取完整背景。",
-        "audio_url": "audio/20261129T141601-ac9e35c1-zh.mp3"
       }
     }
   }
