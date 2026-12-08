@@ -4,8 +4,7 @@ import worker from "../src/index.js";
 
 function db() {
   return { prepare(sql) {
-    return { bind() { return { async all() { return { results: [{ pseudonym: "Test", points: 10 }] }; }, async first() { return { ok: 1 }; }, async run() { return { success: true, meta: { changes: 1 } }; } }; },
-      async first() { return { ok: 1 }; } };
+    return { bind() { return { async all() { return { results: [{ pseudonym: "Test", points: 10 }] }; }, async first() { return { ok: 1 }; }, async run() { return { success: true, meta: { changes: 1 } }; } }; }, async all() { return { results: [] }; }, async first() { return { ok: 1 }; } };
   }};
 }
 
