@@ -98,8 +98,8 @@ async function leaderboard(url, env, headers) {
 }
 async function submit(request, challengeId, user, env, headers) {
   const body = await readBody(request, 5000, headers); if (body.response) return body.response;
-  const content = clean(body.data?.content, 3000, 10);
-  if (!content) return fail("invalid_submission", 400, headers);
+  const content = typeof body.data?.content === "string" ? body.data.content.replace(/\r\n?/g, "\n").trim() : "";
+  if (content.length < 10 || content.length > 3000 || /[\u0000-\u0008\u000b\u000c\u000e-\u001f]/.test(content)) return fail("invalid_submission", 400, headers);
   const now = new Date().toISOString();
   const challenge = await env.DB.prepare("SELECT id,starts_at,ends_at,status FROM challenges WHERE id=?").bind(challengeId).first();
   if (!challenge || challenge.status !== "open" || challenge.starts_at > now || challenge.ends_at < now) return fail("challenge_closed", 404, headers);
