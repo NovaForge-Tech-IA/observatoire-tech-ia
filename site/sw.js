@@ -32,7 +32,7 @@ self.addEventListener("fetch", event => {
  const request = event.request;
  if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) return;
 
- // Les requêtes Range servent aux médias : elles doivent conserver le comportement HTTP natif.
+ // Les requêtes Range renvoient souvent HTTP 206 ; Cache API ne peut pas les stocker.
  if (request.headers.has("range")) {
   event.respondWith(fetch(request));
   return;
@@ -40,7 +40,7 @@ self.addEventListener("fetch", event => {
 
  const path = new URL(request.url).pathname.toLowerCase();
  // Ne jamais mettre les gros médias ni les fichiers privés en cache.
- if ([".mp3",".mp4",".webm",".m4a",".ogg",".wav"].some(ext => path.endsWith(ext))) return;
+ // Ne pas mettre en cache les médias lourds.\n if ([".mp3", ".mp4", ".webm", ".m4a", ".ogg", ".wav"].some(ext => path.endsWith(ext))) return;
  if (path.includes("/.laboratoire_prive/")) return;
 
  // Réseau prioritaire pour HTML, CSS, JavaScript, JSON et autres ressources.
