@@ -30,3 +30,9 @@ test("leaderboard rejects an out-of-range limit", async () => {
   assert.equal(response.status, 400);
   assert.deepEqual(await response.json(), { ok: false, error: "invalid_limit" });
 });
+
+test("public clubs catalogue is readable without a user token", async () => {
+  const response = await worker.fetch(new Request("https://api.example.test/v1/clubs"), { DB: db() });
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).ok, true);
+});
