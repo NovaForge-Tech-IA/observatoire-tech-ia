@@ -1,5 +1,101 @@
 [
   {
+    "id": "20261208T182321-96bacc44",
+    "date": "2026-12-08T18:23+00:00",
+    "theme": "Gaming et jeux vidéo",
+    "title": "Gaming et jeux vidéo : détails chiffrés non confirmés",
+    "summary": "Les sources consultées mentionnent Gaming et jeux vidéo, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
+    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
+    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
+    "sources": [
+      {
+        "title": "Ancestors: The Humankind Odyssey - Trailer de lancement officiel",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 08 Dec 2026 17:53:10 +0000",
+        "description": "Découvrez la bande-annonce de lancement d’Ancestors: The Humankind Odyssey, un jeu de survie en monde ouvert développé par Panache Digital Games. Les joueurs pourront profiter de nouvelles fonctionnalités avec cette version destinée aux consoles actuelles, notamment des ajouts, des améliorations, des optimisations de confort de jeu et bien plus encore. Explorez l'évolution de l'humanité dans Ancestors: The Humankind Odyssey, désormais disponible sur PlayStation 5 (PS5), Xbox Series X|S, Nintendo Switch 2 et PC (Steam et Epic Games Store). Découvrez la bande-annonce de lancement d’Ancestors: The Humankind Odyssey, un jeu de survie en monde ouvert développé par Panache Digital Games. Les joueu",
+        "url": "https://fr.ign.com/ancestors-the-humankind-odyssey/94588/ancestors-the-humankind-odyssey-trailer-de-lancement-officiel",
+        "source_type": "media"
+      },
+      {
+        "title": "Rewinding Cadence - Trailer d'annonce officiel",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 08 Dec 2026 17:49:57 +0000",
+        "description": "Découvrez la bande-annonce de Rewinding Cadence, un RPG en monde ouvert axé sur l'histoire et basé sur une boucle temporelle, dans lequel chaque mort réécrit le cours des événements. Rewinding Cadence sera disponible sur PC. Dans Rewinding Cadence, les joueurs incarnent le Recursor, un héros prophétisé qui revient d'entre les morts et revit sans cesse le même cycle. Accompagné de l’Eidolon mystérieux, Ori, le Recursor tire les leçons de chaque échec, découvre de nouveaux indices et cherche un moyen de changer le destin.",
+        "url": "https://fr.ign.com/rewinding-cadence/94587/rewinding-cadence-trailer-dannonce-officiel",
+        "source_type": "media"
+      },
+      {
+        "title": "« South of Midnight » va être adapté en série par Higher Ground, le studio de Barack et Michelle Obama",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 08 Dec 2026 17:49:55 +0000",
+        "description": "La série sera dirigée par le réalisateur du futur film Children of Blood and Bone.",
+        "url": "https://fr.ign.com/south-of-midnight/94591/south-of-midnight-va-etre-adapte-en-serie-par-higher-ground-le-studio-de-barack-et-michelle-obama",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Gaming and video games",
+        "title": "Gaming and video games: unconfirmed numerical details",
+        "summary": "The consulted sources mention Gaming and video games, but they do not provide sufficient information to confirm the advanced numerical characteristics. Performance, compatibility and technical specifications should be verified in official datasheets.",
+        "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
+        "tip": "Consult official announcements and technical sheets before adopting precise figures.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261208T182321-96bacc44-en.mp3"
+      },
+      "es": {
+        "theme": "Gaming y videojuegos",
+        "title": "Gaming y videojuegos: datos numéricos no confirmados",
+        "summary": "Las fuentes consultadas mencionan Gaming y videojuegos, pero no proporcionan suficientes elementos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
+        "verdict": "Los números y características detalladas no están establecidos por las fuentes consultadas.",
+        "tip": "Consulte los anuncios y fichas técnicas oficiales antes de adoptar cifras precisas.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261208T182321-96bacc44-es.mp3"
+      },
+      "de": {
+        "theme": "Gaming und Videospiele",
+        "title": "Gaming und Videospiele: nicht bestätigte Zahlen",
+        "summary": "Die konsultierten Quellen erwähnen Gaming und Videospiele, liefern jedoch nicht genügend Informationen, um die fortgeschrittenen numerischen Merkmale zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
+        "verdict": "Die detaillierten Zahlen und Merkmale sind in den konsultierten Quellen nicht festgelegt.",
+        "tip": "Konsultieren Sie offizielle Ankündigungen und technische Blätter, bevor Sie genaue Zahlen übernehmen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261208T182321-96bacc44-de.mp3"
+      },
+      "pt": {
+        "theme": "Gaming e videogames",
+        "title": "Gaming e videogames: detalhes numéricos não confirmados",
+        "summary": "As fontes consultadas mencionam Gaming e videogames, mas não fornecem elementos suficientes para confirmar as características numéricas avançadas. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nas fichas oficiais.",
+        "verdict": "Os números e características detalhadas não são estabelecidos pelas fontes consultadas.",
+        "tip": "Consulte anúncios e fichas técnicas oficiais antes de adotar números precisos.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261208T182321-96bacc44-pt.mp3"
+      },
+      "ar": {
+        "theme": "الألعاب وألعاب الفيديو",
+        "title": "الألعاب وألعاب الفيديو: تفاصيل رقمية غير مؤكدة",
+        "summary": "المصادر التي تم الاطلاع عليها تشير إلى الألعاب وألعاب الفيديو، لكنها لا توفر عناصر كافية لتأكيد الخصائص الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الجداول الرسمية.",
+        "verdict": "الأرقام والخصائص المفصلة غير مثبتة من قبل المصادر التي تم الاطلاع عليها.",
+        "tip": "راجع الإعلانات والجداول التقنية الرسمية قبل اعتماد أرقام دقيقة.",
+        "ai_notice": "المقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261208T182321-96bacc44-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏与电子游戏",
+        "title": "游戏与电子游戏：未确认的数字细节",
+        "summary": "所参考的来源提及游戏与电子游戏，但未提供足够信息以确认所述的高级数字特征。性能、兼容性和技术规格应在官方数据表中核实。",
+        "verdict": "所提供的详细数字和特征未被所参考的来源确认。",
+        "tip": "在采用精确数字前，请查阅官方公告和技术规格表。",
+        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261208T182321-96bacc44-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261208T182321-96bacc44.mp3"
+  },
+  {
     "id": "20261208T181357-f278ac2c",
     "date": "2026-12-08T18:13+00:00",
     "theme": "Actualités intelligence artificielle",
@@ -406,84 +502,6 @@
       }
     },
     "audio_url": "audio/20261207T185842-0b0b24f2.mp3"
-  },
-  {
-    "id": "20261207T100616-4a5d1174",
-    "date": "2026-12-07T10:06+00:00",
-    "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
-    "title": "Gaming et jeux vidéo : détails chiffrés non confirmés",
-    "summary": "Les sources consultées mentionnent Gaming et jeux vidéo, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
-    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
-    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
-    "sources": [
-      {
-        "title": "Marcus Lehto, co-créateur de Halo, se dit ouvert à l'idée d'aider Methodical Games sur le prochain volet de la franchise",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 07 Dec 2026 08:13:30 +0000",
-        "description": "La boucle est bouclée.",
-        "url": "https://fr.ign.com/halo-campaign-evolved/94533/marcus-lehto-co-createur-de-halo-se-dit-ouvert-a-lidee-daider-methodical-games-sur-le-prochain-volet",
-        "source_type": "media"
-      },
-      {
-        "title": "Bethesda invite un fan malade à jouer en avant-première à The Elder Scrolls 6: Sentinel, par crainte qu'il ne vive pas assez longtemps pour voir la sortie du jeu",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 07 Dec 2026 08:00:22 +0000",
-        "description": "« …cette équipe tire une réelle fierté de ce qu’elle crée, et elle aime ce qu’elle fait. »",
-        "url": "https://fr.ign.com/the-elder-scrolls-vi-sentinel/94532/bethesda-invite-un-fan-malade-a-jouer-en-avant-premiere-a-the-elder-scrolls-6-sentinel-par-crainte-q",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Gaming and video games — general watch (backup research)",
-        "title": "Gaming and video games: unconfirmed numerical details",
-        "summary": "The consulted sources mention Gaming and video games, but they do not provide enough information to confirm the advanced numerical characteristics. Performance, compatibility and technical specifications should be verified in the official datasheets.",
-        "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
-        "tip": "Consult official announcements and technical sheets before adopting precise figures.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261207T100616-4a5d1174-en.mp3"
-      },
-      "es": {
-        "theme": "Gaming y videojuegos — vigilancia general (búsqueda de respaldo)",
-        "title": "Gaming y videojuegos: detalles numéricos no confirmados",
-        "summary": "Las fuentes consultadas mencionan Gaming y videojuegos, pero no proporcionan suficientes elementos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
-        "verdict": "Los números y características detalladas no están establecidos por las fuentes consultadas.",
-        "tip": "Consultar los anuncios y fichas técnicas oficiales antes de adoptar cifras precisas.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261207T100616-4a5d1174-es.mp3"
-      },
-      "de": {
-        "theme": "Gaming und Videospiele — allgemeine Beobachtung (Backup-Forschung)",
-        "title": "Gaming und Videospiele: nicht bestätigte Zahlenangaben",
-        "summary": "Die konsultierten Quellen erwähnen Gaming und Videospiele, liefern jedoch nicht genügend Informationen, um die fortgeschrittenen numerischen Merkmale zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
-        "verdict": "Die detaillierten Zahlen und Merkmale sind in den konsultierten Quellen nicht festgelegt.",
-        "tip": "Konsultieren Sie offizielle Ankündigungen und technische Blätter, bevor Sie genaue Zahlen übernehmen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261207T100616-4a5d1174-de.mp3"
-      },
-      "pt": {
-        "theme": "Gaming e videogames — monitoramento geral (pesquisa de backup)",
-        "title": "Gaming e videogames: detalhes numéricos não confirmados",
-        "summary": "As fontes consultadas mencionam Gaming e videogames, mas não fornecem elementos suficientes para confirmar as características numéricas avançadas. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nas fichas oficiais.",
-        "verdict": "Os números e características detalhadas não são estabelecidos pelas fontes consultadas.",
-        "tip": "Consulte anúncios e fichas técnicas oficiais antes de adotar números precisos.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261207T100616-4a5d1174-pt.mp3"
-      },
-      "ar": {
-        "theme": "العاب الفيديو والـGaming — مراقبة عامة (بحث احتياطي)",
-        "title": "العاب الفيديو والـGaming: تفاصيل رقمية غير مؤكدة",
-        "summary": "المصادر التي تم الاطلاع عليها تشير إلى العاب الفيديو والـGaming، لكنها لا توفر ما يكفي من العناصر لتأكيد الخصائص الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الأوراق الرسمية.",
-        "verdict": "الأرقام والخصائص المفصلة غير مثبتة من قبل المصادر التي تم الاطلاع عليها.",
-        "tip": "راجع الإعلانات والأوراق التقنية الرسمية قبل اعتماد أرقام دقيقة.",
-        "ai_notice": "المقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261207T100616-4a5d1174-ar.mp3"
-      }
-    },
-    "audio_url": "audio/20261207T100616-4a5d1174.mp3"
   },
   {
     "id": "20261206T183752-515d7ac5",
