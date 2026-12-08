@@ -38,7 +38,7 @@ class UnslopDesignTests(unittest.TestCase):
     def test_homepage_navigation_uses_ten_consistent_svg_icons(self):
         html = (SITE / "index.html").read_text(encoding="utf-8")
         nav = html.split('<nav class="nav"', 1)[1].split("</nav>", 1)[0]
-        self.assertEqual(nav.count("<svg viewBox=\"0 0 24 24\""), 8)
+        self.assertEqual(nav.count("<svg viewBox=\"0 0 24 24\""), 10)
         self.assertNotIn("<i>", nav)
 
     def test_design_layer_has_keyboard_focus_and_reduced_motion_support(self):
