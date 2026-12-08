@@ -1681,7 +1681,54 @@
       }
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261129T184408-aa6f2ed8.mp3"
+    "audio_url": "audio/20261129T184408-aa6f2ed8.mp3",
+    "translations": {
+      "en": {
+        "theme": "Path of Exile 2 — full launch announced December 11, 2026",
+        "title": "Path of Exile 2: insufficient details in sources",
+        "summary": "The retrieved results indicate news related to Path of Exile 2, but the available excerpts mainly include titles and do not provide enough information to confirm the scope, effects, or details of the announcement. Refer to the original article and the organization’s statement before accepting details.",
+        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
+        "tip": "Read the original article and look for an official statement before sharing the information.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "audio_url": "audio/20261129T184408-aa6f2ed8-en.mp3"
+      },
+      "es": {
+        "theme": "Path of Exile 2 — lanzamiento completo anunciado el 11 de diciembre de 2026",
+        "title": "Path of Exile 2: detalles insuficientes en las fuentes",
+        "summary": "Los resultados recuperados indican una noticia relacionada con Path of Exile 2, pero los fragmentos disponibles incluyen principalmente títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o los detalles de la anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar los detalles.",
+        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
+        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261129T184408-aa6f2ed8-es.mp3"
+      },
+      "de": {
+        "theme": "Path of Exile 2 — vollständige Veröffentlichung am 11. Dezember 2026 angekündigt",
+        "title": "Path of Exile 2: unzureichende Details in den Quellen",
+        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu Path of Exile 2 hin, aber die verfügbaren Auszüge enthalten hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Stellungnahme der Organisation, bevor Sie Details annehmen.",
+        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
+        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Mitteilung, bevor Sie die Information teilen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261129T184408-aa6f2ed8-de.mp3"
+      },
+      "pt": {
+        "theme": "Path of Exile 2 — lançamento completo anunciado em 11 de dezembro de 2026",
+        "title": "Path of Exile 2: detalhes insuficientes nas fontes",
+        "summary": "Os resultados recuperados indicam uma notícia relacionada ao Path of Exile 2, mas os trechos disponíveis incluem principalmente títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou os detalhes do anúncio. Consulte o artigo original e a declaração da organização antes de aceitar os detalhes.",
+        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
+        "tip": "Leia o artigo original e procure uma declaração oficial antes de compartilhar a informação.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261129T184408-aa6f2ed8-pt.mp3"
+      },
+      "ar": {
+        "theme": "Path of Exile 2 — الإطلاق الكامل المعلن في 11 ديسمبر 2026",
+        "title": "Path of Exile 2: تفاصيل غير كافية في المصادر",
+        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بـ Path of Exile 2، لكن المقتطفات المتاحة تتضمن في الغالب العناوين ولا توفر عناصر كافية لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي وبيان المنظمة قبل اعتماد التفاصيل.",
+        "verdict": "المقتطفات المسترجعة غير كافية لتأكيد التفاصيل.",
+        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
+        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261129T184408-aa6f2ed8-ar.mp3"
+      }
+    }
   },
   {
     "id": "20261129T183818-47e79e61",
@@ -1717,7 +1764,7 @@
       "es": {
         "theme": "Warhammer 40,000: Dawn of War IV — anuncio de lanzamiento en diciembre de 2026",
         "title": "Warhammer 40,000: Dawn of War IV: detalles insuficientes en las fuentes",
-        "summary": "Los resultados recuperados indican una noticia relacionada con Warhammer 40,000: Dawn of War IV, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o los detalles de la anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar los detalles.",
+        "summary": "Los resultados recuperados indican una noticia relacionada con Warhammer 40,000: Dawn of War IV, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes datos para confirmar el alcance, los efectos o los detalles del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar los detalles.",
         "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
         "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
         "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
@@ -1735,17 +1782,17 @@
       "pt": {
         "theme": "Warhammer 40,000: Dawn of War IV — lançamento anunciado para dezembro de 2026",
         "title": "Warhammer 40,000: Dawn of War IV: detalhes insuficientes nas fontes",
-        "summary": "Os resultados recuperados indicam uma notícia relacionada a Warhammer 40,000: Dawn of War IV, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou os detalhes da anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar os detalhes.",
+        "summary": "Os resultados recuperados indicam uma notícia relacionada a Warhammer 40,000: Dawn of War IV, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem informações suficientes para confirmar o escopo, os efeitos ou os detalhes da anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar os detalhes.",
         "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
         "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para obter o contexto completo.",
         "audio_url": "audio/20261129T183818-47e79e61-pt.mp3"
       },
       "ar": {
         "theme": "Warhammer 40,000: Dawn of War IV — الإعلان عن الإصدار في ديسمبر 2026",
         "title": "Warhammer 40,000: Dawn of War IV: تفاصيل غير كافية في المصادر",
-        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بـ Warhammer 40,000: Dawn of War IV، لكن المقتطفات المتاحة تعيد بشكل أساسي العناوين ولا توفر عناصر كافية لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي وبيان المنظمة المعنية قبل اعتماد التفاصيل.",
-        "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
+        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بـ Warhammer 40,000: Dawn of War IV، لكن المقتطفات المتاحة تعيد بشكل أساسي العناوين ولا توفر معلومات كافية لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي وبيان المنظمة المعنية قبل اعتماد التفاصيل.",
+        "verdict": "المقتطفات المسترجعة غير كافية لتأكيد التفاصيل.",
         "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
         "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261129T183818-47e79e61-ar.mp3"
@@ -1900,16 +1947,16 @@
       "es": {
         "theme": "Hardware y smartphones",
         "title": "Hardware y smartphones: detalles insuficientes en las fuentes",
-        "summary": "Los resultados recuperados indican noticias relacionadas con Hardware y smartphones, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes datos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización correspondiente antes de aceptar detalles.",
+        "summary": "Los resultados recuperados indican noticias relacionadas con Hardware y smartphones, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes datos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización concerniente antes de aceptar detalles.",
         "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
-        "tip": "Lea el artículo original y busque una declaración oficial antes de compartir la información.",
+        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
         "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
         "audio_url": "audio/20261129T143801-4d060050-es.mp3"
       },
       "de": {
         "theme": "Hardware und Smartphones",
         "title": "Hardware und Smartphones: unzureichende Details in den Quellen",
-        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten im Zusammenhang mit Hardware und Smartphones hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Stellungnahme der betreffenden Organisation, bevor Sie Details akzeptieren.",
+        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten im Zusammenhang mit Hardware und Smartphones hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Stellungnahme der betroffenen Organisation, bevor Sie Details akzeptieren.",
         "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
         "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Stellungnahme, bevor Sie die Information teilen.",
         "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
@@ -1969,7 +2016,7 @@
       "en": {
         "theme": "Game engines and creation software",
         "title": "Unity releases video guide and ebook on ROAS, but effectiveness unverified",
-        "summary": "Unity has launched a video series and an ebook detailing the setup of advertising campaigns and ROAS analysis, while highlighting that data fragmentation prevents seeing the full player journey. The proposed solutions, such as Unity Vector and MMP/GA/IAP integration, appear promising, but no concrete usage data has yet been published to confirm their effectiveness. Readers interested in game acquisition and monetization will therefore need to wait for real-world experience reports.",
+        "summary": "Unity has launched a video series and an ebook detailing the setup of advertising campaigns and ROAS analysis, while noting that data fragmentation prevents seeing the full player journey. The proposed solutions, such as Unity Vector and MMP/GA/IAP integration, appear promising, but no concrete usage data has yet been published to confirm their effectiveness. Readers interested in game acquisition and monetization will therefore need to wait for real-world experience reports.",
         "verdict": "The consulted sources do not confirm the real effectiveness of Unity's tools for ROAS, due to lack of published usage data.",
         "tip": "Monitor future case studies or user reports to assess the real impact of these solutions.",
         "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
@@ -1978,7 +2025,7 @@
       "es": {
         "theme": "Motores y software de creación de juegos",
         "title": "Unity publica guía en video y ebook sobre ROAS, pero su eficacia no está verificada",
-        "summary": "Unity ha lanzado una serie de videos y un ebook que detallan la configuración de campañas publicitarias y el análisis del ROAS, destacando que la fragmentación de datos impide ver el recorrido completo del jugador. Las soluciones propuestas, como Unity Vector e integración MMP/GA/IAP, parecen prometedoras, pero aún no se han publicado datos de uso concretos para confirmar su efectividad. Los lectores interesados en la adquisición y monetización de juegos deberán esperar retroalimentación real.",
+        "summary": "Unity ha lanzado una serie de videos y un ebook que detallan la configuración de campañas publicitarias y el análisis del ROAS, señalando que la fragmentación de datos impide ver el recorrido completo del jugador. Las soluciones propuestas, como Unity Vector e integración MMP/GA/IAP, parecen prometedoras, pero aún no se han publicado datos de uso concretos para confirmar su efectividad. Los lectores interesados en la adquisición y monetización de juegos deberán esperar retroalimentación real.",
         "verdict": "Las fuentes consultadas no confirman la efectividad real de las herramientas de Unity para el ROAS, debido a la falta de datos de uso publicados.",
         "tip": "Supervisa futuros estudios de caso o informes de usuarios para evaluar el impacto real de estas soluciones.",
         "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
@@ -1987,25 +2034,25 @@
       "de": {
         "theme": "Spiele-Engines und Erstellungssoftware",
         "title": "Unity veröffentlicht Videoanleitung und Ebook zum ROAS, aber Wirksamkeit nicht überprüft",
-        "summary": "Unity hat eine Videoserie und ein Ebook veröffentlicht, die die Einrichtung von Werbekampagnen und die ROAS-Analyse detailliert beschreiben, wobei betont wird, dass Datenfragmentierung die vollständige Spielerreise verhindert. Die vorgeschlagenen Lösungen, wie Unity Vector und die Integration von MMP/GA/IAP, wirken vielversprechend, aber es wurden noch keine konkreten Nutzungsdaten veröffentlicht, um ihre Wirksamkeit zu bestätigen. Leser, die sich für die Akquisition und Monetarisierung von Spielen interessieren, müssen daher auf reale Erfahrungsberichte warten.",
+        "summary": "Unity hat eine Videoserie und ein Ebook veröffentlicht, die die Einrichtung von Werbekampagnen und die ROAS-Analyse detailliert beschreiben, wobei betont wird, dass Datenfragmentierung das vollständige Spielerlebnis verhindert. Die vorgeschlagenen Lösungen, wie Unity Vector und die Integration von MMP/GA/IAP, wirken vielversprechend, jedoch wurden noch keine konkreten Nutzungsdaten veröffentlicht, um ihre Wirksamkeit zu bestätigen. Leser, die sich für die Akquisition und Monetarisierung von Spielen interessieren, müssen daher auf reale Erfahrungsberichte warten.",
         "verdict": "Die konsultierten Quellen bestätigen nicht die tatsächliche Wirksamkeit der Unity-Tools für ROAS, da keine veröffentlichten Nutzungsdaten vorliegen.",
-        "tip": "Beobachte zukünftige Fallstudien oder Nutzerberichte, um die tatsächliche Wirkung dieser Lösungen zu bewerten.",
+        "tip": "Beobachte zukünftige Fallstudien oder Nutzerberichte, um die reale Wirkung dieser Lösungen zu bewerten.",
         "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
         "audio_url": "audio/20261129T141601-ac9e35c1-de.mp3"
       },
       "pt": {
         "theme": "Motores e softwares de criação de jogos",
         "title": "Unity lança guia em vídeo e ebook sobre ROAS, mas eficácia não verificada",
-        "summary": "Unity lançou uma série de vídeos e um ebook detalhando a configuração de campanhas publicitárias e a análise de ROAS, destacando que a fragmentação de dados impede a visualização completa da jornada do jogador. As soluções propostas, como Unity Vector e a integração MMP/GA/IAP, parecem promissoras, mas ainda não foram publicadas dados de uso concretos para confirmar sua eficácia. Os leitores interessados em aquisição e monetização de jogos precisarão esperar por relatos de experiência reais.",
+        "summary": "Unity lançou uma série de vídeos e um ebook detalhando a configuração de campanhas publicitárias e a análise de ROAS, destacando que a fragmentação de dados impede a visualização completa da jornada do jogador. As soluções propostas, como Unity Vector e integração MMP/GA/IAP, parecem promissoras, mas ainda não foram publicadas dados de uso concretos para confirmar sua eficácia. Os leitores interessados em aquisição e monetização de jogos precisarão esperar por relatos de experiência reais.",
         "verdict": "As fontes consultadas não confirmam a real eficácia das ferramentas Unity para ROAS, devido à falta de dados de uso publicados.",
         "tip": "Acompanhe futuros estudos de caso ou relatórios de usuários para avaliar o impacto real dessas soluções.",
         "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
         "audio_url": "audio/20261129T141601-ac9e35c1-pt.mp3"
       },
       "ar": {
-        "theme": "محركات وبرمجيات إنشاء الألعاب",
-        "title": "يوتيلي يطلق دليل فيديو وإيبوك حول ROAS، لكن فعاليته غير مؤكدة",
-        "summary": "أطلقت يوتيلي سلسلة فيديو وإيبوك يوضحان إعداد حملات إعلانية وتحليل ROAS، مع التأكيد على أن تجزئة البيانات تمنع رؤية مسار اللاعب الكامل. الحلول المقترحة، مثل Unity Vector وتكامل MMP/GA/IAP، تبدو واعدة، لكن لم تُنشر بيانات استخدام ملموسة بعد لتأكيد فعاليتها. سيحتاج القراء المهتمون بالحصول على ألعاب وتحقيق إيرادات إلى انتظار تقارير تجارب فعلية.",
+        "theme": "محركات وبرامج إنشاء الألعاب",
+        "title": "يوتيلي تنشر دليل فيديو وإيبوك حول ROAS، لكن فعاليته غير مؤكدة",
+        "summary": "أطلقت يوتيلي سلسلة فيديو وإيبوك يوضحان إعداد حملات إعلانية وتحليل ROAS، مع التأكيد على أن تجزئة البيانات تمنع رؤية مسار اللاعب بالكامل. الحلول المقترحة، مثل Unity Vector وتكامل MMP/GA/IAP، تبدو واعدة، لكن لم تُنشر بيانات استخدام ملموسة بعد لتأكيد فعاليتها. سيحتاج القراء المهتمون بالحصول على ألعاب وتحقيق إيرادات إلى انتظار تقارير تجربة واقعية.",
         "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد فعالية أدوات يوتيلي الحقيقية للـ ROAS، بسبب عدم وجود بيانات استخدام منشورة.",
         "tip": "راقب دراسات الحالة المستقبلية أو تقارير المستخدمين لتقييم الأثر الحقيقي لهذه الحلول.",
         "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
@@ -2242,7 +2289,7 @@
         "summary": "The retrieved results indicate news related to AI-Driven Innovations in Gaming and Tech Events, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or details of the announcement. Refer to the original article and the organization’s press release before accepting details.",
         "verdict": "The retrieved excerpts are insufficient to confirm details.",
         "tip": "Read the original article and look for an official press release before sharing the information.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
         "audio_url": "audio/20261128T210042-58e7949d-en.mp3"
       },
       "es": {
@@ -2251,7 +2298,7 @@
         "summary": "Los resultados recuperados indican noticias relacionadas con Innovaciones impulsadas por IA en eventos de juegos y tecnología, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o los detalles del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
         "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
         "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
         "audio_url": "audio/20261128T210042-58e7949d-es.mp3"
       },
       "de": {
@@ -2260,25 +2307,25 @@
         "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu KI-gesteuerten Innovationen bei Gaming- und Technologietreffen hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um Umfang, Auswirkungen oder Details der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details annehmen.",
         "verdict": "Die abgerufenen Auszüge reichen nicht aus, um Details zu bestätigen.",
         "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
+        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
         "audio_url": "audio/20261128T210042-58e7949d-de.mp3"
       },
       "pt": {
         "theme": "Inovações impulsionadas por IA em eventos de jogos e tecnologia",
         "title": "Inovações impulsionadas por IA em eventos de jogos e tecnologia: detalhes insuficientes nas fontes",
         "summary": "Os resultados recuperados indicam notícias relacionadas a Inovações impulsionadas por IA em eventos de jogos e tecnologia, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou os detalhes do anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar detalhes.",
-        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
+        "verdict": "Os trechos recuperados não são suficientes para confirmar detalhes.",
         "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
         "audio_url": "audio/20261128T210042-58e7949d-pt.mp3"
       },
       "ar": {
         "theme": "الابتكارات المدفوعة بالذكاء الاصطناعي في فعاليات الألعاب والتكنولوجيا",
         "title": "الابتكارات المدفوعة بالذكاء الاصطناعي في فعاليات الألعاب والتكنولوجيا: تفاصيل غير كافية في المصادر",
-        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالابتكارات المدفوعة بالذكاء الاصطناعي في فعاليات الألعاب والتكنولوجيا، لكن المقتطفات المتاحة تعيد في الغالب العناوين ولا توفر عناصر كافية لتأكيد النطاق أو الآثار أو تفاصيل الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل اعتماد التفاصيل.",
+        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالابتكارات المدفوعة بالذكاء الاصطناعي في فعاليات الألعاب والتكنولوجيا، لكن المقتطفات المتاحة تعيد بشكل أساسي العناوين ولا توفر عناصر كافية لتأكيد النطاق أو الآثار أو تفاصيل الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل اعتماد التفاصيل.",
         "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
         "tip": "اقرأ المقال الأصلي وابحث عن بيان صحفي رسمي قبل مشاركة المعلومات.",
-        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للحصول على السياق الكامل.",
+        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
         "audio_url": "audio/20261128T210042-58e7949d-ar.mp3"
       }
     }
