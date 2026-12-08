@@ -98,10 +98,30 @@ async function loadSubmissions(){
  data.items.forEach(s=>item(box,s.title,s.status+" · "+s.awarded_points+" points"));
 }
 async function loadModeration(){
- try{const data=await api("/v1/moderation/reports");$("moderation-card").classList.remove("hidden");const box=$("reports-list");box.replaceChildren();
-  if(!data.items.length){box.textContent="Aucun signalement en attente.";return;}
-  data.items.forEach(report=>{const select=document.createElement("select");["reviewing","resolved","dismissed"].forEach(value=>{const option=document.createElement("option");option.value=value;option.textContent=value;select.append(option);});const button=document.createElement("button");button.textContent="Mettre à jour";button.addEventListener("click",async()=>{try{await api("/v1/moderation/reports/"+report.id,{method:"PATCH",body:JSON.stringify({status:select.value})});await loadModeration();}catch(e){status(e.message);}});item(box,report.target_type+" · "+report.target_id,report.reason_code+" · "+report.status,select);box.lastChild.append(button);});
- }catch(e){if(e.message==="forbidden"){$("moderation-card").classList.add("hidden");}else status("Modération : "+e.message);}
+ const box=$("reports-list");box.replaceChildren();let permitted=false;
+ try{
+  const data=await api("/v1/moderation/reports");permitted=true;
+  const heading=document.createElement("h3");heading.textContent="Signalements";box.append(heading);
+  if(!data.items.length){const empty=document.createElement("p");empty.className="muted";empty.textContent="Aucun signalement en attente.";box.append(empty);}
+  data.items.forEach(report=>{
+   const select=document.createElement("select");
+   ["reviewing","resolved","dismissed"].forEach(value=>{const option=document.createElement("option");option.value=value;option.textContent=value;select.append(option);});
+   const button=document.createElement("button");button.textContent="Mettre à jour";
+   button.addEventListener("click",async()=>{try{await api("/v1/moderation/reports/"+report.id,{method:"PATCH",body:JSON.stringify({status:select.value})});status("Signalement mis à jour.");await loadModeration();}catch(e){status(e.message);}});
+   const node=item(box,report.target_type+" · "+report.target_id,report.reason_code+" · "+report.status,select);node.append(button);
+  });
+ }catch(error){if(error.message!=="forbidden")status("Signalements : "+error.message);}
+ try{
+  const data=await api("/v1/moderation/submissions");permitted=true;
+  const heading=document.createElement("h3");heading.textContent="Participations à valider";box.append(heading);
+  if(!data.items.length){const empty=document.createElement("p");empty.className="muted";empty.textContent="Aucune participation en attente.";box.append(empty);}
+  data.items.forEach(submission=>{
+   const text=document.createElement("p");text.textContent=submission.submission_text;text.style.whiteSpace="pre-wrap";
+   const node=item(box,submission.title+" · "+submission.pseudonym,"Envoyée le "+submission.submitted_at,text);
+   for(const decision of ["approved","rejected"]){const button=document.createElement("button");button.className=decision==="approved"?"":"secondary";button.textContent=decision==="approved"?"Valider et attribuer les points":"Refuser";button.addEventListener("click",async()=>{button.disabled=true;try{const result=await api("/v1/moderation/submissions/"+submission.id,{method:"PATCH",body:JSON.stringify({decision})});status(result.status==="approved"?"Participation validée : points attribués.":"Participation refusée.");await loadModeration();}catch(e){status(e.message);}finally{button.disabled=false;}});node.append(button);}
+  });
+ }catch(error){if(error.message!=="forbidden")status("Participations : "+error.message);}
+ $("moderation-card").classList.toggle("hidden",!permitted);
 }
 async function init(){
  await Promise.all([loadLeaderboard(),loadChallenges(),loadClubs()]);
