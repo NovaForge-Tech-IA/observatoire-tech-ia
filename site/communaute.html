@@ -46,10 +46,10 @@ button:disabled{opacity:.55;cursor:wait}.secondary{background:white;color:var(--
 </div>
 </main>
 <script type="module">
-import LogtoClient from "https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm";
 const API="https://zyveriq-api.ahmedgeu1277.workers.dev";
 const RESOURCE="https://zyveriq-api.novaforge-tech-ia.workers.dev";
-const client=new LogtoClient({endpoint:"https://1669gw.logto.app",appId:"qq99i86exo8gmfriu34r3",resources:[RESOURCE]},true);
+let client=null;
+const localE2E=location.hostname==="127.0.0.1"&&location.port==="4173";
 const $=id=>document.getElementById(id);
 const status=(text)=>$("status").textContent=text;
 let token=null;
@@ -125,6 +125,9 @@ async function loadModeration(){
  $("moderation-card").classList.toggle("hidden",!permitted);
 }
 async function init(){
+ if(localE2E){$("auth-needed").style.display="block";status("Mode de test local : authentification de production inchangée.");return;}
+ const {default:LogtoClient}=await import("https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm");
+ client=new LogtoClient({endpoint:"https://1669gw.logto.app",appId:"qq99i86exo8gmfriu34r3",resources:[RESOURCE]},true);
  const authenticated=await client.isAuthenticated();
  if(!authenticated){$("auth-needed").style.display="block";status("Compte obligatoire : crée un compte ou connecte-toi pour accéder à la communauté.");return;}
  token=await client.getAccessToken(RESOURCE);
