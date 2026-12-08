@@ -64,12 +64,22 @@ def validate_translation(original: dict, translated: dict, language: str) -> lis
             f"langue détectée {detected.iso_code_639_1.name.lower()} au lieu de {language}"
         )
 
-    # Une traduction extrêmement raccourcie ou gonflée peut signaler une
-    # omission ou une hallucination. Tolérance large pour les différences de langue.
-    source_words = max(1, len(source_text.split()))
-    target_words = max(1, len(target_text.split()))
-    ratio = target_words / source_words
-    if ratio < 0.25 or ratio > 3.5:
+    # Le chinois ne sépare généralement pas les mots par des espaces.
+    # Pour cette langue, comparer les caractères non blancs plutôt que les tokens
+    # séparés par espaces, sinon toute traduction correcte est considérée comme 1 mot.
+    if language == "zh":
+        source_measure = max(1, len("".join(source_text.split())))
+        target_measure = max(1, len("".join(target_text.split())))
+        ratio = target_measure / source_measure
+        min_ratio, max_ratio = 0.15, 2.5
+    else:
+        source_measure = max(1, len(source_text.split()))
+        target_measure = max(1, len(target_text.split()))
+        ratio = target_measure / source_measure
+        min_ratio, max_ratio = 0.25, 3.5
+
+    # Une traduction extrêmement raccourcie ou gonflée peut signaler une omission.
+    if ratio < min_ratio or ratio > max_ratio:
         issues.append("longueur globale anormale par rapport au texte source")
     return issues
 
