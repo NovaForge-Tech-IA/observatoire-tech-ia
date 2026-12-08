@@ -58,3 +58,28 @@ npx wrangler d1 migrations apply zyveriq-main --remote --config wrangler.jsonc
 ```
 
 The current live Worker was created through the Cloudflare API. Git-based deployment is not yet configured; do not assume commits automatically deploy it.
+
+
+## Community API v1 — implementation in progress
+
+The repository now contains an authenticated community API implementation and an additive D1 migration:
+- `GET/PATCH /v1/me`: create or update the pseudonymous profile; points and club totals are computed from D1.
+- `GET /v1/leaderboard`: public ranking calculated from the points ledger.
+- `POST /v1/challenges/:id/submissions` and `GET /v1/submissions/me`: submit and view challenge entries.
+- `GET/POST /v1/clubs`, `POST /v1/clubs/:id/join`, and membership approval routes: public clubs and approval-based membership.
+- `POST /v1/reports`: report a profile, club, or submission.
+- `GET/PATCH /v1/moderation/reports` and challenge review routes: restricted to Logto API scopes.
+
+Authentication uses Logto access tokens (not ID tokens). The Worker validates RS256 signatures against the configured JWKS, issuer, audience, and token expiry. Browser requests must send the access token in the Authorization Bearer header. The SPA requests the API resource identifier configured in Logto; its current identifier is expected to be `https://zyveriq-api.novaforge-tech-ia.workers.dev`, while the currently deployed Worker endpoint remains `https://zyveriq-api.ahmedgeu1277.workers.dev`. These values are intentionally separate: the former is the token audience and the latter is the network endpoint.
+
+The new migration `worker/migrations/0002_community_api.sql` is additive. It adds submission text, membership approval state, rate-limit counters, and a unique index preventing duplicate challenge-award ledger entries. It must be applied to the existing D1 database before the new Worker version is deployed.
+
+### Logto permissions still requiring console configuration
+
+The Worker expects API scopes `manage:challenges` and `manage:moderation` for staff-only actions. These scopes must exist on the Logto API resource and be assigned only to trusted adult moderators through Logto Console. Ordinary users cannot grant themselves these scopes. Until that is configured, moderation and challenge-review routes correctly return 403.
+
+### Scope boundaries
+
+The current community UI and API cover account profiles, challenge submissions, points after review, leaderboard, public clubs, approval requests, and user reports. They do not implement private direct messages, media/file uploads, a native iOS/Android/Windows store package, or automatic moderation decisions. Those must not be presented as shipped features.
+
+Do not deploy the Worker or apply the migration until the PR checks pass. After deployment, verify the Worker health endpoint, the D1 migration columns/tables, the Logto login/access-token flow, and the authenticated API from a real browser session.
