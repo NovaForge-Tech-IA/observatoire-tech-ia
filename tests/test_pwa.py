@@ -17,7 +17,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v13"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v14"', worker)
 
     def test_manifest_is_valid_and_scoped_to_site(self):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
@@ -146,6 +146,25 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("/v1/reports", page)
         self.assertIn("Envoyer pour validation", page)
         self.assertIn("Créer le club", page)
+
+    def test_account_is_required_before_all_application_pages(self):
+        protected = (
+            "index.html", "atelier.html", "editeur.html", "espace.html",
+            "methode.html", "documentaire-test.html", "communaute.html"
+        )
+        for filename in protected:
+            page = (SITE / filename).read_text(encoding="utf-8")
+            self.assertIn('src="./auth-guard.js"', page, filename)
+        account = (SITE / "compte.html").read_text(encoding="utf-8")
+        offline = (SITE / "offline.html").read_text(encoding="utf-8")
+        self.assertNotIn('src="./auth-guard.js"', account)
+        self.assertNotIn('src="./auth-guard.js"', offline)
+        guard = (SITE / "auth-guard.js").read_text(encoding="utf-8")
+        self.assertIn("client.isAuthenticated()", guard)
+        self.assertIn('accountPage.searchParams.set("returnTo", requestedPath)', guard)
+        worker = (SITE / "sw.js").read_text(encoding="utf-8")
+        self.assertIn('"./auth-guard.js"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v14"', worker)
 
 if __name__ == "__main__":
     unittest.main()
