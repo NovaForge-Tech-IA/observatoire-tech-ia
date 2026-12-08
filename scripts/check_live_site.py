@@ -11,7 +11,7 @@ from urllib.request import Request, urlopen
 
 BASE_URL = os.getenv(
     "SITE_BASE_URL",
-    "https://ahmedgeu1277-tech.github.io/observatoire-tech-ia/",
+    "https://novaforge-tech-ia.github.io/observatoire-tech-ia/",
 ).rstrip("/") + "/"
 TIMEOUT = 20
 failures: list[str] = []
