@@ -34,5 +34,5 @@ jobs:
           python-version: "3.11"
       - name: Vérifier le site publié et les médias
         env:
-          SITE_BASE_URL: https://ahmedgeu1277-tech.github.io/observatoire-tech-ia/
+          SITE_BASE_URL: https://novaforge-tech-ia.github.io/observatoire-tech-ia/
         run: python scripts/check_live_site.py
