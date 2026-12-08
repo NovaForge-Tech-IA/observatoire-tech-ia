@@ -17,7 +17,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v8"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v9"', worker)
 
     def test_manifest_is_valid_and_scoped_to_site(self):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
