@@ -52,6 +52,7 @@ button:disabled{opacity:.55;cursor:wait}
 <strong id="profile-title">Connexion confirmée</strong>
 <p id="profile-description">Ton identité a été vérifiée par Logto.</p>
 </div>
+<a class="back continue-link" id="continue-link" href="./index.html" hidden>Entrer dans Zyveriq →</a>
 <div class="security" id="security">Sécurité : Zyveriq ne te demandera jamais ton mot de passe ni un code de vérification dans un message. La connexion est gérée par Logto.</div>
 </section>
 <p style="margin-top:20px"><a class="back" href="./index.html" id="back">← Retour au site</a></p>
@@ -69,6 +70,17 @@ const redirectUri = new URL("./compte.html", window.location.href).href;
 const homeUri = new URL("./index.html", window.location.href).href;
 const apiBase = "https://zyveriq-api.ahmedgeu1277.workers.dev";
 const el = (id) => document.getElementById(id);
+const requestedReturn = new URLSearchParams(location.search).get("returnTo");
+if (requestedReturn) {
+  try {
+    const target = new URL(requestedReturn, location.origin);
+    const sitePrefix = new URL("./", location.href).pathname;
+    if (target.origin === location.origin && target.pathname.startsWith(sitePrefix) &&
+        !target.pathname.endsWith("/compte.html")) {
+      sessionStorage.setItem("zyveriq:returnTo", target.pathname + target.search + target.hash);
+    }
+  } catch {}
+}
 const copy = {
  fr:{eyebrow:"Espace personnel",title:"Ton compte Zyveriq",lead:"Connecte-toi avec le service sécurisé Zyveriq. Tu seras redirigé vers Logto pour t'authentifier, puis ramené ici.",login:"Se connecter / créer un compte",logout:"Se déconnecter",checking:"Vérification de la connexion…",connected:"Connexion confirmée",description:"Ton identité a été vérifiée par Logto. Retrouve les défis, clubs et classements dans l’espace Communauté.",security:"Sécurité : Zyveriq ne te demandera jamais ton mot de passe ni un code de vérification dans un message. La connexion est gérée par Logto.",back:"← Retour au site",failed:"La connexion n'a pas pu être vérifiée. Réessaie.",loading:"Ouverture du service de connexion…"},
  en:{eyebrow:"Personal space",title:"Your Zyveriq account",lead:"Sign in securely with Zyveriq. You will be redirected to Logto to authenticate, then returned here.",login:"Sign in / create account",logout:"Sign out",checking:"Checking sign-in…",connected:"Sign-in confirmed",description:"Your identity was verified by Logto. Find challenges, clubs and rankings in the Community space.",security:"Security: Zyveriq will never ask for your password or verification code in a message. Sign-in is handled by Logto.",back:"← Back to site",failed:"Sign-in could not be verified. Please try again.",loading:"Opening secure sign-in…"},
@@ -90,6 +102,7 @@ async function render(){
  el("sign-in").hidden=authenticated;
  el("sign-out").hidden=!authenticated;
  el("profile").style.display=authenticated?"block":"none";
+ el("continue-link").hidden=!authenticated;
  if(authenticated){
    const claims=await client.getIdTokenClaims();
    const token=await client.getAccessToken("https://zyveriq-api.novaforge-tech-ia.workers.dev");
@@ -98,8 +111,15 @@ async function render(){
    const account=await response.json();
    el("profile-title").textContent=account.profile.pseudonym;
    el("profile-description").textContent=language().description+" Points : "+account.profile.points+" · Clubs : "+account.profile.clubs;
+   const returnTarget = sessionStorage.getItem("zyveriq:returnTo") || homeUri;
+   const safeTarget = new URL(returnTarget, location.origin);
+   const sitePrefix = new URL("./", location.href).pathname;
+   el("continue-link").href = safeTarget.origin === location.origin &&
+     safeTarget.pathname.startsWith(sitePrefix) && !safeTarget.pathname.endsWith("/compte.html")
+       ? safeTarget.pathname + safeTarget.search + safeTarget.hash : homeUri;
    setStatus(claims?.name ? claims.name : language().connected);
  }else{
+   el("continue-link").hidden=true;
    setStatus(language().checking);
  }
 }
