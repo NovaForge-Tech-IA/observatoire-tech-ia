@@ -168,6 +168,13 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('"./auth-guard.js"', worker)
         self.assertIn('const CACHE_NAME = "zyveriq-public-v14"', worker)
 
+    def test_local_browser_mode_does_not_call_protected_challenge_api(self):
+        home = (SITE / "index.html").read_text(encoding="utf-8")
+        self.assertIn('const localE2E=location.hostname==="127.0.0.1"&&location.port==="4173"', home)
+        self.assertIn("if(localE2E){", home)
+        self.assertIn("Catalogue API ignoré pendant le test local.", home)
+        self.assertIn('Authorization:"Bearer "+accessToken', home)
+
 if __name__ == "__main__":
     unittest.main()
 
