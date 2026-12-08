@@ -24,6 +24,10 @@ on:
       - "tests/test_ai_providers.py"
       - "tests/test_orchestrateur.py"
       - "tests/test_gestionnaire_missions.py"
+      - "tests/test_pwa.py"
+      - "tests/test_translation_quality.py"
+      - "translation_quality.py"
+      - "traduire_archives.py"
       - "requirements.txt"
       - ".github/workflows/robot.yml"
   workflow_dispatch:
