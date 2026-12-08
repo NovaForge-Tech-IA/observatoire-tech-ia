@@ -1,60 +1,66 @@
 "use strict";
-// Zyveriq v8 : actualisation du cache pour le nouveau logo et son icône.
-const CACHE_NAME = "zyveriq-public-v8";
+// Zyveriq v9 : stratégie réseau prioritaire pour éviter les anciennes ressources sur PWA.
+const CACHE_NAME = "zyveriq-public-v9";
 const CORE_URLS = [
  "./","./index.html","./methode.html","./documentaire-test.html","./offline.html",
  "./manifest.webmanifest","./icon.svg","./logo.svg","./zyveriq.css","./articles.json",
  "./atelier.html","./editeur.html","./espace.html","./documentaire-test.json","./data/agents.json"
 ];
-self.addEventListener("install",event=>{
- event.waitUntil((async()=>{
-  const cache=await caches.open(CACHE_NAME);
-  await Promise.allSettled(CORE_URLS.map(async path=>{
-   const response=await fetch(path,{cache:"reload"});
-   if(response.ok)await cache.put(path,response);
+
+self.addEventListener("install", event => {
+ event.waitUntil((async () => {
+  const cache = await caches.open(CACHE_NAME);
+  await Promise.allSettled(CORE_URLS.map(async path => {
+   const response = await fetch(path, {cache:"reload"});
+   if (response.ok) await cache.put(path, response);
   }));
   await self.skipWaiting();
  })());
 });
-self.addEventListener("activate",event=>{
- event.waitUntil((async()=>{
-  const names=await caches.keys();
-  await Promise.all(names.filter(name => (name.startsWith("nexora-public-") || name.startsWith("zyveriq-public-")) && name !== CACHE_NAME).map(name=>caches.delete(name)));
+
+self.addEventListener("activate", event => {
+ event.waitUntil((async () => {
+  const names = await caches.keys();
+  await Promise.all(names
+   .filter(name => (name.startsWith("nexora-public-") || name.startsWith("zyveriq-public-")) && name !== CACHE_NAME)
+   .map(name => caches.delete(name)));
   await self.clients.claim();
  })());
 });
-self.addEventListener("fetch",event=>{
- const request=event.request;
+
+self.addEventListener("fetch", event => {
+ const request = event.request;
  if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) return;
- // Les requêtes Range (lecture audio/vidéo) renvoient souvent HTTP 206 ; Cache API ne peut pas les stocker.
- if (request.headers.has("range")) { event.respondWith(fetch(request)); return; }
- const url=new URL(request.url),path=url.pathname.toLowerCase();
- // Ne pas mettre en cache les médias lourds ; extensions : ".mp3", ".mp4", ".webm", ".m4a", ".ogg", ".wav".
- if ([".mp3", ".mp4", ".webm", ".m4a", ".ogg", ".wav"].some(ext => path.endsWith(ext))) return;
- if(path.includes("/.laboratoire_prive/"))return;
- const freshResource=request.mode === "navigate" ||[".json",".css",".svg",".html",".webmanifest"].some(ext=>path.endsWith(ext));
- if(freshResource){
-  event.respondWith((async()=>{
-   try{
-    const response=await fetch(request,{cache:"no-store"});
-    if(response.ok)(await caches.open(CACHE_NAME)).put(request,response.clone());
-    return response;
-   }catch(_){
-    return (await caches.match(request)) || (await caches.match("./offline.html")) ||new Response("Zyveriq est hors ligne.",{status:503,headers:{"Content-Type":"text/plain; charset=utf-8"}});
-   }
-  })());
+
+ // Les requêtes Range servent aux médias : elles doivent conserver le comportement HTTP natif.
+ if (request.headers.has("range")) {
+  event.respondWith(fetch(request));
   return;
  }
- event.respondWith((async()=>{
-  const cached=await caches.match(request);
-  if(cached){
-   event.waitUntil(fetch(request).then(async response=>{if(response.ok)(await caches.open(CACHE_NAME)).put(request,response.clone());}).catch(()=>{}));
-   return cached;
-  }
-  try{
-   const response=await fetch(request);
-   if(response.ok)(await caches.open(CACHE_NAME)).put(request,response.clone());
+
+ const path = new URL(request.url).pathname.toLowerCase();
+ // Ne jamais mettre les gros médias ni les fichiers privés en cache.
+ if ([".mp3",".mp4",".webm",".m4a",".ogg",".wav"].some(ext => path.endsWith(ext))) return;
+ if (path.includes("/.laboratoire_prive/")) return;
+
+ // Réseau prioritaire pour HTML, CSS, JavaScript, JSON et autres ressources.
+ // Le cache ne sert que de secours hors ligne : une visite connectée reçoit la version publiée.
+ event.respondWith((async () => {
+  try {
+   const response = await fetch(request, {cache:"no-store"});
+   if (response.ok && response.type !== "opaque") {
+    const cache = await caches.open(CACHE_NAME);
+    await cache.put(request, response.clone());
+   }
    return response;
-  }catch(_){return new Response("",{status:504,statusText:"Offline"});}
+  } catch (_) {
+   const cached = await caches.match(request);
+   if (cached) return cached;
+   if (request.mode === "navigate") {
+    return (await caches.match("./offline.html")) ||
+     new Response("Zyveriq est hors ligne.", {status:503,headers:{"Content-Type":"text/plain; charset=utf-8"}});
+   }
+   return new Response("", {status:504,statusText:"Offline"});
+  }
  })());
 });
