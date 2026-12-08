@@ -17,7 +17,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v10"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v11"', worker)
 
     def test_manifest_is_valid_and_scoped_to_site(self):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
@@ -119,3 +119,10 @@ class ProgressiveWebAppTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+    def test_public_homepage_status_and_canonical_url_are_current(self):
+        home = (SITE / "index.html").read_text(encoding="utf-8")
+        self.assertNotIn("VERSION ALPHA · EN DÉVELOPPEMENT", home)
+        self.assertIn("SITE PUBLIC · MÉDIAS EN LIGNE", home)
+        self.assertIn('rel="canonical" href="https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/index.html"', home)
