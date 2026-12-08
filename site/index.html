@@ -755,6 +755,7 @@ if(!localE2E){
  }
  async function load(){
   button.disabled=true;themeSelect.disabled=true;status.textContent=language().loading;
+  if(localE2E){status.textContent="Catalogue public non appelé pendant le test local.";button.disabled=false;themeSelect.disabled=false;return;}
   try{
    const response=await fetch(endpoint,{headers:{Accept:"application/json",...(accessToken?{Authorization:"Bearer "+accessToken}:{})},cache:"no-store",signal:AbortSignal.timeout(8000)});
    if(!response.ok)throw new Error("HTTP "+response.status);
