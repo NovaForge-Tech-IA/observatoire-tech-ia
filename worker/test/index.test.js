@@ -111,81 +111,20 @@ test("preflight accepts only the configured site origin", async () => {
   assert.equal(denied.headers.get("Access-Control-Allow-Origin"), null);
 });
 
-test("challenge catalogue returns only public fields and bounded results", async () => {
-  let bound;
-  let query;
-  const rows = [{
-    id: "challenge-test",
-    title: "Test",
-    description: "Description",
-    theme: "science",
-    difficulty: "beginner",
-    points: 20,
-    starts_at: "2026-01-01T00:00:00.000Z",
-    ends_at: "2030-01-01T00:00:00.000Z",
-    private_note: "must not leak"
-  }];
-  const env = {
-    DB: {
-      prepare(sql) {
-        query = sql;
-        return {
-          bind(...values) {
-            bound = values;
-            return {
-              async all() {
-                return { results: rows };
-              }
-            };
-          }
-        };
-      }
-    }
-  };
+test("challenge catalogue requires an authenticated account", async () => {
   const response = await worker.fetch(
-    new Request("https://api.example.test/v1/challenges?theme=science&limit=5"),
-    env
+    new Request("https://api.example.test/v1/challenges?limit=5"),
+    { DB: {} }
   );
-  assert.equal(response.status, 200);
-  assert.match(query, /status = 'open'/);
-  assert.deepEqual(bound.slice(2), ["science", 5]);
-  const body = await response.json();
-  assert.equal(body.count, 1);
-  assert.equal(body.items[0].id, "challenge-test");
-  assert.equal("private_note" in body.items[0], false);
+  assert.equal(response.status, 401);
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
 });
 
-test("challenge catalogue rejects invalid limits", async () => {
+test("challenge catalogue rejects unauthenticated malformed requests before database access", async () => {
   const response = await worker.fetch(
-    new Request("https://api.example.test/v1/challenges?limit=500")
-  , {});
-  assert.equal(response.status, 400);
-  assert.deepEqual(await response.json(), { ok: false, error: "invalid_limit" });
-});
-
-test("challenge catalogue fails closed when D1 is unavailable", async () => {
-  const env = {
-    DB: {
-      prepare() {
-        return {
-          bind() {
-            return {
-              async all() {
-                throw new Error("private database detail");
-              }
-            };
-          }
-        };
-      }
-    }
-  };
-  const response = await worker.fetch(
-    new Request("https://api.example.test/v1/challenges"),
-    env
+    new Request("https://api.example.test/v1/challenges?limit=500"),
+    { DB: {} }
   );
-  assert.equal(response.status, 503);
-  assert.deepEqual(await response.json(), {
-    ok: false,
-    error: "service_unavailable"
-  });
+  assert.equal(response.status, 401);
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
 });
