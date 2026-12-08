@@ -1,5 +1,101 @@
 [
   {
+    "id": "20261208T192047-9f8f25bd",
+    "date": "2026-12-08T19:20+00:00",
+    "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
+    "title": "Nouveautés à venir : Ancestors, Rewinding et une série South of Midnight",
+    "summary": "Les trailers publiés par IGN France annoncent la sortie prochaine d’Ancestors : The Humankind Odyssey sur PS5, Xbox Series X|S, Nintendo Switch 2 et PC, ainsi que celle de Rewinding Cadence, un RPG à boucle temporelle prévu uniquement pour PC. En parallèle, South of Midnight est présenté comme source d’inspiration pour une série télévisée par le studio Higher Ground, mais les détails de la production restent à préciser, ce qui introduit une incertitude quant à la réalisation effective de ce projet.",
+    "verdict": "Les informations proviennent de sources médiatiques (IGN France) et ne constituent pas des annonces officielles de l’éditeur.",
+    "tip": "Les dates de sortie et les détails de la série restent inconnus ; les sources consultées ici ne documentent pas ces éléments.",
+    "sources": [
+      {
+        "title": "Ancestors: The Humankind Odyssey - Trailer de lancement officiel",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 08 Dec 2026 17:53:10 +0000",
+        "description": "Découvrez la bande-annonce de lancement d’Ancestors: The Humankind Odyssey, un jeu de survie en monde ouvert développé par Panache Digital Games. Les joueurs pourront profiter de nouvelles fonctionnalités avec cette version destinée aux consoles actuelles, notamment des ajouts, des améliorations, des optimisations de confort de jeu et bien plus encore. Explorez l'évolution de l'humanité dans Ancestors: The Humankind Odyssey, désormais disponible sur PlayStation 5 (PS5), Xbox Series X|S, Nintendo Switch 2 et PC (Steam et Epic Games Store). Découvrez la bande-annonce de lancement d’Ancestors: The Humankind Odyssey, un jeu de survie en monde ouvert développé par Panache Digital Games. Les joueu",
+        "url": "https://fr.ign.com/ancestors-the-humankind-odyssey/94588/ancestors-the-humankind-odyssey-trailer-de-lancement-officiel",
+        "source_type": "media"
+      },
+      {
+        "title": "Rewinding Cadence - Trailer d'annonce officiel",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 08 Dec 2026 17:49:57 +0000",
+        "description": "Découvrez la bande-annonce de Rewinding Cadence, un RPG en monde ouvert axé sur l'histoire et basé sur une boucle temporelle, dans lequel chaque mort réécrit le cours des événements. Rewinding Cadence sera disponible sur PC. Dans Rewinding Cadence, les joueurs incarnent le Recursor, un héros prophétisé qui revient d'entre les morts et revit sans cesse le même cycle. Accompagné de l’Eidolon mystérieux, Ori, le Recursor tire les leçons de chaque échec, découvre de nouveaux indices et cherche un moyen de changer le destin.",
+        "url": "https://fr.ign.com/rewinding-cadence/94587/rewinding-cadence-trailer-dannonce-officiel",
+        "source_type": "media"
+      },
+      {
+        "title": "« South of Midnight » va être adapté en série par Higher Ground, le studio de Barack et Michelle Obama",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 08 Dec 2026 17:49:55 +0000",
+        "description": "La série sera dirigée par le réalisateur du futur film Children of Blood and Bone.",
+        "url": "https://fr.ign.com/south-of-midnight/94591/south-of-midnight-va-etre-adapte-en-serie-par-higher-ground-le-studio-de-barack-et-michelle-obama",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Gaming and video games — general monitoring (backup research)",
+        "title": "Upcoming releases: Ancestors, Rewinding and a South of Midnight series",
+        "summary": "Trailers released by IGN France announce the upcoming launch of Ancestors: The Humankind Odyssey on PS5, Xbox Series X|S, Nintendo Switch 2 and PC, as well as Rewinding Cadence, a time-loop RPG slated exclusively for PC. Meanwhile, South of Midnight is presented as inspiration for a TV series by Higher Ground studio, but production details remain to be clarified, introducing uncertainty about the project's actual realization.",
+        "verdict": "The information comes from media sources (IGN France) and does not constitute official publisher announcements.",
+        "tip": "Release dates and series details are unknown; the consulted sources do not document these elements.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "audio_url": "audio/20261208T192047-9f8f25bd-en.mp3"
+      },
+      "es": {
+        "theme": "Gaming y videojuegos — vigilancia general (búsqueda de respaldo)",
+        "title": "Novedades próximas: Ancestors, Rewinding y una serie South of Midnight",
+        "summary": "Los tráileres publicados por IGN France anuncian la próxima salida de Ancestors: The Humankind Odyssey en PS5, Xbox Series X|S, Nintendo Switch 2 y PC, así como Rewinding Cadence, un RPG con bucle temporal previsto solo para PC. Paralelamente, South of Midnight se presenta como fuente de inspiración para una serie televisiva del estudio Higher Ground, pero los detalles de la producción siguen por aclarar, lo que introduce incertidumbre sobre la realización efectiva de este proyecto.",
+        "verdict": "La información proviene de fuentes mediáticas (IGN France) y no constituye anuncios oficiales del editor.",
+        "tip": "Las fechas de lanzamiento y los detalles de la serie son desconocidos; las fuentes consultadas aquí no documentan estos elementos.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261208T192047-9f8f25bd-es.mp3"
+      },
+      "de": {
+        "theme": "Gaming und Videospiele — allgemeine Überwachung (Backup-Forschung)",
+        "title": "Bald kommende Neuheiten: Ancestors, Rewinding und eine South of Midnight-Serie",
+        "summary": "Von IGN France veröffentlichte Trailer kündigen die bevorstehende Veröffentlichung von Ancestors: The Humankind Odyssey für PS5, Xbox Series X|S, Nintendo Switch 2 und PC sowie Rewinding Cadence, ein Zeit-Loop-RPG, das ausschließlich für PC geplant ist, an. Gleichzeitig wird South of Midnight als Inspirationsquelle für eine Fernsehserie des Studios Higher Ground präsentiert, jedoch bleiben die Produktionsdetails unklar, was Unsicherheit über die tatsächliche Realisierung dieses Projekts schafft.",
+        "verdict": "Die Informationen stammen aus Medienquellen (IGN France) und stellen keine offiziellen Ankündigungen des Herausgebers dar.",
+        "tip": "Veröffentlichungsdaten und Seriendetails sind unbekannt; die hier konsultierten Quellen dokumentieren diese Elemente nicht.",
+        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261208T192047-9f8f25bd-de.mp3"
+      },
+      "pt": {
+        "theme": "Jogos e videogames — monitoramento geral (pesquisa de backup)",
+        "title": "Novidades a chegar: Ancestors, Rewinding e uma série South of Midnight",
+        "summary": "Os trailers publicados pela IGN France anunciam o próximo lançamento de Ancestors: The Humankind Odyssey para PS5, Xbox Series X|S, Nintendo Switch 2 e PC, bem como Rewinding Cadence, um RPG de loop temporal previsto apenas para PC. Paralelamente, South of Midnight é apresentado como fonte de inspiração para uma série de televisão pelo estúdio Higher Ground, mas os detalhes da produção ainda precisam ser esclarecidos, o que introduz incerteza quanto à realização efetiva deste projeto.",
+        "verdict": "As informações vêm de fontes de mídia (IGN France) e não constituem anúncios oficiais do editor.",
+        "tip": "As datas de lançamento e os detalhes da série são desconhecidos; as fontes consultadas aqui não documentam esses elementos.",
+        "ai_notice": "Artigo redigido com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261208T192047-9f8f25bd-pt.mp3"
+      },
+      "ar": {
+        "theme": "الألعاب وألعاب الفيديو — المراقبة العامة (البحث الاحتياطي)",
+        "title": "الابتكارات القادمة: Ancestors، Rewinding وسلسلة South of Midnight",
+        "summary": "الإعلانات التي نشرها IGN France تشير إلى الإطلاق القادم لـ Ancestors: The Humankind Odyssey على PS5، Xbox Series X|S، Nintendo Switch 2 وPC، بالإضافة إلى Rewinding Cadence، وهو RPG مع حلقة زمنية مخصص فقط للـ PC. في الوقت نفسه، تُقدَّم South of Midnight كمصدر إلهام لمسلسل تلفزيوني من قبل استوديو Higher Ground، لكن تفاصيل الإنتاج لا تزال غير محدَّدة، ما يضيف عدم يقين حول تحقيق هذا المشروع فعلياً.",
+        "verdict": "المعلومات تأتي من مصادر إعلامية (IGN France) ولا تشكل إعلانات رسمية من الناشر.",
+        "tip": "تواريخ الإطلاق وتفاصيل السلسلة غير معروفة؛ المصادر التي تم الاطلاع عليها هنا لا توثق هذه العناصر.",
+        "ai_notice": "المقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261208T192047-9f8f25bd-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏与视频游戏 — 一般监测（备份研究）",
+        "title": "即将发布：Ancestors、Rewinding 与 South of Midnight 系列",
+        "summary": "IGN France 发布的预告片宣布即将在 PS5、Xbox Series X|S、Nintendo Switch 2 和 PC 上推出 Ancestors: The Humankind Odyssey，以及仅限 PC 的时间循环 RPG Rewinding Cadence。同时，South of Midnight 被呈现为 Higher Ground 工作室电视系列的灵感来源，但制作细节尚待澄清，这引入了项目实际实现的不确定性。",
+        "verdict": "信息来自媒体来源（IGN France），并不构成发行商的官方公告。",
+        "tip": "发布日期和系列细节未知；此处参考的来源未记录这些要素。",
+        "ai_notice": "文章在 groq 的帮助下根据所述来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261208T192047-9f8f25bd-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261208T192047-9f8f25bd.mp3"
+  },
+  {
     "id": "20261208T190335-3a177b97",
     "date": "2026-12-08T19:03+00:00",
     "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
@@ -2211,84 +2307,6 @@
         "tip": "在分享信息前阅读原始文章并寻找官方声明。",
         "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
         "audio_url": "audio/20261129T184408-aa6f2ed8-zh.mp3"
-      }
-    }
-  },
-  {
-    "id": "20261129T183818-47e79e61",
-    "date": "2026-11-29T18:38+00:00",
-    "theme": "Warhammer 40,000: Dawn of War IV — sortie annoncée en décembre 2026",
-    "title": "Warhammer 40,000: Dawn of War IV : détails insuffisants dans les sources",
-    "summary": "Les résultats récupérés signalent une actualité liée à Warhammer 40,000: Dawn of War IV, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
-    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
-    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
-    "sources": [
-      {
-        "title": "Dawn of War IV : un éditeur d’armées gratuit est disponible dès maintenant sur Steam",
-        "publisher": "Always For Keyboard",
-        "domain": "news.google.com",
-        "published": "Fri, 27 Nov 2026 01:40:48 GMT",
-        "description": "Dawn of War IV : un éditeur d’armées gratuit est disponible dès maintenant sur Steam    Always For Keyboard",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTHBfQklLM1hsamRnVGNQSHFwVnlSSXJVX0tSRU80NGc3c1hWQ2dzLWZFM2lGS1JzdHI5TTctVlJvZ3pYMkJsdXktM0pRQmVfb0h4NUFyZmdWalRCZE1SNlB4c0haaHVHbUhld1lTNnl0RTJJWjBxUzhxOGpnUVNWSURGaVYzTkJjX3I2UEFlcUVlUQ?oc=5",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261129T183818-47e79e61.mp3",
-    "translations": {
-      "en": {
-        "theme": "Warhammer 40,000: Dawn of War IV — release announced for December 2026",
-        "title": "Warhammer 40,000: Dawn of War IV: insufficient details in sources",
-        "summary": "The retrieved results indicate news related to Warhammer 40,000: Dawn of War IV, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or details of the announcement. Refer to the original article and the organization’s statement before accepting details.",
-        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
-        "tip": "Read the original article and look for an official statement before sharing the information.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
-        "audio_url": "audio/20261129T183818-47e79e61-en.mp3"
-      },
-      "es": {
-        "theme": "Warhammer 40,000: Dawn of War IV — anuncio de lanzamiento en diciembre de 2026",
-        "title": "Warhammer 40,000: Dawn of War IV: detalles insuficientes en las fuentes",
-        "summary": "Los resultados recuperados indican una noticia relacionada con Warhammer 40,000: Dawn of War IV, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes datos para confirmar el alcance, los efectos o los detalles del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar los detalles.",
-        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
-        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261129T183818-47e79e61-es.mp3"
-      },
-      "de": {
-        "theme": "Warhammer 40,000: Dawn of War IV — Veröffentlichung im Dezember 2026 angekündigt",
-        "title": "Warhammer 40,000: Dawn of War IV: unzureichende Details in den Quellen",
-        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu Warhammer 40,000: Dawn of War IV hin, aber die verfügbaren Auszüge wiedergeben hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Stellungnahme der betreffenden Organisation, bevor Sie Details übernehmen.",
-        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
-        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Mitteilung, bevor Sie die Information teilen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261129T183818-47e79e61-de.mp3"
-      },
-      "pt": {
-        "theme": "Warhammer 40,000: Dawn of War IV — lançamento anunciado para dezembro de 2026",
-        "title": "Warhammer 40,000: Dawn of War IV: detalhes insuficientes nas fontes",
-        "summary": "Os resultados recuperados indicam uma notícia relacionada a Warhammer 40,000: Dawn of War IV, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem informações suficientes para confirmar o escopo, os efeitos ou os detalhes da anúncio. Consulte o artigo original e a declaração da organização antes de aceitar os detalhes.",
-        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
-        "tip": "Leia o artigo original e procure uma declaração oficial antes de compartilhar a informação.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261129T183818-47e79e61-pt.mp3"
-      },
-      "ar": {
-        "theme": "Warhammer 40,000: Dawn of War IV — الإعلان عن الإصدار في ديسمبر 2026",
-        "title": "Warhammer 40,000: Dawn of War IV: تفاصيل غير كافية في المصادر",
-        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بـ Warhammer 40,000: Dawn of War IV، لكن المقتطفات المتاحة تعيد بشكل أساسي العناوين ولا توفر معلومات كافية لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي وبيان المنظمة المعنية قبل اعتماد التفاصيل.",
-        "verdict": "المقتطفات المسترجعة غير كافية لتأكيد التفاصيل.",
-        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
-        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261129T183818-47e79e61-ar.mp3"
-      },
-      "zh": {
-        "theme": "Warhammer 40,000: Dawn of War IV — 2026年12月发布已宣布",
-        "title": "Warhammer 40,000: Dawn of War IV：来源信息不足",
-        "summary": "检索到的结果表明与 Warhammer 40,000: Dawn of War IV 相关的新闻，但可用摘录主要复制标题，未提供足够信息来确认公告的范围、影响或细节。在接受细节之前，请查看原始文章和相关组织的声明。",
-        "verdict": "检索到的摘录不足以确认细节。",
-        "tip": "在分享信息之前，请阅读原始文章并寻找官方声明。",
-        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261129T183818-47e79e61-zh.mp3"
       }
     }
   }
