@@ -2,13 +2,13 @@
 (() => {
   if (document.querySelector(".zy-bottom-nav")) return;
   const labels = {
-    fr: ["Accueil", "Actualités", "Défis", "Atelier", "Pilotage", "Compte"],
-    en: ["Home", "News", "Challenges", "Studio", "Dashboard", "Account"],
-    es: ["Inicio", "Noticias", "Retos", "Taller", "Panel", "Cuenta"],
-    de: ["Start", "News", "Aufgaben", "Studio", "Übersicht", "Konto"],
-    pt: ["Início", "Notícias", "Desafios", "Estúdio", "Painel", "Conta"],
-    ar: ["الرئيسية", "الأخبار", "التحديات", "الاستوديو", "لوحة التحكم", "الحساب"],
-    zh: ["首页", "新闻", "挑战", "工作室", "控制台", "账户"]
+    fr: ["Accueil", "Actualités", "Défis", "Atelier", "Pilotage", "Compte", "Communauté"],
+    en: ["Home", "News", "Challenges", "Studio", "Dashboard", "Account", "Community"],
+    es: ["Inicio", "Noticias", "Retos", "Taller", "Panel", "Cuenta", "Comunidad"],
+    de: ["Start", "News", "Aufgaben", "Studio", "Übersicht", "Konto", "Community"],
+    pt: ["Início", "Notícias", "Desafios", "Estúdio", "Painel", "Conta", "Comunidade"],
+    ar: ["الرئيسية", "الأخبار", "التحديات", "الاستوديو", "لوحة التحكم", "الحساب", "المجتمع"],
+    zh: ["首页", "新闻", "挑战", "工作室", "控制台", "账户", "社区"]
   };
   const lang = (document.documentElement.lang || "fr").slice(0, 2);
   let words = labels[lang] || labels.fr;
@@ -19,7 +19,8 @@
     onHome ? "#challenges" : "./index.html#challenges",
     "./atelier.html",
     "./espace.html",
-    "./compte.html"
+    "./compte.html",
+    "./communaute.html"
   ];
   const icons = [
     '<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/>',
@@ -27,7 +28,8 @@
     '<path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
     '<rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/>',
     '<path d="M4 6h16M4 12h16M4 18h16"/>',
-    '<circle cx="12" cy="8" r="3.5"/><path d="M5 21c.7-4 3-6 7-6s6.3 2 7 6"/>'
+    '<circle cx="12" cy="8" r="3.5"/><path d="M5 21c.7-4 3-6 7-6s6.3 2 7 6"/>',
+    '<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20c.5-3.5 2.7-5.5 6.5-5.5s6 2 6.5 5.5M15 15c3.5-.5 5.7 1.2 6.5 4"/>'
   ];
   const nav = document.createElement("nav");
   nav.className = "zy-bottom-nav";
@@ -42,14 +44,15 @@
         (i === 2 && onHome && location.hash === "#challenges") ||
         (i === 3 && location.pathname.endsWith("/atelier.html")) ||
         (i === 4 && location.pathname.endsWith("/espace.html")) ||
-        (i === 5 && location.pathname.endsWith("/compte.html"))) {
+        (i === 5 && location.pathname.endsWith("/compte.html")) ||
+        (i === 6 && location.pathname.endsWith("/communaute.html")) ) {
       a.setAttribute("aria-current", "page");
     }
     nav.append(a);
   });
   const style = document.createElement("style");
   style.textContent = `
-    .zy-bottom-nav{position:fixed;z-index:10000;left:50%;bottom:max(10px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(720px,calc(100% - 20px));display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;padding:7px;background:#17191f;border:1px solid #515866;border-radius:17px;box-shadow:0 10px 35px rgba(0,0,0,.34);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+    .zy-bottom-nav{position:fixed;z-index:10000;left:50%;bottom:max(10px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(720px,calc(100% - 20px));display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;padding:7px;background:#17191f;border:1px solid #515866;border-radius:17px;box-shadow:0 10px 35px rgba(0,0,0,.34);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
     .zy-bottom-nav a{min-width:0;min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:7px 3px;border:1px solid transparent;border-radius:12px;color:#e8ebf2!important;text-decoration:none!important;font:650 10px/1.2 system-ui,sans-serif;text-align:center;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
     .zy-bottom-nav a[aria-current="page"]{background:#39465c;border:1px solid #8294b5;color:#fff!important;box-shadow:inset 0 0 0 1px #ffffff18}
     .zy-bottom-nav a:focus-visible{outline:3px solid #b9c9ed;outline-offset:2px}
@@ -77,6 +80,7 @@
     if (path.endsWith("/atelier.html")) return links[3];
     if (path.endsWith("/espace.html")) return links[4];
     if (path.endsWith("/compte.html")) return links[5];
+    if (path.endsWith("/communaute.html")) return links[6];
     if (!onHome) return null;
     const hash = location.hash;
     if (hash === "#publications") return links[1];
