@@ -25,6 +25,17 @@ class TranslationQualityTests(unittest.TestCase):
         }
         self.assertEqual(validate_translation(self.original, translated, "en"), [])
 
+    def test_accepts_chinese_translation_without_spaces(self):
+        translated = {
+            "theme": "人工智能",
+            "title": "一项新的更新已经公布",
+            "summary": "该工作室推出了一项更新，提升了性能，并修复了玩家报告的多个问题。",
+            "verdict": "这些变化仍需通过官方补丁说明确认。",
+            "tip": "安装更新前，请先阅读版本说明。",
+            "ai_notice": "自动翻译文本，并经过离线语言检查。",
+        }
+        self.assertEqual(validate_translation(self.original, translated, "zh"), [])
+
     def test_rejects_text_left_in_french(self):
         self.assertIn(
             "texte identique à la source française",
