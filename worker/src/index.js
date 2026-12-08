@@ -1,3 +1,4 @@
+import { handleCommunity } from "./community.js";
 const ALLOWED_ORIGINS = new Set([
   "https://novaforge-tech-ia.github.io",
   "https://ahmedgeu1277-tech.github.io",
@@ -132,7 +133,7 @@ export default {
     if(request.method==="OPTIONS"){
       if(!ALLOWED_ORIGINS.has(origin)) return new Response(null,{status:403,headers});
       headers["Access-Control-Allow-Methods"]="GET, POST, OPTIONS";
-      headers["Access-Control-Allow-Headers"]="Content-Type";
+      headers["Access-Control-Allow-Headers"]="Authorization, Content-Type";
       headers["Access-Control-Max-Age"]="86400";
       return new Response(null,{status:204,headers});
     }
@@ -141,6 +142,8 @@ export default {
       return listChallenges(url,env,headers);
     }
     if(url.pathname==="/v1/feedback") return feedback(request,env,headers);
+    const communityResponse = await handleCommunity(request, env, headers, url);
+    if (communityResponse) return communityResponse;
     if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
     if(url.pathname!=="/"&&url.pathname!=="/health")return jsonError("not_found",404,headers);
     let database="unavailable";
