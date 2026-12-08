@@ -124,6 +124,8 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("@logto/browser@3.1.2/+esm", page)
         self.assertIn("handleSignInCallback", page)
         self.assertIn("client.signIn(redirectUri)", page)
+        self.assertIn('id="sign-up"', page)
+        self.assertIn('firstScreen:"register"', page)
         self.assertIn("client.signOut(homeUri)", page)
         self.assertIn("client.getAccessToken", page)
         self.assertIn("resources:", page)
