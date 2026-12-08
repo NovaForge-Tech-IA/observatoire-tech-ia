@@ -183,6 +183,11 @@ async function report(request, user, env, headers) {
   await env.DB.prepare("INSERT INTO moderation_reports(id,reporter_user_id,target_type,target_id,reason_code) VALUES(?,?,?,?,?)").bind(crypto.randomUUID(),user.id,type,id,reason).run();
   return ok({ status:"open" },201,headers);
 }
+async function pendingSubmissions(claims, env, headers) {
+  if (!scope(claims, "manage:challenges")) return fail("forbidden",403,headers);
+  const rows = await env.DB.prepare("SELECT s.id,s.submission_text,s.submitted_at,c.title,u.pseudonym FROM challenge_submissions s JOIN challenges c ON c.id=s.challenge_id JOIN users u ON u.id=s.user_id WHERE s.status='submitted' ORDER BY s.submitted_at ASC LIMIT 100").all();
+  return ok({items:rows.results || []},200,headers);
+}
 async function moderation(request,url,claims,user,env,headers) {
   if (!scope(claims,"manage:moderation")) return fail("forbidden",403,headers);
   if (url.pathname === "/v1/moderation/reports" && request.method === "GET") {
@@ -228,6 +233,7 @@ export async function handleCommunity(request, env, headers, url) {
       if (!await limited(env,user.id,"submissions",5,3600)) return fail("rate_limited",429,headers);
       return await submit(request,submitMatch[1],user,env,headers);
     }
+    if (url.pathname === "/v1/moderation/submissions" && request.method === "GET") return await pendingSubmissions(claims,env,headers);
     const reviewMatch = url.pathname.match(/^\/v1\/moderation\/submissions\/([0-9a-f-]{36})$/i);
     if (reviewMatch && request.method === "PATCH") return await reviewSubmission(request,reviewMatch[1],claims,user,env,headers);
     if (url.pathname === "/v1/clubs" || url.pathname.startsWith("/v1/clubs/")) return await clubs(request,url,user,env,headers);
