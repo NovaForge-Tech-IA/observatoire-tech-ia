@@ -17,7 +17,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v12"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v13"', worker)
 
     def test_manifest_is_valid_and_scoped_to_site(self):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
@@ -125,10 +125,27 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("handleSignInCallback", page)
         self.assertIn("client.signIn(redirectUri)", page)
         self.assertIn("client.signOut(homeUri)", page)
+        self.assertIn("client.getAccessToken", page)
+        self.assertIn("resources:", page)
         self.assertIn('"./compte.html"', worker)
         self.assertIn('"./compte.html"', navigation)
-        self.assertIn("repeat(6,minmax(0,1fr))", navigation)
+        self.assertIn("repeat(7,minmax(0,1fr))", navigation)
+        self.assertIn("./communaute.html", navigation)
+        self.assertIn("./communaute.html", worker)
 
+
+
+    def test_community_page_connects_real_account_challenges_and_clubs_api(self):
+        page = (SITE / "communaute.html").read_text(encoding="utf-8")
+        self.assertIn("client.getAccessToken(RESOURCE)", page)
+        self.assertIn("/v1/me", page)
+        self.assertIn("/v1/challenges", page)
+        self.assertIn("/v1/submissions/me", page)
+        self.assertIn("/v1/clubs", page)
+        self.assertIn("/v1/leaderboard", page)
+        self.assertIn("/v1/reports", page)
+        self.assertIn("Envoyer pour validation", page)
+        self.assertIn("Créer le club", page)
 
 if __name__ == "__main__":
     unittest.main()
