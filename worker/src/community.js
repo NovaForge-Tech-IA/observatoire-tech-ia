@@ -118,14 +118,13 @@ async function reviewSubmission(request, id, claims, moderator, env, headers) {
   if (!item || item.status !== "submitted") return fail("submission_not_pending", 404, headers);
   const now = new Date().toISOString();
   if (decision === "approved") {
-    await env.DB.batch([
-      env.DB.prepare("UPDATE challenge_submissions SET status='approved',awarded_points=?,reviewed_by=?,reviewed_at=? WHERE id=? AND status='submitted'").bind(item.points, moderator.id, now, id),
-      env.DB.prepare("INSERT OR IGNORE INTO points_ledger(id,user_id,amount,reason,reference_id,created_at) SELECT ?,user_id,?,'challenge_award',?,? FROM challenge_submissions WHERE id=? AND status='approved'").bind(crypto.randomUUID(), item.points, id, now, id)
-    ]);
+    const statements = [env.DB.prepare("UPDATE challenge_submissions SET status='approved',awarded_points=?,reviewed_by=?,reviewed_at=? WHERE id=? AND status='submitted'").bind(item.points, moderator.id, now, id)];
+    if (Number(item.points) > 0) statements.push(env.DB.prepare("INSERT OR IGNORE INTO points_ledger(id,user_id,amount,reason,reference_id,created_at) SELECT ?,user_id,?,'challenge_award',?,? FROM challenge_submissions WHERE id=? AND status='approved'").bind(crypto.randomUUID(), item.points, id, now, id));
+    await env.DB.batch(statements);
   } else {
     await env.DB.prepare("UPDATE challenge_submissions SET status='rejected',reviewed_by=?,reviewed_at=? WHERE id=? AND status='submitted'").bind(moderator.id, now, id).run();
   }
-  return ok({ status: decision, points: decision === "approved" ? item.points : 0 }, 200, headers);
+  return ok({ status: decision, points: decision === "approved" ? Number(item.points) : 0 }, 200, headers);
 }
 async function clubs(request, url, user, env, headers) {
   if (url.pathname === "/v1/clubs" && request.method === "GET") {
@@ -133,39 +132,45 @@ async function clubs(request, url, user, env, headers) {
     return ok({ items: rows.results || [] }, 200, headers);
   }
   if (url.pathname === "/v1/clubs" && request.method === "POST") {
+    if (!await limited(env,user.id,"clubs_create",2,86400)) return fail("rate_limited",429,headers);
     const body = await readBody(request, 3000, headers); if (body.response) return body.response;
     const name = clean(body.data?.name, 40, 3), description = clean(body.data?.description || "", 240), theme = clean(body.data?.theme, 40, 2);
-    const visibility = body.data?.visibility || "public", policy = body.data?.join_policy || "open";
-    if (!name || description === null || !theme || !["public","private"].includes(visibility) || !["open","approval"].includes(policy) || (visibility === "private" && policy === "open")) return fail("invalid_club", 400, headers);
+    const policy = body.data?.join_policy || "open";
+    if (!name || description === null || !theme || !["open","approval"].includes(policy)) return fail("invalid_club", 400, headers);
     const id = crypto.randomUUID();
     await env.DB.batch([
-      env.DB.prepare("INSERT INTO clubs(id,owner_user_id,name,description,theme,visibility,join_policy,member_limit,status) VALUES(?,?,?,?,?,?,?,50,'active')").bind(id,user.id,name,description,theme,visibility,policy),
+      env.DB.prepare("INSERT INTO clubs(id,owner_user_id,name,description,theme,visibility,join_policy,member_limit,status) VALUES(?,?,?,?,?,'public',?,50,'active')").bind(id,user.id,name,description,theme,policy),
       env.DB.prepare("INSERT INTO club_members(club_id,user_id,role,membership_status) VALUES(?,?,'owner','active')").bind(id,user.id)
     ]);
-    return ok({ club: { id,name,description,theme,visibility,join_policy:policy } }, 201, headers);
+    return ok({ club: { id,name,description,theme,visibility:"public",join_policy:policy } }, 201, headers);
   }
-  const join = url.pathname.match(/^\/v1\/clubs\/([0-9a-f-]{36})\/join$/i);
+  const join = url.pathname.match(/^\\/v1\\/clubs\\/([0-9a-f-]{36})\\/join$/i);
   if (join && request.method === "POST") {
+    if (!await limited(env,user.id,"club_join",10,3600)) return fail("rate_limited",429,headers);
     const club = await env.DB.prepare("SELECT id,visibility,join_policy,member_limit FROM clubs WHERE id=? AND status='active'").bind(join[1]).first();
     if (!club || club.visibility !== "public") return fail("club_not_found", 404, headers);
     const exists = await env.DB.prepare("SELECT 1 AS yes FROM club_members WHERE club_id=? AND user_id=?").bind(club.id,user.id).first();
     if (exists) return fail("membership_exists", 409, headers);
-    const count = await env.DB.prepare("SELECT COUNT(*) AS n FROM club_members WHERE club_id=? AND membership_status='active'").bind(club.id).first();
-    if (Number(count?.n || 0) >= club.member_limit) return fail("club_full", 409, headers);
     const status = club.join_policy === "approval" ? "pending" : "active";
-    await env.DB.prepare("INSERT INTO club_members(club_id,user_id,role,membership_status) VALUES(?,?,'member',?)").bind(club.id,user.id,status).run();
+    const inserted = await env.DB.prepare("INSERT INTO club_members(club_id,user_id,role,membership_status) SELECT ?,?,'member',? WHERE (SELECT COUNT(*) FROM club_members WHERE club_id=? AND membership_status='active') < ?")
+      .bind(club.id,user.id,status,club.id,club.member_limit).run();
+    if (!inserted.meta?.changes) return fail("club_full",409,headers);
     return ok({ membership_status: status }, 201, headers);
   }
-  const approve = url.pathname.match(/^\/v1\/clubs\/([0-9a-f-]{36})\/members\/([0-9a-f-]{36})\/approve$/i);
+  const pending = url.pathname.match(/^\\/v1\\/clubs\\/([0-9a-f-]{36})\\/members\\/pending$/i);
+  if (pending && request.method === "GET") {
+    const role = await env.DB.prepare("SELECT role FROM club_members WHERE club_id=? AND user_id=? AND membership_status='active'").bind(pending[1],user.id).first();
+    if (!role || !["owner","moderator"].includes(role.role)) return fail("forbidden",403,headers);
+    const rows = await env.DB.prepare("SELECT u.id,u.pseudonym,m.joined_at FROM club_members m JOIN users u ON u.id=m.user_id WHERE m.club_id=? AND m.membership_status='pending' ORDER BY m.joined_at ASC LIMIT 50").bind(pending[1]).all();
+    return ok({items:rows.results || []},200,headers);
+  }
+  const approve = url.pathname.match(/^\\/v1\\/clubs\\/([0-9a-f-]{36})\\/members\\/([0-9a-f-]{36})\\/approve$/i);
   if (approve && request.method === "POST") {
     const role = await env.DB.prepare("SELECT role FROM club_members WHERE club_id=? AND user_id=? AND membership_status='active'").bind(approve[1],user.id).first();
-    if (!role || !["owner","moderator"].includes(role.role)) return fail("forbidden", 403, headers);
-    const member = await env.DB.prepare("SELECT 1 AS yes FROM club_members WHERE club_id=? AND user_id=? AND membership_status='pending'").bind(approve[1],approve[2]).first();
-    if (!member) return fail("membership_not_pending", 404, headers);
-    const club = await env.DB.prepare("SELECT member_limit FROM clubs WHERE id=? AND status='active'").bind(approve[1]).first();
-    const count = await env.DB.prepare("SELECT COUNT(*) AS n FROM club_members WHERE club_id=? AND membership_status='active'").bind(approve[1]).first();
-    if (!club || Number(count?.n || 0) >= club.member_limit) return fail("club_full", 409, headers);
-    await env.DB.prepare("UPDATE club_members SET membership_status='active' WHERE club_id=? AND user_id=? AND membership_status='pending'").bind(approve[1],approve[2]).run();
+    if (!role || !["owner","moderator"].includes(role.role)) return fail("forbidden",403,headers);
+    const updated = await env.DB.prepare("UPDATE club_members SET membership_status='active' WHERE club_id=? AND user_id=? AND membership_status='pending' AND (SELECT COUNT(*) FROM club_members WHERE club_id=? AND membership_status='active') < (SELECT member_limit FROM clubs WHERE id=? AND status='active')")
+      .bind(approve[1],approve[2],approve[1],approve[1]).run();
+    if (!updated.meta?.changes) return fail("membership_not_pending_or_club_full",409,headers);
     return ok({ membership_status:"active" },200,headers);
   }
   return fail("not_found",404,headers);
@@ -197,6 +202,9 @@ async function moderation(request,url,claims,user,env,headers) {
 }
 
 export async function handleCommunity(request, env, headers, url) {
+  if (url.pathname === "/v1/clubs" && request.method === "GET") {
+    try { return await clubs(request,url,null,env,headers); } catch { return fail("service_unavailable",503,headers); }
+  }
   if (url.pathname === "/v1/leaderboard" && request.method === "GET") {
     try { return await leaderboard(url,env,headers); } catch { return fail("service_unavailable",503,headers); }
   }
