@@ -17,7 +17,20 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v14"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v15"', worker)
+
+    def test_homepage_has_real_account_community_and_challenge_actions(self):
+        home = (SITE / "index.html").read_text(encoding="utf-8")
+        account = (SITE / "compte.html").read_text(encoding="utf-8")
+        community = (SITE / "communaute.html").read_text(encoding="utf-8")
+        self.assertIn('href="./compte.html" data-i18n="createAccount"', home)
+        self.assertIn('href="./communaute.html" data-i18n="openCommunity"', home)
+        self.assertIn('href="#challenges" data-i18n="openChallenges"', home)
+        self.assertIn('id="sign-up"', account)
+        self.assertIn('firstScreen:"register"', account)
+        self.assertIn('id="profile-form"', community)
+        self.assertIn('id="club-form"', community)
+        self.assertIn('id="report-form"', community)
 
     def test_manifest_is_valid_and_scoped_to_site(self):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
@@ -166,7 +179,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('accountPage.searchParams.set("returnTo", requestedPath)', guard)
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
         self.assertIn('"./auth-guard.js"', worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v14"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v15"', worker)
 
 if __name__ == "__main__":
     unittest.main()
