@@ -17,7 +17,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v19"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v20"', worker)
 
     def test_homepage_has_real_account_community_and_challenge_actions(self):
         home = (SITE / "index.html").read_text(encoding="utf-8")
@@ -212,7 +212,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('accountPage.searchParams.set("returnTo", requestedPath)', guard)
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
         self.assertIn('"./auth-guard.js"', worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v19"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v20"', worker)
 
     def test_functioning_page_is_precached_and_privacy_review_cycle_is_declared(self):
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
@@ -243,3 +243,12 @@ class ProgressiveWebAppTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+    def test_member_blocking_is_available_and_privately_managed(self):
+        page = (SITE / "communaute.html").read_text(encoding="utf-8")
+        worker = (SITE / "sw.js").read_text(encoding="utf-8")
+        self.assertIn('id="block-form"', page)
+        self.assertIn('id="block-list"', page)
+        self.assertIn('/v1/blocks', page)
+        self.assertIn('zyveriq-public-v20', worker)
