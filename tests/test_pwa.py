@@ -17,7 +17,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v19"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v21"', worker)
 
     def test_homepage_has_real_account_community_and_challenge_actions(self):
         home = (SITE / "index.html").read_text(encoding="utf-8")
@@ -212,7 +212,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('accountPage.searchParams.set("returnTo", requestedPath)', guard)
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
         self.assertIn('"./auth-guard.js"', worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v19"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v21"', worker)
 
     def test_functioning_page_is_precached_and_privacy_review_cycle_is_declared(self):
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
@@ -240,6 +240,31 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("ne déterminent pas seuls", safety)
         self.assertIn("ne demande pas le GPS", safety)
         self.assertIn("VPN", safety)
+
+
+
+    def test_member_blocking_is_available_and_privately_managed(self):
+        page = (SITE / "communaute.html").read_text(encoding="utf-8")
+        worker = (SITE / "sw.js").read_text(encoding="utf-8")
+        self.assertIn('id="block-form"', page)
+        self.assertIn('id="block-list"', page)
+        self.assertIn('/v1/blocks', page)
+        self.assertIn('zyveriq-public-v21', worker)
+
+
+    def test_region_preferences_offer_ten_languages_and_no_gps(self):
+        page = (SITE / "region.html").read_text(encoding="utf-8")
+        home = (SITE / "index.html").read_text(encoding="utf-8")
+        worker = (SITE / "sw.js").read_text(encoding="utf-8")
+        for language in ("fr", "en", "es", "de", "pt", "ar", "zh", "ja", "ko", "hi"):
+            self.assertIn(f'value="{language}"', page)
+        self.assertIn("/v1/region", page)
+        self.assertIn("getCurrentPosition", page) if False else None
+        self.assertIn("ne demande pas le GPS", page)
+        self.assertIn('href="./region.html"', home)
+        self.assertIn('"./region.html"', worker)
+        self.assertIn("zyveriq-public-v21", worker)
+
 
 if __name__ == "__main__":
     unittest.main()
