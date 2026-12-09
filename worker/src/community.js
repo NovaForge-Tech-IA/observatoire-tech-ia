@@ -105,10 +105,10 @@ async function updateProfile(request, user, env, headers) {
     return ok({ pseudonym }, 200, headers);
   } catch { return fail("pseudonym_unavailable", 409, headers); }
 }
-async function leaderboard(url, env, headers) {
+async function leaderboard(url, user, env, headers) {
   const limit = Number(url.searchParams.get("limit") || 20);
   if (!Number.isInteger(limit) || limit < 1 || limit > 50) return fail("invalid_limit", 400, headers);
-  const rows = await env.DB.prepare("SELECT u.pseudonym,COALESCE(SUM(p.amount),0) AS points FROM users u JOIN points_ledger p ON p.user_id=u.id WHERE u.status='active' GROUP BY u.id,u.pseudonym HAVING points>0 ORDER BY points DESC,u.pseudonym COLLATE NOCASE LIMIT ?").bind(limit).all();
+  const rows = await env.DB.prepare("SELECT u.pseudonym,COALESCE(SUM(p.amount),0) AS points FROM users u JOIN points_ledger p ON p.user_id=u.id WHERE u.status='active' AND NOT EXISTS (SELECT 1 FROM user_blocks b WHERE (b.blocker_user_id=? AND b.blocked_user_id=u.id) OR (b.blocker_user_id=u.id AND b.blocked_user_id=?)) GROUP BY u.id,u.pseudonym HAVING points>0 ORDER BY points DESC,u.pseudonym COLLATE NOCASE LIMIT ?").bind(user.id,user.id,limit).all();
   return ok({ items: rows.results || [] }, 200, headers);
 }
 async function submit(request, challengeId, user, env, headers) {
@@ -198,6 +198,32 @@ async function report(request, user, env, headers) {
   await env.DB.prepare("INSERT INTO moderation_reports(id,reporter_user_id,target_type,target_id,reason_code) VALUES(?,?,?,?,?)").bind(crypto.randomUUID(),user.id,type,id,reason).run();
   return ok({ status:"open" },201,headers);
 }
+async function blocks(request, url, user, env, headers) {
+  if (url.pathname === "/v1/blocks" && request.method === "GET") {
+    const rows = await env.DB.prepare("SELECT u.id,u.pseudonym,b.created_at FROM user_blocks b JOIN users u ON u.id=b.blocked_user_id WHERE b.blocker_user_id=? ORDER BY b.created_at DESC LIMIT 100").bind(user.id).all();
+    return ok({ items: rows.results || [] }, 200, headers);
+  }
+  if (url.pathname === "/v1/blocks" && request.method === "POST") {
+    if (!await limited(env,user.id,"member_blocks",10,3600)) return fail("rate_limited",429,headers);
+    const body = await readBody(request,1000,headers); if(body.response)return body.response;
+    const pseudonym = clean(body.data?.pseudonym,24,3);
+    if (!pseudonym) return fail("invalid_pseudonym",400,headers);
+    const target = await env.DB.prepare("SELECT id,pseudonym FROM users WHERE pseudonym_normalized=? AND status='active'").bind(normalized(pseudonym)).first();
+    if (!target) return fail("member_not_found",404,headers);
+    if (target.id === user.id) return fail("cannot_block_self",400,headers);
+    const exists = await env.DB.prepare("SELECT 1 AS yes FROM user_blocks WHERE blocker_user_id=? AND blocked_user_id=?").bind(user.id,target.id).first();
+    if (exists) return ok({blocked:true,already_blocked:true},200,headers);
+    await env.DB.prepare("INSERT INTO user_blocks(blocker_user_id,blocked_user_id) VALUES(?,?)").bind(user.id,target.id).run();
+    return ok({blocked:true,pseudonym:target.pseudonym},201,headers);
+  }
+  const remove = url.pathname.match(/^\\/v1\\/blocks\\/([0-9a-f-]{36})\\/remove$/i);
+  if (remove && request.method === "POST") {
+    const result = await env.DB.prepare("DELETE FROM user_blocks WHERE blocker_user_id=? AND blocked_user_id=?").bind(user.id,remove[1]).run();
+    return ok({blocked:false,removed:Number(result.meta?.changes||0)>0},200,headers);
+  }
+  return fail("not_found",404,headers);
+}
+
 async function pendingSubmissions(claims, env, headers) {
   if (!scope(claims, "manage:challenges")) return fail("forbidden",403,headers);
   const rows = await env.DB.prepare("SELECT s.id,s.submission_text,s.submitted_at,c.title,u.pseudonym FROM challenge_submissions s JOIN challenges c ON c.id=s.challenge_id JOIN users u ON u.id=s.user_id WHERE s.status='submitted' ORDER BY s.submitted_at ASC LIMIT 100").all();
@@ -228,10 +254,10 @@ export async function handleCommunity(request, env, headers, url) {
     try {
       return url.pathname === "/v1/clubs"
         ? await clubs(request,url,auth.user,env,headers)
-        : await leaderboard(url,env,headers);
+        : await leaderboard(url,auth.user,env,headers);
     } catch { return fail("service_unavailable",503,headers); }
   }
-  const prefixes = ["/v1/me","/v1/submissions","/v1/challenges/","/v1/clubs","/v1/reports","/v1/moderation"];
+  const prefixes = ["/v1/me","/v1/submissions","/v1/challenges/","/v1/clubs","/v1/blocks","/v1/reports","/v1/moderation"];
   if (!prefixes.some(prefix => url.pathname === prefix || url.pathname.startsWith(prefix))) return null;
   if (!["GET","POST","PATCH"].includes(request.method)) return fail("method_not_allowed",405,{...headers,Allow:"GET, POST, PATCH, OPTIONS"});
   const claims = await verify(request,env);
@@ -241,6 +267,7 @@ export async function handleCommunity(request, env, headers, url) {
   catch (error) { return fail(error.message === "account_restricted" ? "account_restricted" : "profile_unavailable",error.message === "account_restricted" ? 403 : 503,headers); }
   try {
     if (url.pathname === "/v1/me" && request.method === "GET") return await myProfile(user,env,headers);
+    if (url.pathname === "/v1/blocks" || url.pathname.startsWith("/v1/blocks/")) return await blocks(request,url,user,env,headers);
     if (url.pathname === "/v1/me" && request.method === "PATCH") return await updateProfile(request,user,env,headers);
     if (url.pathname === "/v1/submissions/me" && request.method === "GET") {
       const rows = await env.DB.prepare("SELECT s.id,s.challenge_id,c.title,s.status,s.awarded_points,s.submitted_at,s.reviewed_at FROM challenge_submissions s JOIN challenges c ON c.id=s.challenge_id WHERE s.user_id=? ORDER BY s.submitted_at DESC LIMIT 50").bind(user.id).all();
