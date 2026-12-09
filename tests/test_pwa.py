@@ -237,7 +237,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
     def test_safety_page_explains_human_review_and_region_estimate_limits(self):
         safety = (SITE / "securite.html").read_text(encoding="utf-8")
         self.assertIn("examine le contexte", safety)
-        self.assertIn("ne déterminent pas seuls", safety)
+        self.assertIn("ne s’agit pas d’une détection automatique du contenu", safety)
         self.assertIn("ne demande pas le GPS", safety)
         self.assertIn("VPN", safety)
 
