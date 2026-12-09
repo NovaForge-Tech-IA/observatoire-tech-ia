@@ -259,7 +259,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         for language in ("fr", "en", "es", "de", "pt", "ar", "zh", "ja", "ko", "hi"):
             self.assertIn(f'value="{language}"', page)
         self.assertIn("/v1/region", page)
-        self.assertIn("getCurrentPosition", page) if False else None
+        self.assertNotIn("getCurrentPosition", page)
         self.assertIn("ne demande pas le GPS", page)
         self.assertIn('href="./region.html"', home)
         self.assertIn('"./region.html"', worker)
