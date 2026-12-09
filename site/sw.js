@@ -4,7 +4,7 @@ const CACHE_NAME = "zyveriq-public-v16";
 const CORE_URLS = [
  "./","./index.html","./methode.html","./documentaire-test.html","./offline.html",
  "./manifest.webmanifest","./icon.svg","./logo.svg","./zyveriq.css","./articles.json",
- "./atelier.html","./editeur.html","./espace.html","./compte.html","./communaute.html","./auth-guard.js","./documentaire-test.json","./data/agents.json"
+ "./atelier.html","./editeur.html","./espace.html","./compte.html","./communaute.html","./confidentialite.html","./conditions.html","./regles-communaute.html","./securite.html","./auth-guard.js","./documentaire-test.json","./data/agents.json"
 ];
 
 self.addEventListener("install", event => {
