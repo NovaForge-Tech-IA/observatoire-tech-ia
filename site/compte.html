@@ -3,34 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f3ee">
-<meta name="description" content="Accès au compte Zyveriq. Connectez-vous de façon sécurisée avec Logto.">
+<meta name="theme-color" content="#212121">
+<meta name="description" content="Accès au compte Zyveriq. Crée un compte ou connecte-toi de façon sécurisée avec Logto.">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./zyveriq.css">
 <title>Mon compte — Zyveriq</title>
 <style>
-:root{color-scheme:light;--bg:#f5f3ee;--panel:#fffefa;--line:#deded4;--text:#202b25;--muted:#66736a;--accent:#58765d}
-body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+:root{color-scheme:dark;--account-bg:#212121;--account-card:#2b2b2b;--account-line:#414141;--account-text:#f5f5f5;--account-muted:#b8b8b8;--account-accent:#e9e9e9}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--account-bg);color:var(--account-text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 .account-wrap{max-width:760px;margin:0 auto;padding:clamp(22px,6vw,64px) 18px 120px}
-.account-top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:32px}
-.account-brand{font-weight:850;letter-spacing:.04em}
-.account-card{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,5vw,42px);box-shadow:0 12px 40px #2433220c}
-.eyebrow{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.account-top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:28px}
+.account-brand{font-weight:850;letter-spacing:.1em;color:#fff;text-decoration:none}
+.account-card{background:var(--account-card);border:1px solid var(--account-line);border-radius:18px;padding:clamp(22px,5vw,42px);box-shadow:0 12px 40px #0003}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#bdbdbd}
 h1{font-size:clamp(30px,6vw,44px);line-height:1.08;letter-spacing:-.04em;margin:12px 0}
-.lead{color:var(--muted);line-height:1.7;font-size:15px;max-width:58ch}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 16px}
-button,.back{border:1px solid var(--line);border-radius:12px;padding:13px 18px;font:700 14px system-ui;cursor:pointer;text-decoration:none}
-button.primary{background:var(--accent);color:white;border-color:var(--accent)}
-button.secondary,.back{background:#fff;color:var(--text)}
+.lead{color:var(--account-muted);line-height:1.7;font-size:15px;max-width:58ch}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 8px}
+button,.back{display:inline-flex;align-items:center;justify-content:center;border:1px solid #555;border-radius:10px;padding:12px 17px;font:700 14px system-ui;cursor:pointer;text-decoration:none}
+button.primary{background:#f2f2f2;color:#202020;border-color:#f2f2f2}
+button.secondary,.back{background:transparent;color:#eee}
 button:disabled{opacity:.55;cursor:wait}
-#status{min-height:24px;color:var(--muted);font-size:13px;line-height:1.6}
-.profile{display:none;margin-top:22px;padding:18px;border:1px solid #dce5d8;border-radius:14px;background:#f1f6ef}
-.profile strong{display:block;font-size:17px;margin-bottom:5px}
-.profile p{margin:0;color:#58665a;font-size:13px;line-height:1.6}
-.security{border-top:1px solid var(--line);margin-top:28px;padding-top:18px;color:var(--muted);font-size:12px;line-height:1.7}
-#language{padding:8px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--text)}
+button:focus-visible,.back:focus-visible,select:focus-visible{outline:3px solid #b8c7e4;outline-offset:3px}
+[hidden]{display:none!important}
+.state-panel{margin-top:12px}
+#zone-chargement{display:flex;align-items:center;gap:12px;color:#ddd;min-height:60px}
+.spinner{width:18px;height:18px;border:2px solid #626262;border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite;flex:none}
+@keyframes spin{to{transform:rotate(360deg)}}
+#zone-connecte{margin-top:20px;padding:18px;border:1px solid #526553;border-radius:12px;background:#27342a}
+#profile-title{display:block;font-size:17px;margin-bottom:5px}
+#profile-description{margin:0;color:#d0dfd0;font-size:13px;line-height:1.65}
+#zone-erreur{margin-top:18px;padding:15px;border:1px solid #72534a;border-radius:12px;background:#392a27;color:#f0d7d1;font-size:13px;line-height:1.6}
+.state-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.security{border-top:1px solid var(--account-line);margin-top:28px;padding-top:18px;color:var(--account-muted);font-size:12px;line-height:1.7}
+#language{padding:8px;border-radius:8px;border:1px solid #555;background:#2b2b2b;color:#eee}
 @media(prefers-reduced-motion:no-preference){.account-card{animation:appear .35s ease-out}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}}
+@media(prefers-reduced-motion:reduce){.spinner{animation:none}}
 </style>
 </head>
 <body>
@@ -42,118 +51,146 @@ button:disabled{opacity:.55;cursor:wait}
 <section class="account-card" aria-labelledby="title">
 <div class="eyebrow" id="eyebrow">Espace personnel</div>
 <h1 id="title">Ton compte Zyveriq</h1>
-<p class="lead" id="lead">Connecte-toi avec le service sécurisé Zyveriq. Tu seras redirigé vers Logto pour t'authentifier, puis ramené ici.</p>
+<div id="zone-chargement" class="state-panel" role="status" aria-live="polite">
+<span class="spinner" aria-hidden="true"></span><span id="loading-label">Vérification de la connexion…</span>
+</div>
+<section id="zone-connexion" class="state-panel" hidden aria-labelledby="title">
+<p class="lead" id="lead">Crée ton compte pour accéder à Zyveriq. L’inscription sécurisée est gérée par Logto.</p>
 <div class="actions">
 <button class="primary" id="sign-up" type="button">Créer mon compte</button>
 <button class="secondary" id="sign-in" type="button">J’ai déjà un compte : me connecter</button>
-<button class="secondary" id="sign-out" type="button" hidden>Se déconnecter</button>
 </div>
-<div id="status" role="status" aria-live="polite">Vérification de la connexion…</div>
-<div class="profile" id="profile" aria-live="polite">
+</section>
+<section id="zone-connecte" class="state-panel" hidden aria-labelledby="profile-title">
+<div id="profile">
 <strong id="profile-title">Connexion confirmée</strong>
 <p id="profile-description">Ton identité a été vérifiée par Logto.</p>
 </div>
-<a class="back continue-link" id="continue-link" href="./index.html" hidden>Entrer dans Zyveriq →</a>
+<div class="state-actions">
+<a class="back" id="continue-link" href="./index.html">Entrer dans Zyveriq →</a>
+<button class="secondary" id="sign-out" type="button">Se déconnecter</button>
+</div>
+</section>
+<section id="zone-erreur" class="state-panel" hidden role="alert">
+<p id="error-message">La vérification n'a pas abouti. Réessaie.</p>
+<div class="state-actions">
+<button class="primary" id="retry" type="button">Réessayer</button>
+<button class="secondary" id="error-sign-out" type="button">Se déconnecter</button>
+</div>
+</section>
 <div class="security" id="security">Sécurité : Zyveriq ne te demandera jamais ton mot de passe ni un code de vérification dans un message. La connexion est gérée par Logto.</div>
 </section>
 <p style="margin-top:20px"><a class="back" href="./index.html" id="back">← Retour au site</a></p>
 </main>
 <script type="module">
 import LogtoClient from "https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm";
-
-const config = {
-  endpoint: "https://1669gw.logto.app",
-  appId: "qq99i86exo8gmfriu34r3",
-  resources: ["https://zyveriq-api.novaforge-tech-ia.workers.dev"]
+const config={endpoint:"https://1669gw.logto.app",appId:"qq99i86exo8gmfriu34r3",resources:["https://zyveriq-api.novaforge-tech-ia.workers.dev"]};
+const client=new LogtoClient(config,true);
+const redirectUri=new URL("./compte.html",location.href).href;
+const homeUri=new URL("./index.html",location.href).href;
+const apiBase="https://zyveriq-api.ahmedgeu1277.workers.dev";
+const el=id=>document.getElementById(id);
+const copy={
+fr:{eyebrow:"Espace personnel",title:"Ton compte Zyveriq",lead:"Crée ton compte pour accéder à Zyveriq. L’inscription sécurisée est gérée par Logto.",signup:"Créer mon compte",login:"J’ai déjà un compte : me connecter",enter:"Entrer dans Zyveriq →",logout:"Se déconnecter",checking:"Vérification de la connexion…",connected:"Connexion confirmée",description:"Ton identité a été vérifiée par Logto.",security:"Sécurité : Zyveriq ne te demandera jamais ton mot de passe ni un code de vérification dans un message. La connexion est gérée par Logto.",back:"← Retour au site",failed:"La vérification n'a pas abouti. Réessaie.",loading:"Ouverture du service de connexion…",retry:"Réessayer",apiLimited:"Ton compte est connecté. Certaines fonctions du profil sont momentanément indisponibles."},
+en:{eyebrow:"Personal space",title:"Your Zyveriq account",lead:"Create your account to access Zyveriq. Secure registration is handled by Logto.",signup:"Create my account",login:"I already have an account: sign in",enter:"Enter Zyveriq →",logout:"Sign out",checking:"Checking sign-in…",connected:"Sign-in confirmed",description:"Your identity has been verified by Logto.",security:"Security: Zyveriq will never ask for your password or verification code in a message. Sign-in is handled by Logto.",back:"← Back to site",failed:"Verification failed. Please try again.",loading:"Opening secure sign-in…",retry:"Try again",apiLimited:"Your account is signed in. Some profile features are temporarily unavailable."},
+es:{eyebrow:"Espacio personal",title:"Tu cuenta Zyveriq",lead:"Crea tu cuenta para acceder a Zyveriq. Logto gestiona el registro seguro.",signup:"Crear mi cuenta",login:"Ya tengo cuenta: iniciar sesión",enter:"Entrar en Zyveriq →",logout:"Cerrar sesión",checking:"Comprobando la sesión…",connected:"Sesión confirmada",description:"Logto ha verificado tu identidad.",security:"Seguridad: Zyveriq nunca te pedirá tu contraseña ni códigos por mensaje.",back:"← Volver al sitio",failed:"No se pudo verificar la sesión.",loading:"Abriendo el inicio de sesión…",retry:"Reintentar",apiLimited:"Tu cuenta está conectada. Algunas funciones del perfil no están disponibles temporalmente."},
+de:{eyebrow:"Persönlicher Bereich",title:"Dein Zyveriq-Konto",lead:"Erstelle dein Konto, um Zyveriq zu nutzen. Die sichere Registrierung erfolgt über Logto.",signup:"Mein Konto erstellen",login:"Ich habe bereits ein Konto: Anmelden",enter:"Zyveriq öffnen →",logout:"Abmelden",checking:"Anmeldung wird geprüft…",connected:"Anmeldung bestätigt",description:"Logto hat deine Identität bestätigt.",security:"Sicherheit: Zyveriq fragt niemals per Nachricht nach deinem Passwort oder Bestätigungscode.",back:"← Zurück zur Website",failed:"Die Anmeldung konnte nicht bestätigt werden.",loading:"Sichere Anmeldung wird geöffnet…",retry:"Erneut versuchen",apiLimited:"Dein Konto ist angemeldet. Einige Profilfunktionen sind vorübergehend nicht verfügbar."},
+pt:{eyebrow:"Área pessoal",title:"A tua conta Zyveriq",lead:"Cria a tua conta para aceder ao Zyveriq. O registo seguro é gerido pelo Logto.",signup:"Criar a minha conta",login:"Já tenho conta: iniciar sessão",enter:"Entrar no Zyveriq →",logout:"Terminar sessão",checking:"A verificar a sessão…",connected:"Sessão confirmada",description:"A tua identidade foi verificada pelo Logto.",security:"Segurança: a Zyveriq nunca pedirá a tua palavra-passe nem códigos por mensagem.",back:"← Voltar ao site",failed:"Não foi possível verificar a sessão.",loading:"A abrir o início de sessão…",retry:"Tentar novamente",apiLimited:"A tua conta está ligada. Algumas funções do perfil estão temporariamente indisponíveis."},
+ar:{eyebrow:"المساحة الشخصية",title:"حسابك في Zyveriq",lead:"أنشئ حسابك للوصول إلى Zyveriq. تتم إدارة التسجيل الآمن عبر Logto.",signup:"إنشاء حسابي",login:"لدي حساب بالفعل: تسجيل الدخول",enter:"الدخول إلى Zyveriq ←",logout:"تسجيل الخروج",checking:"جارٍ التحقق من تسجيل الدخول…",connected:"تم تأكيد تسجيل الدخول",description:"تحقق Logto من هويتك.",security:"الأمان: لن تطلب Zyveriq كلمة المرور أو رمز التحقق عبر الرسائل.",back:"العودة إلى الموقع ←",failed:"تعذر التحقق من تسجيل الدخول.",loading:"جارٍ فتح تسجيل الدخول الآمن…",retry:"إعادة المحاولة",apiLimited:"حسابك متصل. بعض وظائف الملف الشخصي غير متاحة مؤقتاً."},
+zh:{eyebrow:"个人空间",title:"你的 Zyveriq 账户",lead:"创建账户即可访问 Zyveriq。安全注册由 Logto 处理。",signup:"创建我的账户",login:"我已有账户：登录",enter:"进入 Zyveriq →",logout:"退出登录",checking:"正在检查登录状态…",connected:"登录已确认",description:"Logto 已验证你的身份。",security:"安全提示：Zyveriq 不会通过消息索要密码或验证码。",back:"← 返回网站",failed:"无法验证登录，请重试。",loading:"正在打开安全登录…",retry:"重试",apiLimited:"你的账户已登录。部分个人资料功能暂时不可用。"}
 };
-const client = new LogtoClient(config, true);
-const redirectUri = new URL("./compte.html", window.location.href).href;
-const homeUri = new URL("./index.html", window.location.href).href;
-const apiBase = "https://zyveriq-api.ahmedgeu1277.workers.dev";
-const el = (id) => document.getElementById(id);
-const requestedReturn = new URLSearchParams(location.search).get("returnTo");
-if (requestedReturn) {
-  try {
-    const target = new URL(requestedReturn, location.origin);
-    const sitePrefix = new URL("./", location.href).pathname;
-    if (target.origin === location.origin && target.pathname.startsWith(sitePrefix) &&
-        !target.pathname.endsWith("/compte.html")) {
-      sessionStorage.setItem("zyveriq:returnTo", target.pathname + target.search + target.hash);
-    }
-  } catch {}
-}
-const copy = {
- fr:{eyebrow:"Espace personnel",title:"Ton compte Zyveriq",lead:"Crée ton compte pour accéder à Zyveriq. L’inscription sécurisée est gérée par Logto.",signup:"Créer mon compte",login:"J’ai déjà un compte : me connecter",enter:"Entrer dans Zyveriq →",logout:"Se déconnecter",checking:"Vérification de la connexion…",connected:"Connexion confirmée",description:"Ton identité a été vérifiée par Logto. Retrouve les défis, clubs et classements dans l’espace Communauté.",security:"Sécurité : Zyveriq ne te demandera jamais ton mot de passe ni un code de vérification dans un message. La connexion est gérée par Logto.",back:"← Retour au site",failed:"La connexion n'a pas pu être vérifiée. Réessaie.",loading:"Ouverture du service de connexion…"},
- en:{eyebrow:"Personal space",title:"Your Zyveriq account",lead:"Create your account to access Zyveriq. Secure registration is handled by Logto.",signup:"Create my account",login:"I already have an account: sign in",enter:"Enter Zyveriq →",logout:"Sign out",checking:"Checking sign-in…",connected:"Sign-in confirmed",description:"Your identity was verified by Logto. Find challenges, clubs and rankings in the Community space.",security:"Security: Zyveriq will never ask for your password or verification code in a message. Sign-in is handled by Logto.",back:"← Back to site",failed:"Sign-in could not be verified. Please try again.",loading:"Opening secure sign-in…"},
- es:{eyebrow:"Espacio personal",title:"Tu cuenta Zyveriq",lead:"Crea tu cuenta para acceder a Zyveriq. Logto gestiona el registro seguro.",signup:"Crear mi cuenta",login:"Ya tengo cuenta: iniciar sesión",enter:"Entrar en Zyveriq →",logout:"Cerrar sesión",checking:"Comprobando la sesión…",connected:"Sesión confirmada",description:"Logto ha verificado tu identidad. Encuentra retos, clubes y clasificaciones en el espacio Comunidad.",security:"Seguridad: Zyveriq nunca te pedirá tu contraseña ni códigos de verificación por mensaje.",back:"← Volver al sitio",failed:"No se pudo verificar la sesión.",loading:"Abriendo el inicio de sesión…"},
- de:{eyebrow:"Persönlicher Bereich",title:"Dein Zyveriq-Konto",lead:"Erstelle dein Konto, um Zyveriq zu nutzen. Die sichere Registrierung erfolgt über Logto.",signup:"Mein Konto erstellen",login:"Ich habe bereits ein Konto: Anmelden",enter:"Zyveriq öffnen →",logout:"Abmelden",checking:"Anmeldung wird geprüft…",connected:"Anmeldung bestätigt",description:"Logto hat deine Identität bestätigt. Herausforderungen, Clubs und Ranglisten findest du im Community-Bereich.",security:"Sicherheit: Zyveriq fragt niemals per Nachricht nach deinem Passwort oder Bestätigungscode.",back:"← Zurück zur Website",failed:"Die Anmeldung konnte nicht bestätigt werden.",loading:"Sichere Anmeldung wird geöffnet…"},
- pt:{eyebrow:"Área pessoal",title:"A tua conta Zyveriq",lead:"Cria a tua conta para aceder ao Zyveriq. O registo seguro é gerido pelo Logto.",signup:"Criar a minha conta",login:"Já tenho conta: iniciar sessão",enter:"Entrar no Zyveriq →",logout:"Terminar sessão",checking:"A verificar a sessão…",connected:"Sessão confirmada",description:"A tua identidade foi verificada pelo Logto. Encontra desafios, clubes e classificações no espaço Comunidade.",security:"Segurança: a Zyveriq nunca pedirá a tua palavra-passe nem códigos por mensagem.",back:"← Voltar ao site",failed:"Não foi possível verificar a sessão.",loading:"A abrir o início de sessão…"},
- ar:{eyebrow:"المساحة الشخصية",title:"حسابك في Zyveriq",lead:"أنشئ حسابك للوصول إلى Zyveriq. تتم إدارة التسجيل الآمن عبر Logto.",signup:"إنشاء حسابي",login:"لدي حساب بالفعل: تسجيل الدخول",enter:"الدخول إلى Zyveriq ←",logout:"تسجيل الخروج",checking:"جارٍ التحقق من تسجيل الدخول…",connected:"تم تأكيد تسجيل الدخول",description:"تحقق Logto من هويتك. يمكنك العثور على التحديات والنوادي والتصنيفات في مساحة المجتمع.",security:"الأمان: لن تطلب Zyveriq كلمة المرور أو رمز التحقق عبر الرسائل.",back:"العودة إلى الموقع ←",failed:"تعذر التحقق من تسجيل الدخول.",loading:"جارٍ فتح تسجيل الدخول الآمن…"},
- zh:{eyebrow:"个人空间",title:"你的 Zyveriq 账户",lead:"创建账户即可访问 Zyveriq。安全注册由 Logto 处理。",signup:"创建我的账户",login:"我已有账户：登录",enter:"进入 Zyveriq →",logout:"退出登录",checking:"正在检查登录状态…",connected:"登录已确认",description:"Logto 已验证你的身份。你可以在社区空间查看挑战、俱乐部和排行榜。",security:"安全提示：Zyveriq 不会通过消息索要密码或验证码。",back:"← 返回网站",failed:"无法验证登录，请重试。",loading:"正在打开安全登录…"}
-};
-function language(){return copy[document.documentElement.lang]||copy.fr;}
+function t(){return copy[document.documentElement.lang]||copy.fr;}
 function paintLanguage(){
- const t=language();
- for(const [id,key] of [["eyebrow","eyebrow"],["title","title"],["lead","lead"],["sign-up","signup"],["sign-in","login"],["sign-out","logout"],["continue-link","enter"],["security","security"],["back","back"]]) el(id).textContent=t[key];
- if(el("profile").style.display!=="none"){el("profile-title").textContent=t.connected;el("profile-description").textContent=t.description;}
+ const x=t();
+ for(const [id,key] of [["eyebrow","eyebrow"],["title","title"],["lead","lead"],["sign-up","signup"],["sign-in","login"],["continue-link","enter"],["sign-out","logout"],["error-sign-out","logout"],["security","security"],["back","back"],["loading-label","checking"],["retry","retry"]]){const node=el(id);if(node)node.textContent=x[key];}
+ el("error-message").textContent=x.failed;
 }
-function setStatus(message){el("status").textContent=message;}
+function setState(state){
+ for(const [id,name] of [["zone-chargement","loading"],["zone-connexion","login"],["zone-connecte","connected"],["zone-erreur","error"]])el(id).hidden=name!==state;
+}
+function saveReturnTarget(){
+ const requested=new URLSearchParams(location.search).get("returnTo");
+ if(!requested)return;
+ try{
+  const target=new URL(requested,location.origin);
+  const prefix=new URL("./",location.href).pathname;
+  if(target.origin===location.origin&&target.pathname.startsWith(prefix)&&!target.pathname.endsWith("/compte.html")){
+   sessionStorage.setItem("zyveriq:returnTo",target.pathname+target.search+target.hash);
+  }
+ }catch{}
+}
+function getSafeReturnTarget(){
+ const targetValue=sessionStorage.getItem("zyveriq:returnTo")||homeUri;
+ try{
+  const target=new URL(targetValue,location.origin);
+  const prefix=new URL("./",location.href).pathname;
+  if(target.origin===location.origin&&target.pathname.startsWith(prefix)&&!target.pathname.endsWith("/compte.html"))return target.href;
+ }catch{}
+ return homeUri;
+}
+function showError(){setState("error");}
 async function render(){
+ setState("loading");
  const authenticated=await client.isAuthenticated();
- el("sign-in").hidden=authenticated;
- el("sign-out").hidden=!authenticated;
- el("profile").style.display=authenticated?"block":"none";
- el("continue-link").hidden=true;
- if(authenticated){
-   const claims=await client.getIdTokenClaims();
-   const token=await client.getAccessToken("https://zyveriq-api.novaforge-tech-ia.workers.dev");
-   const response=await fetch(apiBase+"/v1/me",{headers:{Authorization:"Bearer "+token}});
-   if(!response.ok) throw new Error("account_api_unavailable");
-   const account=await response.json();
-   el("profile-title").textContent=account.profile.pseudonym;
-   el("profile-description").textContent=language().description+" Points : "+account.profile.points+" · Clubs : "+account.profile.clubs;
-   const returnTarget = sessionStorage.getItem("zyveriq:returnTo") || homeUri;
-   const safeTarget = new URL(returnTarget, location.origin);
-   const sitePrefix = new URL("./", location.href).pathname;
-   el("continue-link").href = safeTarget.origin === location.origin &&
-     safeTarget.pathname.startsWith(sitePrefix) && !safeTarget.pathname.endsWith("/compte.html")
-       ? safeTarget.pathname + safeTarget.search + safeTarget.hash : homeUri;
-   el("continue-link").hidden=false;
-   setStatus(claims?.name ? claims.name : language().connected);
- }else{
-   el("continue-link").hidden=true;
-   setStatus(language().checking);
+ if(!authenticated){setState("login");return;}
+ const claims=await client.getIdTokenClaims();
+ const name=typeof claims?.name==="string"?claims.name:"";
+ el("profile-title").textContent=name||t().connected;
+ el("profile-description").textContent=t().description;
+ el("continue-link").href=getSafeReturnTarget();
+ // Le profil API est facultatif : une panne ne doit pas masquer une connexion Logto valide.
+ try{
+  const token=await client.getAccessToken("https://zyveriq-api.novaforge-tech-ia.workers.dev");
+  const response=await fetch(apiBase+"/v1/me",{headers:{Authorization:"Bearer "+token},signal:AbortSignal.timeout(6000)});
+  if(response.ok){
+   const data=await response.json();
+   if(data?.profile&&typeof data.profile.pseudonym==="string"){
+    el("profile-title").textContent=data.profile.pseudonym;
+    el("profile-description").textContent=t().description+" Points : "+Number(data.profile.points||0)+" · Clubs : "+Number(data.profile.clubs||0);
+   }
+  }else{
+   el("profile-description").textContent=t().apiLimited;
+  }
+ }catch{
+  el("profile-description").textContent=t().apiLimited;
  }
+ setState("connected");
+}
+async function startAuth(register){
+ setState("loading");
+ try{
+  if(register)await client.signIn({redirectUri,firstScreen:"register"});
+  else await client.signIn(redirectUri);
+ }catch{showError();}
+}
+async function logout(){
+ try{await client.signOut(homeUri);}catch{showError();}
 }
 el("language").addEventListener("change",event=>{
  document.documentElement.lang=event.target.value;
  document.documentElement.dir=event.target.value==="ar"?"rtl":"ltr";
  paintLanguage();
- render().catch(()=>setStatus(language().failed));
 });
+el("sign-up").addEventListener("click",()=>startAuth(true));
+el("sign-in").addEventListener("click",()=>startAuth(false));
+el("sign-out").addEventListener("click",logout);
+el("error-sign-out").addEventListener("click",logout);
+el("retry").addEventListener("click",()=>render().catch(showError));
+saveReturnTarget();
+paintLanguage();
 try{
- if(new URLSearchParams(location.search).has("code")||new URLSearchParams(location.search).has("error")){
-   setStatus(language().loading);
-   await client.handleSignInCallback(location.href);
-   history.replaceState({},document.title,redirectUri);
+ const params=new URLSearchParams(location.search);
+ if(params.has("code")||params.has("error")){
+  setState("loading");
+  await client.handleSignInCallback(location.href);
+  history.replaceState({},document.title,redirectUri);
  }
  await render();
 }catch(error){
- console.error("Zyveriq sign-in callback failed",error);
- setStatus(language().failed);
+ console.error("Zyveriq account verification failed",error);
+ showError();
 }
-el("sign-up").addEventListener("click",()=>{
- setStatus(language().loading);
- client.signIn({redirectUri,firstScreen:"register"}).catch(()=>setStatus(language().failed));
-});
-el("sign-in").addEventListener("click",()=>{
- setStatus(language().loading);
- client.signIn(redirectUri).catch(()=>setStatus(language().failed));
-});
-el("sign-out").addEventListener("click",()=>{
- client.signOut(homeUri).catch(()=>setStatus(language().failed));
-});
-if("serviceWorker" in navigator && location.protocol==="https:"){
+if("serviceWorker"in navigator&&location.protocol==="https:"){
  window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js",{scope:"./"}).catch(()=>{}),{once:true});
 }
 </script>
