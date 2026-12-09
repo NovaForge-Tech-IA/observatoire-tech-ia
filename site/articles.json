@@ -1261,16 +1261,16 @@
       "en": {
         "theme": "AI and Accessibility Technologies in Modern Gaming",
         "title": "Fortnite Infinite and Silver Palace: New Mechanics and AI Uncertainties",
-        "summary": "Fortnite Infinite, unveiled today, introduces a \"Run\" mode and the Stormbreaker tool, as shown in the official trailer. The game promises a renewed Battle Royale experience, but the precise details of these mechanisms remain to be confirmed. Silver Palace, meanwhile, is presented as a Victorian action‑RPG focused on investigations, after a positive hands‑on at Gamescom; no reliable information mentions the integration of AI technologies for accessibility.",
+        "summary": "Fortnite Infinite, unveiled today, introduces a \"Run\" mode and the Stormbreaker tool, as shown in the official trailer. The game promises a renewed Battle Royale experience, but the precise details of these mechanisms remain to be confirmed. Silver Palace, on the other hand, is presented as a Victorian action‑RPG focused on investigations, after a positive hands‑on at Gamescom; no reliable information mentions the integration of AI technologies for accessibility.",
         "verdict": "Sources indicate the new features of Fortnite Infinite and the ambitions of Silver Palace, but no detailed confirmation on the mechanisms or AI is available.",
         "tip": "Check the official publishers’ updates for technical specifications and accessibility options.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for full context.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for the full context.",
         "audio_url": "audio/20261206T094445-41b55b65-en.mp3"
       },
       "es": {
-        "theme": "Tecnologías de IA y accesibilidad en el gaming moderno",
+        "theme": "Tecnologías de IA y accesibilidad en los videojuegos modernos",
         "title": "Fortnite Infinite y Silver Palace: nuevas mecánicas e incertidumbres de IA",
-        "summary": "Fortnite Infinite, revelado hoy, introduce un modo \"Run\" y la herramienta Stormbreaker, como muestra el tráiler oficial. El juego promete una experiencia renovada de Battle Royale, pero los detalles precisos de estos mecanismos aún deben confirmarse. Silver Palace, por su parte, se presenta como un action‑RPG victoriano centrado en investigaciones, tras una prueba positiva en Gamescom; no hay información fiable que mencione la integración de tecnologías de IA para la accesibilidad.",
+        "summary": "Fortnite Infinite, revelado hoy, introduce un modo \"Run\" y la herramienta Stormbreaker, como se muestra en el tráiler oficial. El juego promete una experiencia renovada de Battle Royale, pero los detalles precisos de estos mecanismos aún deben confirmarse. Silver Palace, por su parte, se presenta como un action‑RPG victoriano centrado en investigaciones, tras una prueba positiva en Gamescom; no hay información fiable que mencione la integración de tecnologías de IA para la accesibilidad.",
         "verdict": "Las fuentes indican las novedades de Fortnite Infinite y las ambiciones de Silver Palace, pero no hay confirmación detallada sobre los mecanismos o la IA.",
         "tip": "Verifique las actualizaciones oficiales de los editores para las especificaciones técnicas y las opciones de accesibilidad.",
         "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
@@ -1278,30 +1278,39 @@
       },
       "de": {
         "theme": "KI- und Barrierefreiheitstechnologien im modernen Gaming",
-        "title": "Fortnite Infinite und Silver Palace: Neue Mechaniken und KI-Unklarheiten",
-        "summary": "Fortnite Infinite, heute vorgestellt, führt einen \"Run\"-Modus und das Tool Stormbreaker ein, wie im offiziellen Trailer gezeigt. Das Spiel verspricht ein erneuertes Battle‑Royale-Erlebnis, aber die genauen Details dieser Mechaniken müssen noch bestätigt werden. Silver Palace wird dagegen als viktorianisches Action‑RPG mit Fokus auf Ermittlungen präsentiert, nach einer positiven Hands‑On-Erfahrung bei der Gamescom; es gibt keine zuverlässigen Informationen, die die Integration von KI-Technologien für Barrierefreiheit erwähnen.",
+        "title": "Fortnite Infinite und Silver Palace: Neue Mechaniken und KI-Unsicherheiten",
+        "summary": "Fortnite Infinite, heute vorgestellt, führt einen \"Run\"-Modus und das Tool Stormbreaker ein, wie im offiziellen Trailer gezeigt. Das Spiel verspricht ein erneuertes Battle‑Royale-Erlebnis, aber die genauen Details dieser Mechaniken müssen noch bestätigt werden. Silver Palace wird hingegen als viktorianisches Action‑RPG mit Fokus auf Ermittlungen präsentiert, nach einer positiven Hands‑On-Erfahrung bei der Gamescom; keine zuverlässigen Informationen erwähnen die Integration von KI-Technologien für Barrierefreiheit.",
         "verdict": "Quellen deuten auf die Neuerungen von Fortnite Infinite und die Ambitionen von Silver Palace hin, aber es gibt keine detaillierte Bestätigung zu Mechaniken oder KI.",
         "tip": "Überprüfen Sie die offiziellen Updates der Publisher für technische Spezifikationen und Barrierefreiheitsoptionen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Konsultieren Sie die Links für den vollständigen Kontext.",
+        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Bitte prüfen Sie die Links für den vollständigen Kontext.",
         "audio_url": "audio/20261206T094445-41b55b65-de.mp3"
       },
       "pt": {
-        "theme": "Tecnologias de IA e acessibilidade no gaming moderno",
+        "theme": "Tecnologias de IA e acessibilidade em jogos modernos",
         "title": "Fortnite Infinite e Silver Palace: novas mecânicas e incertezas de IA",
-        "summary": "Fortnite Infinite, revelado hoje, introduz um modo \"Run\" e a ferramenta Stormbreaker, como mostra o trailer oficial. O jogo promete uma experiência renovada de Battle Royale, mas os detalhes precisos desses mecanismos ainda precisam ser confirmados. Silver Palace, por outro lado, é apresentado como um action‑RPG vitoriano focado em investigações, após uma experiência positiva na Gamescom; nenhuma informação confiável menciona a integração de tecnologias de IA para acessibilidade.",
+        "summary": "Fortnite Infinite, revelado hoje, introduz um modo \"Run\" e a ferramenta Stormbreaker, como mostrado no trailer oficial. O jogo promete uma experiência renovada de Battle Royale, mas os detalhes precisos desses mecanismos ainda precisam ser confirmados. Silver Palace, por outro lado, é apresentado como um action‑RPG vitoriano focado em investigações, após uma experiência positiva na Gamescom; nenhuma informação confiável menciona a integração de tecnologias de IA para acessibilidade.",
         "verdict": "Fontes indicam as novidades do Fortnite Infinite e as ambições do Silver Palace, mas nenhuma confirmação detalhada sobre os mecanismos ou IA está disponível.",
         "tip": "Verifique as atualizações oficiais dos editores para especificações técnicas e opções de acessibilidade.",
         "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
         "audio_url": "audio/20261206T094445-41b55b65-pt.mp3"
       },
       "ar": {
-        "theme": "تكنولوجيات الذكاء الاصطناعي وإمكانية الوصول في الألعاب الحديثة",
+        "theme": "تكنولوجيات الذكاء الاصطناعي وإمكانية الوصول في ألعاب الفيديو الحديثة",
         "title": "فورتنايت إنفينيت وسيلفر بالاس: آليات جديدة وعدم اليقين في الذكاء الاصطناعي",
         "summary": "فورتنايت إنفينيت، الذي تم الكشف عنه اليوم، يقدم وضع \"ركض\" وأداة Stormbreaker، كما يظهر في الفيديو الرسمي. اللعبة تعد بتجربة جديدة للعبة باتل رويال، لكن تفاصيل هذه الآليات الدقيقة لا تزال بحاجة إلى تأكيد. سيلفر بالاس، من ناحية أخرى، يُقدَّم كـ action‑RPG في العصر الفيكتوري يركز على التحقيقات، بعد تجربة إيجابية في Gamescom؛ لا توجد معلومات موثوقة تشير إلى دمج تقنيات الذكاء الاصطناعي في إمكانية الوصول.",
-        "verdict": "المصادر تشير إلى الميزات الجديدة لفورتنايت إنفينيت وطموحات سيلفر بالاس، لكن لا توجد تأكيدات مفصلة حول الآليات أو الذكاء الاصطناعي.",
-        "tip": "تحقق من التحديثات الرسمية للناشرين للحصول على المواصفات التقنية وخيارات إمكانية الوصول.",
-        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "verdict": "المصادر تشير إلى الميزات الجديدة في فورتنايت إنفينيت وطموحات سيلفر بالاس، لكن لا توجد تأكيدات مفصلة حول الآليات أو الذكاء الاصطناعي.",
+        "tip": "تحقق من التحديثات الرسمية للناشرين للمواصفات التقنية وخيارات إمكانية الوصول.",
+        "ai_notice": "المقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261206T094445-41b55b65-ar.mp3"
+      },
+      "zh": {
+        "theme": "现代游戏中的AI与无障碍技术",
+        "title": "Fortnite Infinite 与 Silver Palace：新机制与AI不确定性",
+        "summary": "Fortnite Infinite 今日公布，推出“Run”模式和 Stormbreaker 工具，正如官方预告片所示。游戏承诺提供全新的 Battle Royale 体验，但这些机制的具体细节仍待确认。Silver Palace 则被定位为以调查为核心的维多利亚式动作RPG，在 Gamescom 上获得积极体验；没有可靠信息提及将AI技术用于无障碍功能。",
+        "verdict": "来源显示 Fortnite Infinite 的新功能和 Silver Palace 的野心，但尚无关于机制或AI的详细确认。",
+        "tip": "请查看发行商的官方更新，以获取技术规格和无障碍选项。",
+        "ai_notice": "文章在所列来源的帮助下使用 groq 撰写。请参阅链接获取完整背景。",
+        "audio_url": "audio/20261206T094445-41b55b65-zh.mp3"
       }
     },
     "audio_url": "audio/20261206T094445-41b55b65.mp3"
@@ -1335,7 +1344,63 @@
       }
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261204T185539-b1fd05cf.mp3"
+    "audio_url": "audio/20261204T185539-b1fd05cf.mp3",
+    "translations": {
+      "en": {
+        "theme": "Technology, AI and video games — general backup monitoring",
+        "title": "Technology, AI and video games: insufficient details in sources",
+        "summary": "The retrieved results indicate news related to Technology, AI and video games, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects or modalities of the announcement. Refer to the original article and the concerned organization’s statement before accepting details.",
+        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
+        "tip": "Read the original article and look for an official statement before sharing the information.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261204T185539-b1fd05cf-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
+        "title": "Tecnología, IA y videojuegos: detalles insuficientes en las fuentes",
+        "summary": "Los resultados recuperados indican noticias relacionadas con Tecnología, IA y videojuegos, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización concerniente antes de aceptar detalles.",
+        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
+        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261204T185539-b1fd05cf-es.mp3"
+      },
+      "de": {
+        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
+        "title": "Technologie, KI und Videospiele: Unzureichende Details in den Quellen",
+        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten im Zusammenhang mit Technologie, KI und Videospielen hin, aber die verfügbaren Auszüge wiedergeben hauptsächlich die Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Stellungnahme der betroffenen Organisation, bevor Sie Details akzeptieren.",
+        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
+        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Stellungnahme, bevor Sie die Information teilen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261204T185539-b1fd05cf-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
+        "title": "Tecnologia, IA e videogames: detalhes insuficientes nas fontes",
+        "summary": "Os resultados recuperados indicam notícias relacionadas à Tecnologia, IA e videogames, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização envolvida antes de aceitar detalhes.",
+        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
+        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261204T185539-b1fd05cf-pt.mp3"
+      },
+      "ar": {
+        "theme": "التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
+        "title": "التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو: تفاصيل غير كافية في المصادر",
+        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالتكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو، لكن المقتطفات المتاحة تعيد في الغالب العناوين ولا توفر عناصر كافية لتأكيد النطاق أو الآثار أو أساليب الإعلان. راجع المقال الأصلي وبيان المنظمة المعنية قبل قبول التفاصيل.",
+        "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
+        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
+        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261204T185539-b1fd05cf-ar.mp3"
+      },
+      "zh": {
+        "theme": "技术、人工智能与电子游戏——一般备份监控",
+        "title": "技术、人工智能与电子游戏：来源信息不足",
+        "summary": "检索结果显示与技术、人工智能和电子游戏相关的新闻，但可用摘录主要复现标题，未提供足够信息以确认公告的范围、影响或方式。在接受细节前请参阅原始文章和相关组织的声明。",
+        "verdict": "检索摘录不足以确认细节。",
+        "tip": "阅读原始文章并寻找官方声明后再分享信息。",
+        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261204T185539-b1fd05cf-zh.mp3"
+      }
+    }
   },
   {
     "id": "20261203T194211-5334af89",
@@ -1384,7 +1449,63 @@
       }
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261203T194211-5334af89.mp3"
+    "audio_url": "audio/20261203T194211-5334af89.mp3",
+    "translations": {
+      "en": {
+        "theme": "Technology, AI and video games — general backup watch",
+        "title": "Activision, EA Motive and The Witcher 4: announcements and uncertainties",
+        "summary": "Activision revealed a new studio tasked with developing the next Halo entry, while EA Motive confirmed an Iron Man game slated for 2027, with a first trailer and release date announced. The possible announcement of The Witcher 4 at the 2026 Game Awards remains speculative, with no official confirmation yet published. These developments spark fan interest, but production details remain vague.",
+        "verdict": "The information comes from press releases and IGN France reports, confirming Activision and EA Motive announcements, but the status of The Witcher 4 remains uncertain.",
+        "tip": "Watch official statements from Activision and EA Motive for further details, and wait for the 2026 Game Awards for confirmation of The Witcher 4.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
+        "audio_url": "audio/20261203T194211-5334af89-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
+        "title": "Activision, EA Motive y The Witcher 4: anuncios e incertidumbres",
+        "summary": "Activision reveló un nuevo estudio encargado de desarrollar la próxima entrega de Halo, mientras que EA Motive confirmó un juego Iron Man previsto para 2027, con un primer tráiler y fecha de lanzamiento anunciados. La posible anuncio de The Witcher 4 en los Game Awards 2026 sigue siendo especulativa, sin confirmación oficial publicada aún. Estos desarrollos despiertan el interés de los fans, pero los detalles de producción siguen siendo vagos.",
+        "verdict": "La información proviene de comunicados de prensa y reportajes de IGN France, confirmando los anuncios de Activision y EA Motive, pero la situación de The Witcher 4 permanece incierta.",
+        "tip": "Supervisa los comunicados oficiales de Activision y EA Motive para más detalles, y espera los Game Awards 2026 para la confirmación de The Witcher 4.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para el contexto completo.",
+        "audio_url": "audio/20261203T194211-5334af89-es.mp3"
+      },
+      "de": {
+        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
+        "title": "Activision, EA Motive und The Witcher 4: Ankündigungen und Unsicherheiten",
+        "summary": "Activision enthüllte ein neues Studio, das die nächste Halo-Einheit entwickeln soll, während EA Motive ein Iron Man-Spiel für 2027 bestätigte, mit einem ersten Trailer und einem angekündigten Release-Datum. Die mögliche Ankündigung von The Witcher 4 bei den Game Awards 2026 bleibt spekulativ, ohne offizielle Bestätigung veröffentlicht zu haben. Diese Entwicklungen wecken das Interesse der Fans, aber Produktionsdetails bleiben vage.",
+        "verdict": "Die Informationen stammen aus Pressemitteilungen und IGN France-Berichten, die die Ankündigungen von Activision und EA Motive bestätigen, aber der Status von The Witcher 4 bleibt unsicher.",
+        "tip": "Behalte die offiziellen Mitteilungen von Activision und EA Motive für weitere Details im Auge und warte auf die Game Awards 2026 für die Bestätigung von The Witcher 4.",
+        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Prüfe die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261203T194211-5334af89-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
+        "title": "Activision, EA Motive e The Witcher 4: anúncios e incertezas",
+        "summary": "A Activision revelou um novo estúdio encarregado de desenvolver a próxima entrada da série Halo, enquanto a EA Motive confirmou um jogo Iron Man previsto para 2027, com um primeiro trailer e data de lançamento anunciados. A possível anúncio de The Witcher 4 nos Game Awards 2026 permanece especulativa, sem confirmação oficial publicada ainda. Esses desenvolvimentos despertam o interesse dos fãs, mas os detalhes de produção permanecem vagos.",
+        "verdict": "As informações vêm de comunicados de imprensa e reportagens da IGN France, confirmando os anúncios da Activision e da EA Motive, mas a situação de The Witcher 4 permanece incerta.",
+        "tip": "Acompanhe os comunicados oficiais da Activision e da EA Motive para mais detalhes, e espere pelos Game Awards 2026 para a confirmação de The Witcher 4.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para o contexto completo.",
+        "audio_url": "audio/20261203T194211-5334af89-pt.mp3"
+      },
+      "ar": {
+        "theme": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
+        "title": "أكتيفيسيون، إي إيه موفيت وذا ويشر 4: الإعلانات والشكوك",
+        "summary": "أعلنت أكتيفيسيون عن استوديو جديد مسؤول عن تطوير الإدخال التالي لسلسلة هالو، بينما أكدت إي إيه موفيت لعبة آيرون مان المقررة لعام 2027، مع إعلان أول مقطع دعائي وتاريخ إصدار. يبقى الإعلان المحتمل عن ذا ويشر 4 في جوائز الألعاب 2026 تكهنات، دون تأكيد رسمي منشور بعد. هذه التطورات تثير اهتمام المعجبين، لكن تفاصيل الإنتاج لا تزال غامضة.",
+        "verdict": "المعلومات تأتي من بيانات صحفية وتقارير IGN فرنسا، تؤكد إعلانات أكتيفيسيون وإي إيه موفيت، لكن وضع ذا ويشر 4 لا يزال غير مؤكد.",
+        "tip": "راقب البيانات الرسمية لأكتيفيسيون وإي إيه موفيت لمزيد من التفاصيل، وانتظر جوائز الألعاب 2026 لتأكيد ذا ويشر 4.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261203T194211-5334af89-ar.mp3"
+      },
+      "zh": {
+        "theme": "技术、人工智能与电子游戏——一般备份监控",
+        "title": "Activision、EA Motive 与《猎魔人4》：公告与不确定性",
+        "summary": "Activision公布了一个新工作室，负责开发下一部《光环》系列作品；EA Motive确认了一款计划于2027年推出的《钢铁侠》游戏，并公布了首个预告片和发行日期。关于《猎魔人4》可能在2026年游戏大奖上公布的消息仍属猜测，尚未有官方确认。 这些进展引发粉丝兴趣，但制作细节仍不清晰。",
+        "verdict": "信息来自新闻稿和IGN法国的报道，确认了Activision和EA Motive的公告，但《猎魔人4》的情况仍不确定。",
+        "tip": "关注Activision和EA Motive的官方公告以获取更多细节，并等待2026年游戏大奖以确认《猎魔人4》。",
+        "ai_notice": "文章在 groq 的帮助下根据所列来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261203T194211-5334af89-zh.mp3"
+      }
+    }
   },
   {
     "id": "20261203T111636-8f0423de",
@@ -1421,7 +1542,7 @@
         "title": "A.O.T. 3 / Attack on Titan: Detalles numéricos no confirmados",
         "summary": "Las fuentes consultadas mencionan A.O.T. 3 / Attack on Titan, pero no proporcionan suficientes elementos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
         "verdict": "Los números y características detallados no están establecidos por las fuentes consultadas.",
-        "tip": "Consultar los anuncios y fichas técnicas oficiales antes de confiar en cifras precisas.",
+        "tip": "Consulte los anuncios y fichas técnicas oficiales antes de confiar en cifras precisas.",
         "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
         "audio_url": "audio/20261203T111636-8f0423de-es.mp3"
       },
@@ -1439,7 +1560,7 @@
         "title": "A.O.T. 3 / Attack on Titan: Detalhes numéricos não confirmados",
         "summary": "As fontes consultadas mencionam A.O.T. 3 / Attack on Titan, mas não fornecem elementos suficientes para confirmar as características numéricas avançadas. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nas fichas oficiais.",
         "verdict": "Os números e características detalhadas não são estabelecidos pelas fontes consultadas.",
-        "tip": "Consulte anúncios e fichas técnicas oficiais antes de confiar em números precisos.",
+        "tip": "Consulte os anúncios e fichas técnicas oficiais antes de confiar em números precisos.",
         "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
         "audio_url": "audio/20261203T111636-8f0423de-pt.mp3"
       },
@@ -1449,8 +1570,17 @@
         "summary": "المصادر التي تم استشارتها تشير إلى A.O.T. 3 / Attack on Titan، لكنها لا توفر عناصر كافية لتأكيد الخصائص الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الجداول الرسمية.",
         "verdict": "الأرقام والخصائص المفصلة غير معتمدة من قبل المصادر التي تم استشارتها.",
         "tip": "راجع الإعلانات والجداول التقنية الرسمية قبل الاعتماد على أرقام دقيقة.",
-        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261203T111636-8f0423de-ar.mp3"
+      },
+      "zh": {
+        "theme": "A.O.T. 3 / Attack on Titan — 2026年12月10日发行",
+        "title": "A.O.T. 3 / Attack on Titan：未确认的数字细节",
+        "summary": "所咨询的来源提及A.O.T. 3 / Attack on Titan，但未提供足够信息来确认所提出的高级数字特征。性能、兼容性和技术规格应在官方数据表中核实。",
+        "verdict": "详细数字和特征未被所咨询的来源确立。",
+        "tip": "在依赖精确数字之前，请查阅官方公告和技术规格表。",
+        "ai_notice": "文章使用groq根据所列来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261203T111636-8f0423de-zh.mp3"
       }
     },
     "audio_url": "audio/20261203T111636-8f0423de.mp3"
@@ -1479,10 +1609,10 @@
       "en": {
         "theme": "Call of Duty: Modern Warfare 4 — post-launch follow-up (October 23, 2026)",
         "title": "Call of Duty: Modern Warfare 4: Unconfirmed Numerical Details",
-        "summary": "Sources consulted mention Call of Duty: Modern Warfare 4, but they do not provide enough information to confirm the advanced numerical specifications. Performance, compatibility, and technical specifications should be verified in official documentation.",
+        "summary": "Sources consulted mention Call of Duty: Modern Warfare 4, but they do not provide sufficient information to confirm the advanced numerical specifications. Performance, compatibility, and technical specifications should be verified in official documentation.",
         "verdict": "The detailed figures and specifications are not established by the consulted sources.",
-        "tip": "Check official announcements and technical sheets before relying on precise numbers.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for the full context.",
+        "tip": "Consult official announcements and technical sheets before relying on precise figures.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
         "audio_url": "audio/20261202T194705-e7d671b7-en.mp3"
       },
       "es": {
@@ -1496,11 +1626,11 @@
       },
       "de": {
         "theme": "Call of Duty: Modern Warfare 4 — Nachverfolgung nach dem Launch (23. Oktober 2026)",
-        "title": "Call of Duty: Modern Warfare 4: Nicht bestätigte Zahlenangaben",
+        "title": "Call of Duty: Modern Warfare 4: Nicht bestätigte numerische Details",
         "summary": "Die konsultierten Quellen erwähnen Call of Duty: Modern Warfare 4, liefern jedoch nicht genügend Informationen, um die fortgeschrittenen numerischen Spezifikationen zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in den offiziellen Unterlagen überprüft werden.",
         "verdict": "Die detaillierten Zahlen und Spezifikationen sind von den konsultierten Quellen nicht festgelegt.",
-        "tip": "Überprüfen Sie die offiziellen Ankündigungen und technischen Datenblätter, bevor Sie sich auf genaue Zahlen verlassen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Bitte prüfen Sie die Links für den vollständigen Kontext.",
+        "tip": "Konsultieren Sie offizielle Ankündigungen und technische Datenblätter, bevor Sie sich auf genaue Zahlen verlassen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
         "audio_url": "audio/20261202T194705-e7d671b7-de.mp3"
       },
       "pt": {
@@ -1515,10 +1645,20 @@
       "ar": {
         "theme": "Call of Duty: Modern Warfare 4 — المتابعة بعد الإطلاق (23 أكتوبر 2026)",
         "title": "Call of Duty: Modern Warfare 4: تفاصيل رقمية غير مؤكدة",
-        "summary": "المصادر التي تم استشارةها تشير إلى Call of Duty: Modern Warfare 4، لكنها لا توفر ما يكفي من العناصر لتأكيد المواصفات الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الوثائق الرسمية.",
+        "summary": "المصادر التي تم استشارتها تشير إلى Call of Duty: Modern Warfare 4، لكنها لا توفر عناصر كافية لتأكيد المواصفات الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الوثائق الرسمية.",
         "verdict": "الأرقام والمواصفات المفصلة غير معتمدة من قبل المصادر التي تم استشارتها.",
         "tip": "راجع الإعلانات والملفات التقنية الرسمية قبل الاعتماد على أرقام دقيقة.",
-        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل."
+        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261202T194705-e7d671b7-ar.mp3"
+      },
+      "zh": {
+        "theme": "Call of Duty: Modern Warfare 4 — 上线后跟进（2026年10月23日）",
+        "title": "Call of Duty: Modern Warfare 4：未确认的数值细节",
+        "summary": "所咨询的来源提及 Call of Duty: Modern Warfare 4，但未提供足够信息来确认高级数值规格。性能、兼容性和技术规格应在官方文件中核实。",
+        "verdict": "详细数字和规格未被所咨询的来源确立。",
+        "tip": "在依赖精确数字前，请查阅官方公告和技术规格表。",
+        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261202T194705-e7d671b7-zh.mp3"
       }
     },
     "audio_url": "audio/20261202T194705-e7d671b7.mp3"
