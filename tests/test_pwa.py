@@ -17,7 +17,52 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v14"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v16"', worker)
+
+    def test_homepage_has_real_account_community_and_challenge_actions(self):
+        home = (SITE / "index.html").read_text(encoding="utf-8")
+        account = (SITE / "compte.html").read_text(encoding="utf-8")
+        community = (SITE / "communaute.html").read_text(encoding="utf-8")
+        self.assertIn('href="./compte.html" data-i18n="createAccount"', home)
+        self.assertIn('href="./communaute.html" data-i18n="openCommunity"', home)
+        self.assertIn('href="#challenges" data-i18n="openChallenges"', home)
+        self.assertIn('id="sign-up"', account)
+        self.assertIn('firstScreen:"register"', account)
+        self.assertIn('id="profile-form"', community)
+        self.assertIn('id="club-form"', community)
+        self.assertIn('id="report-form"', community)
+
+
+    def test_account_page_shows_only_the_current_auth_state(self):
+        account = (SITE / "compte.html").read_text(encoding="utf-8")
+        self.assertIn('id="zone-chargement"', account)
+        self.assertIn('id="zone-connexion" class="state-panel" hidden', account)
+        self.assertIn('id="zone-connecte" class="state-panel" hidden', account)
+        self.assertIn('id="zone-erreur" class="state-panel" hidden', account)
+        self.assertIn('firstScreen:"register"', account)
+        self.assertIn('getSafeReturnTarget()', account)
+        self.assertIn('target.origin===location.origin', account)
+
+    def test_required_legal_and_safety_pages_are_linked_and_precached(self):
+        required = ("confidentialite.html", "conditions.html", "regles-communaute.html", "securite.html")
+        home = (SITE / "index.html").read_text(encoding="utf-8")
+        account = (SITE / "compte.html").read_text(encoding="utf-8")
+        community = (SITE / "communaute.html").read_text(encoding="utf-8")
+        worker = (SITE / "sw.js").read_text(encoding="utf-8")
+        for filename in required:
+            self.assertTrue((SITE / filename).is_file(), filename)
+            self.assertIn("./" + filename, home)
+            self.assertIn("./" + filename, account)
+            self.assertIn("./" + filename, community)
+            self.assertIn('"./' + filename + '"', worker)
+        privacy = (SITE / "confidentialite.html").read_text(encoding="utf-8")
+        terms = (SITE / "conditions.html").read_text(encoding="utf-8")
+        rules = (SITE / "regles-communaute.html").read_text(encoding="utf-8")
+        safety = (SITE / "securite.html").read_text(encoding="utf-8")
+        self.assertIn("brouillon de travail", privacy)
+        self.assertIn("ne constitue pas encore un contrat", terms)
+        self.assertIn("harcèlement", rules)
+        self.assertIn("ne sont pas encore implémentés", safety)
 
     def test_manifest_is_valid_and_scoped_to_site(self):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
@@ -166,7 +211,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('accountPage.searchParams.set("returnTo", requestedPath)', guard)
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
         self.assertIn('"./auth-guard.js"', worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v14"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v16"', worker)
 
 if __name__ == "__main__":
     unittest.main()

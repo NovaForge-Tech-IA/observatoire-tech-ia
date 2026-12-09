@@ -219,9 +219,101 @@ html{scroll-behavior:smooth;scroll-padding-top:18px}
 @keyframes zy-orbit-turn{from{transform:rotateX(65deg) rotateZ(-24deg)}to{transform:rotateX(65deg) rotateZ(336deg)}}
 @media(max-width:900px){.featuregrid.zy-home-cards{grid-template-columns:1fr!important}.zy-home-card{min-height:300px!important}.zy-home-card .zy-card-visual{height:96px}}
 @media(prefers-reduced-motion:reduce){.zy-home-card,.zy-cube,.zy-media-core,.zy-prism,.zy-card-visual .zy-orbit{animation:none!important;transition:none!important}.zy-home-card:hover{transform:none!important}}
+
+/* Interface grand public Zyveriq : priorité à la lecture et aux actions simples. */
+:root{color-scheme:light;--bg:#f7f7f8;--panel:#fff;--line:#e7e7e9;--text:#202124;--muted:#6b6d72;--cyan:#242629;--violet:#777;--green:#26734d}
+html,body{background:#f7f7f8;color:#202124}
+.shell{grid-template-columns:220px minmax(0,1fr);background:#f7f7f8}
+aside{background:#fff;border-right:1px solid #e8e8ea;padding:20px 14px}
+.brand-lockup{display:flex;align-items:center;gap:10px;padding:8px 10px 26px}
+.brand-mark{width:30px;height:30px;object-fit:contain}
+.brand-word{font-size:15px;font-weight:750;letter-spacing:.11em;color:#202124}
+.navlabel{font-size:10px;color:#8a8c91;letter-spacing:.1em;padding:8px 12px}
+.nav{display:flex;flex-direction:column;gap:4px}
+.nav a{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:10px;color:#55585e;font-size:13px;font-weight:550}
+.nav a svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.nav a:hover,.nav a.active{background:#f0f1f2;color:#202124;box-shadow:none}
+.nav a.active{font-weight:700}
+.nav a[href="./atelier.html"],.nav a[href="./editeur.html"],.nav a[href="./methode.html"],.nav a[href="./espace.html"],.nav .nav-divider{display:none}
+.sidebottom{display:none}
+main{max-width:1160px;padding:22px clamp(20px,4vw,56px) 70px}
+.topbar{border:0;padding:0 0 15px;margin-bottom:12px}
+.crumb{font-size:12px;color:#777}
+.alpha-badge{display:none!important;font-size:10px!important;background:#eef5ef!important;color:#39734e!important;border:1px solid #dceade!important;border-radius:20px!important;padding:7px 10px!important}
+.live{display:none}
+.hero{display:block;background:transparent;border:0;border-radius:0;box-shadow:none;padding:36px 0 24px;margin:0 0 18px}
+.hero:after{display:none}
+.hero .eyebrow{font-size:11px;letter-spacing:.12em;color:#777}
+.hero h1{font-family:inherit;font-size:clamp(34px,5vw,52px);font-weight:720;letter-spacing:-.055em;line-height:1.08;max-width:760px;margin:12px 0}
+.hero p{font-size:15px;line-height:1.75;color:#65676c;max-width:650px}
+.hero-actions{margin-top:22px;gap:9px}
+.hero-actions .btn{min-height:42px;border-radius:9px;padding:11px 16px;font-size:13px;font-weight:650}
+.hero-actions .btn:nth-child(n+3){display:none}
+.btn{background:#fff;color:#252629;border:1px solid #dedfe2;box-shadow:none;border-radius:9px}
+.btn.primary{background:#202124;color:#fff;border:1px solid #202124}
+.btn:hover{transform:translateY(-1px);box-shadow:0 4px 12px #0000000c}
+.zy-home-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 34px!important}
+.zy-home-card{min-height:0;padding:18px;border:1px solid #e6e6e8;border-radius:14px;background:#fff;box-shadow:none}
+.zy-home-card .zy-card-visual{height:92px;margin:-2px -2px 14px;border-radius:10px;background:#f3f4f5;display:grid;place-items:center}
+.zy-home-card h3{font-family:inherit;font-size:17px;font-weight:680;letter-spacing:-.02em;color:#252629}
+.zy-home-card p{font-size:12px;line-height:1.65;color:#696b70}
+.zy-card-link{display:inline-flex;gap:8px;align-items:center;font-size:12px;font-weight:650;color:#242629!important;text-decoration:none!important;margin-top:8px}
+.sectionhead{margin:28px 0 14px}
+.sectionhead h2{font-family:inherit;font-size:21px;font-weight:700;letter-spacing:-.035em;color:#202124}
+.sectionhead p{font-size:12px;color:#777}
+.article-tools{background:#fff;border:1px solid #e6e6e8;border-radius:12px;padding:10px}
+.article-tools input,.article-tools select{background:#fff;border:1px solid #e1e2e4;color:#252629;border-radius:8px}
+.article{background:#fff;border:1px solid #e6e6e8;border-radius:13px;box-shadow:none}
+.article h3{font-family:inherit;font-size:17px;font-weight:680;color:#202124}
+.article p{color:#62646a;line-height:1.7}
+.article .meta{color:#777}
+.feature,.challenge-card,.challenge-rank{background:#fff;border:1px solid #e6e6e8;border-radius:13px;box-shadow:none}
+.feature h3,.challenge-card h3{font-family:inherit;font-weight:680}
+.feature p,.challenge-card p{color:#666;line-height:1.7}
+.challenge-card button,.challenge-footer button,.challenge-footer .challenge-import-label{background:#f2f3f4;color:#242629;border:1px solid #e0e1e3;border-radius:8px}
+.challenge-rank{background:#f8f8f9}
+.notice{background:#f7f4eb;color:#75633b;border:1px solid #ece4d0;border-radius:10px}
+footer{color:#92949a}
+#quick-search-wrap{display:flex;align-items:center;gap:10px;max-width:570px;margin:20px 0 0;padding:7px 12px;border:1px solid #dedfe2;border-radius:12px;background:#fff;box-shadow:0 2px 8px #00000008}
+#quick-search-wrap svg{width:18px;height:18px;stroke:#777;fill:none;stroke-width:2}
+#quick-search{border:0;outline:0;min-width:0;flex:1;background:transparent;color:#202124;font:inherit;font-size:14px;padding:8px 0}
+#quick-search::placeholder{color:#8b8d92}
+#quick-search-wrap button{border:0;border-radius:8px;background:#202124;color:#fff;padding:9px 13px;font:inherit;font-size:12px;font-weight:650;cursor:pointer}
+@media(max-width:900px){
+ .shell{display:block}
+ aside{position:fixed;z-index:20;top:auto;bottom:0;left:0;right:0;height:auto;padding:7px 8px calc(7px + env(safe-area-inset-bottom));border:0;border-top:1px solid #e6e6e8;background:#fff;box-shadow:0 -4px 18px #0000000a}
+ .brand-lockup,.navlabel{display:none}
+ .nav{display:flex;flex-direction:row;justify-content:space-around;gap:2px;overflow:visible;margin:0}
+ .nav a{display:flex!important;flex:1;flex-direction:column;justify-content:center;gap:4px;padding:7px 3px;border-radius:8px;font-size:10px;white-space:nowrap}
+ .nav a svg{display:block;width:19px;height:19px}
+ .nav a[href="./atelier.html"],.nav a[href="./editeur.html"],.nav a[href="./methode.html"],.nav a[href="./espace.html"],.nav .nav-divider{display:none!important}
+ main{padding:18px 18px calc(100px + env(safe-area-inset-bottom))}
+ .topbar{margin-bottom:4px}
+ .zy-home-cards{grid-template-columns:1fr}
+ .zy-home-card{display:grid;grid-template-columns:86px minmax(0,1fr);column-gap:13px;align-items:start}
+ .zy-home-card .zy-card-visual{grid-row:1/5;width:86px;height:86px;margin:0}
+ .zy-home-card .eyebrow,.zy-home-card h3,.zy-home-card p,.zy-home-card .zy-card-link{grid-column:2}
+ .zy-home-card h3{margin:4px 0}
+ .zy-home-card p{margin:2px 0}
+}
+@media(max-width:560px){
+ .hero{padding:24px 0 18px}
+ .hero h1{font-size:36px}
+ .hero p{font-size:14px}
+ .hero-actions .btn{flex:1 1 auto}
+ .top-actions{gap:7px}
+ .language-label{display:none}
+ #language{max-width:108px}
+ .articlegrid{grid-template-columns:1fr}
+ .sectionhead h2{font-size:19px}
+ #quick-search-wrap{max-width:none}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
 </style>
 <link rel="stylesheet" href="./unslop.css">
  <script type="module" src="./auth-guard.js"></script>
+<style>.zy-legal-links{display:flex;flex-wrap:wrap;gap:12px 18px;padding:18px 0 100px;font-size:12px}.zy-legal-links a{color:inherit;opacity:.78;text-decoration:underline;text-underline-offset:3px}</style>
 </head>
 <body>
 <div class="shell">
@@ -238,12 +330,19 @@ html{scroll-behavior:smooth;scroll-padding-top:18px}
 <a href="./editeur.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 16.5-.8 4.3 4.3-.8L20 7.5 16.5 4z"/><path d="m14.8 5.7 3.5 3.5"/></svg><span data-i18n="editorNav">Éditeur visuel</span></a>
 <a href="./methode.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 1 4 17.5z"/><path d="M4 5.5v12M8 7h8M8 11h8"/></svg><span data-i18n="methodology">Méthode</span></a>
 <a href="./espace.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="9" cy="6" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="11" cy="18" r="2"/></svg><span data-i18n="controlNav">Pilotage</span></a>
+<a href="./compte.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 21c.7-4 3-6 7-6s6.3 2 7 6"/></svg><span data-i18n="accountNav">Mon compte</span></a>
+<a href="./communaute.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M2.5 20c.5-3.5 2.7-5.5 6.5-5.5s6 2 6.5 5.5M15 15c3.5-.5 5.7 1.2 6.5 4"/></svg><span data-i18n="communityNav">Communauté</span></a>
 </nav>
 <div class="sidebottom"><b data-i18n="independent">Média indépendant</b><p data-i18n="sideDescription">Des publications consacrées à la technologie, à l’intelligence artificielle et au jeu vidéo.</p></div>
 </aside>
 <main id="accueil">
-<div class="topbar"><div class="crumb" data-i18n="crumb">Zyveriq / MÉDIA PUBLIC</div><div class="top-actions"><span class="alpha-badge" title="Site public — les fonctions nécessitant un compte ne sont pas encore proposées">SITE PUBLIC · MÉDIAS EN LIGNE</span><button class="btn install-app" id="install-app" type="button" data-i18n="installApp" hidden>Installer l’application</button><label class="language-label" for="language" data-i18n="languageLabel">Langue</label><select id="language" aria-label="Language"><option value="fr">Français</option><option value="en">English</option><option value="es">Español</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ar">العربية</option><option value="zh">中文</option></select><div class="live"><span class="dot"></span><span data-i18n="live">PUBLICATIONS AUTOMATISÉES</span></div></div></div>
-<section class="hero"><div><div class="eyebrow" data-i18n="eyebrow">TECHNOLOGIE · IA · JEUX VIDÉO</div><h1 data-i18n="heroTitle">Comprendre ce qui change.<br>Distinguer l’essentiel.</h1><p data-i18n="heroDescription">Un média indépendant qui suit l’actualité technologique, l’intelligence artificielle, le gaming, le matériel et la cybersécurité. Les publications présentent leurs sources afin de permettre aux lecteurs de vérifier les informations.</p></div><div class="hero-actions"><a class="btn primary" href="#publications" data-i18n="readNews">Lire les actualités →</a><a class="btn" href="#documentaires" data-i18n="watchDocs">Voir les documentaires</a></div></section>
+<div class="topbar"><div class="crumb">Bienvenue sur Zyveriq</div><div class="top-actions"><span class="alpha-badge" title="Site public — les fonctions nécessitant un compte ne sont pas encore proposées">SITE PUBLIC · MÉDIAS EN LIGNE</span><button class="btn install-app" id="install-app" type="button" data-i18n="installApp" hidden>Installer l’application</button><label class="language-label" for="language" data-i18n="languageLabel">Langue</label><select id="language" aria-label="Language"><option value="fr">Français</option><option value="en">English</option><option value="es">Español</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ar">العربية</option><option value="zh">中文</option></select><div class="live"><span class="dot"></span><span data-i18n="live">PUBLICATIONS AUTOMATISÉES</span></div></div></div>
+<section class="hero"><div><div class="eyebrow" data-i18n="eyebrow">TECHNOLOGIE · IA · JEUX VIDÉO</div><h1 data-i18n="heroTitle">Comprendre ce qui change.<br>Distinguer l’essentiel.</h1><p data-i18n="heroDescription">Un média indépendant qui suit l’actualité technologique, l’intelligence artificielle, le gaming, le matériel et la cybersécurité. Les publications présentent leurs sources afin de permettre aux lecteurs de vérifier les informations.</p><form id="quick-search-wrap" role="search" aria-label="Recherche rapide"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="quick-search" type="search" placeholder="Rechercher un sujet, une actualité, une vidéo…" autocomplete="off"><button type="submit">Rechercher</button></form></div><div class="hero-actions" aria-label="Actions principales">
+<a class="btn primary" href="#publications">Explorer les actualités →</a>
+<a class="btn" href="./compte.html" data-i18n="createAccount">Créer mon compte</a>
+<a class="btn" href="./communaute.html" data-i18n="openCommunity">Découvrir la communauté</a>
+<a class="btn" href="#challenges" data-i18n="openChallenges">Faire un défi</a>
+</div></section>
 <section class="featuregrid zy-home-cards" aria-label="Découvrir Zyveriq">
 <article class="feature zy-home-card zy-card-news">
   <div class="zy-card-visual" aria-hidden="true"><span class="zy-orbit"></span><span class="zy-cube"><i></i><b></b><em></em></span></div>
@@ -313,6 +412,7 @@ html{scroll-behavior:smooth;scroll-padding-top:18px}
 </section>
 <div class="notice" data-i18n="notice">⚠️ Certains textes et narrations sont préparés avec l’aide de l’intelligence artificielle. Ils peuvent contenir des erreurs : les sources originales restent la référence. Les fonctions non publiées ne sont pas présentées ici comme des services disponibles.</div>
 <footer data-i18n="footer">Zyveriq · MÉDIA INDÉPENDANT SUR LA TECH, L’IA ET LE JEU VIDÉO</footer>
+<nav class="zy-legal-links" aria-label="Informations et sécurité"><a href="./confidentialite.html">Confidentialité</a><a href="./conditions.html">Conditions d’utilisation</a><a href="./regles-communaute.html">Règles de la communauté</a><a href="./securite.html">Sécurité</a></nav>
 </main></div>
 <script>
 (async()=>{try{const r=await fetch("./documentaire-test.json",{cache:"no-store"});if(!r.ok)throw new Error("manifest");const m=await r.json();const v=document.getElementById("latest-video");v.src="./video/"+encodeURIComponent(m.video_file);const a=document.getElementById("latest-audio");if(a&&m.audio_file)a.src="./audio/"+encodeURIComponent(m.audio_file);document.getElementById("video-title").textContent=m.title||"Documentaire récent";document.getElementById("video-expiry").textContent="Conservation prévue jusqu’au "+new Date(m.expires_at).toLocaleDateString("fr-FR")+". Les anciennes éditions restent dans les archives lorsqu’elles sont encore dans leur période de conservation.";}catch(e){document.getElementById("video-title").textContent="Aucune vidéo publiée pour le moment.";document.getElementById("video-expiry").textContent="Réessaie plus tard ou consulte la page documentaire.";}})();
@@ -334,11 +434,11 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
  const translations = {
   fr: {
    pageTitle:"Zyveriq — Tech, IA & Gaming",pageDescription:"Actualités publiques sur la technologie, l’intelligence artificielle et les jeux vidéo, avec articles et documentaires sourcés.",crumb:"Zyveriq / MÉDIA PUBLIC", languageLabel:"Langue", live:"PUBLICATIONS AUTOMATISÉES",
-   navLabel:"LE MÉDIA",home:"Accueil",news:"Actualités",docs:"Documentaires",challengesNav:"Défis",methodology:"Méthode",atelierNav:"Atelier",controlNav:"Pilotage",editorNav:"Éditeur visuel",independent:"Média indépendant",
+   navLabel:"LE MÉDIA",accountNav:"Mon compte",communityNav:"Communauté",home:"Accueil",news:"Actualités",docs:"Documentaires",challengesNav:"Défis",methodology:"Méthode",atelierNav:"Atelier",controlNav:"Pilotage",editorNav:"Éditeur visuel",independent:"Média indépendant",
    sideDescription:"Des publications consacrées à la technologie, à l’intelligence artificielle et au jeu vidéo.",
    eyebrow:"TECHNOLOGIE · IA · JEUX VIDÉO",heroTitle:"Comprendre ce qui change.<br>Distinguer l’essentiel.",
    heroDescription:"Un média indépendant qui suit l’actualité technologique, l’intelligence artificielle, le gaming, le matériel et la cybersécurité. Les publications présentent leurs sources afin de permettre aux lecteurs de vérifier les informations.",
-   readNews:"Lire les actualités →",watchDocs:"Voir les documentaires",sourceTitle:"Des informations accompagnées de leurs sources",
+   createAccount:"Créer mon compte →",openCommunity:"Ouvrir la communauté",openChallenges:"Faire un défi",readNews:"Lire les actualités →",watchDocs:"Voir les documentaires",sourceTitle:"Des informations accompagnées de leurs sources",
    sourceDescription:"Les articles sont préparés à partir de sources publiques. Les éléments incertains doivent être considérés avec prudence et vérifiés auprès des publications originales.",
    audioVideo:"AUDIO ET VIDÉO",formatsTitle:"Des formats pour approfondir",
    formatsDescription:"Certains dossiers sont proposés en narration audio et en documentaire vidéo. Les fichiers publiés sont conservés pendant leur période d’archivage indiquée.",
@@ -349,11 +449,11 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
   },
   en: {
    pageTitle:"Zyveriq — Tech, AI & Gaming",pageDescription:"Public technology, artificial intelligence and gaming news, with sourced articles and documentaries.",crumb:"Zyveriq / PUBLIC MEDIA", languageLabel:"Language", live:"AUTOMATED PUBLICATIONS",
-   navLabel:"THE MEDIA",home:"Home",news:"News",docs:"Documentaries",challengesNav:"Challenges",methodology:"Our method",atelierNav:"Workshop",controlNav:"Control centre",editorNav:"Visual editor",independent:"Independent media",
+   navLabel:"THE MEDIA",accountNav:"Account",communityNav:"Community",home:"Home",news:"News",docs:"Documentaries",challengesNav:"Challenges",methodology:"Our method",atelierNav:"Workshop",controlNav:"Control centre",editorNav:"Visual editor",independent:"Independent media",
    sideDescription:"Publications covering technology, artificial intelligence and video games.",
    eyebrow:"TECHNOLOGY · AI · GAMING",heroTitle:"Understand what is changing.<br>Focus on what matters.",
    heroDescription:"An independent publication covering technology, artificial intelligence, gaming, hardware and cybersecurity. Articles include sources so readers can verify the information.",
-   readNews:"Read the news →",watchDocs:"Watch documentaries",sourceTitle:"Information supported by its sources",
+   createAccount:"Create my account →",openCommunity:"Open community",openChallenges:"Try a challenge",readNews:"Read the news →",watchDocs:"Watch documentaries",sourceTitle:"Information supported by its sources",
    sourceDescription:"Articles are prepared from public sources. Uncertain claims should be treated cautiously and checked against the original publications.",
    audioVideo:"AUDIO AND VIDEO",formatsTitle:"More ways to explore a topic",
    formatsDescription:"Some reports are available as audio narration and video documentaries. Published files are retained for the stated archive period.",
@@ -363,20 +463,20 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    footer:"Zyveriq · INDEPENDENT TECH, AI AND GAMING MEDIA",installApp:"Install app"
   },
   es: {
-   pageTitle:"Zyveriq — Tecnología, IA & Gaming",pageDescription:"Noticias públicas sobre tecnología, inteligencia artificial y videojuegos, con artículos y documentales con fuentes.",crumb:"Zyveriq / MEDIO PÚBLICO",languageLabel:"Idioma",live:"PUBLICACIONES AUTOMÁTICAS",navLabel:"EL MEDIO",home:"Inicio",news:"Noticias",docs:"Documentales",challengesNav:"Retos",methodology:"Método",atelierNav:"Taller",controlNav:"Panel de control",editorNav:"Editor visual",independent:"Medio independiente",
+   pageTitle:"Zyveriq — Tecnología, IA & Gaming",pageDescription:"Noticias públicas sobre tecnología, inteligencia artificial y videojuegos, con artículos y documentales con fuentes.",crumb:"Zyveriq / MEDIO PÚBLICO",languageLabel:"Idioma",live:"PUBLICACIONES AUTOMÁTICAS",navLabel:"EL MEDIO",accountNav:"Mi cuenta",communityNav:"Comunidad",home:"Inicio",news:"Noticias",docs:"Documentales",challengesNav:"Retos",methodology:"Método",atelierNav:"Taller",controlNav:"Panel de control",editorNav:"Editor visual",independent:"Medio independiente",
    sideDescription:"Publicaciones sobre tecnología, inteligencia artificial y videojuegos.",eyebrow:"TECNOLOGÍA · IA · VIDEOJUEGOS",
    heroTitle:"Comprender lo que cambia.<br>Distinguir lo esencial.",heroDescription:"Un medio independiente sobre tecnología, inteligencia artificial, videojuegos, hardware y ciberseguridad. Los artículos incluyen fuentes para que los lectores puedan verificar la información.",
-   readNews:"Leer las noticias →",watchDocs:"Ver documentales",sourceTitle:"Información acompañada de sus fuentes",sourceDescription:"Los artículos se preparan a partir de fuentes públicas. Las afirmaciones inciertas deben comprobarse en las publicaciones originales.",
+   createAccount:"Crear mi cuenta →",openCommunity:"Abrir la comunidad",openChallenges:"Hacer un reto",readNews:"Leer las noticias →",watchDocs:"Ver documentales",sourceTitle:"Información acompañada de sus fuentes",sourceDescription:"Los artículos se preparan a partir de fuentes públicas. Las afirmaciones inciertas deben comprobarse en las publicaciones originales.",
    audioVideo:"AUDIO Y VÍDEO",formatsTitle:"Formatos para profundizar",formatsDescription:"Algunos informes están disponibles como narración de audio y documentales en vídeo.",
    latestNews:"Últimas noticias",publishedArticles:"Artículos publicados por Zyveriq.",searchLabel:"Buscar",filterLabel:"Categoría",filterAll:"Todas",filterTech:"Tecnología",filterAi:"Inteligencia artificial",filterGaming:"Videojuegos",filterSecurity:"Ciberseguridad",noResults:"Ningún artículo coincide con esta búsqueda.",documentaries:"Documentales",availableEditions:"Ediciones de audio y vídeo disponibles.",latestEdition:"ÚLTIMA EDICIÓN",
    notice:"⚠️ Algunos textos y narraciones se preparan con ayuda de IA y pueden contener errores. Las fuentes originales siguen siendo la referencia.",
    footer:"Zyveriq · MEDIO INDEPENDIENTE DE TECNOLOGÍA, IA Y VIDEOJUEGOS",installApp:"Instalar la aplicación"
   },
   de: {
-   pageTitle:"Zyveriq — Tech, KI & Gaming",pageDescription:"Öffentliche Nachrichten über Technik, künstliche Intelligenz und Gaming mit belegten Artikeln und Dokumentationen.",crumb:"Zyveriq / ÖFFENTLICHES MEDIUM",languageLabel:"Sprache",live:"AUTOMATISCHE VERÖFFENTLICHUNGEN",navLabel:"DAS MEDIUM",home:"Startseite",news:"Nachrichten",docs:"Dokumentationen",challengesNav:"Herausforderungen",methodology:"Methode",atelierNav:"Werkstatt",controlNav:"Kontrollzentrum",editorNav:"Visueller Editor",independent:"Unabhängiges Medium",
+   pageTitle:"Zyveriq — Tech, KI & Gaming",pageDescription:"Öffentliche Nachrichten über Technik, künstliche Intelligenz und Gaming mit belegten Artikeln und Dokumentationen.",crumb:"Zyveriq / ÖFFENTLICHES MEDIUM",languageLabel:"Sprache",live:"AUTOMATISCHE VERÖFFENTLICHUNGEN",navLabel:"DAS MEDIUM",accountNav:"Mein Konto",communityNav:"Community",home:"Startseite",news:"Nachrichten",docs:"Dokumentationen",challengesNav:"Herausforderungen",methodology:"Methode",atelierNav:"Werkstatt",controlNav:"Kontrollzentrum",editorNav:"Visueller Editor",independent:"Unabhängiges Medium",
    sideDescription:"Beiträge über Technologie, künstliche Intelligenz und Videospiele.",eyebrow:"TECHNOLOGIE · KI · GAMING",
    heroTitle:"Verstehen, was sich verändert.<br>Das Wesentliche erkennen.",heroDescription:"Ein unabhängiges Medium zu Technologie, künstlicher Intelligenz, Gaming, Hardware und Cybersicherheit. Beiträge enthalten Quellen, damit Leser die Informationen überprüfen können.",
-   readNews:"Nachrichten lesen →",watchDocs:"Dokumentationen ansehen",sourceTitle:"Informationen mit Quellen",sourceDescription:"Artikel werden anhand öffentlicher Quellen erstellt. Unsichere Aussagen sollten anhand der Originalveröffentlichungen überprüft werden.",
+   createAccount:"Konto erstellen →",openCommunity:"Community öffnen",openChallenges:"Eine Aufgabe starten",readNews:"Nachrichten lesen →",watchDocs:"Dokumentationen ansehen",sourceTitle:"Informationen mit Quellen",sourceDescription:"Artikel werden anhand öffentlicher Quellen erstellt. Unsichere Aussagen sollten anhand der Originalveröffentlichungen überprüft werden.",
    audioVideo:"AUDIO UND VIDEO",formatsTitle:"Formate für vertiefende Einblicke",formatsDescription:"Einige Beiträge sind als Audiobeitrag und Videodokumentation verfügbar.",
    latestNews:"Neueste Nachrichten",publishedArticles:"Von Zyveriq veröffentlichte Artikel.",searchLabel:"Suchen",filterLabel:"Kategorie",filterAll:"Alle",filterTech:"Technologie",filterAi:"Künstliche Intelligenz",filterGaming:"Gaming",filterSecurity:"Cybersicherheit",noResults:"Keine Artikel entsprechen dieser Suche.",documentaries:"Dokumentationen",availableEditions:"Verfügbare Audio- und Videoausgaben.",latestEdition:"NEUESTE AUSGABE",
    notice:"⚠️ Einige Texte und Erzählungen werden mit KI erstellt und können Fehler enthalten. Maßgeblich bleiben die Originalquellen.",
@@ -386,7 +486,7 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    pageTitle:"Zyveriq — Tech, IA & Gaming",pageDescription:"Notícias públicas sobre tecnologia, inteligência artificial e jogos, com artigos e documentários com fontes.",crumb:"Zyveriq / MÍDIA PÚBLICA",languageLabel:"Idioma",live:"PUBLICAÇÕES AUTOMÁTICAS",navLabel:"A MÍDIA",home:"Início",news:"Notícias",docs:"Documentários",challengesNav:"Desafios",methodology:"Método",atelierNav:"Oficina",controlNav:"Painel de controlo",editorNav:"Editor visual",independent:"Mídia independente",
    sideDescription:"Publicações sobre tecnologia, inteligência artificial e jogos.",eyebrow:"TECNOLOGIA · IA · JOGOS",
    heroTitle:"Entenda o que está mudando.<br>Veja o que realmente importa.",heroDescription:"Uma publicação independente sobre tecnologia, inteligência artificial, jogos, hardware e cibersegurança. Os artigos apresentam fontes para que os leitores possam verificar as informações.",
-   readNews:"Ler notícias →",watchDocs:"Ver documentários",sourceTitle:"Informações acompanhadas de fontes",sourceDescription:"Os artigos são preparados a partir de fontes públicas. Afirmações incertas devem ser verificadas nas publicações originais.",
+   createAccount:"Criar minha conta →",openCommunity:"Abrir comunidade",openChallenges:"Fazer um desafio",readNews:"Ler notícias →",watchDocs:"Ver documentários",sourceTitle:"Informações acompanhadas de fontes",sourceDescription:"Os artigos são preparados a partir de fontes públicas. Afirmações incertas devem ser verificadas nas publicações originais.",
    audioVideo:"ÁUDIO E VÍDEO",formatsTitle:"Formatos para aprofundar",formatsDescription:"Alguns relatórios estão disponíveis em narração de áudio e documentários em vídeo.",
    latestNews:"Últimas notícias",publishedArticles:"Artigos publicados pela Zyveriq.",searchLabel:"Pesquisar",filterLabel:"Categoria",filterAll:"Todas",filterTech:"Tecnologia",filterAi:"Inteligência artificial",filterGaming:"Jogos",filterSecurity:"Cibersegurança",noResults:"Nenhum artigo corresponde a esta pesquisa.",documentaries:"Documentários",availableEditions:"Edições de áudio e vídeo disponíveis.",latestEdition:"EDIÇÃO MAIS RECENTE",
    notice:"⚠️ Alguns textos e narrações são preparados com ajuda de IA e podem conter erros. As fontes originais continuam sendo a referência.",
@@ -396,17 +496,17 @@ input.addEventListener("input",window.nexoraApplyArticleFilters);select.addEvent
    pageTitle:"Zyveriq — التقنية والذكاء الاصطناعي والألعاب",pageDescription:"أخبار عامة عن التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو مع مقالات وأفلام وثائقية موثقة.",crumb:"Zyveriq / الإعلام العام",languageLabel:"اللغة",live:"منشورات آلية",navLabel:"الإعلام",home:"الرئيسية",news:"الأخبار",docs:"أفلام وثائقية",challengesNav:"التحديات",methodology:"المنهجية",atelierNav:"ورشة الإنشاء",controlNav:"لوحة التحكم",editorNav:"المحرر المرئي",independent:"إعلام مستقل",
    sideDescription:"منشورات حول التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو.",eyebrow:"التكنولوجيا · الذكاء الاصطناعي · الألعاب",
    heroTitle:"افهم ما يتغير.<br>وركّز على الأهم.",heroDescription:"منصة إعلامية مستقلة تتابع التكنولوجيا والذكاء الاصطناعي والألعاب والأجهزة والأمن السيبراني. تتضمن المقالات مصادر للتحقق من المعلومات.",
-   readNews:"اقرأ الأخبار ←",watchDocs:"شاهد الأفلام الوثائقية",sourceTitle:"معلومات مدعومة بمصادرها",sourceDescription:"تُعد المقالات بالاعتماد على مصادر عامة. ينبغي التحقق من الادعاءات غير المؤكدة بالرجوع إلى المنشورات الأصلية.",
+   createAccount:"أنشئ حسابي ←",openCommunity:"افتح المجتمع",openChallenges:"ابدأ تحديًا",readNews:"اقرأ الأخبار ←",watchDocs:"شاهد الأفلام الوثائقية",sourceTitle:"معلومات مدعومة بمصادرها",sourceDescription:"تُعد المقالات بالاعتماد على مصادر عامة. ينبغي التحقق من الادعاءات غير المؤكدة بالرجوع إلى المنشورات الأصلية.",
    audioVideo:"الصوت والفيديو",formatsTitle:"طرق متعددة للتعمق",formatsDescription:"تتوفر بعض التقارير بصيغة تعليق صوتي وأفلام وثائقية مصورة.",
    latestNews:"آخر الأخبار",publishedArticles:"مقالات Zyveriq المنشورة.",searchLabel:"بحث",filterLabel:"الفئة",filterAll:"الكل",filterTech:"التكنولوجيا",filterAi:"الذكاء الاصطناعي",filterGaming:"الألعاب",filterSecurity:"الأمن السيبراني",noResults:"لا توجد مقالات تطابق هذا البحث.",documentaries:"أفلام وثائقية",availableEditions:"إصدارات صوتية ومرئية متاحة.",latestEdition:"أحدث إصدار",
    notice:"⚠️ تُعد بعض النصوص والتعليقات الصوتية بمساعدة الذكاء الاصطناعي وقد تتضمن أخطاء. تظل المصادر الأصلية هي المرجع.",
    footer:"Zyveriq · إعلام مستقل للتكنولوجيا والذكاء الاصطناعي والألعاب",installApp:"تثبيت التطبيق"
   },
   zh: {
-   pageTitle:"Zyveriq — 科技、人工智能与游戏",pageDescription:"提供科技、人工智能和电子游戏公共新闻，以及附有来源的文章和纪录片。",crumb:"Zyveriq / 公共媒体",languageLabel:"语言",live:"自动发布",navLabel:"媒体",home:"首页",news:"新闻",docs:"纪录片",challengesNav:"挑战",methodology:"编辑方法",atelierNav:"创作工坊",controlNav:"控制中心",editorNav:"可视化编辑器",independent:"独立媒体",
+   pageTitle:"Zyveriq — 科技、人工智能与游戏",pageDescription:"提供科技、人工智能和电子游戏公共新闻，以及附有来源的文章和纪录片。",crumb:"Zyveriq / 公共媒体",languageLabel:"语言",live:"自动发布",navLabel:"媒体",accountNav:"我的账户",communityNav:"社区",home:"首页",news:"新闻",docs:"纪录片",challengesNav:"挑战",methodology:"编辑方法",atelierNav:"创作工坊",controlNav:"控制中心",editorNav:"可视化编辑器",independent:"独立媒体",
    sideDescription:"关注科技、人工智能和电子游戏的出版内容。",eyebrow:"科技 · 人工智能 · 游戏",
    heroTitle:"理解正在发生的变化。<br>关注真正重要的内容。",heroDescription:"独立关注科技、人工智能、游戏、硬件和网络安全的媒体。文章提供来源，方便读者核实信息。",
-   readNews:"阅读新闻 →",watchDocs:"观看纪录片",sourceTitle:"提供来源的信息",sourceDescription:"文章依据公开来源编写。不确定的信息应谨慎看待，并通过原始出版物核实。",
+   createAccount:"创建账户 →",openCommunity:"打开社区",openChallenges:"参加挑战",readNews:"阅读新闻 →",watchDocs:"观看纪录片",sourceTitle:"提供来源的信息",sourceDescription:"文章依据公开来源编写。不确定的信息应谨慎看待，并通过原始出版物核实。",
    audioVideo:"音频与视频",formatsTitle:"深入了解的更多形式",formatsDescription:"部分专题提供音频讲述和视频纪录片。",
    latestNews:"最新新闻",publishedArticles:"Zyveriq 发布的文章。",searchLabel:"搜索",filterLabel:"类别",filterAll:"全部",filterTech:"科技",filterAi:"人工智能",filterGaming:"游戏",filterSecurity:"网络安全",noResults:"没有符合此搜索的文章。",documentaries:"纪录片",availableEditions:"可观看的音频和视频版本。",latestEdition:"最新版本",
    notice:"⚠️ 部分文本和旁白由人工智能辅助制作，可能存在错误。原始来源仍是核实依据。",
@@ -656,6 +756,7 @@ if(!localE2E){
  }
  async function load(){
   button.disabled=true;themeSelect.disabled=true;status.textContent=language().loading;
+  if(localE2E){status.textContent="Catalogue public non appelé pendant le test local.";button.disabled=false;themeSelect.disabled=false;return;}
   try{
    const response=await fetch(endpoint,{headers:{Accept:"application/json",...(accessToken?{Authorization:"Bearer "+accessToken}:{})},cache:"no-store",signal:AbortSignal.timeout(8000)});
    if(!response.ok)throw new Error("HTTP "+response.status);
@@ -734,4 +835,7 @@ if(!localE2E){
 })();
 </script>
 
+<script>
+(()=>{const form=document.getElementById("quick-search-wrap"),input=document.getElementById("quick-search"),target=document.getElementById("article-search");if(!form||!input||!target)return;form.addEventListener("submit",event=>{event.preventDefault();target.value=input.value.trim();target.dispatchEvent(new Event("input",{bubbles:true}));document.getElementById("publications")?.scrollIntoView({behavior:"smooth"});target.focus({preventScroll:true});});input.addEventListener("input",()=>{if(!input.value){target.value="";target.dispatchEvent(new Event("input",{bubbles:true}));}});})();
+</script>
 </body></html>
