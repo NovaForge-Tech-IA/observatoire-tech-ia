@@ -17,7 +17,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v16"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v17"', worker)
 
     def test_homepage_has_real_account_community_and_challenge_actions(self):
         home = (SITE / "index.html").read_text(encoding="utf-8")
@@ -63,6 +63,22 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("ne constitue pas encore un contrat", terms)
         self.assertIn("harcèlement", rules)
         self.assertIn("ne sont pas encore implémentés", safety)
+
+    def test_member_blocking_is_persistent_private_and_authenticated(self):
+        migration = (ROOT / "worker" / "migrations" / "0004_user_blocks.sql").read_text(encoding="utf-8")
+        worker = (ROOT / "worker" / "src" / "community.js").read_text(encoding="utf-8")
+        page = (SITE / "communaute.html").read_text(encoding="utf-8")
+        service_worker = (SITE / "sw.js").read_text(encoding="utf-8")
+        self.assertIn("CREATE TABLE IF NOT EXISTS user_blocks", migration)
+        self.assertIn("PRIMARY KEY (blocker_user_id, blocked_user_id)", migration)
+        self.assertIn("CHECK (blocker_user_id <> blocked_user_id)", migration)
+        self.assertIn('"/v1/blocks"', worker)
+        self.assertIn("member_blocks", worker)
+        self.assertIn("user_blocks b WHERE", worker)
+        self.assertIn('id="block-form"', page)
+        self.assertIn('id="block-list"', page)
+        self.assertIn('"/v1/blocks"', page)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v17"', service_worker)
 
     def test_manifest_is_valid_and_scoped_to_site(self):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
@@ -211,7 +227,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('accountPage.searchParams.set("returnTo", requestedPath)', guard)
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
         self.assertIn('"./auth-guard.js"', worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v16"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v17"', worker)
 
 if __name__ == "__main__":
     unittest.main()
