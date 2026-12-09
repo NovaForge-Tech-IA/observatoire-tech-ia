@@ -1,14 +1,79 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Projet de notice de confidentialité Zyveriq : données, finalités et droits."><meta name="theme-color" content="#f5f3ee"><link rel="stylesheet" href="./zyveriq.css"><title>Confidentialité — Zyveriq</title>
-<style>body{margin:0;background:#f5f3ee;color:#202b25;font-family:system-ui,sans-serif}.legal{max-width:850px;margin:auto;padding:28px 18px 110px}.panel{background:#fffefa;border:1px solid #deded4;border-radius:16px;padding:clamp(20px,4vw,36px)}h1{font-size:clamp(30px,5vw,44px)}h2{margin-top:28px;font-size:19px}.muted{color:#66736a;line-height:1.7}.notice{padding:14px;border:1px solid #a56d29;background:#fff3dd;border-radius:12px;line-height:1.6}a{color:#365d9b}</style></head>
-<body><main class="legal"><p><a href="./index.html">← Retour à Zyveriq</a></p><section class="panel"><p class="muted">DOCUMENT DE PRÉPARATION · VERSION 0.1 · 9 DÉCEMBRE 2026</p><h1>Confidentialité</h1>
-<p class="notice"><strong>Important :</strong> cette notice est un brouillon de travail, pas une politique juridique prête à publier. L’identité et les coordonnées du responsable, les durées exactes de conservation, les bases légales et les contrats des prestataires doivent être vérifiés et complétés par l’adulte ou l’entité responsable avant toute ouverture publique ou publicité.</p>
-<h2>1. Responsable du traitement</h2><p>Le responsable légal du service et ses coordonnées de contact ne sont pas encore renseignés. Cette section doit être complétée avant le lancement public. Ne publie pas d’adresse personnelle d’un mineur.</p>
-<h2>2. Données susceptibles d’être traitées</h2><p>Selon les fonctions effectivement activées, Zyveriq peut traiter les informations de connexion gérées par Logto, un pseudonyme, les données de profil, les clubs rejoints, les participations aux défis, les points associés, ainsi que les signalements envoyés à la modération. Les formulaires d’avis publics peuvent également recevoir un pseudonyme, une note et un commentaire.</p>
-<h2>3. Finalités</h2><p>Ces données servent à sécuriser les comptes, fournir les fonctions communautaires, enregistrer les participations, afficher les classements, traiter les signalements et protéger le service contre les abus. Les fonctions non encore disponibles ne doivent pas être présentées comme collectant déjà des données.</p>
-<h2>4. Prestataires et hébergement</h2><p>Les composants actuellement identifiés comprennent GitHub Pages pour le site, Cloudflare Workers et D1 pour certaines fonctions API et données, et Logto pour l’authentification. Les lieux d’hébergement, sous-traitants, transferts éventuels et clauses contractuelles doivent être confirmés dans les paramètres et contrats de chaque service avant lancement.</p>
-<h2>5. Conservation et sécurité</h2><p>Les durées exactes de conservation par catégorie de données doivent être fixées et documentées avant lancement. L’accès aux fonctions sensibles doit être limité, les secrets ne doivent jamais être exposés dans le navigateur, et les signalements doivent être accessibles uniquement aux personnes autorisées.</p>
-<h2>6. Droits des personnes</h2><p>Les personnes concernées doivent pouvoir demander l’accès, la rectification ou l’effacement de leurs données, ainsi qu’exercer les autres droits prévus par la loi applicable. Une adresse de contact et une procédure de traitement de ces demandes doivent être ajoutées avant lancement.</p>
-<h2>7. Mineurs</h2><p>Le service doit définir une règle d’âge adaptée aux pays ciblés et au fonctionnement réel de ses fonctions. Avant d’accueillir des mineurs, les modalités d’information, d’autorisation parentale lorsque nécessaire, de sécurité et de traitement des demandes doivent être validées par un responsable légal compétent.</p>
-<h2>8. Modifications</h2><p>La version, la date d’entrée en vigueur et l’historique des modifications devront être indiqués dans la version finale.</p>
-<p class="muted">Cette page ne remplace pas un examen juridique et ne doit pas être utilisée comme preuve de conformité RGPD tant que les champs et pratiques n’ont pas été vérifiés.</p></section></main><script src="./navigation.js" defer></script></body></html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Projet de notice de confidentialité Zyveriq, présenté en 40 points.">
+<meta name="theme-color" content="#f5f3ee">
+<link rel="stylesheet" href="./zyveriq.css">
+<title>Confidentialité — Zyveriq</title>
+<style>
+body{margin:0;background:#f5f3ee;color:#202b25;font-family:system-ui,sans-serif}
+.legal{max-width:900px;margin:auto;padding:28px 18px 110px}
+.panel{background:#fffefa;border:1px solid #deded4;border-radius:16px;padding:clamp(20px,4vw,36px)}
+h1{font-size:clamp(30px,5vw,44px)}.muted{color:#66736a;line-height:1.7}
+.notice{padding:14px;border:1px solid #a56d29;background:#fff3dd;border-radius:12px;line-height:1.6}
+ol{padding-left:28px;line-height:1.75}li{padding:0 0 9px 5px}a{color:#365d9b}
+</style>
+</head>
+<body>
+<main class="legal">
+<p><a href="./index.html">← Retour à Zyveriq</a></p>
+<section class="panel">
+<p class="muted">DOCUMENT DE PRÉPARATION · VERSION 0.3 · 42 POINTS · RÉVISION PRÉVUE TOUS LES 5 MOIS</p>
+<h1>Politique de confidentialité</h1>
+<p class="notice"><strong>CALENDRIER DE RÉVISION :</strong> la politique devra être réexaminée au moins tous les cinq mois à compter de sa validation et de sa mise en vigueur, ainsi qu’à chaque changement important (nouvelle fonction, nouveau prestataire, nouveau pays ciblé ou nouvelle catégorie de données). La date de dernière révision et la prochaine échéance devront être renseignées dans l’historique ci-dessous. Tant que la notice reste un brouillon, aucune date de révision finale ne peut être annoncée.</p>
+<p><strong>Périmètre territorial :</strong> avant d’ouvrir le service dans un pays ou une région, le responsable doit établir une fiche de conformité locale couvrant notamment la protection des données, l’âge des utilisateurs, le consentement parental lorsqu’il est requis, les cookies/traceurs, les règles de consommation, les contenus et la modération, les obligations de signalement et les transferts internationaux. Les règles applicables dépendent du lieu du responsable, des personnes visées et des traitements réels. Cette page ne garantit pas une conformité mondiale.</p>
+<p><strong>Historique des révisions :</strong> version 0.3 — 9 décembre 2026 — ajout du cycle de revue de cinq mois et du contrôle par pays/région. Prochaine revue finale : à fixer après validation et mise en vigueur.</p>
+<p class="notice"><strong>BROUILLON — NE PAS CONSIDÉRER COMME UNE NOTICE FINALE.</strong> Avant toute ouverture publique, un adulte responsable ou l’entité qui exploitera le service doit vérifier les traitements réels, compléter les champs manquants, confirmer les contrats des prestataires et faire valider le texte. Les coordonnées, durées exactes, bases légales, règles d’âge et transferts ne sont pas encore confirmés. Ne publie pas l’adresse personnelle d’un mineur.</p>
+<ol>
+<li><strong>Objet.</strong> Cette page explique les grandes catégories de données que Zyveriq pourrait traiter selon les fonctions réellement activées.</li>
+<li><strong>Responsable.</strong> L’identité juridique du responsable du traitement doit être renseignée avant le lancement.</li>
+<li><strong>Contact.</strong> Une adresse de contact dédiée et surveillée par le responsable doit être ajoutée avant publication.</li>
+<li><strong>Comptes.</strong> Le service utilise Logto pour gérer l’authentification des comptes.</li>
+<li><strong>Connexion.</strong> Logto peut traiter les informations nécessaires à l’inscription, à la connexion et à la sécurité du compte.</li>
+<li><strong>Pseudonyme.</strong> Un pseudonyme peut être utilisé pour identifier un membre dans les fonctions communautaires.</li>
+<li><strong>Profil.</strong> Les champs de profil ne doivent être collectés que s’ils sont nécessaires à une fonction disponible.</li>
+<li><strong>Clubs.</strong> Si la fonction est activée, l’appartenance à un club peut être enregistrée.</li>
+<li><strong>Défis.</strong> Si les défis sont activés, les participations et résultats nécessaires à leur fonctionnement peuvent être enregistrés.</li>
+<li><strong>Points.</strong> Les points et classements peuvent être associés au compte lorsque ces fonctions sont disponibles.</li>
+<li><strong>Blocage.</strong> Si le blocage des membres est activé, les identifiants techniques nécessaires à cette protection peuvent être conservés.</li>
+<li><strong>Signalements.</strong> Un signalement peut contenir les informations fournies volontairement pour décrire un problème.</li>
+<li><strong>Avis.</strong> Les formulaires d’avis peuvent recevoir une note, un commentaire et un pseudonyme si ces champs sont proposés.</li>
+<li><strong>Fonctions futures.</strong> Les messages privés, publications et vidéos ne doivent être ajoutés à cette notice qu’avant leur activation réelle.</li>
+<li><strong>Pas de collecte fictive.</strong> Une fonction non disponible ne doit pas être présentée comme collectant déjà des données.</li>
+<li><strong>Finalité de connexion.</strong> Les données de compte servent à permettre l’inscription et l’accès sécurisé.</li>
+<li><strong>Finalité communautaire.</strong> Les données nécessaires peuvent servir à fournir les clubs, défis et interactions effectivement disponibles.</li>
+<li><strong>Classements.</strong> Les résultats peuvent être affichés pour faire fonctionner un classement, selon les réglages annoncés.</li>
+<li><strong>Sécurité.</strong> Certaines données peuvent être utilisées pour détecter les abus, limiter le spam et protéger les comptes.</li>
+<li><strong>Modération.</strong> Les informations d’un signalement peuvent être examinées par les personnes autorisées à traiter ce signalement.</li>
+<li><strong>Prestataire du site.</strong> Le site est actuellement hébergé avec GitHub Pages ; les conditions et rôles exacts doivent être vérifiés.</li>
+<li><strong>Infrastructure API.</strong> Certaines fonctions utilisent Cloudflare Workers ; les paramètres et contrats applicables doivent être vérifiés.</li>
+<li><strong>Base de données.</strong> Certaines données peuvent être stockées dans Cloudflare D1 lorsque les fonctions correspondantes sont activées.</li>
+<li><strong>Authentification.</strong> Logto intervient pour la gestion de la connexion ; ses sous-traitants et lieux de traitement doivent être confirmés.</li>
+<li><strong>Transferts.</strong> Les éventuels transferts hors de l’Espace économique européen doivent être identifiés et leurs garanties vérifiées.</li>
+<li><strong>Accès limité.</strong> L’accès aux données non publiques doit être limité aux personnes qui en ont réellement besoin.</li>
+<li><strong>Secrets.</strong> Les clés privées et secrets techniques ne doivent jamais être publiés dans le navigateur ou dans le dépôt public.</li>
+<li><strong>Conservation.</strong> Une durée précise doit être définie pour chaque catégorie de données avant le lancement.</li>
+<li><strong>Suppression.</strong> Une procédure doit permettre de supprimer les données lorsqu’elles ne sont plus nécessaires, sous réserve des obligations applicables.</li>
+<li><strong>Cookies et stockage local.</strong> Les traceurs et stockages utilisés par le site doivent être inventoriés et expliqués avant publication.</li>
+<li><strong>Mesure d’audience.</strong> Aucun outil d’analyse supplémentaire ne doit être ajouté sans vérifier sa nécessité, sa configuration et l’information requise.</li>
+<li><strong>Publicité.</strong> Aucune utilisation publicitaire des données ne doit être supposée ; tout projet éventuel devra être décrit et validé séparément.</li>
+<li><strong>Droits.</strong> Les personnes peuvent demander l’exercice des droits prévus par la réglementation applicable.</li>
+<li><strong>Vérification d’identité.</strong> Une vérification proportionnée peut être nécessaire avant de répondre à une demande portant sur un compte.</li>
+<li><strong>Mineurs.</strong> L’âge minimal et les règles applicables aux mineurs doivent être définis avant l’ouverture du service aux publics concernés.</li>
+<li><strong>Parents et responsables.</strong> Les modalités d’information et d’autorisation parentale, lorsqu’elles sont requises, doivent être déterminées par le responsable.</li>
+<li><strong>Incidents.</strong> Une procédure doit être prévue pour traiter les incidents de sécurité et les violations de données.</li>
+<li><strong>Modifications.</strong> Toute modification importante de cette notice doit être datée, versionnée et portée à la connaissance des membres.</li>
+<li><strong>Révision périodique.</strong> Le responsable réexamine cette politique au moins tous les cinq mois et lors de tout changement important des traitements ou des pays/régions ciblés.</li>
+<li><strong>Règles locales.</strong> Une analyse par pays ou région doit être menée avant de proposer le service aux publics qui s’y trouvent ; les exigences locales peuvent nécessiter des notices, réglages ou restrictions spécifiques.</li>
+<li><strong>Acceptation et information.</strong> La lecture de cette notice ne doit pas être confondue avec un consentement global à tous les traitements ; les choix facultatifs doivent être séparés.</li>
+<li><strong>Entrée en vigueur.</strong> La date d’application, les coordonnées du responsable et les informations manquantes doivent être complétées après validation avant toute publication comme version finale.</li>
+</ol>
+<p class="muted">Cette notice est un document de travail et ne constitue ni un avis juridique ni une preuve de conformité RGPD. Les pratiques réelles doivent être auditées et le texte validé par le responsable compétent.</p>
+<p><a href="./fonctionnement.html">Lire les 40 points sur le fonctionnement de Zyveriq →</a></p>
+</section>
+</main>
+<script src="./navigation.js" defer></script>
+</body>
+</html>

@@ -17,7 +17,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v16"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v18"', worker)
 
     def test_homepage_has_real_account_community_and_challenge_actions(self):
         home = (SITE / "index.html").read_text(encoding="utf-8")
@@ -59,7 +59,8 @@ class ProgressiveWebAppTests(unittest.TestCase):
         terms = (SITE / "conditions.html").read_text(encoding="utf-8")
         rules = (SITE / "regles-communaute.html").read_text(encoding="utf-8")
         safety = (SITE / "securite.html").read_text(encoding="utf-8")
-        self.assertIn("brouillon de travail", privacy)
+        self.assertIn("DOCUMENT DE PRÉPARATION", privacy)
+        self.assertIn("BROUILLON — NE PAS CONSIDÉRER COMME UNE NOTICE FINALE", privacy)
         self.assertIn("ne constitue pas encore un contrat", terms)
         self.assertIn("harcèlement", rules)
         self.assertIn("ne sont pas encore implémentés", safety)
@@ -211,7 +212,18 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('accountPage.searchParams.set("returnTo", requestedPath)', guard)
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
         self.assertIn('"./auth-guard.js"', worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v16"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v18"', worker)
+
+    def test_functioning_page_is_precached_and_privacy_review_cycle_is_declared(self):
+        worker = (SITE / "sw.js").read_text(encoding="utf-8")
+        privacy = (SITE / "confidentialite.html").read_text(encoding="utf-8")
+        functioning = (SITE / "fonctionnement.html").read_text(encoding="utf-8")
+        self.assertIn('"./fonctionnement.html"', worker)
+        self.assertIn("tous les cinq mois", privacy)
+        self.assertIn("tous les cinq mois", privacy)
+        self.assertIn("pays ou une région", privacy)
+        self.assertIn("ne garantit pas une conformité mondiale", privacy)
+        self.assertIn("n’est pas encore disponible", functioning)
 
 if __name__ == "__main__":
     unittest.main()
