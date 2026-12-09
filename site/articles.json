@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261209T154137-0632b1e7",
+    "date": "2026-12-09T15:41+00:00",
+    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
+    "title": "Technologie, IA et jeux vidéo : détails chiffrés non confirmés",
+    "summary": "Les sources consultées mentionnent Technologie, IA et jeux vidéo, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
+    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
+    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
+    "sources": [
+      {
+        "title": "CD Projekt cherche à acquérir des IP et des franchises existantes pour enrichir son catalogue ; et les fans ne manquent pas de propositions",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 09 Dec 2026 15:22:44 +0000",
+        "description": "De Watch Dogs à Sleeping Dogs.",
+        "url": "https://fr.ign.com/mass-effect-next-chapter/94623/cd-projekt-cherche-a-acquerir-des-ip-et-des-franchises-existantes-pour-enrichir-son-catalogue-et-les",
+        "source_type": "media"
+      },
+      {
+        "title": "CD Projekt enterre définitivement tout espoir d'une nouvelle extension pour Cyberpunk 2077",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 09 Dec 2026 15:03:05 +0000",
+        "description": "Laissez tomber.",
+        "url": "https://fr.ign.com/cyberpunk-2077/94622/cd-projekt-enterre-definitivement-tout-espoir-dune-nouvelle-extension-pour-cyberpunk-2077",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Technology, AI and video games — general backup watch",
+        "title": "Technology, AI and video games: unconfirmed numerical details",
+        "summary": "The consulted sources mention Technology, AI and video games, but they do not provide enough information to confirm the advanced numerical characteristics. Performance, compatibility and technical specifications should be verified in official datasheets.",
+        "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
+        "tip": "Consult official announcements and technical sheets before relying on precise figures.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261209T154137-0632b1e7-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
+        "title": "Tecnología, IA y videojuegos: detalles numéricos no confirmados",
+        "summary": "Las fuentes consultadas mencionan Tecnología, IA y videojuegos, pero no proporcionan suficientes datos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
+        "verdict": "Los números y características detallados no están establecidos por las fuentes consultadas.",
+        "tip": "Consulte los anuncios y fichas técnicas oficiales antes de confiar en cifras precisas.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261209T154137-0632b1e7-es.mp3"
+      },
+      "de": {
+        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
+        "title": "Technologie, KI und Videospiele: nicht bestätigte numerische Details",
+        "summary": "Die konsultierten Quellen erwähnen Technologie, KI und Videospiele, liefern jedoch nicht genügend Informationen, um die fortgeschrittenen numerischen Merkmale zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
+        "verdict": "Die detaillierten Zahlen und Merkmale sind von den konsultierten Quellen nicht festgelegt.",
+        "tip": "Konsultieren Sie offizielle Ankündigungen und technische Blätter, bevor Sie sich auf genaue Zahlen verlassen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261209T154137-0632b1e7-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
+        "title": "Tecnologia, IA e videogames: detalhes numéricos não confirmados",
+        "summary": "As fontes consultadas mencionam Tecnologia, IA e videogames, mas não fornecem informações suficientes para confirmar as características numéricas avançadas. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nas fichas oficiais.",
+        "verdict": "Os números e características detalhadas não são estabelecidos pelas fontes consultadas.",
+        "tip": "Consulte anúncios e fichas técnicas oficiais antes de confiar em números precisos.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261209T154137-0632b1e7-pt.mp3"
+      },
+      "ar": {
+        "theme": "التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
+        "title": "التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو: تفاصيل رقمية غير مؤكدة",
+        "summary": "تشير المصادر التي تم استشارتها إلى التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو، لكنها لا توفر معلومات كافية لتأكيد الخصائص الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات الفنية في الجداول الرسمية.",
+        "verdict": "الأرقام والخصائص المفصلة غير معتمدة من قبل المصادر التي تم استشارتها.",
+        "tip": "استشر الإعلانات والجداول الفنية الرسمية قبل الاعتماد على أرقام دقيقة.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261209T154137-0632b1e7-ar.mp3"
+      },
+      "zh": {
+        "theme": "技术、人工智能与电子游戏——一般备份监控",
+        "title": "技术、人工智能与电子游戏：未确认的数字细节",
+        "summary": "所咨询的来源提及技术、人工智能与电子游戏，但未提供足够信息以确认高级数字特征。性能、兼容性和技术规格应在官方数据表中核实。",
+        "verdict": "详细数字和特征未由所咨询的来源确认。",
+        "tip": "在依赖精确数字前，请查阅官方公告和技术规格表。",
+        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261209T154137-0632b1e7-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261209T154137-0632b1e7.mp3"
+  },
+  {
     "id": "20261209T153509-f9221faa",
     "date": "2026-12-09T15:35+00:00",
     "theme": "Veille générale — résumé documentaire de secours",
@@ -1218,37 +1305,6 @@
       }
     },
     "audio_url": "audio/20261206T094445-41b55b65.mp3"
-  },
-  {
-    "id": "20261205T094550-9835b946",
-    "date": "2026-12-05T09:45+00:00",
-    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
-    "title": "Technologie, IA et jeux vidéo : détails chiffrés non confirmés",
-    "summary": "Les sources consultées mentionnent Technologie, IA et jeux vidéo, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
-    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
-    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
-    "sources": [
-      {
-        "title": "Le trailer de Marvel's Iron Man aurait été retiré des Game Awards suite à une fuite de gameplay",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 05 Dec 2026 09:36:52 +0000",
-        "description": "C'est lui l'actu.",
-        "url": "https://fr.ign.com/ea-motive-project/94504/le-trailer-de-marvels-iron-man-aurait-ete-retire-des-game-awards-suite-a-une-fuite-de-gameplay",
-        "source_type": "media"
-      },
-      {
-        "title": "L'acteur de Brian dans GTA 6 a enregistré 15000 lignes de dialogues rien que pour les situations inattendues",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 05 Dec 2026 09:23:16 +0000",
-        "description": "Faut savoir s'arrêter Jason, compris ? Faut savoir s'arrêter, Jason, compris ?",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94502/lacteur-de-brian-dans-gta-6-a-enregistre-15000-lignes-de-dialogues-rien-que-pour-les-situations-inat",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261205T094550-9835b946.mp3"
   },
   {
     "id": "20261204T185539-b1fd05cf",
