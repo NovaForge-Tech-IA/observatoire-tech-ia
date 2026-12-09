@@ -1,6 +1,6 @@
 "use strict";
-// Zyveriq v15 : purge des anciens caches et stratégie réseau prioritaire pour éviter les anciennes ressources sur PWA.
-const CACHE_NAME = "zyveriq-public-v16";
+// Zyveriq v17 : purge des anciens caches et stratégie réseau prioritaire pour éviter les anciennes ressources sur PWA.
+const CACHE_NAME = "zyveriq-public-v17";
 const CORE_URLS = [
  "./","./index.html","./methode.html","./documentaire-test.html","./offline.html",
  "./manifest.webmanifest","./icon.svg","./logo.svg","./zyveriq.css","./articles.json",
