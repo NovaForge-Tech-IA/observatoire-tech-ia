@@ -216,7 +216,7 @@ async function blocks(request, url, user, env, headers) {
     await env.DB.prepare("INSERT INTO user_blocks(blocker_user_id,blocked_user_id) VALUES(?,?)").bind(user.id,target.id).run();
     return ok({blocked:true,pseudonym:target.pseudonym},201,headers);
   }
-  const remove = url.pathname.match(/^\\/v1\\/blocks\\/([0-9a-f-]{36})\\/remove$/i);
+  const remove = url.pathname.match(/^\/v1\/blocks\/([0-9a-f-]{36})\/remove$/i);
   if (remove && request.method === "POST") {
     const result = await env.DB.prepare("DELETE FROM user_blocks WHERE blocker_user_id=? AND blocked_user_id=?").bind(user.id,remove[1]).run();
     return ok({blocked:false,removed:Number(result.meta?.changes||0)>0},200,headers);
