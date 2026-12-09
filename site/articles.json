@@ -1,5 +1,110 @@
 [
   {
+    "id": "20261209T185137-9c82b190",
+    "date": "2026-12-09T18:51+00:00",
+    "theme": "Calendrier des sorties jeux vidéo 2026 et annonces",
+    "title": "Edge of Memories déjà disponible, VR en accès anticipé",
+    "summary": "Edge of Memories, RPG d’action‑aventure de Midgar Studio, est déjà sorti sur PS5, Xbox Series X|S et PC via Steam, comme le confirme le trailer officiel d’IGN France. Parallèlement, trois titres VR – Two Point Hospital : Mixed Reality Edition, The Rifted Skies et Drifters : Blackout Crew – sont annoncés en accès anticipé, avec des dates prévues entre mars 2027 et janvier 2027, mais aucune confirmation officielle n’est encore disponible. Les lecteurs peuvent donc profiter immédiatement d’Edge of Memories, tandis que les jeux VR resteront à surveiller pour les premières dates de sortie.",
+    "verdict": "Les informations proviennent de sources médiatiques fiables, mais aucune source éditoriale primaire n’a confirmé les dates exactes des titres VR.",
+    "tip": "Vérifiez les sites officiels des éditeurs pour les mises à jour de dates de sortie des jeux VR.",
+    "sources": [
+      {
+        "title": "Edge of Memories - Trailer de lancement officiel",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 09 Dec 2026 18:03:54 +0000",
+        "description": "Découvrez la bande-annonce de lancement d’Edge of Memories, un RPG d’action-aventure développé par Midgar Studio. Les joueurs incarneront Eline, une courageuse nomade partie en quête pour sauver la planète de la Corrosion. Edge of Memories est désormais disponible sur PlayStation 5 (PS5), Xbox Series X|S et PC (Xbox sur PC et Steam).",
+        "url": "https://fr.ign.com/edge-of-memories/94635/edge-of-memories-trailer-de-lancement-officiel",
+        "source_type": "media"
+      },
+      {
+        "title": "Two Point Hospital: Mixed Reality Edition - Trailer officiel | VR Games Showcase December 2026",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 09 Dec 2026 18:03:20 +0000",
+        "description": "Construisez un hôpital à partir de rien pour en faire un véritable chef-d’œuvre, en concevant l’établissement de santé le plus beau ou le plus fonctionnel de tout le comté de Two Point. Two Point Hospital : Mixed Reality Edition sera disponible sur les lunettes Meta VR au printemps 2027.",
+        "url": "https://fr.ign.com/two-point-hospital/94634/two-point-hospital-mixed-reality-edition-trailer-officiel-vr-games-showcase-december-2026",
+        "source_type": "media"
+      },
+      {
+        "title": "The Rifted Skies - Trailer officiel de fenêtre de sortie en accès anticipé | VR Games Showcase December 2026",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 09 Dec 2026 18:02:29 +0000",
+        "description": "Découvrez des séquences de gameplay de The Rifted Skies, un jeu de parkour en réalité virtuelle à venir qui se déroule dans un monde abandonné depuis longtemps. Incarnez un guerrier solitaire qui rentre chez lui. The Rifted Skies sera disponible en accès anticipé sur Steam et Meta Quest en mars 2027.",
+        "url": "https://fr.ign.com/the-rifted-skies/94633/the-rifted-skies-trailer-officiel-de-fenetre-de-sortie-en-acces-anticipe-vr-games-showcase-december",
+        "source_type": "media"
+      },
+      {
+        "title": "Drifters: Blackout Crew - Trailer officiel de date de sortie en accès anticipé | VR Games Showcase 2026",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 09 Dec 2026 18:01:27 +0000",
+        "description": "Partez à l'assaut d'anciens temples extraterrestres dans un jeu de tir coopératif PvE axé sur l'extraction, conçu pour offrir une expérience de tir immersive en réalité virtuelle. Drifters: Blackout Crew sera disponible en accès anticipé sur Meta Quest et SteamVR le 14 janvier 2027.",
+        "url": "https://fr.ign.com/drifters-blackout-crew/94632/drifters-blackout-crew-trailer-officiel-de-date-de-sortie-en-acces-anticipe-vr-games-showcase-2026",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Video game release calendar 2026 and announcements",
+        "title": "Edge of Memories already available, VR in early access",
+        "summary": "Edge of Memories, an action‑adventure RPG from Midgar Studio, is already released on PS5, Xbox Series X|S and PC via Steam, as confirmed by IGN France’s official trailer. Meanwhile, three VR titles – Two Point Hospital: Mixed Reality Edition, The Rifted Skies and Drifters: Blackout Crew – are announced in early access, with expected dates between March 2027 and January 2027, but no official confirmation is yet available. Readers can therefore enjoy Edge of Memories immediately, while the VR games remain to be watched for first release dates.",
+        "verdict": "The information comes from reliable media sources, but no primary editorial source has confirmed the exact dates for the VR titles.",
+        "tip": "Check the publishers’ official sites for updates on VR game release dates.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for full context.",
+        "audio_url": "audio/20261209T185137-9c82b190-en.mp3"
+      },
+      "es": {
+        "theme": "Calendario de lanzamientos de videojuegos 2026 y anuncios",
+        "title": "Edge of Memories ya disponible, VR en acceso anticipado",
+        "summary": "Edge of Memories, un RPG de acción‑aventura de Midgar Studio, ya está disponible en PS5, Xbox Series X|S y PC a través de Steam, como confirma el tráiler oficial de IGN France. Mientras tanto, tres títulos VR – Two Point Hospital: Mixed Reality Edition, The Rifted Skies y Drifters: Blackout Crew – están anunciados en acceso anticipado, con fechas previstas entre marzo 2027 y enero 2027, pero aún no hay confirmación oficial. Los lectores pueden disfrutar de Edge of Memories de inmediato, mientras que los juegos VR seguirán siendo objeto de seguimiento para las primeras fechas de lanzamiento.",
+        "verdict": "La información proviene de fuentes mediáticas fiables, pero ninguna fuente editorial primaria ha confirmado las fechas exactas de los títulos VR.",
+        "tip": "Verifique los sitios oficiales de los editores para actualizaciones de fechas de lanzamiento de los juegos VR.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261209T185137-9c82b190-es.mp3"
+      },
+      "de": {
+        "theme": "Videospiel-Veröffentlichungsplan 2026 und Ankündigungen",
+        "title": "Edge of Memories bereits verfügbar, VR in Early Access",
+        "summary": "Edge of Memories, ein Action‑Adventure‑RPG von Midgar Studio, ist bereits auf PS5, Xbox Series X|S und PC über Steam erhältlich, wie der offizielle Trailer von IGN France bestätigt. Gleichzeitig werden drei VR-Titel – Two Point Hospital: Mixed Reality Edition, The Rifted Skies und Drifters: Blackout Crew – in Early Access angekündigt, mit voraussichtlichen Daten zwischen März 2027 und Januar 2027, jedoch noch keine offizielle Bestätigung. Leser können Edge of Memories sofort genießen, während die VR-Spiele weiterhin auf erste Veröffentlichungsdaten warten.",
+        "verdict": "Die Informationen stammen aus zuverlässigen Medienquellen, aber keine primäre redaktionelle Quelle hat die genauen Daten der VR-Titel bestätigt.",
+        "tip": "Überprüfen Sie die offiziellen Websites der Publisher für Updates zu den Veröffentlichungsdaten der VR-Spiele.",
+        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Konsultieren Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261209T185137-9c82b190-de.mp3"
+      },
+      "pt": {
+        "theme": "Calendário de lançamentos de videogames 2026 e anúncios",
+        "title": "Edge of Memories já disponível, VR em acesso antecipado",
+        "summary": "Edge of Memories, RPG de ação‑aventura da Midgar Studio, já está disponível no PS5, Xbox Series X|S e PC via Steam, conforme confirmado pelo trailer oficial da IGN France. Enquanto isso, três títulos VR – Two Point Hospital: Mixed Reality Edition, The Rifted Skies e Drifters: Blackout Crew – são anunciados em acesso antecipado, com datas previstas entre março 2027 e janeiro 2027, mas ainda não há confirmação oficial. Os leitores podem aproveitar Edge of Memories imediatamente, enquanto os jogos VR permanecem a serem observados para as primeiras datas de lançamento.",
+        "verdict": "As informações vêm de fontes de mídia confiáveis, mas nenhuma fonte editorial primária confirmou as datas exatas dos títulos VR.",
+        "tip": "Verifique os sites oficiais dos editores para atualizações de datas de lançamento dos jogos VR.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261209T185137-9c82b190-pt.mp3"
+      },
+      "ar": {
+        "theme": "تقويم إصدارات ألعاب الفيديو 2026 والإعلانات",
+        "title": "Edge of Memories متاح بالفعل، الواقع الافتراضي في الوصول المبكر",
+        "summary": "Edge of Memories، لعبة RPG من نوع المغامرة الأكشن من Midgar Studio، متاحة بالفعل على PS5 وXbox Series X|S وPC عبر Steam، كما يؤكد مقطع الترويج الرسمي من IGN France. في الوقت نفسه، تم الإعلان عن ثلاثة ألعاب VR – Two Point Hospital: Mixed Reality Edition، The Rifted Skies، وDrifters: Blackout Crew – في الوصول المبكر، مع تواريخ متوقعة بين مارس 2027 ويناير 2027، لكن لا توجد تأكيدات رسمية بعد. يمكن للقراء الاستمتاع بـ Edge of Memories فوراً، بينما ستظل ألعاب VR تحت المراقبة للحصول على أول تواريخ الإطلاق.",
+        "verdict": "المعلومات تأتي من مصادر إعلامية موثوقة، لكن لا توجد مصدر تحرير أساسي أكد التواريخ الدقيقة للألعاب VR.",
+        "tip": "تحقق من المواقع الرسمية للناشرين للحصول على تحديثات تواريخ إصدار ألعاب VR.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261209T185137-9c82b190-ar.mp3"
+      },
+      "zh": {
+        "theme": "2026年电子游戏发行日历与公告",
+        "title": "Edge of Memories 已可获取，VR 预先体验",
+        "summary": "Edge of Memories，Midgar Studio 的动作冒险 RPG，已在 PS5、Xbox Series X|S 和 PC（Steam）上发布，IGN France 官方预告片已确认。与此同时，三款 VR 游戏——Two Point Hospital: Mixed Reality Edition、The Rifted Skies 和 Drifters: Blackout Crew——已宣布进入预先体验阶段，预计发布日期在 2027 年 3 月至 2027 年 1 月之间，但尚无官方确认。读者可以立即畅玩 Edge of Memories，而 VR 游戏仍需关注首发日期。",
+        "verdict": "信息来自可靠媒体来源，但尚未有主编辑来源确认 VR 游戏的确切发布日期。",
+        "tip": "请查看发行商的官方网站以获取 VR 游戏发布日期的更新。",
+        "ai_notice": "文章使用 groq 辅助撰写，基于所列来源。请参阅链接获取完整背景。",
+        "audio_url": "audio/20261209T185137-9c82b190-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261209T185137-9c82b190.mp3"
+  },
+  {
     "id": "20261209T154137-0632b1e7",
     "date": "2026-12-09T15:41+00:00",
     "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
@@ -2463,92 +2568,5 @@
       }
     },
     "audio_url": "audio/20261130T094618-6da6f644.mp3"
-  },
-  {
-    "id": "20261130T093935-199fb891",
-    "date": "2026-11-30T09:39+00:00",
-    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
-    "title": "Red Dead Redemption 2 domine Steam tandis que Hexed chute au box‑office",
-    "summary": "Sur Steam, Red Dead Redemption 2 atteint un nouveau pic de joueurs en attendant le portage officiel de GTA 6, selon IGN France. En parallèle, le dernier jeu Disney, Hexed, ne génère que 57 millions de dollars à sa sortie, ce qui le place parmi les performances les plus faibles du moment. Les chiffres proviennent d’articles de presse et pourraient évoluer. Les lecteurs intéressés par les tendances de consommation et les revenus des jeux vidéo trouveront ces données pertinentes.",
-    "verdict": "Les données indiquent un fort intérêt pour les titres de Rockstar sur PC, mais une réception commerciale mitigée pour les nouveaux jeux Disney.",
-    "tip": "Surveillez les mises à jour de Steam et les rapports financiers de Disney pour confirmer l’évolution de ces chiffres.",
-    "sources": [
-      {
-        "title": "En attendant le portage officiel de GTA 6 sur PC, Red Dead Redemption 2 atteint un nouveau pic de joueurs sur Steam",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 30 Nov 2026 09:26:12 +0000",
-        "description": "On se remet en selle.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94331/en-attendant-le-portage-officiel-de-gta-6-sur-pc-red-dead-redemption-2-atteint-un-nouveau-pic-de-jou",
-        "source_type": "media"
-      },
-      {
-        "title": "Hexed, le dernier Disney, se plante au box office avec 57 millions de dollars à sa sortie",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 30 Nov 2026 08:40:33 +0000",
-        "description": "En manque de magie.",
-        "url": "https://fr.ign.com/hexed/94328/hexed-le-dernier-disney-se-plante-au-box-office-avec-57-millions-de-dollars-a-sa-sortie",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261130T093935-199fb891.mp3",
-    "translations": {
-      "en": {
-        "theme": "Technology, AI and video games — general backup watch",
-        "title": "Red Dead Redemption 2 dominates Steam while Hexed falls at the box office",
-        "summary": "On Steam, Red Dead Redemption 2 reaches a new peak of players while awaiting the official port of GTA 6, according to IGN France. Meanwhile, Disney’s latest game, Hexed, generates only 57 million dollars at launch, placing it among the weakest performances currently. The figures come from press articles and may change. Readers interested in consumption trends and video game revenues will find this data relevant.",
-        "verdict": "The data indicate strong interest in Rockstar titles on PC, but a mixed commercial reception for new Disney games.",
-        "tip": "Monitor Steam updates and Disney financial reports to confirm the evolution of these figures.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
-        "audio_url": "audio/20261130T093935-199fb891-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
-        "title": "Red Dead Redemption 2 domina Steam mientras Hexed cae en la taquilla",
-        "summary": "En Steam, Red Dead Redemption 2 alcanza un nuevo pico de jugadores mientras espera el port oficial de GTA 6, según IGN France. Mientras tanto, el último juego de Disney, Hexed, genera solo 57 millones de dólares en su lanzamiento, situándolo entre los peores rendimientos actuales. Los números provienen de artículos de prensa y podrían cambiar. Los lectores interesados en las tendencias de consumo y los ingresos de los videojuegos encontrarán estos datos relevantes.",
-        "verdict": "Los datos indican un fuerte interés en los títulos de Rockstar en PC, pero una recepción comercial mixta para los nuevos juegos de Disney.",
-        "tip": "Supervisa las actualizaciones de Steam y los informes financieros de Disney para confirmar la evolución de estos números.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261130T093935-199fb891-es.mp3"
-      },
-      "de": {
-        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
-        "title": "Red Dead Redemption 2 dominiert Steam, während Hexed an der Kinokasse fällt",
-        "summary": "Auf Steam erreicht Red Dead Redemption 2 einen neuen Höchststand an Spielern, während auf die offizielle Portierung von GTA 6 gewartet wird, laut IGN France. Gleichzeitig generiert Disney’s neuestes Spiel Hexed bei der Veröffentlichung nur 57 Millionen Dollar, was es zu einer der schwächsten Leistungen derzeit macht. Die Zahlen stammen aus Presseartikeln und könnten sich ändern. Leser, die sich für Konsumtrends und Videospielumsätze interessieren, finden diese Daten relevant.",
-        "verdict": "Die Daten deuten auf ein starkes Interesse an Rockstar-Titeln für PC hin, aber auf eine gemischte kommerzielle Aufnahme neuer Disney-Spiele.",
-        "tip": "Behalte Steam-Updates und Disney-Finanzberichte im Auge, um die Entwicklung dieser Zahlen zu bestätigen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261130T093935-199fb891-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
-        "title": "Red Dead Redemption 2 domina Steam enquanto Hexed cai no bilheteria",
-        "summary": "No Steam, Red Dead Redemption 2 atinge um novo pico de jogadores enquanto aguarda a portagem oficial de GTA 6, segundo IGN France. Enquanto isso, o último jogo da Disney, Hexed, gera apenas 57 milhões de dólares na estreia, colocando-o entre as performances mais fracas atualmente. Os números vêm de artigos de imprensa e podem mudar. Leitores interessados em tendências de consumo e receitas de videogames encontrarão esses dados relevantes.",
-        "verdict": "Os dados indicam forte interesse em títulos da Rockstar no PC, mas recepção comercial mista para os novos jogos da Disney.",
-        "tip": "Acompanhe as atualizações do Steam e os relatórios financeiros da Disney para confirmar a evolução desses números.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261130T093935-199fb891-pt.mp3"
-      },
-      "ar": {
-        "theme": "التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
-        "title": "Red Dead Redemption 2 يهيمن على Steam بينما يتراجع Hexed في شباك التذاكر",
-        "summary": "على Steam، يصل Red Dead Redemption 2 إلى قمة جديدة من اللاعبين في انتظار النسخة الرسمية من GTA 6، وفقًا لـ IGN France. في الوقت نفسه، لا يحقق أحدث لعبة من Disney، Hexed، سوى 57 مليون دولار عند صدورها، مما يضعها بين أدنى الأداءات في الوقت الحالي. الأرقام تأتي من مقالات صحفية وقد تتغير. القرّاء المهتمون باتجاهات الاستهلاك وإيرادات ألعاب الفيديو سيجدون هذه البيانات ذات صلة.",
-        "verdict": "تشير البيانات إلى اهتمام قوي بعناوين Rockstar على الكمبيوتر الشخصي، لكن استقبال تجاري متباين للعبات الجديدة من Disney.",
-        "tip": "راقب تحديثات Steam وتقارير Disney المالية لتأكيد تطور هذه الأرقام.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261130T093935-199fb891-ar.mp3"
-      },
-      "zh": {
-        "theme": "技术、人工智能与电子游戏——一般备份监测",
-        "title": "Red Dead Redemption 2 在 Steam 上占据主导，Hexed 在票房上下滑",
-        "summary": "在 Steam 上，Red Dead Redemption 2 达到新的玩家峰值，等待 GTA 6 官方移植，IGN France 报道。与此同时，迪士尼最新游戏 Hexed 在发行时仅产生 5700 万美元，成为目前表现最差的游戏之一。数据来自新闻文章，可能会变化。对消费趋势和电子游戏收入感兴趣的读者会发现这些数据具有参考价值。",
-        "verdict": "数据表明 PC 上对 Rockstar 标题的兴趣强劲，但新迪士尼游戏的商业接受度混合。",
-        "tip": "关注 Steam 更新和迪士尼财务报告，以确认这些数字的变化。",
-        "ai_notice": "文章使用 groq 帮助撰写，基于所示来源。请查看链接获取完整背景。",
-        "audio_url": "audio/20261130T093935-199fb891-zh.mp3"
-      }
-    }
   }
 ]
