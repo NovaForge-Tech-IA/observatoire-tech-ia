@@ -1326,10 +1326,10 @@
       "en": {
         "theme": "Technology, AI and video games — general backup watch",
         "title": "Marvel’s Blade and Skyblivion: Two Projects Awaiting Confirmation",
-        "summary": "Arkane Lyon developers hinted at a possible upcoming release of Marvel’s Blade on Xbox, but no official announcement has been made yet. Meanwhile, the Skyblivion mod, after 14 years of development, is expected to be ready in early 2027, according to a team statement, though the exact date depends on a forthcoming presentation. This information comes from IGN France articles, with no direct confirmation from the publisher.",
+        "summary": "Arkane Lyon developers mentioned the possibility of a near‑future release of Marvel’s Blade on Xbox, but no official announcement has yet been made. Meanwhile, the Skyblivion mod, after 14 years of development, is expected to be ready in early 2027, according to a team statement, though the exact date depends on a forthcoming presentation. This information comes from IGN France articles, with no direct confirmation from the publisher.",
         "verdict": "Both projects remain speculative; no official confirmation has been published by the publishers.",
         "tip": "Watch for official statements from Arkane Lyon and the Skyblivion team for precise updates.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
         "audio_url": "audio/20261202T110741-df88a7d2-en.mp3"
       },
       "es": {
@@ -1346,8 +1346,8 @@
         "title": "Marvel’s Blade und Skyblivion: Zwei Projekte warten auf Bestätigung",
         "summary": "Die Entwickler von Arkane Lyon erwähnten die Möglichkeit einer bevorstehenden Veröffentlichung von Marvel’s Blade auf Xbox, aber noch keine offizielle Ankündigung wurde gemacht. Gleichzeitig soll das Skyblivion-Mod, nach 14 Jahren Entwicklung, Anfang 2027 fertig sein, laut einer Team-Erklärung, wobei das genaue Datum von einer bevorstehenden Präsentation abhängt. Diese Informationen stammen aus IGN France-Artikeln, ohne direkte Bestätigung des Herausgebers.",
         "verdict": "Beide Projekte bleiben spekulativ; es wurde keine offizielle Bestätigung von den Publishern veröffentlicht.",
-        "tip": "Beobachte die offiziellen Mitteilungen von Arkane Lyon und dem Skyblivion-Team für präzise Updates.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
+        "tip": "Beobachten Sie die offiziellen Mitteilungen von Arkane Lyon und dem Skyblivion-Team für präzise Updates.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
         "audio_url": "audio/20261202T110741-df88a7d2-de.mp3"
       },
       "pt": {
@@ -1362,11 +1362,20 @@
       "ar": {
         "theme": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
         "title": "Marvel’s Blade و Skyblivion: مشروعان في انتظار التأكيد",
-        "summary": "ذكر مطورو Arkane Lyon إمكانية إصدار قريب لـ Marvel’s Blade على Xbox، لكن لم يتم الإعلان الرسمي بعد. في الوقت نفسه، من المتوقع أن يكون تعديل Skyblivion جاهزًا في أوائل عام 2027 بعد 14 عامًا من التطوير، وفقًا لتصريح الفريق، على الرغم من أن التاريخ الدقيق يعتمد على عرض قادم. تأتي هذه المعلومات من مقالات IGN France، دون تأكيد مباشر من الناشر.",
+        "summary": "ذكر مطورو Arkane Lyon إمكانية إصدار قريب لـ Marvel’s Blade على Xbox، لكن لم يتم الإعلان الرسمي بعد. في الوقت نفسه، من المتوقع أن يكون تعديل Skyblivion جاهزًا في أوائل 2027، وفقًا لتصريح الفريق، رغم أن التاريخ الدقيق يعتمد على عرض قادم. تأتي هذه المعلومات من مقالات IGN France، دون تأكيد مباشر من الناشر.",
         "verdict": "المشروعان لا يزالان في مرحلة التكهن؛ لم يتم نشر تأكيد رسمي من الناشرين.",
         "tip": "راقب البيانات الرسمية من Arkane Lyon وفريق Skyblivion للحصول على تحديثات دقيقة.",
         "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261202T110741-df88a7d2-ar.mp3"
+      },
+      "zh": {
+        "theme": "技术、人工智能与电子游戏——一般备份监测",
+        "title": "Marvel’s Blade 与 Skyblivion：两个项目待确认",
+        "summary": "Arkane Lyon 的开发者提到 Marvel’s Blade 可能在 Xbox 上即将发布，但尚未有官方公告。与此同时，Skyblivion 模组在 14 年开发后，预计将在 2027 年初完成，团队声明称具体日期取决于即将举行的演示。此信息来自 IGN France 文章，未得到发行商的直接确认。",
+        "verdict": "这两个项目仍处于推测阶段；发行商尚未发布任何官方确认。",
+        "tip": "请关注 Arkane Lyon 与 Skyblivion 团队的官方公告，以获取准确更新。",
+        "ai_notice": "文章使用 groq 根据所列来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261202T110741-df88a7d2-zh.mp3"
       }
     },
     "audio_url": "audio/20261202T110741-df88a7d2.mp3"
@@ -1404,47 +1413,56 @@
       "en": {
         "theme": "Game engines and creation software",
         "title": "Unity shows limits of its VR and LiDAR tools",
-        "summary": "Unity illustrates how its engine enables immersive VR experiences without restricting player freedom, as in the Eddie & I project, while noting that large‑scale adoption remains uncertain. The same engine also simulates LiDAR sensor placement before installation, offering a notable time saving, but its effectiveness in complex environments is not yet confirmed. Developers can therefore enjoy these features while staying alert to their real reach.",
+        "summary": "Unity illustrates how its engine enables immersive VR experiences without restricting player freedom, as in the Eddie & I project, while noting that large‑scale adoption remains uncertain. The same engine is used to simulate LiDAR sensor placement before installation, providing a notable time saving, but its effectiveness in complex environments has not yet been confirmed. Developers can therefore enjoy these features while staying vigilant about their real reach.",
         "verdict": "Sources indicate that Unity offers VR and LiDAR simulation tools, but large‑scale effectiveness and performance in complex scenarios remain to be verified.",
-        "tip": "To delve deeper, consult Unity articles on Eddie & I and Outsight, then test simulations in your own pipeline.",
+        "tip": "To delve deeper, consult Unity articles on Eddie & I and Outsight, then test simulations in your own pipeline.",
         "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
         "audio_url": "audio/20261201T160136-6d54d273-en.mp3"
       },
       "es": {
         "theme": "Motores y software de creación de juegos",
         "title": "Unity muestra los límites de sus herramientas VR y LiDAR",
-        "summary": "Unity ilustra cómo su motor permite crear experiencias VR inmersivas sin restringir la libertad del jugador, como en el proyecto Eddie & I, mientras destaca que la adopción a gran escala sigue siendo incierta. El mismo motor también sirve para simular la colocación de sensores LiDAR antes de la instalación, ofreciendo un ahorro de tiempo notable, pero su eficacia en entornos complejos aún no está confirmada. Los desarrolladores pueden aprovechar estas funcionalidades manteniéndose alerta sobre su alcance real.",
+        "summary": "Unity ilustra cómo su motor permite crear experiencias VR inmersivas sin restringir la libertad del jugador, como en el proyecto Eddie & I, al tiempo que destaca que la adopción a gran escala sigue siendo incierta. El mismo motor se utiliza para simular la colocación de sensores LiDAR antes de la instalación, ofreciendo un ahorro de tiempo notable, pero su eficacia en entornos complejos aún no se ha confirmado. Los desarrolladores pueden aprovechar estas funciones manteniéndose alerta sobre su alcance real.",
         "verdict": "Las fuentes indican que Unity ofrece herramientas VR y simulación LiDAR, pero la eficacia a gran escala y en escenarios complejos aún debe verificarse.",
-        "tip": "Para profundizar, consulta los artículos de Unity sobre Eddie & I y Outsight, luego prueba las simulaciones en tu propio flujo de trabajo.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
+        "tip": "Para profundizar, consulte los artículos de Unity sobre Eddie & I y Outsight, luego pruebe las simulaciones en su propio flujo de trabajo.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
         "audio_url": "audio/20261201T160136-6d54d273-es.mp3"
       },
       "de": {
         "theme": "Spiele-Engines und Erstellungssoftware",
         "title": "Unity zeigt die Grenzen seiner VR- und LiDAR-Tools",
-        "summary": "Unity veranschaulicht, wie sein Engine immersive VR-Erlebnisse ermöglicht, ohne die Freiheit des Spielers einzuschränken, wie im Projekt Eddie & I, und betont gleichzeitig, dass die großflächige Einführung noch unsicher ist. Die gleiche Engine dient auch dazu, die Platzierung von LiDAR-Sensoren vor der Installation zu simulieren, was einen bemerkenswerten Zeitgewinn bietet, jedoch ihre Wirksamkeit in komplexen Umgebungen noch nicht bestätigt ist. Entwickler können diese Funktionen nutzen, sollten aber die tatsächliche Reichweite im Auge behalten.",
-        "verdict": "Quellen deuten darauf hin, dass Unity VR- und LiDAR-Simulationswerkzeuge anbietet, aber die Wirksamkeit in großem Maßstab und in komplexen Szenarien muss noch überprüft werden.",
-        "tip": "Um tiefer einzutauchen, konsultieren Sie die Unity-Artikel zu Eddie & I und Outsight, und testen Sie die Simulationen in Ihrem eigenen Pipeline.",
+        "summary": "Unity veranschaulicht, wie sein Engine immersive VR-Erlebnisse ermöglicht, ohne die Freiheit des Spielers einzuschränken, wie im Projekt Eddie & I, und betont gleichzeitig, dass die großflächige Einführung noch unsicher ist. Die gleiche Engine wird verwendet, um die Platzierung von LiDAR-Sensoren vor der Installation zu simulieren, was eine bemerkenswerte Zeiteinsparung bietet, jedoch noch nicht in komplexen Umgebungen bestätigt ist. Entwickler können diese Funktionen nutzen, sollten aber die tatsächliche Reichweite im Auge behalten.",
+        "verdict": "Quellen deuten darauf hin, dass Unity VR- und LiDAR-Simulationswerkzeuge anbietet, aber die Wirksamkeit im großen Maßstab und in komplexen Szenarien muss noch überprüft werden.",
+        "tip": "Um tiefer einzutauchen, lesen Sie die Unity-Artikel zu Eddie & I und Outsight und testen Sie die Simulationen in Ihrem eigenen Pipeline.",
         "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
         "audio_url": "audio/20261201T160136-6d54d273-de.mp3"
       },
       "pt": {
         "theme": "Motores e softwares de criação de jogos",
         "title": "Unity mostra os limites de suas ferramentas VR e LiDAR",
-        "summary": "Unity ilustra como seu motor permite criar experiências VR imersivas sem restringir a liberdade do jogador, como no projeto Eddie & I, ao mesmo tempo em que destaca que a adoção em larga escala permanece incerta. O mesmo motor também serve para simular a colocação de sensores LiDAR antes da instalação, oferecendo uma economia de tempo notável, mas sua eficácia em ambientes complexos ainda não foi confirmada. Os desenvolvedores podem, portanto, aproveitar esses recursos mantendo atenção ao seu alcance real.",
-        "verdict": "As fontes indicam que o Unity oferece ferramentas VR e simulação LiDAR, mas a eficácia em larga escala e em cenários complexos ainda precisa ser verificada.",
-        "tip": "Para aprofundar, consulte os artigos da Unity sobre Eddie & I e Outsight, e teste as simulações em seu próprio pipeline.",
+        "summary": "Unity ilustra como seu motor permite criar experiências VR imersivas sem restringir a liberdade do jogador, como no projeto Eddie & I, ao mesmo tempo em que destaca que a adoção em larga escala permanece incerta. O mesmo motor é usado para simular a colocação de sensores LiDAR antes da instalação, oferecendo uma economia de tempo notável, mas sua eficácia em ambientes complexos ainda não foi confirmada. Os desenvolvedores podem, portanto, aproveitar esses recursos mantendo atenção ao seu alcance real.",
+        "verdict": "As fontes indicam que a Unity oferece ferramentas VR e simulação LiDAR, mas a eficácia em larga escala e em cenários complexos ainda precisa ser verificada.",
+        "tip": "Para aprofundar, consulte os artigos da Unity sobre Eddie & I e Outsight, e teste as simulações em seu próprio pipeline.",
         "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
         "audio_url": "audio/20261201T160136-6d54d273-pt.mp3"
       },
       "ar": {
         "theme": "محركات وبرامج إنشاء الألعاب",
         "title": "يوضح Unity حدود أدواته للـ VR و LiDAR",
-        "summary": "يوضح Unity كيف يتيح محركه تجارب VR غامرة دون تقييد حرية اللاعب، كما في مشروع Eddie & I، مع التأكيد على أن تبنيها على نطاق واسع لا يزال غير مؤكد. كما يستخدم نفس المحرك لمحاكاة وضع حساسات LiDAR قبل التثبيت، ما يوفر توفيرًا ملحوظًا للوقت، لكن فعاليته في البيئات المعقدة لم يتم تأكيده بعد. يمكن للمطورين الاستفادة من هذه الميزات مع البقاء يقظين بشأن نطاقها الحقيقي.",
+        "summary": "يوضح Unity كيف يتيح محركه إنشاء تجارب VR غامرة دون تقييد حرية اللاعب، كما في مشروع Eddie & I، مع التأكيد على أن تبنيها على نطاق واسع لا يزال غير مؤكد. يُستخدم نفس المحرك لمحاكاة وضع حساسات LiDAR قبل التثبيت، ما يوفر توفيرًا ملحوظًا للوقت، لكن فعاليته في البيئات المعقدة لم يتم تأكيده بعد. يمكن للمطورين الاستفادة من هذه الميزات مع البقاء يقظين بشأن نطاقها الفعلي.",
         "verdict": "تشير المصادر إلى أن Unity يقدم أدوات VR ومحاكاة LiDAR، لكن فعالية استخدامها على نطاق واسع وفي سيناريوهات معقدة لا تزال بحاجة للتحقق.",
-        "tip": "للتعمق، راجع مقالات Unity حول Eddie & I و Outsight، ثم اختبر المحاكيات في خط أنابيبك الخاص.",
+        "tip": "للتعمق، راجع مقالات Unity حول Eddie & I و Outsight، ثم اختبر المحاكيات في خط أنابيبك الخاص.",
         "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261201T160136-6d54d273-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏引擎与创作软件",
+        "title": "Unity展示其VR与LiDAR工具的局限性",
+        "summary": "Unity说明其引擎如何在不限制玩家自由的情况下创建沉浸式VR体验，例如在Eddie & I项目中，同时指出大规模采用仍不确定。相同的引擎用于在安装前模拟LiDAR传感器的放置，节省了显著时间，但其在复杂环境中的有效性尚未得到确认。开发者可以利用这些功能，同时保持对其实际范围的警惕。",
+        "verdict": "来源表明Unity提供VR和LiDAR仿真工具，但其大规模效果和在复杂场景中的表现仍需验证。",
+        "tip": "如需深入了解，请参阅Unity关于Eddie & I和Outsight的文章，然后在自己的管道中测试仿真。",
+        "ai_notice": "文章在所示来源的帮助下由groq撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261201T160136-6d54d273-zh.mp3"
       }
     },
     "audio_url": "audio/20261201T160136-6d54d273.mp3"
@@ -1482,47 +1500,56 @@
       "en": {
         "theme": "Transformative gaming technologies and innovations",
         "title": "Rockstar removes GTA 6 FPS bug, but impact remains uncertain",
-        "summary": "Rockstar recently removed a bug that allowed players to switch to an FPS view in GTA 6, a decision that was not universally welcomed. On the same day, IGN France reported that unpredictable weather conditions complicate the piloting of aircraft in the game, though details remain vague. Players wonder whether these changes will truly affect the overall experience, while developers have yet to clarify the reasons for the removal.",
+        "summary": "Rockstar recently removed a bug that allowed players to switch to an FPS view in GTA 6, a decision that was not universally welcomed. On the same day, IGN France reported that unpredictable weather conditions complicate aerial vehicle handling in the game, though details remain vague. Players wonder whether these changes will truly affect the overall experience, while developers have yet to clarify the reasons for the bug removal.",
         "verdict": "Sources consulted do not confirm the concrete impact of these changes on the community, but indicate some controversy.",
-        "tip": "Check Rockstar’s official updates for more clarity on the reasons for the bug removal and the effects of weather conditions.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "tip": "Check Rockstar’s official updates for clearer reasons behind the bug removal and the effects of weather conditions.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
         "audio_url": "audio/20261130T160729-85c8b4ff-en.mp3"
       },
       "es": {
         "theme": "Tecnologías e innovaciones transformadoras del gaming",
         "title": "Rockstar elimina el bug FPS de GTA 6, pero el impacto sigue siendo incierto",
-        "summary": "Rockstar eliminó recientemente un bug que permitía a los jugadores cambiar a una vista FPS en GTA 6, una decisión que no fue recibida de manera unánime. Ese mismo día, IGN France informó que las condiciones meteorológicas impredecibles complican el pilotaje de aeronaves en el juego, aunque los detalles siguen siendo vagos. Los jugadores se preguntan si estos cambios afectarán realmente la experiencia global, mientras que los desarrolladores aún no han aclarado las razones de la eliminación.",
+        "summary": "Rockstar eliminó recientemente un bug que permitía a los jugadores cambiar a una vista FPS en GTA 6, una decisión que no fue recibida de manera unánime. Ese mismo día, IGN France informó que condiciones meteorológicas impredecibles complican la conducción de vehículos aéreos en el juego, aunque los detalles siguen siendo vagos. Los jugadores se preguntan si estos cambios afectarán realmente la experiencia global, mientras que los desarrolladores aún no han aclarado las razones de la eliminación del bug.",
         "verdict": "Las fuentes consultadas no confirman el impacto concreto de estos cambios en la comunidad, pero indican cierta controversia.",
         "tip": "Verifica las actualizaciones oficiales de Rockstar para mayor claridad sobre las razones de la eliminación del bug y los efectos de las condiciones meteorológicas.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para encontrar el contexto completo.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
         "audio_url": "audio/20261130T160729-85c8b4ff-es.mp3"
       },
       "de": {
         "theme": "Transformative Gaming-Technologien und Innovationen",
         "title": "Rockstar entfernt GTA 6 FPS-Fehler, aber die Auswirkungen bleiben ungewiss",
-        "summary": "Rockstar hat kürzlich einen Fehler entfernt, der es Spielern ermöglichte, in GTA 6 zur FPS-Ansicht zu wechseln, eine Entscheidung, die nicht einhellig begrüßt wurde. Am selben Tag meldete IGN France, dass unvorhersehbare Wetterbedingungen das Fliegen von Luftfahrzeugen im Spiel erschweren, obwohl die Details vage bleiben. Spieler fragen sich, ob diese Änderungen wirklich die Gesamterfahrung beeinflussen werden, während die Entwickler noch nicht die Gründe für die Entfernung geklärt haben.",
-        "verdict": "Die konsultierten Quellen bestätigen nicht die konkreten Auswirkungen dieser Änderungen auf die Community, weisen jedoch auf einige Kontroversen hin.",
-        "tip": "Überprüfen Sie die offiziellen Rockstar-Updates für mehr Klarheit über die Gründe für die Fehlerentfernung und die Auswirkungen der Wetterbedingungen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "summary": "Rockstar hat kürzlich einen Fehler entfernt, der es Spielern ermöglichte, in GTA 6 zur FPS-Ansicht zu wechseln, eine Entscheidung, die nicht einhellig begrüßt wurde. Am selben Tag meldete IGN France, dass unvorhersehbare Wetterbedingungen das Fliegen von Luftfahrzeugen im Spiel erschweren, obwohl die Details unklar bleiben. Spieler fragen sich, ob diese Änderungen wirklich die Gesamterfahrung beeinflussen werden, während die Entwickler noch nicht die Gründe für die Fehlerentfernung klargestellt haben.",
+        "verdict": "Die konsultierten Quellen bestätigen nicht die konkreten Auswirkungen dieser Änderungen auf die Community, weisen jedoch auf gewisse Kontroversen hin.",
+        "tip": "Überprüfen Sie die offiziellen Rockstar-Updates für klarere Gründe der Fehlerentfernung und die Auswirkungen der Wetterbedingungen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
         "audio_url": "audio/20261130T160729-85c8b4ff-de.mp3"
       },
       "pt": {
-        "theme": "Tecnologias e inovações transformadoras do gaming",
+        "theme": "Tecnologias e inovações transformadoras no gaming",
         "title": "Rockstar remove bug FPS do GTA 6, mas o impacto permanece incerto",
-        "summary": "Rockstar removeu recentemente um bug que permitia aos jogadores mudar para uma visão FPS no GTA 6, uma decisão que não foi bem recebida de forma unânime. No mesmo dia, a IGN France relatou que condições meteorológicas imprevisíveis complicam o pilotar de aeronaves no jogo, embora os detalhes permaneçam vagos. Os jogadores se perguntam se essas mudanças realmente afetarão a experiência geral, enquanto os desenvolvedores ainda não esclareceram as razões da remoção.",
+        "summary": "Rockstar removeu recentemente um bug que permitia aos jogadores mudar para uma visão FPS no GTA 6, decisão que não foi bem recebida de forma unânime. No mesmo dia, a IGN France relatou que condições meteorológicas imprevisíveis complicam o pilotar veículos aéreos no jogo, embora os detalhes permaneçam vagos. Os jogadores se perguntam se essas mudanças realmente afetarão a experiência global, enquanto os desenvolvedores ainda não esclareceram as razões da remoção do bug.",
         "verdict": "As fontes consultadas não confirmam o impacto concreto dessas mudanças na comunidade, mas indicam certa controvérsia.",
         "tip": "Verifique as atualizações oficiais da Rockstar para mais clareza sobre as razões da remoção do bug e os efeitos das condições meteorológicas.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
         "audio_url": "audio/20261130T160729-85c8b4ff-pt.mp3"
       },
       "ar": {
         "theme": "التقنيات والابتكارات التحولية في الألعاب",
-        "title": "روكستار يزيل عطل FPS في GTA 6، لكن الأثر ما زال غير مؤكد",
-        "summary": "أزال روكستار مؤخرًا عطلًا كان يتيح للاعبين التبديل إلى عرض FPS في GTA 6، وهو قرار لم يُستقبل بالإيجابية من الجميع. في نفس اليوم، أبلغ IGN فرنسا أن الظروف الجوية غير المتوقعة تعيق قيادة الطائرات في اللعبة، رغم أن التفاصيل ما تزال غامضة. يتساءل اللاعبون عما إذا كانت هذه التغييرات ستؤثر فعليًا على التجربة العامة، بينما لم يوضح المطورون بعد أسباب الإزالة.",
+        "title": "روكستار يزيل عيب FPS في GTA 6، لكن الأثر ما زال غير مؤكد",
+        "summary": "أزال روكستار مؤخرًا عيبًا كان يتيح للاعبين التبديل إلى عرض FPS في GTA 6، وهو قرار لم يُستقبل بالإيجابية من الجميع. في نفس اليوم، أبلغ IGN France أن الظروف الجوية غير المتوقعة تعيق قيادة المركبات الجوية في اللعبة، رغم أن التفاصيل ما تزال غامضة. يتساءل اللاعبون عما إذا كانت هذه التغييرات ستؤثر فعليًا على التجربة العامة، بينما لم يوضح المطورون بعد أسباب إزالة العيب.",
         "verdict": "المصادر التي تم استشارتها لا تؤكد الأثر الفعلي لهذه التغييرات على المجتمع، لكنها تشير إلى بعض الجدل.",
-        "tip": "تحقق من التحديثات الرسمية لروكستار لمزيد من الوضوح حول أسباب إزالة العطل وتأثيرات الظروف الجوية.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
+        "tip": "تحقق من التحديثات الرسمية لروكستار للحصول على توضيح حول أسباب إزالة العيب وتأثيرات الظروف الجوية.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261130T160729-85c8b4ff-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏的变革性技术与创新",
+        "title": "Rockstar 删除 GTA 6 FPS 错误，但影响仍不确定",
+        "summary": "Rockstar 最近删除了一个允许玩家在 GTA 6 中切换到 FPS 视角的错误，这一决定并未得到普遍认可。同日，IGN France 报道，游戏中不可预测的天气条件使空中车辆驾驶变得复杂，尽管细节仍不清晰。玩家们在想这些变化是否真的会影响整体体验，而开发者尚未说明删除错误的原因。",
+        "verdict": "所咨询的来源未确认这些更改对社区的具体影响，但表明存在一定争议。",
+        "tip": "请查看 Rockstar 官方更新，以获取关于删除错误原因和天气条件影响的更清晰说明。",
+        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261130T160729-85c8b4ff-zh.mp3"
       }
     },
     "audio_url": "audio/20261130T160729-85c8b4ff.mp3"
@@ -1604,12 +1631,21 @@
       },
       "ar": {
         "theme": "الابتكارات المدفوعة بالذكاء الاصطناعي في أحداث الألعاب والتكنولوجيا",
-        "title": "GTA 6: التحديث 01.003.000 بدون ملاحظة تصحيح، الموضة تحت السؤال",
-        "summary": "التحديث الأخير لـ GTA 6، رقم 01.003.000، متاح لكن ملاحظة التصحيح لم تُنشر بعد، مما يجعل من الصعب تقييم تأثير التعديلات. بالإضافة إلى ذلك، يسلط نقد مشهد \"الموضة\" في اللعبة الضوء على مشاكل التمثيل، دون تحديد ما إذا كانت هذه العناصر ستؤثر على الاتجاهات المستقبلية للعنوان. يمكن للقراء متابعة تطور هذه العناصر مع البقاء على اطلاع على البيانات الرسمية القادمة.",
-        "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد وجود ملاحظة تصحيح مفصلة ولا التأثير الفعلي للانتقادات المتعلقة بالموضة، مما يترك مجالاً للغموض.",
-        "tip": "راقب منشورات Rockstar القادمة للحصول على ملاحظة التصحيح الكاملة وردود الفعل على انتقادات مشهد الموضة.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "title": "GTA 6: التحديث 01.003.000 بدون مذكرة تصحيح، الموضة تحت التساؤل",
+        "summary": "التحديث الأخير لـ GTA 6، رقم 01.003.000، متاح لكن مذكرة التصحيح لم تُنشر بعد، مما يجعل من الصعب تقييم تأثير التعديلات. بالإضافة إلى ذلك، يسلط نقد مشهد \"الموضة\" في اللعبة الضوء على مشاكل التمثيل، دون تحديد ما إذا كان هذه العناصر ستؤثر على الاتجاهات المستقبلية للعنوان. يمكن للقراء متابعة تطور هذه العناصر مع البقاء على اطلاع على البيانات الرسمية القادمة.",
+        "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد وجود مذكرة تصحيح مفصلة ولا التأثير الفعلي للنقد الموضة، مما يترك مجالاً للغموض.",
+        "tip": "راقب منشورات Rockstar القادمة للحصول على مذكرة التصحيح الكاملة وردود الفعل على نقد مشهد الموضة.",
+        "ai_notice": "المقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261130T153850-afb60eab-ar.mp3"
+      },
+      "zh": {
+        "theme": "AI驱动的游戏与技术活动创新",
+        "title": "GTA 6：更新 01.003.000 无补丁说明，时尚受质疑",
+        "summary": "GTA 6 最新更新 01.003.000 已发布，但补丁说明尚未公布，导致难以评估调整的影响。此外，对游戏中“时尚”场景的批评指出了代表性问题，但未说明这些元素是否会影响该标题的未来趋势。读者可以关注这些元素的演变，同时留意即将发布的官方公告。",
+        "verdict": "所查阅的来源未确认存在详细补丁说明，也未确认时尚批评的具体影响，留下不确定性空间。",
+        "tip": "请关注 Rockstar 的后续发布，以获取完整补丁说明和对时尚场景批评的回应。",
+        "ai_notice": "文章使用 groq 根据所列来源撰写。请查看链接获取完整背景信息。",
+        "audio_url": "audio/20261130T153850-afb60eab-zh.mp3"
       }
     },
     "audio_url": "audio/20261130T153850-afb60eab.mp3"
@@ -1657,8 +1693,8 @@
         "theme": "Innovation and AI in gaming and beyond",
         "title": "GTA 6 updates and Dune images: persistent uncertainties",
         "summary": "The latest GTA 6 update (01.003.000) is available but without patch notes, leaving players in the dark about the fixes made. Meanwhile, new images from \"Dune: Part Three\" are released, while director Denis Villeneuve expresses reservations about the adaptation’s fidelity, highlighting a possible divergence from the book. These elements show that even with official releases, details remain vague, intriguing fans and critics.",
-        "verdict": "The information comes exclusively from IGN France publications; no official source from Rockstar or Denis Villeneuve specifies the exact changes or the film’s compliance with the novel.",
-        "tip": "Check future GTA 6 patch notes and official statements from Villeneuve to clarify these uncertainties.",
+        "verdict": "The information comes exclusively from IGN France publications; no official source from Rockstar or Denis Villeneuve specifies the exact changes or the film’s conformity to the novel.",
+        "tip": "Check future GTA 6 patch notes and Villeneuve’s official statements to clarify these uncertainties.",
         "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
         "audio_url": "audio/20261130T115152-85182973-en.mp3"
       },
@@ -1674,9 +1710,9 @@
       "de": {
         "theme": "Innovation und KI im Gaming und darüber hinaus",
         "title": "GTA 6 Updates und Dune Bilder: anhaltende Unsicherheiten",
-        "summary": "Das neueste GTA 6 Update (01.003.000) ist verfügbar, jedoch ohne Patch-Notizen, wodurch Spieler im Unklaren über die vorgenommenen Korrekturen bleiben. Gleichzeitig werden neue Bilder von \"Dune: Teil Drei\" veröffentlicht, während Regisseur Denis Villeneuve Bedenken hinsichtlich der Treue der Adaption äußert und eine mögliche Abweichung vom Buch hervorhebt. Diese Elemente zeigen, dass selbst bei offiziellen Veröffentlichungen Details vage bleiben, was Fans und Kritiker fasziniert.",
+        "summary": "Das neueste GTA 6 Update (01.003.000) ist verfügbar, jedoch ohne Patchnotes, sodass Spieler im Unklaren über die vorgenommenen Korrekturen bleiben. Gleichzeitig werden neue Bilder von \"Dune: Teil Drei\" veröffentlicht, während Regisseur Denis Villeneuve Bedenken hinsichtlich der Treue der Adaption äußert und auf eine mögliche Abweichung vom Buch hinweist. Diese Elemente zeigen, dass selbst bei offiziellen Veröffentlichungen Details vage bleiben, was Fans und Kritiker fasziniert.",
         "verdict": "Die Informationen stammen ausschließlich von IGN France Veröffentlichungen; keine offizielle Quelle von Rockstar oder Denis Villeneuve gibt die genauen Änderungen oder die Übereinstimmung des Films mit dem Roman an.",
-        "tip": "Überprüfen Sie zukünftige Patch-Notizen von GTA 6 und offizielle Erklärungen von Villeneuve, um diese Unsicherheiten zu klären.",
+        "tip": "Überprüfen Sie zukünftige Patchnotes von GTA 6 und die offiziellen Erklärungen von Villeneuve, um diese Unsicherheiten zu klären.",
         "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
         "audio_url": "audio/20261130T115152-85182973-de.mp3"
       },
@@ -1692,11 +1728,20 @@
       "ar": {
         "theme": "الابتكار والذكاء الاصطناعي في الألعاب وما بعدها",
         "title": "تحديثات GTA 6 وصور Dune: عدم اليقين المستمر",
-        "summary": "التحديث الأخير لـ GTA 6 (01.003.000) متاح ولكن بدون ملاحظات تصحيح، مما يترك اللاعبين في الظل حول الإصلاحات التي تم إجراؤها. في الوقت نفسه، تم نشر صور جديدة من \"دون: الجزء الثالث\"، بينما يعبر المخرج دينيس فيلنوف عن تحفظات بشأن وفاء التكييف، مسلطاً الضوء على احتمال انحراف عن الكتاب. تُظهر هذه العناصر أنه حتى مع الإصدارات الرسمية، لا تزال التفاصيل غامضة، ما يثير فضول المعجبين والنقاد.",
+        "summary": "تتوفر آخر تحديث لـ GTA 6 (01.003.000) ولكن بدون ملاحظات تصحيح، مما يترك اللاعبين في الظل حول الإصلاحات التي تم إجراؤها. في الوقت نفسه، تم نشر صور جديدة من \"دون: الجزء الثالث\"، بينما يعبر المخرج دينيس فيلنوف عن تحفظات بشأن وفاء التكييف، مسلطاً الضوء على احتمال انحراف عن الكتاب. تُظهر هذه العناصر أنه حتى مع الإصدارات الرسمية، لا تزال التفاصيل غامضة، ما يثير فضول المعجبين والنقاد.",
         "verdict": "المعلومات تأتي حصراً من منشورات IGN France؛ لا توجد مصدر رسمي من Rockstar أو دينيس فيلنوف يحدد التغييرات الدقيقة أو مطابقة الفيلم للرواية.",
-        "tip": "تحقق من ملاحظات التصحيح المستقبلية لـ GTA 6 والبيانات الرسمية من فيلنوف لتوضيح هذه عدم اليقين.",
+        "tip": "تحقق من ملاحظات التصحيح المستقبلية لـ GTA 6 وبيانات فيلنوف الرسمية لتوضيح هذه عدم اليقين.",
         "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
         "audio_url": "audio/20261130T115152-85182973-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏与更广阔领域的创新与人工智能",
+        "title": "GTA 6 更新与《沙丘》图片：持续的不确定性",
+        "summary": "最新的 GTA 6 更新（01.003.000）已发布，但没有补丁说明，玩家对所做的修复仍一无所知。与此同时，《沙丘：第三部分》的新图片被公布，导演丹尼斯·维伦纽瓦对改编的忠实度表示保留，强调可能与原著存在偏差。这些要素表明，即使有官方发布，细节仍然模糊，引发粉丝和评论家的兴趣。",
+        "verdict": "信息仅来自 IGN France 的发布；Rockstar 或丹尼斯·维伦纽瓦的官方来源未说明具体更改或电影与小说的一致性。",
+        "tip": "请关注未来 GTA 6 的补丁说明和维伦纽瓦的官方声明，以澄清这些不确定性。",
+        "ai_notice": "文章使用 groq 根据所列来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261130T115152-85182973-zh.mp3"
       }
     },
     "audio_url": "audio/20261130T115152-85182973.mp3"
