@@ -193,9 +193,16 @@ async function clubs(request, url, user, env, headers) {
 async function report(request, user, env, headers) {
   const body = await readBody(request, 1500, headers); if (body.response) return body.response;
   const type = body.data?.target_type, id = clean(body.data?.target_id,80,1), reason = clean(body.data?.reason_code,40,3);
-  if (!["profile","club","submission"].includes(type) || !id || !/^[a-zA-Z0-9_-]+$/.test(id) || !reason) return fail("invalid_report",400,headers);
+  const allowedReasons = new Set(["spam","harassment","inappropriate","cheating","threats","violence","privacy","impersonation","child_safety","other"]);
+  if (!["profile","club","submission"].includes(type) || !id || !/^[a-zA-Z0-9_-]+$/.test(id) || !allowedReasons.has(reason)) return fail("invalid_report",400,headers);
   if (!await limited(env,user.id,"reports",3,3600)) return fail("rate_limited",429,headers);
-  await env.DB.prepare("INSERT INTO moderation_reports(id,reporter_user_id,target_type,target_id,reason_code) VALUES(?,?,?,?,?)").bind(crypto.randomUUID(),user.id,type,id,reason).run();
+  let reportedUserId = null;
+  if (type === "profile") {
+    const target = await env.DB.prepare("SELECT id FROM users WHERE id=? OR pseudonym_normalized=?").bind(id,normalized(id)).first();
+    if (!target) return fail("target_not_found",404,headers);
+    reportedUserId = target.id;
+  }
+  await env.DB.prepare("INSERT INTO moderation_reports(id,reporter_user_id,reported_user_id,target_type,target_id,reason_code) VALUES(?,?,?,?,?,?)").bind(crypto.randomUUID(),user.id,reportedUserId,type,id,reason).run();
   return ok({ status:"open" },201,headers);
 }
 async function pendingSubmissions(claims, env, headers) {
@@ -206,7 +213,7 @@ async function pendingSubmissions(claims, env, headers) {
 async function moderation(request,url,claims,user,env,headers) {
   if (!scope(claims,"manage:moderation")) return fail("forbidden",403,headers);
   if (url.pathname === "/v1/moderation/reports" && request.method === "GET") {
-    const rows = await env.DB.prepare("SELECT id,target_type,target_id,reason_code,status,created_at FROM moderation_reports WHERE status IN ('open','reviewing') ORDER BY created_at ASC LIMIT 100").all();
+    const rows = await env.DB.prepare("SELECT r.id,r.target_type,r.target_id,r.reason_code,r.status,r.created_at,reporter.pseudonym AS reporter_pseudonym,target.pseudonym AS reported_pseudonym,CASE WHEN r.reason_code IN ('child_safety','threats','violence') THEN 'urgent' WHEN r.reason_code IN ('harassment','privacy','impersonation') THEN 'high' ELSE 'standard' END AS review_priority FROM moderation_reports r LEFT JOIN users reporter ON reporter.id=r.reporter_user_id LEFT JOIN users target ON target.id=r.reported_user_id WHERE r.status IN ('open','reviewing') ORDER BY CASE WHEN r.reason_code IN ('child_safety','threats','violence') THEN 0 WHEN r.reason_code IN ('harassment','privacy','impersonation') THEN 1 ELSE 2 END,r.created_at ASC LIMIT 100").all();
     return ok({ items:rows.results || [] },200,headers);
   }
   const match = url.pathname.match(/^\/v1\/moderation\/reports\/([0-9a-f-]{36})$/i);
