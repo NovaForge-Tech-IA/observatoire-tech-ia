@@ -128,3 +128,15 @@ test("challenge catalogue rejects unauthenticated malformed requests before data
   assert.equal(response.status, 401);
   assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
 });
+
+
+test("region endpoint returns only an approximate country code without storing location", async () => {
+  const locatedRequest = new Request("https://api.example.test/v1/region");
+  Object.defineProperty(locatedRequest, "cf", { value: { country: "FR" } });
+  const response = await worker.fetch(locatedRequest, {});
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), { ok: true, country: "FR", source: "edge_estimate", approximate: true, stored: false, gpsRequested: false });
+  const unavailable = await worker.fetch(new Request("https://api.example.test/v1/region"), {});
+  assert.equal(unavailable.status, 200);
+  assert.equal((await unavailable.json()).country, null);
+});

@@ -17,7 +17,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v18"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v19"', worker)
 
     def test_homepage_has_real_account_community_and_challenge_actions(self):
         home = (SITE / "index.html").read_text(encoding="utf-8")
@@ -212,7 +212,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('accountPage.searchParams.set("returnTo", requestedPath)', guard)
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
         self.assertIn('"./auth-guard.js"', worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v18"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v19"', worker)
 
     def test_functioning_page_is_precached_and_privacy_review_cycle_is_declared(self):
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
@@ -225,8 +225,6 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("ne garantit pas une conformité mondiale", privacy)
         self.assertIn("n’est pas encore disponible", functioning)
 
-if __name__ == "__main__":
-    unittest.main()
 
 
     def test_public_homepage_status_and_canonical_url_are_current(self):
@@ -234,3 +232,14 @@ if __name__ == "__main__":
         self.assertNotIn("VERSION ALPHA · EN DÉVELOPPEMENT", home)
         self.assertIn("SITE PUBLIC · MÉDIAS EN LIGNE", home)
         self.assertIn('rel="canonical" href="https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/index.html"', home)
+
+
+    def test_safety_page_explains_human_review_and_region_estimate_limits(self):
+        safety = (SITE / "securite.html").read_text(encoding="utf-8")
+        self.assertIn("examine le contexte", safety)
+        self.assertIn("ne déterminent pas seuls", safety)
+        self.assertIn("ne demande pas le GPS", safety)
+        self.assertIn("VPN", safety)
+
+if __name__ == "__main__":
+    unittest.main()
