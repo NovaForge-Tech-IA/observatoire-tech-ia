@@ -27,3 +27,19 @@ test("public club catalogue requires an authenticated account", async () => {
   assert.equal(response.status, 401);
   assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
 });
+
+test("member block list rejects unauthenticated access", async () => {
+  const response = await worker.fetch(new Request("https://api.example.test/v1/blocks"), { DB: db() });
+  assert.equal(response.status, 401);
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+});
+
+test("member blocking rejects unauthenticated changes", async () => {
+  const response = await worker.fetch(new Request("https://api.example.test/v1/blocks", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ pseudonym: "AutreMembre" })
+  }), { DB: db() });
+  assert.equal(response.status, 401);
+  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+});
