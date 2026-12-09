@@ -20,8 +20,20 @@ ko:{title:"언어 및 지역",intro:"인터페이스 언어와 주로 서비스�
 hi:{title:"भाषा और क्षेत्र",intro:"इंटरफ़ेस की भाषा और वह क्षेत्र चुनें जहाँ आप मुख्य रूप से सेवा का उपयोग करते हैं।",language:"इंटरफ़ेस भाषा",region:"उपयोग का क्षेत्र",estimate:"नेटवर्क से अनुमानित देश: ",unknown:"देश उपलब्ध नहीं",disclaimer:"नेटवर्क का अनुमान लगभग होता है और VPN या मोबाइल नेटवर्क से प्रभावित हो सकता है। यह GPS नहीं मांगता, निवास का प्रमाण नहीं है और अकेले लागू कानून तय नहीं करता।",save:"प्राथमिकताएँ सहेजें",saved:"इस डिवाइस पर प्राथमिकताएँ सहेजी गईं।"}
 };
 const $=id=>document.getElementById(id);
+const regionNames={
+fr:["Europe","Afrique","Asie","Moyen-Orient","Amériques","Océanie"],
+en:["Europe","Africa","Asia","Middle East","Americas","Oceania"],
+es:["Europa","África","Asia","Oriente Medio","Américas","Oceanía"],
+de:["Europa","Afrika","Asien","Naher Osten","Amerika","Ozeanien"],
+pt:["Europa","África","Ásia","Médio Oriente","Américas","Oceânia"],
+ar:["أوروبا","أفريقيا","آسيا","الشرق الأوسط","الأمريكتان","أوقيانوسيا"],
+zh:["欧洲","非洲","亚洲","中东","美洲","大洋洲"],
+ja:["ヨーロッパ","アフリカ","アジア","中東","南北アメリカ","オセアニア"],
+ko:["유럽","아프리카","아시아","중동","아메리카","오세아니아"],
+hi:["यूरोप","अफ्रीका","एशिया","मध्य पूर्व","अमेरिका","ओशिनिया"]
+};
 let country=null;
-function applyLanguage(code){const t=translations[code]||translations.fr;document.documentElement.lang=code;document.documentElement.dir=code==="ar"?"rtl":"ltr";$("title").textContent=t.title;$("intro").textContent=t.intro;$("language-label").textContent=t.language;$("region-label").textContent=t.region;$("disclaimer").textContent=t.disclaimer;$("save").textContent=t.save;$("saved").textContent="";$("estimate").textContent=t.estimate+(country||t.unknown);}
+function applyLanguage(code){const t=translations[code]||translations.fr;const names=regionNames[code]||regionNames.fr;[...$("region").options].forEach((option,index)=>option.textContent=names[index]);document.documentElement.lang=code;document.documentElement.dir=code==="ar"?"rtl":"ltr";$("title").textContent=t.title;$("intro").textContent=t.intro;$("language-label").textContent=t.language;$("region-label").textContent=t.region;$("disclaimer").textContent=t.disclaimer;$("save").textContent=t.save;$("saved").textContent="";$("estimate").textContent=t.estimate+(country||t.unknown);}
 try{const saved=JSON.parse(localStorage.getItem("zyveriq.preferences.v1")||"{}");const detected=(navigator.language||"fr").slice(0,2).toLowerCase();$("language").value=translations[saved.language]?saved.language:(translations[detected]?detected:"fr");if(saved.region)$("region").value=saved.region;}catch{$("language").value="fr";}
 $("language").addEventListener("change",()=>applyLanguage($("language").value));
 $("save").addEventListener("click",()=>{const preferences={language:$("language").value,region:$("region").value};localStorage.setItem("zyveriq.preferences.v1",JSON.stringify(preferences));applyLanguage(preferences.language);});
