@@ -42,6 +42,7 @@ button:disabled{opacity:.55;cursor:wait}.secondary{background:white;color:var(--
 <section class="card"><h2>Clubs publics</h2><div id="clubs" class="muted">Chargement…</div>
 <form id="club-form" class="hidden"><h3>Créer un club</h3><label for="club-name">Nom</label><input id="club-name" maxlength="40" minlength="3" required><label for="club-theme">Thème</label><input id="club-theme" maxlength="40" required><label for="club-description">Description</label><textarea id="club-description" maxlength="240"></textarea><label for="club-policy">Adhésion</label><select id="club-policy"><option value="open">Ouverte</option><option value="approval">Sur approbation</option></select><button type="submit">Créer le club</button></form></section>
 <section class="card" id="report-card"><h2>Signaler un problème</h2><p class="muted">Les signalements sont transmis à l'équipe de modération.</p><form id="report-form" class="hidden"><label for="report-type">Type</label><select id="report-type"><option value="profile">Profil</option><option value="club">Club</option><option value="submission">Participation</option></select><label for="report-id">Identifiant de l'élément</label><input id="report-id" maxlength="80" required><label for="report-reason">Motif (code court)</label><select id="report-reason"><option value="spam">Spam</option><option value="harassment">Harcèlement</option><option value="inappropriate">Contenu inapproprié</option><option value="cheating">Triche</option><option value="other">Autre</option></select><button type="submit">Envoyer le signalement</button></form><p id="report-hint" class="muted">Connecte-toi pour signaler un contenu.</p></section>
+<section class="card" id="block-card"><h2>Personnes bloquées</h2><p class="muted">Bloque un membre avec son pseudonyme. Le blocage est privé et tu peux le retirer à tout moment. Les personnes bloquées sont masquées de ton classement.</p><form id="block-form" class="hidden"><label for="block-pseudonym">Pseudonyme du membre</label><input id="block-pseudonym" maxlength="24" minlength="3" required autocomplete="off"><button type="submit">Bloquer ce membre</button></form><div id="block-list" class="muted">Connecte-toi pour gérer tes blocages.</div></section>
 <section class="card hidden" id="moderation-card"><h2>Modération</h2><p class="muted">Réservé aux comptes auxquels les permissions de modération ont été attribuées.</p><div id="reports-list"></div></section>
 </div>
 <footer class="legal-footer"><nav class="zy-legal-links" aria-label="Informations et sécurité"><a href="./confidentialite.html">Confidentialité</a><a href="./conditions.html">Conditions d’utilisation</a><a href="./regles-communaute.html">Règles de la communauté</a><a href="./securite.html">Sécurité</a></nav></footer><style>.legal-footer{margin:28px 0 90px;padding:18px;border-top:1px solid var(--line)}.legal-footer .zy-legal-links{display:flex;flex-wrap:wrap;gap:12px 18px;font-size:12px}.legal-footer a{color:var(--text)}</style></main>
@@ -93,6 +94,15 @@ async function loadClubs(){
   if(token){try{const pending=await api("/v1/clubs/"+club.id+"/members/pending");for(const member of pending.items){const approve=document.createElement("button");approve.className="secondary";approve.textContent="Accepter "+member.pseudonym;approve.addEventListener("click",async()=>{approve.disabled=true;try{await api("/v1/clubs/"+club.id+"/members/"+member.id+"/approve",{method:"POST",body:"{}"});status("Demande acceptée.");await loadClubs();}catch(e){status(e.message);}finally{approve.disabled=false;}});node.append(approve);}}catch(error){if(error.message!=="forbidden")console.warn("Pending club members unavailable");}}
  }
 }
+async function loadBlockedMembers(){
+ const box=$("block-list");box.replaceChildren();
+ const data=await api("/v1/blocks");
+ if(!data.items.length){box.textContent="Aucun membre bloqué.";return;}
+ data.items.forEach(member=>{
+  const button=document.createElement("button");button.className="secondary";button.textContent="Débloquer";button.addEventListener("click",async()=>{button.disabled=true;try{await api("/v1/blocks/"+encodeURIComponent(member.id)+"/remove",{method:"POST",body:"{}"});status("Membre débloqué.");await loadBlockedMembers();await loadLeaderboard();}catch(e){status(e.message);}finally{button.disabled=false;}});
+  item(box,member.pseudonym,"Bloqué le "+new Date(member.created_at).toLocaleDateString("fr-FR"),button);
+ });
+}
 async function loadSubmissions(){
  const data=await api("/v1/submissions/me");const box=$("submissions");box.replaceChildren();
  if(!data.items.length){box.textContent="Tu n'as pas encore envoyé de participation.";return;}
@@ -133,12 +143,13 @@ async function init(){
  token=await client.getAccessToken(RESOURCE);
  await Promise.all([loadLeaderboard(),loadChallenges(),loadClubs()]);
  const data=await api("/v1/me");$("profile-data").textContent=data.profile.pseudonym+" · "+data.profile.points+" points · "+data.profile.clubs+" clubs";
- $("pseudonym").value=data.profile.pseudonym;$("profile-form").classList.remove("hidden");$("club-form").classList.remove("hidden");$("report-form").classList.remove("hidden");$("report-hint").classList.add("hidden");
- await Promise.all([loadSubmissions(),loadChallenges(),loadClubs(),loadModeration()]);
+ $("pseudonym").value=data.profile.pseudonym;$("profile-form").classList.remove("hidden");$("club-form").classList.remove("hidden");$("report-form").classList.remove("hidden");$("block-form").classList.remove("hidden");$("report-hint").classList.add("hidden");
+ await Promise.all([loadSubmissions(),loadChallenges(),loadClubs(),loadModeration(),loadBlockedMembers()]);
  status("Connecté : compte, défis, clubs et classement synchronisés avec l'API.");
 }
 $("profile-form").addEventListener("submit",async e=>{e.preventDefault();try{await api("/v1/me",{method:"PATCH",body:JSON.stringify({pseudonym:$("pseudonym").value})});status("Pseudonyme mis à jour.");}catch(err){status(err.message);}});
 $("club-form").addEventListener("submit",async e=>{e.preventDefault();try{await api("/v1/clubs",{method:"POST",body:JSON.stringify({name:$("club-name").value,theme:$("club-theme").value,description:$("club-description").value,join_policy:$("club-policy").value})});$("club-form").reset();status("Club créé.");await loadClubs();}catch(err){status(err.message);}});
+$("block-form").addEventListener("submit",async e=>{e.preventDefault();const button=$("block-form").querySelector("button");button.disabled=true;try{const result=await api("/v1/blocks",{method:"POST",body:JSON.stringify({pseudonym:$("block-pseudonym").value})});$("block-form").reset();status(result.already_blocked?"Ce membre est déjà bloqué.":"Membre bloqué.");await loadBlockedMembers();await loadLeaderboard();}catch(err){status(err.message);}finally{button.disabled=false;}});
 $("report-form").addEventListener("submit",async e=>{e.preventDefault();try{await api("/v1/reports",{method:"POST",body:JSON.stringify({target_type:$("report-type").value,target_id:$("report-id").value,reason_code:$("report-reason").value})});$("report-form").reset();status("Signalement transmis à la modération.");}catch(err){status(err.message);}});
 try{await init();}catch(error){console.error("Community loading failed",error);status("Connexion ou API indisponible : "+error.message);}
 </script>
