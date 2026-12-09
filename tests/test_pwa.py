@@ -241,8 +241,6 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("ne demande pas le GPS", safety)
         self.assertIn("VPN", safety)
 
-if __name__ == "__main__":
-    unittest.main()
 
 
     def test_member_blocking_is_available_and_privately_managed(self):
@@ -252,3 +250,6 @@ if __name__ == "__main__":
         self.assertIn('id="block-list"', page)
         self.assertIn('/v1/blocks', page)
         self.assertIn('zyveriq-public-v20', worker)
+
+if __name__ == "__main__":
+    unittest.main()
