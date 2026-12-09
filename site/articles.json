@@ -1,5 +1,83 @@
 [
   {
+    "id": "20261209T144359-632ad062",
+    "date": "2026-12-09T14:43+00:00",
+    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
+    "title": "Wildwood : un exploit technique sans consensus",
+    "summary": "Le film *Wildwood* de Laika est salué pour son côté technique, mais les critiques restent subjectives et varient selon les attentes des spectateurs. Les commentaires de IGN soulignent son impact visuel, tandis que d’autres sources n’offrent pas de détails concrets sur la narration. Cette ambivalence laisse les lecteurs incertains quant à la valeur globale du film. Les informations disponibles ne précisent pas de date de sortie supplémentaire ni de plateforme de diffusion.",
+    "verdict": "Les sources consultées ne confirment pas de consensus clair sur la qualité narrative de *Wildwood* ; elles indiquent uniquement un exploit technique. Les détails sur le scénario restent inconnus.",
+    "tip": "Pour approfondir, consultez les interviews officielles de Laika ou les communiqués de distribution.",
+    "sources": [
+      {
+        "title": "Critique : Wildwood, le tour de force de fin d'année",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 09 Dec 2026 13:35:00 +0000",
+        "description": "N'en jetez plus, voici l'exploit technique de 2026. Époustouflant techniquement, le dernier film de Laika étonne par sa noirceur et sa violence, parfois. L'épopée de l'année est animée.",
+        "url": "https://fr.ign.com/wildwood/94595/critique-wildwood-le-tour-de-force-de-fin-dannee",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Technology, AI and video games — general backup watch",
+        "title": "Wildwood: a technical feat without consensus",
+        "summary": "The film Wildwood by Laika is praised for its technical aspects, but reviews remain subjective and vary according to audience expectations. IGN comments highlight its visual impact, while other sources do not provide concrete details on the narrative. This ambivalence leaves readers uncertain about the film’s overall value. Available information does not specify any additional release date or distribution platform.",
+        "verdict": "The consulted sources do not confirm a clear consensus on the narrative quality of Wildwood; they only indicate a technical achievement. Details about the plot remain unknown.",
+        "tip": "To delve deeper, consult official Laika interviews or distribution press releases.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261209T144359-632ad062-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
+        "title": "Wildwood: un logro técnico sin consenso",
+        "summary": "La película Wildwood de Laika es elogiada por su aspecto técnico, pero las críticas siguen siendo subjetivas y varían según las expectativas de los espectadores. Los comentarios de IGN destacan su impacto visual, mientras que otras fuentes no ofrecen detalles concretos sobre la narrativa. Esta ambivalencia deja a los lectores inciertos sobre el valor global de la película. La información disponible no especifica una fecha de lanzamiento adicional ni una plataforma de distribución.",
+        "verdict": "Las fuentes consultadas no confirman un consenso claro sobre la calidad narrativa de Wildwood; solo indican un logro técnico. Los detalles sobre la trama siguen siendo desconocidos.",
+        "tip": "Para profundizar, consulte las entrevistas oficiales de Laika o los comunicados de distribución.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261209T144359-632ad062-es.mp3"
+      },
+      "de": {
+        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
+        "title": "Wildwood: ein technisches Meisterwerk ohne Konsens",
+        "summary": "Der Film Wildwood von Laika wird für seine technischen Aspekte gelobt, aber die Kritiken bleiben subjektiv und variieren je nach den Erwartungen der Zuschauer. IGN hebt die visuelle Wirkung hervor, während andere Quellen keine konkreten Details zur Erzählung liefern. Diese Ambivalenz lässt die Leser unsicher über den Gesamtwert des Films. Verfügbare Informationen geben keine zusätzliche Veröffentlichungsdatum oder Plattform an.",
+        "verdict": "Die konsultierten Quellen bestätigen keinen klaren Konsens über die narrative Qualität von Wildwood; sie weisen lediglich auf ein technisches Meisterwerk hin. Details zur Handlung bleiben unbekannt.",
+        "tip": "Um tiefer einzutauchen, konsultieren Sie offizielle Laika-Interviews oder Vertriebsmitteilungen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261209T144359-632ad062-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
+        "title": "Wildwood: um feito técnico sem consenso",
+        "summary": "O filme Wildwood da Laika é elogiado por seu aspecto técnico, mas as críticas permanecem subjetivas e variam de acordo com as expectativas dos espectadores. Os comentários da IGN destacam seu impacto visual, enquanto outras fontes não oferecem detalhes concretos sobre a narrativa. Essa ambivalência deixa os leitores incertos quanto ao valor global do filme. As informações disponíveis não especificam uma data de lançamento adicional nem uma plataforma de distribuição.",
+        "verdict": "As fontes consultadas não confirmam um consenso claro sobre a qualidade narrativa de Wildwood; elas indicam apenas um feito técnico. Os detalhes sobre o enredo permanecem desconhecidos.",
+        "tip": "Para aprofundar, consulte entrevistas oficiais da Laika ou comunicados de distribuição.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261209T144359-632ad062-pt.mp3"
+      },
+      "ar": {
+        "theme": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
+        "title": "Wildwood: إنجاز تقني بدون إجماع",
+        "summary": "يُشاد بفيلم Wildwood من Laika على جانب التقنية، لكن الانتقادات تبقى ذاتية وتختلف حسب توقعات المشاهدين. تُبرز تعليقات IGN تأثيره البصري، بينما لا توفر مصادر أخرى تفاصيل ملموسة عن السرد. تترك هذه الترددات القرّاء غير متأكدين من القيمة العامة للفيلم. لا تحدد المعلومات المتاحة أي تاريخ إضافي لإطلاق أو منصة توزيع.",
+        "verdict": "المصادر التي تم استشارة لا تؤكد وجود إجماع واضح حول جودة السرد في Wildwood؛ فهي تشير فقط إلى إنجاز تقني. تفاصيل حول القصة لا تزال غير معروفة.",
+        "tip": "للتعمق، راجع المقابلات الرسمية لـ Laika أو بيانات التوزيع.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261209T144359-632ad062-ar.mp3"
+      },
+      "zh": {
+        "theme": "技术、人工智能与电子游戏——一般备份监控",
+        "title": "Wildwood：技术成就却无共识",
+        "summary": "Laika 的电影 Wildwood 因其技术方面受到赞誉，但评论仍然主观且因观众期望而异。IGN 的评论强调其视觉冲击力，而其他来源则未提供关于叙事的具体细节。这种两难让读者对影片整体价值感到不确定。可用信息未说明任何额外的上映日期或发行平台。",
+        "verdict": "所查阅的来源未确认 Wildwood 的叙事质量有明确共识；它们仅指出技术成就。情节细节仍不明。",
+        "tip": "如需深入了解，请查阅 Laika 官方访谈或发行方通稿。",
+        "ai_notice": "文章在 groq 的帮助下根据所列来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261209T144359-632ad062-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261209T144359-632ad062.mp3"
+  },
+  {
     "id": "20261209T103724-2f6d56e4",
     "date": "2026-12-09T10:37+00:00",
     "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
@@ -2267,83 +2345,5 @@
         "audio_url": "audio/20261130T093935-199fb891-zh.mp3"
       }
     }
-  },
-  {
-    "id": "20261130T093157-b13ecd21",
-    "date": "2026-11-30T09:31+00:00",
-    "theme": "Dragon Quest Monsters: The Withered World — sortie annoncée le 3 décembre 2026",
-    "title": "Dragon Quest Monsters: The Withered World : détails chiffrés non confirmés",
-    "summary": "Les sources consultées mentionnent Dragon Quest Monsters: The Withered World, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
-    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
-    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
-    "sources": [
-      {
-        "title": "Un ultime trailer pour Dragon Quest Monsters : Le Royaume de Boisflétri",
-        "publisher": "msn.com",
-        "domain": "msn.com",
-        "published": "Thu, 26 Nov 2026 07:50:00 GMT",
-        "description": "Alors que son année a principalement été rythmée par une multiplication de portages, Square Enix s'apprête à sortir un jeu inédit en la personne de Dragon Quest Monsters : Le royaume de Boisflétri, ou ...",
-        "url": "https://www.msn.com/fr-fr/gaming/g%C3%A9n%C3%A9ral/un-ultime-trailer-pour-dragon-quest-monsters-le-royaume-de-boisfl%C3%A9tri/ar-AA2iiDUl",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Dragon Quest Monsters: The Withered World — release announced December 3, 2026",
-        "title": "Dragon Quest Monsters: The Withered World: Unconfirmed Numerical Details",
-        "summary": "Sources consulted mention Dragon Quest Monsters: The Withered World, but they do not provide enough information to confirm the advanced numerical characteristics. Performance, compatibility, and technical specifications should be verified in official documents.",
-        "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
-        "tip": "Check official announcements and technical sheets before relying on precise numbers.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for the full context.",
-        "audio_url": "audio/20261130T093157-b13ecd21-en.mp3"
-      },
-      "es": {
-        "theme": "Dragon Quest Monsters: The Withered World — anuncio de lanzamiento el 3 de diciembre de 2026",
-        "title": "Dragon Quest Monsters: The Withered World: Detalles numéricos no confirmados",
-        "summary": "Las fuentes consultadas mencionan Dragon Quest Monsters: The Withered World, pero no proporcionan suficientes elementos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en los documentos oficiales.",
-        "verdict": "Los números y características detallados no están establecidos por las fuentes consultadas.",
-        "tip": "Consulte los anuncios y fichas técnicas oficiales antes de confiar en cifras precisas.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261130T093157-b13ecd21-es.mp3"
-      },
-      "de": {
-        "theme": "Dragon Quest Monsters: The Withered World — Veröffentlichung angekündigt am 3. Dezember 2026",
-        "title": "Dragon Quest Monsters: The Withered World: Nicht bestätigte Zahlenangaben",
-        "summary": "Die konsultierten Quellen erwähnen Dragon Quest Monsters: The Withered World, liefern jedoch nicht genügend Informationen, um die fortgeschrittenen numerischen Merkmale zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in offiziellen Dokumenten überprüft werden.",
-        "verdict": "Die detaillierten Zahlen und Merkmale sind von den konsultierten Quellen nicht festgelegt.",
-        "tip": "Überprüfen Sie die offiziellen Ankündigungen und technischen Datenblätter, bevor Sie sich auf genaue Zahlen verlassen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Bitte prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261130T093157-b13ecd21-de.mp3"
-      },
-      "pt": {
-        "theme": "Dragon Quest Monsters: The Withered World — lançamento anunciado em 3 de dezembro de 2026",
-        "title": "Dragon Quest Monsters: The Withered World: Detalhes numéricos não confirmados",
-        "summary": "As fontes consultadas mencionam Dragon Quest Monsters: The Withered World, mas não fornecem elementos suficientes para confirmar as características numéricas avançadas. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nos documentos oficiais.",
-        "verdict": "Os números e características detalhados não são estabelecidos pelas fontes consultadas.",
-        "tip": "Consulte os anúncios e fichas técnicas oficiais antes de confiar em números precisos.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261130T093157-b13ecd21-pt.mp3"
-      },
-      "ar": {
-        "theme": "Dragon Quest Monsters: The Withered World — الإعلان عن الإصدار في 3 ديسمبر 2026",
-        "title": "Dragon Quest Monsters: The Withered World: تفاصيل رقمية غير مؤكدة",
-        "summary": "تشير المصادر التي تم استشارة إليها إلى Dragon Quest Monsters: The Withered World، لكنها لا توفر ما يكفي من العناصر لتأكيد الخصائص الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الوثائق الرسمية.",
-        "verdict": "الأرقام والخصائص المفصلة غير معتمدة من قبل المصادر التي تم استشارة إليها.",
-        "tip": "راجع الإعلانات والملفات التقنية الرسمية قبل الاعتماد على أرقام دقيقة.",
-        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261130T093157-b13ecd21-ar.mp3"
-      },
-      "zh": {
-        "theme": "Dragon Quest Monsters: The Withered World — 2026年12月3日宣布发行",
-        "title": "Dragon Quest Monsters: The Withered World：未确认的数值细节",
-        "summary": "所参考的来源提及 Dragon Quest Monsters: The Withered World，但未提供足够信息来确认所提出的高级数值特征。性能、兼容性和技术规格应在官方文件中核实。",
-        "verdict": "详细数字和特征未被所参考的来源确立。",
-        "tip": "在依赖精确数字之前，请查阅官方公告和技术说明书。",
-        "ai_notice": "本文使用 groq 根据所列来源撰写。请参阅链接获取完整背景。",
-        "audio_url": "audio/20261130T093157-b13ecd21-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261130T093157-b13ecd21.mp3"
   }
 ]
