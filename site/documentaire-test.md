@@ -2,37 +2,39 @@
 
 Ce documentaire compile quatre dossiers récents déjà publiés par l'Observatoire. Les résumés, verdicts et conseils sont repris sans ajouter de nouveaux faits. Les liens permettent de consulter les sources originales et les incertitudes restent signalées.
 
-## Chapitre 1 — Avengers, Valorant et l’IA : quelques clarifications
+## Chapitre 1 — PlayStation et CD Projekt : un partenariat marketing sans date de sortie claire
 
-Résumé éditorial : Kevin Feige a confirmé que l’IA n’a pas participé à la création d’*Avengers : Doomsday*, tout en laissant la porte ouverte à une utilisation future. Parallèlement, le studio d’animation français à l’origine d’*Arcane* a annoncé un court‑métrage dans l’univers de *Valorant*, mais les détails restent flous, notamment la date de sortie. Les lecteurs peuvent donc suivre ces projets tout en gardant à l’esprit que les informations restent provisoires. Évaluation : Les affirmations proviennent d’articles IGN France ; aucune preuve indépendante n’a été publiée pour confirmer l’absence d’IA dans *Avengers : Doomsday* ou les spécificités du court‑métrage *Valorant*. Conseil : Les sources consultées ne précisent pas de date de sortie pour le court‑métrage, ce qui ne signifie pas qu’elle n’a pas déjà été annoncée ailleurs. Les références associées sont : IGN France, IGN France. Les éléments incertains ne doivent pas être considérés comme confirmés. Pour approfondir, ouvrir les sources originales et vérifier leur date et leur contexte.
-
-Sources :
-- IGN France : https://fr.ign.com/avengers-doomsday/94561/le-boss-de-marvel-kevin-feige-assure-quaucune-ia-na-ete-utilisee-dans-avengers-doomsday-mais-nexclut
-- IGN France : https://fr.ign.com/league-of-legends-arcane/94559/le-studio-danimation-francais-a-lorigine-darcane-tease-un-court-metrage-dans-lunivers-de-valorant
-
-## Chapitre 2 — Blizzard, Epic et l’IA : un panorama incertain
-
-Résumé éditorial : Les images publiées par IGN France montrent une évolution visuelle des jeux de la Blizzard Arcade Collection, mais aucune donnée ne précise l’impact de l’IA sur leur développement. Tim Sweeney a déclaré que Epic « mise tout sur l’IA », tandis que les accusations concernant son utilisation dans Fortnite restent non vérifiées, laissant planer une incertitude quant à l’étendue réelle de cette technologie. Évaluation : Les sources consultées ne confirment pas l’usage concret de l’IA dans les titres mentionnés, mais indiquent une volonté déclarée d’intégrer cette technologie. Conseil : Il faudra surveiller les communiqués officiels d’Epic et de Blizzard pour clarifier l’ampleur de l’IA dans leurs projets. Les références associées sont : IGN France, IGN France. Les éléments incertains ne doivent pas être considérés comme confirmés. Pour approfondir, ouvrir les sources originales et vérifier leur date et leur contexte.
+Résumé éditorial : PlayStation a annoncé un partenariat marketing avec CD Projekt pour « The Witcher 4 », mais aucune date de sortie officielle n’est précisée. Le jeu pourrait être promu sur plusieurs plateformes, bien que les détails restent flous. Parallèlement, une théorie du complot autour de GTA 6 circule sur IGN France, sans preuve concrète. Les lecteurs peuvent donc suivre l’évolution de ces annonces, mais aucune confirmation officielle n’est disponible à ce jour. Évaluation : Les informations proviennent exclusivement d’articles IGN France. La date de sortie de The Witcher 4 et la disponibilité sur toutes les plateformes ne sont pas confirmées. La théorie du complot sur GTA 6 reste non vérifiée. Conseil : Surveillez les communiqués officiels de CD Projekt et de Sony pour les mises à jour sur la sortie de The Witcher 4. Restez sceptiques face aux rumeurs non corroborées. Les références associées sont : IGN France, IGN France. Les éléments incertains ne doivent pas être considérés comme confirmés. Pour approfondir, ouvrir les sources originales et vérifier leur date et leur contexte.
 
 Sources :
-- IGN France : https://fr.ign.com/gallery/94557/screens--blizzard-arcade-collection
-- IGN France : https://fr.ign.com/fortnite/94553/tim-sweeney-affirme-quepic-mise-tout-sur-lia-alors-que-les-accusations-concernant-son-utilisation-da
+- IGN France : https://fr.ign.com/the-witcher-4-1/94241/playstation-signe-un-deal-marketing-avec-cd-projekt-pour-the-witcher-4
+- IGN France : https://fr.ign.com/grand-theft-auto-6/94601/on-a-decouvert-ce-qui-ressemble-a-une-grosse-theorie-du-complot-dans-gta-6
 
-## Chapitre 3 — Gaming et jeux vidéo : détails chiffrés non confirmés
+## Chapitre 2 — Nouveautés à venir : Ancestors, Rewinding et une série South of Midnight
 
-Résumé éditorial : Les sources consultées mentionnent Gaming et jeux vidéo, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles. Évaluation : Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées. Conseil : Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis. Les références associées sont : IGN France, IGN France. Les éléments incertains ne doivent pas être considérés comme confirmés. Pour approfondir, ouvrir les sources originales et vérifier leur date et leur contexte.
-
-Sources :
-- IGN France : https://fr.ign.com/halo-campaign-evolved/94533/marcus-lehto-co-createur-de-halo-se-dit-ouvert-a-lidee-daider-methodical-games-sur-le-prochain-volet
-- IGN France : https://fr.ign.com/the-elder-scrolls-vi-sentinel/94532/bethesda-invite-un-fan-malade-a-jouer-en-avant-premiere-a-the-elder-scrolls-6-sentinel-par-crainte-q
-
-## Chapitre 4 — Technologies d’IA et innovations disruptives dans le gaming : détails insuffisants dans les sources
-
-Résumé éditorial : Les résultats récupérés signalent une actualité liée à Technologies d’IA et innovations disruptives dans le gaming, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails. Évaluation : Les extraits récupérés ne suffisent pas pour confirmer les détails. Conseil : Lire l'article original et rechercher un communiqué officiel avant de partager l'information. Les références associées sont : IGN France, IGN France. Les éléments incertains ne doivent pas être considérés comme confirmés. Pour approfondir, ouvrir les sources originales et vérifier leur date et leur contexte.
+Résumé éditorial : Les trailers publiés par IGN France annoncent la sortie prochaine d’Ancestors : The Humankind Odyssey sur PS5, Xbox Series X|S, Nintendo Switch 2 et PC, ainsi que celle de Rewinding Cadence, un RPG à boucle temporelle prévu uniquement pour PC. En parallèle, South of Midnight est présenté comme source d’inspiration pour une série télévisée par le studio Higher Ground, mais les détails de la production restent à préciser, ce qui introduit une incertitude quant à la réalisation effective de ce projet. Évaluation : Les informations proviennent de sources médiatiques (IGN France) et ne constituent pas des annonces officielles de l’éditeur. Conseil : Les dates de sortie et les détails de la série restent inconnus ; les sources consultées ici ne documentent pas ces éléments. Les références associées sont : IGN France, IGN France, IGN France. Les éléments incertains ne doivent pas être considérés comme confirmés. Pour approfondir, ouvrir les sources originales et vérifier leur date et leur contexte.
 
 Sources :
-- IGN France : https://fr.ign.com/fortnite/94513/fortnite-bat-un-nouveau-record-du-monde-plus-de-19-millions-de-joueurs-ont-assiste-au-concert-out-of
-- IGN France : https://fr.ign.com/mortal-kombat-1/94515/ed-boon-dement-les-rumeurs-dun-reboot-de-mortal-kombat
+- IGN France : https://fr.ign.com/ancestors-the-humankind-odyssey/94588/ancestors-the-humankind-odyssey-trailer-de-lancement-officiel
+- IGN France : https://fr.ign.com/rewinding-cadence/94587/rewinding-cadence-trailer-dannonce-officiel
+- IGN France : https://fr.ign.com/south-of-midnight/94591/south-of-midnight-va-etre-adapte-en-serie-par-higher-ground-le-studio-de-barack-et-michelle-obama
+
+## Chapitre 3 — Unity Spark facilite la création rapide de jeux, mais son impact sur la qualité reste à vérifier
+
+Résumé éditorial : Unity Spark permet de concevoir des jeux en quelques heures, comme le montre Egor qui a créé un jeu viking pour sa compagne. Le blog souligne l’importance du son pour les débutants, sans détailler comment ces conseils améliorent l’expérience. Les utilisateurs peuvent ainsi lancer des projets rapidement, mais la valeur ajoutée en termes de gameplay n’est pas encore démontrée. Évaluation : Les sources consultées ne confirment pas l’impact réel de Unity Spark sur la qualité du gameplay. Conseil : Pour approfondir, consultez les retours d’utilisateurs et les études de cas publiées par Unity. Les références associées sont : Unity, Unity. Les éléments incertains ne doivent pas être considérés comme confirmés. Pour approfondir, ouvrir les sources originales et vérifier leur date et leur contexte.
+
+Sources :
+- Unity : https://unity.com/blog/egor-viking-game-unity-spark
+- Unity : https://unity.com/blog/game-audio-for-beginners
+
+## Chapitre 4 — Gaming et jeux vidéo : détails chiffrés non confirmés
+
+Résumé éditorial : Les sources consultées mentionnent Gaming et jeux vidéo, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles. Évaluation : Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées. Conseil : Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis. Les références associées sont : IGN France, IGN France, IGN France. Les éléments incertains ne doivent pas être considérés comme confirmés. Pour approfondir, ouvrir les sources originales et vérifier leur date et leur contexte.
+
+Sources :
+- IGN France : https://fr.ign.com/ancestors-the-humankind-odyssey/94588/ancestors-the-humankind-odyssey-trailer-de-lancement-officiel
+- IGN France : https://fr.ign.com/rewinding-cadence/94587/rewinding-cadence-trailer-dannonce-officiel
+- IGN France : https://fr.ign.com/south-of-midnight/94591/south-of-midnight-va-etre-adapte-en-serie-par-higher-ground-le-studio-de-barack-et-michelle-obama
 
 
 ---
