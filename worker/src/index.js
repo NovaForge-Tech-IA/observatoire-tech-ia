@@ -139,6 +139,11 @@ export default {
       headers["Access-Control-Max-Age"]="86400";
       return new Response(null,{status:204,headers});
     }
+    if(url.pathname==="/v1/region"){
+      if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
+      const detected=typeof request.cf?.country==="string"&&/^[A-Z]{2}$/.test(request.cf.country)&&request.cf.country!=="XX"?request.cf.country:null;
+      return Response.json({ok:true,country:detected,source:detected?"edge_estimate":"unavailable",approximate:true,stored:false,gpsRequested:false},{headers});
+    }
     if(url.pathname==="/v1/challenges"){
       if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
       return listChallenges(request,url,env,headers);
