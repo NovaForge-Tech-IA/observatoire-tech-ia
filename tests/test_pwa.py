@@ -220,7 +220,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('"./fonctionnement.html"', worker)
         self.assertIn("tous les 5 mois", privacy)
         self.assertIn("tous les cinq mois", privacy)
-        self.assertIn("pays ou région", privacy)
+        self.assertIn("pays ou une région", privacy)
         self.assertIn("ne garantit pas une conformité mondiale", privacy)
         self.assertIn("n’est pas encore disponible", functioning)
 
