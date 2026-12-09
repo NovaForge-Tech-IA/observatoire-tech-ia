@@ -43,6 +43,27 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('getSafeReturnTarget()', account)
         self.assertIn('target.origin===location.origin', account)
 
+    def test_required_legal_and_safety_pages_are_linked_and_precached(self):
+        required = ("confidentialite.html", "conditions.html", "regles-communaute.html", "securite.html")
+        home = (SITE / "index.html").read_text(encoding="utf-8")
+        account = (SITE / "compte.html").read_text(encoding="utf-8")
+        community = (SITE / "communaute.html").read_text(encoding="utf-8")
+        worker = (SITE / "sw.js").read_text(encoding="utf-8")
+        for filename in required:
+            self.assertTrue((SITE / filename).is_file(), filename)
+            self.assertIn("./" + filename, home)
+            self.assertIn("./" + filename, account)
+            self.assertIn("./" + filename, community)
+            self.assertIn('"./' + filename + '"', worker)
+        privacy = (SITE / "confidentialite.html").read_text(encoding="utf-8")
+        terms = (SITE / "conditions.html").read_text(encoding="utf-8")
+        rules = (SITE / "regles-communaute.html").read_text(encoding="utf-8")
+        safety = (SITE / "securite.html").read_text(encoding="utf-8")
+        self.assertIn("brouillon de travail", privacy)
+        self.assertIn("ne constitue pas encore un contrat", terms)
+        self.assertIn("harcèlement", rules)
+        self.assertIn("ne sont pas encore implémentés", safety)
+
     def test_manifest_is_valid_and_scoped_to_site(self):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
         self.assertEqual(manifest["start_url"], "./")
