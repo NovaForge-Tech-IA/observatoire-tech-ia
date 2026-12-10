@@ -691,7 +691,63 @@
       }
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261208T190335-3a177b97.mp3"
+    "audio_url": "audio/20261208T190335-3a177b97.mp3",
+    "translations": {
+      "en": {
+        "theme": "Technology, AI and video games — general backup watch",
+        "title": "Upcoming releases: two games and a series in development",
+        "summary": "The latest trailers released by IGN France announce that *Ancestors: The Humankind Odyssey* and *Rewinding Cadence* will be available on current consoles and PC, although exact dates remain unknown. Meanwhile, the game *South of Midnight* is announced as a series by Higher Ground, a studio founded by Barack and Michelle Obama, but no official production confirmation has yet been published. Fans are therefore awaiting details on timelines and series specifics.",
+        "verdict": "The information comes from reliable media sources (IGN France) but no release date or official production confirmation is available to date.",
+        "tip": "Follow the publishers’ official statements for updates on release dates and series production.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "audio_url": "audio/20261208T190335-3a177b97-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
+        "title": "Novedades próximas: dos juegos y una serie en desarrollo",
+        "summary": "Los últimos tráileres publicados por IGN France anuncian que *Ancestors: The Humankind Odyssey* y *Rewinding Cadence* estarán disponibles en las consolas actuales y PC, aunque las fechas exactas siguen siendo desconocidas. Paralelamente, el juego *South of Midnight* se anuncia como serie por Higher Ground, estudio fundado por Barack y Michelle Obama, pero aún no se ha publicado ninguna confirmación oficial de producción. Los fans esperan por lo tanto detalles sobre plazos y especificaciones de la serie.",
+        "verdict": "La información proviene de fuentes mediáticas fiables (IGN France) pero no hay fecha de lanzamiento ni confirmación oficial de producción disponible a día de hoy.",
+        "tip": "Sigue los comunicados oficiales de los editores para actualizaciones sobre fechas de lanzamiento y producción de la serie.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261208T190335-3a177b97-es.mp3"
+      },
+      "de": {
+        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
+        "title": "Baldige Neuheiten: zwei Spiele und eine Serie in Entwicklung",
+        "summary": "Die neuesten Trailer, die von IGN France veröffentlicht wurden, kündigen an, dass *Ancestors: The Humankind Odyssey* und *Rewinding Cadence* auf aktuellen Konsolen und PC verfügbar sein werden, obwohl die genauen Termine noch unbekannt sind. Gleichzeitig wird das Spiel *South of Midnight* als Serie von Higher Ground angekündigt, einem Studio, das von Barack und Michelle Obama gegründet wurde, jedoch wurde noch keine offizielle Produktionsbestätigung veröffentlicht. Fans erwarten daher Details zu Zeitplänen und Serieninhalten.",
+        "verdict": "Die Informationen stammen aus zuverlässigen Medienquellen (IGN France), jedoch sind zum heutigen Zeitpunkt noch keine Veröffentlichungsdaten oder offizielle Produktionsbestätigungen verfügbar.",
+        "tip": "Folgen Sie den offiziellen Mitteilungen der Publisher für Updates zu Veröffentlichungsdaten und Serienproduktion.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261208T190335-3a177b97-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
+        "title": "Novidades em breve: dois jogos e uma série em desenvolvimento",
+        "summary": "Os últimos trailers publicados pela IGN France anunciam que *Ancestors: The Humankind Odyssey* e *Rewinding Cadence* estarão disponíveis nas consoles atuais e PC, embora as datas exatas ainda sejam desconhecidas. Paralelamente, o jogo *South of Midnight* é anunciado como série pela Higher Ground, estúdio fundado por Barack e Michelle Obama, mas ainda não há confirmação oficial de produção publicada. Os fãs aguardam, portanto, detalhes sobre prazos e especificações da série.",
+        "verdict": "As informações vêm de fontes de mídia confiáveis (IGN France), mas ainda não há data de lançamento ou confirmação oficial de produção disponível até o momento.",
+        "tip": "Siga os comunicados oficiais dos editores para atualizações sobre datas de lançamento e produção da série.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261208T190335-3a177b97-pt.mp3"
+      },
+      "ar": {
+        "theme": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
+        "title": "الابتكارات القادمة: لعبتين وسلسلة قيد التطوير",
+        "summary": "الإعلانات الأخيرة التي نشرها IGN France تشير إلى أن *Ancestors: The Humankind Odyssey* و *Rewinding Cadence* ستكون متاحة على أجهزة الألعاب الحالية والكمبيوتر، على الرغم من أن التواريخ الدقيقة لا تزال غير معروفة. في الوقت نفسه، يُعلن عن لعبة *South of Midnight* كسلسلة من قبل Higher Ground، وهو استوديو أسسه باراك وميليندس أوباما، لكن لم يتم نشر أي تأكيد رسمي للإنتاج بعد. ينتظر المعجبون بالتالي تفاصيل حول الجداول الزمنية ومحتوى السلسلة.",
+        "verdict": "المعلومات تأتي من مصادر إعلامية موثوقة (IGN France) ولكن لا توجد تاريخ إصدار أو تأكيد رسمي للإنتاج متاح حتى الآن.",
+        "tip": "تابع البيانات الرسمية للناشرين للحصول على تحديثات حول تواريخ الإصدار وإنتاج السلسلة.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261208T190335-3a177b97-ar.mp3"
+      },
+      "zh": {
+        "theme": "技术、人工智能与电子游戏——一般备份监控",
+        "title": "即将发布：两款游戏和一部系列正在开发中",
+        "summary": "IGN France发布的最新预告片宣布，*Ancestors: The Humankind Odyssey*和*Rewinding Cadence*将可在当前主机和PC上使用，尽管确切日期尚不确定。同时，游戏*South of Midnight*被Higher Ground宣布为系列，Higher Ground是由巴拉克和米歇尔·奥巴马创立的工作室，但尚未发布任何官方制作确认。粉丝们因此期待关于时间表和系列细节的进一步说明。",
+        "verdict": "信息来自可靠媒体来源（IGN France），但截至目前尚无官方发布日期或制作确认。",
+        "tip": "请关注发行商的官方公告，以获取关于发布日期和系列制作的更新。",
+        "ai_notice": "文章在所列来源的帮助下使用groq撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261208T190335-3a177b97-zh.mp3"
+      }
+    }
   },
   {
     "id": "20261208T185028-97f42d40",
@@ -731,7 +787,63 @@
       }
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261208T185028-97f42d40.mp3"
+    "audio_url": "audio/20261208T185028-97f42d40.mp3",
+    "translations": {
+      "en": {
+        "theme": "Technology, AI and video games — general backup watch",
+        "title": "New trailers and series adaptation: what we know",
+        "summary": "IGN France’s released trailers announce the upcoming launch of Ancestors: The Humankind Odyssey on PS5, Xbox Series X|S, Nintendo Switch 2 and PC, as well as Rewinding Cadence, a time-loop RPG slated exclusively for PC. No official statement yet indicates a release date, leaving uncertainty about the titles’ actual availability. Meanwhile, South of Midnight is cited as an inspiration for a series produced by Higher Ground, but production and broadcast details remain to be confirmed.",
+        "verdict": "The information comes from media sources (IGN France) and does not constitute official announcements from the publisher. Release dates are not confirmed by the publisher.",
+        "tip": "To find the official release date, monitor press releases from publisher Panache Digital Games and Rewinding Cadence studio.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
+        "audio_url": "audio/20261208T185028-97f42d40-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
+        "title": "Nuevos trailers y adaptación en serie: lo que sabemos",
+        "summary": "Los trailers publicados por IGN France anuncian la próxima salida de Ancestors: The Humankind Odyssey en PS5, Xbox Series X|S, Nintendo Switch 2 y PC, así como Rewinding Cadence, un RPG de bucle temporal previsto solo para PC. Aún no hay comunicado oficial que indique una fecha de lanzamiento, dejando una incertidumbre sobre la disponibilidad real de los títulos. Paralelamente, South of Midnight se cita como fuente de inspiración para una serie producida por Higher Ground, pero los detalles de producción y difusión siguen por confirmar.",
+        "verdict": "La información proviene de fuentes mediáticas (IGN France) y no constituye anuncios oficiales del editor. Las fechas de lanzamiento no están confirmadas por el editor.",
+        "tip": "Para conocer la fecha de lanzamiento oficial, vigila los comunicados de prensa del editor Panache Digital Games y del estudio Rewinding Cadence.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261208T185028-97f42d40-es.mp3"
+      },
+      "de": {
+        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
+        "title": "Neue Trailer und Serienanpassung: Was wir wissen",
+        "summary": "Die von IGN France veröffentlichten Trailer kündigen die bevorstehende Veröffentlichung von Ancestors: The Humankind Odyssey für PS5, Xbox Series X|S, Nintendo Switch 2 und PC sowie Rewinding Cadence, ein Zeitloop-RPG, das ausschließlich für PC geplant ist, an. Noch gibt es keine offizielle Mitteilung, die ein Veröffentlichungsdatum angibt, was Unsicherheit über die tatsächliche Verfügbarkeit der Titel schafft. Gleichzeitig wird South of Midnight als Inspirationsquelle für eine von Higher Ground produzierte Serie genannt, aber Produktions- und Ausstrahlungsdetails müssen noch bestätigt werden.",
+        "verdict": "Die Informationen stammen aus Medienquellen (IGN France) und stellen keine offiziellen Ankündigungen des Herausgebers dar. Die Veröffentlichungstermine sind vom Herausgeber nicht bestätigt.",
+        "tip": "Um das offizielle Veröffentlichungsdatum zu erfahren, verfolgen Sie die Pressemitteilungen des Herausgebers Panache Digital Games und des Studios Rewinding Cadence.",
+        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261208T185028-97f42d40-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
+        "title": "Novos trailers e adaptação em série: o que sabemos",
+        "summary": "Os trailers publicados pela IGN France anunciam o próximo lançamento de Ancestors: The Humankind Odyssey para PS5, Xbox Series X|S, Nintendo Switch 2 e PC, bem como Rewinding Cadence, um RPG de loop temporal previsto apenas para PC. Ainda não há comunicado oficial indicando uma data de lançamento, deixando uma incerteza sobre a disponibilidade real dos títulos. Paralelamente, South of Midnight é citado como fonte de inspiração para uma série produzida pela Higher Ground, mas os detalhes de produção e transmissão ainda precisam ser confirmados.",
+        "verdict": "As informações vêm de fontes de mídia (IGN France) e não constituem anúncios oficiais do editor. As datas de lançamento não são confirmadas pelo editor.",
+        "tip": "Para conhecer a data de lançamento oficial, acompanhe os comunicados de imprensa do editor Panache Digital Games e do estúdio Rewinding Cadence.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261208T185028-97f42d40-pt.mp3"
+      },
+      "ar": {
+        "theme": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
+        "title": "المقاطع الدعائية الجديدة وتكييف السلسلة: ما نعرفه",
+        "summary": "الإعلانات التي نشرتها IGN France تُعلن عن الإطلاق القادم لـ Ancestors: The Humankind Odyssey على PS5، Xbox Series X|S، Nintendo Switch 2 وPC، بالإضافة إلى Rewinding Cadence، وهو لعبة RPG ذات حلقة زمنية مخصصة فقط للـ PC. لا توجد بيانات رسمية حتى الآن تُحدد تاريخ الإطلاق، مما يترك عدم يقين حول توفر العناوين فعليًا. في الوقت نفسه، يُذكر South of Midnight كمصدر إلهام لسلسلة تُنتجها Higher Ground، لكن تفاصيل الإنتاج والبث لا تزال بحاجة إلى تأكيد.",
+        "verdict": "المعلومات تأتي من مصادر إعلامية (IGN France) ولا تشكل إعلانات رسمية من الناشر. لا يتم تأكيد تواريخ الإطلاق من قبل الناشر.",
+        "tip": "لمعرفة تاريخ الإطلاق الرسمي، راقب بيانات النشر من ناشر Panache Digital Games واستوديو Rewinding Cadence.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261208T185028-97f42d40-ar.mp3"
+      },
+      "zh": {
+        "theme": "技术、人工智能与电子游戏——一般备份监控",
+        "title": "新预告片与系列改编：我们所知",
+        "summary": "IGN France发布的预告片宣布即将推出Ancestors：The Humankind Odyssey，适用于PS5、Xbox Series X|S、Nintendo Switch 2和PC，以及仅限PC的时间循环RPG Rewinding Cadence。尚未有官方声明给出发布日期，导致对这些标题的实际可用性存在不确定性。同时，South of Midnight被引用为Higher Ground制作的系列的灵感来源，但制作和播出细节仍待确认。",
+        "verdict": "信息来自媒体来源（IGN France），并不构成发行商的官方公告。发行日期未得到发行商确认。",
+        "tip": "要了解官方发布日期，请关注Panache Digital Games发行商和Rewinding Cadence工作室的新闻稿。",
+        "ai_notice": "文章使用groq根据所述来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261208T185028-97f42d40-zh.mp3"
+      }
+    }
   },
   {
     "id": "20261208T184829-0aedf2b2",
@@ -1045,7 +1157,7 @@
       "en": {
         "theme": "GamingTechFuture",
         "title": "Survival and Time Loop Updates, Plus a Series Adaptation",
-        "summary": "IGN France’s official trailers showcase two games: \"Ancestors: The Humankind Odyssey\" promises gameplay additions in its console version, while \"Rewinding Cadence\" introduces a time loop where each death rewrites the story. Meanwhile, \"South of Midnight\" is announced as a series by Higher Ground, though production details remain to be confirmed. Readers can anticipate new survival mechanics and narrative approaches, though specifics are yet to come.",
+        "summary": "IGN France’s official trailers showcase two games: \"Ancestors: The Humankind Odyssey\" promises gameplay additions in its console version, while \"Rewinding Cadence\" introduces a time loop where each death rewrites the story. Meanwhile, \"South of Midnight\" is announced as a series by Higher Ground, though production details remain to be confirmed. Readers can anticipate new survival mechanics and narrative twists, but specifics are yet to come.",
         "verdict": "The information comes solely from official trailers; no further confirmation is available.",
         "tip": "Check the publishers’ official sites for gameplay updates and release dates.",
         "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for full context.",
@@ -1053,35 +1165,35 @@
       },
       "es": {
         "theme": "GamingTechFuture",
-        "title": "Novedades de supervivencia y bucle temporal, más una adaptación de serie",
-        "summary": "Los tráileres oficiales de IGN France presentan dos juegos: \"Ancestors: The Humankind Odyssey\" promete añadidos de jugabilidad en su versión de consola, mientras que \"Rewinding Cadence\" introduce un bucle temporal donde cada muerte reescribe la historia. Paralelamente, \"South of Midnight\" se anuncia como serie por Higher Ground, aunque los detalles de producción siguen por confirmar. Los lectores pueden anticipar nuevas mecánicas de supervivencia y narrativas, aunque los detalles específicos aún están por venir.",
+        "title": "Novedades de supervivencia y bucle temporal, más adaptación a serie",
+        "summary": "Los tráileres oficiales de IGN France presentan dos juegos: \"Ancestors: The Humankind Odyssey\" promete añadidos de jugabilidad en su versión para consola, mientras que \"Rewinding Cadence\" introduce un bucle temporal donde cada muerte reescribe la historia. Paralelamente, \"South of Midnight\" se anuncia como serie por Higher Ground, aunque los detalles de producción aún están por confirmar. Los lectores pueden anticipar nuevas mecánicas de supervivencia y narrativas, pero los detalles siguen pendientes.",
         "verdict": "La información proviene únicamente de los tráileres oficiales; no hay confirmación adicional disponible.",
         "tip": "Verifique los sitios oficiales de los editores para actualizaciones de jugabilidad y fechas de lanzamiento.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para el contexto completo.",
         "audio_url": "audio/20261208T180915-911cad56-es.mp3"
       },
       "de": {
         "theme": "GamingTechFuture",
-        "title": "Überlebens- und Zeitschleifen-Updates, plus eine Serienadaption",
-        "summary": "Die offiziellen Trailer von IGN France zeigen zwei Spiele: \"Ancestors: The Humankind Odyssey\" verspricht Gameplay-Erweiterungen in seiner Konsolenversion, während \"Rewinding Cadence\" eine Zeitschleife einführt, in der jeder Tod die Geschichte neu schreibt. Gleichzeitig wird \"South of Midnight\" als Serie von Higher Ground angekündigt, obwohl Produktionsdetails noch bestätigt werden müssen. Leser können neue Überlebensmechaniken und Erzählansätze erwarten, jedoch bleiben die Details noch offen.",
+        "title": "Überlebens- und Zeitschleifen-Updates, plus Serienanpassung",
+        "summary": "Die offiziellen Trailer von IGN France zeigen zwei Spiele: \"Ancestors: The Humankind Odyssey\" verspricht Gameplay-Erweiterungen in seiner Konsolenversion, während \"Rewinding Cadence\" eine Zeitschleife einführt, in der jeder Tod die Geschichte neu schreibt. Gleichzeitig wird \"South of Midnight\" als Serie von Higher Ground angekündigt, obwohl Produktionsdetails noch bestätigt werden müssen. Leser können neue Überlebensmechaniken und Erzählungen erwarten, aber die Details bleiben noch aus.",
         "verdict": "Die Informationen stammen ausschließlich aus offiziellen Trailern; keine weitere Bestätigung ist verfügbar.",
         "tip": "Überprüfen Sie die offiziellen Websites der Publisher für Gameplay-Updates und Veröffentlichungsdaten.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Bitte prüfen Sie die Links für den vollständigen Kontext.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Bitte die Links für den vollständigen Kontext prüfen.",
         "audio_url": "audio/20261208T180915-911cad56-de.mp3"
       },
       "pt": {
         "theme": "GamingTechFuture",
-        "title": "Novidades de sobrevivência e loop temporal, mais uma adaptação de série",
-        "summary": "Os trailers oficiais da IGN France apresentam dois jogos: \"Ancestors: The Humankind Odyssey\" promete adições de jogabilidade na sua versão de console, enquanto \"Rewinding Cadence\" introduz um loop temporal onde cada morte reescreve a história. Paralelamente, \"South of Midnight\" é anunciado como série pela Higher Ground, embora os detalhes de produção ainda devam ser confirmados. Os leitores podem antecipar novas mecânicas de sobrevivência e narrativas, embora os detalhes específicos ainda estejam por vir.",
+        "title": "Novidades de sobrevivência e loop temporal, mais adaptação para série",
+        "summary": "Os trailers oficiais da IGN France apresentam dois jogos: \"Ancestors: The Humankind Odyssey\" promete adições de gameplay na sua versão para console, enquanto \"Rewinding Cadence\" introduz um loop temporal onde cada morte reescreve a história. Paralelamente, \"South of Midnight\" é anunciado como série pela Higher Ground, embora os detalhes de produção ainda devam ser confirmados. Os leitores podem antecipar novas mecânicas de sobrevivência e narrativa, mas os detalhes ainda não foram divulgados.",
         "verdict": "As informações vêm apenas de trailers oficiais; nenhuma confirmação adicional está disponível.",
-        "tip": "Verifique os sites oficiais dos editores para atualizações de jogabilidade e datas de lançamento.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "tip": "Verifique os sites oficiais dos editores para atualizações de gameplay e datas de lançamento.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para o contexto completo.",
         "audio_url": "audio/20261208T180915-911cad56-pt.mp3"
       },
       "zh": {
         "theme": "GamingTechFuture",
         "title": "生存与时间循环更新，及系列改编",
-        "summary": "IGN France 的官方预告片展示了两款游戏：\"Ancestors: The Humankind Odyssey\" 承诺在其主机版本中增加游戏玩法，而 \"Rewinding Cadence\" 引入了一个时间循环，每一次死亡都会重写故事。与此同时，Higher Ground 宣布 \"South of Midnight\" 将改编为系列，尽管制作细节仍待确认。读者可以期待新的生存机制和叙事方式，但具体细节尚未公布。",
+        "summary": "IGN France 的官方预告片展示了两款游戏：\"Ancestors: The Humankind Odyssey\" 承诺在其主机版本中增加游戏玩法，而 \"Rewinding Cadence\" 引入了一个时间循环，每一次死亡都会重写故事。与此同时，Higher Ground 宣布 \"South of Midnight\" 将改编为系列，尽管制作细节尚待确认。读者可以期待新的生存机制和叙事，但具体细节尚未公布。",
         "verdict": "信息仅来自官方预告片；暂无进一步确认。",
         "tip": "请查看发行商的官方网站以获取游戏玩法更新和发布日期。",
         "ai_notice": "文章使用 groq 辅助撰写，基于所示来源。请参阅链接获取完整背景。",
