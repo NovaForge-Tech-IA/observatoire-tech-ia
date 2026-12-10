@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261210T103954-72a94ca1",
+    "date": "2026-12-10T10:39+00:00",
+    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
+    "title": "Remake de Star Wars : Knights of the Old Republic et Morrowind relancés",
+    "summary": "Microsoft a diffusé un trailer et des images du remake de *Star Wars: Knights of the Old Republic* juste avant les Game Awards, mais aucune source officielle n’a confirmé la légitimité de ces contenus. Parallèlement, *The Elder Scrolls III: Morrowind* est de nouveau cité comme un jeu culte de la Xbox originale, suscitant un regain d’intérêt, bien que l’impact commercial reste à vérifier. Les lecteurs peuvent donc suivre ces développements tout en restant prudents face aux confirmations officielles.",
+    "verdict": "Les informations proviennent de publications IGN France ; aucune confirmation officielle n’a été publiée. Les rumeurs restent à confirmer.",
+    "tip": "Vérifiez les communiqués officiels de Microsoft et de Bethesda pour les mises à jour définitives.",
+    "sources": [
+      {
+        "title": "Microsoft fait fuiter le trailer et des images du remake de Star Wars: Knights of the Old Republic juste avant les Game Awards",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Thu, 10 Dec 2026 10:33:39 +0000",
+        "description": "Lequel de ces sacs de viande veux-tu que j'élimine en premier ?",
+        "url": "https://fr.ign.com/star-wars-knights-of-the-old-republic-remake/94641/microsoft-fait-fuiter-le-trailer-et-des-images-du-remake-de-star-wars-knights-of-the-old-republic-ju",
+        "source_type": "media"
+      },
+      {
+        "title": "The Elder Scrolls 3: Morrowind rejoint le club des jeux cultes de la Xbox originale qui obtiennent des succès sur le tard",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Thu, 10 Dec 2026 08:57:02 +0000",
+        "description": "Rejouabilité/20.",
+        "url": "https://fr.ign.com/the-elder-scrolls-iii-morrowind/94639/the-elder-scrolls-3-morrowind-rejoint-le-club-des-jeux-cultes-de-la-xbox-originale-qui-obtiennent-de",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Technology, AI and video games — general backup watch",
+        "title": "Star Wars Remake: Knights of the Old Republic and Morrowind Relaunched",
+        "summary": "Microsoft released a trailer and images of the *Star Wars: Knights of the Old Republic* remake just before the Game Awards, but no official source has confirmed the legitimacy of these materials. Meanwhile, *The Elder Scrolls III: Morrowind* is again cited as a cult game of the original Xbox, sparking renewed interest, though commercial impact remains to be verified. Readers can follow these developments while remaining cautious about official confirmations.",
+        "verdict": "The information comes from IGN France publications; no official confirmation has been released. Rumors remain to be confirmed.",
+        "tip": "Check official statements from Microsoft and Bethesda for definitive updates.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261210T103954-72a94ca1-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
+        "title": "Remake de Star Wars: Knights of the Old Republic y Morrowind relanzados",
+        "summary": "Microsoft lanzó un tráiler e imágenes del remake de *Star Wars: Knights of the Old Republic* justo antes de los Game Awards, pero ninguna fuente oficial ha confirmado la legitimidad de estos contenidos. Paralelamente, *The Elder Scrolls III: Morrowind* vuelve a citarse como un juego culto de la Xbox original, generando un nuevo interés, aunque el impacto comercial sigue por verificar. Los lectores pueden seguir estos desarrollos manteniéndose cautelosos ante las confirmaciones oficiales.",
+        "verdict": "La información proviene de publicaciones de IGN France; no se ha publicado ninguna confirmación oficial. Los rumores siguen por confirmar.",
+        "tip": "Verifique los comunicados oficiales de Microsoft y Bethesda para actualizaciones definitivas.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261210T103954-72a94ca1-es.mp3"
+      },
+      "de": {
+        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
+        "title": "Star Wars Remake: Knights of the Old Republic und Morrowind neu gestartet",
+        "summary": "Microsoft veröffentlichte vor den Game Awards ein Trailer und Bilder des Remakes von *Star Wars: Knights of the Old Republic*, jedoch hat keine offizielle Quelle die Legitimität dieser Inhalte bestätigt. Gleichzeitig wird *The Elder Scrolls III: Morrowind* erneut als Kultspiel der Original-Xbox genannt, was ein erneutes Interesse weckt, obwohl die kommerzielle Wirkung noch zu prüfen ist. Leser können diese Entwicklungen verfolgen und gleichzeitig vorsichtig bleiben bei offiziellen Bestätigungen.",
+        "verdict": "Die Informationen stammen von IGN France-Veröffentlichungen; es wurde keine offizielle Bestätigung veröffentlicht. Gerüchte bleiben zu bestätigen.",
+        "tip": "Überprüfen Sie die offiziellen Mitteilungen von Microsoft und Bethesda für endgültige Updates.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261210T103954-72a94ca1-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
+        "title": "Remake de Star Wars: Knights of the Old Republic e Morrowind relançados",
+        "summary": "Microsoft divulgou um trailer e imagens do remake de *Star Wars: Knights of the Old Republic* pouco antes dos Game Awards, mas nenhuma fonte oficial confirmou a legitimidade desses conteúdos. Paralelamente, *The Elder Scrolls III: Morrowind* é novamente citado como um jogo cult da Xbox original, gerando um novo interesse, embora o impacto comercial ainda precise ser verificado. Os leitores podem acompanhar esses desenvolvimentos mantendo cautela quanto às confirmações oficiais.",
+        "verdict": "As informações vêm de publicações da IGN France; nenhuma confirmação oficial foi publicada. As boatos ainda precisam ser confirmados.",
+        "tip": "Verifique os comunicados oficiais da Microsoft e da Bethesda para atualizações definitivas.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261210T103954-72a94ca1-pt.mp3"
+      },
+      "ar": {
+        "theme": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
+        "title": "إعادة تأليف ستار وورز: Knights of the Old Republic و Morrowind أعيد إطلاقهما",
+        "summary": "أصدرت مايكروسوفت مقطعًا إعلانيًا وصورًا لإعادة تأليف *Star Wars: Knights of the Old Republic* قبل جوائز الألعاب، لكن لم تؤكد أي مصدر رسمي شرعية هذه المحتويات. في الوقت نفسه، يُذكر *The Elder Scrolls III: Morrowind* مرة أخرى كأحد ألعاب الكلّ على Xbox الأصلي، ما يثير اهتمامًا متجددًا، رغم أن الأثر التجاري لا يزال بحاجة للتحقق. يمكن للقراء متابعة هذه التطورات مع البقاء حذرين بشأن التأكيدات الرسمية.",
+        "verdict": "المعلومات تأتي من منشورات IGN France؛ لم تُنشر أي تأكيد رسمي. لا تزال الشائعات بحاجة إلى تأكيد.",
+        "tip": "تحقق من البيانات الرسمية من مايكروسوفت وبيثيسدا للحصول على تحديثات نهائية.",
+        "ai_notice": "المقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261210T103954-72a94ca1-ar.mp3"
+      },
+      "zh": {
+        "theme": "技术、人工智能与电子游戏——一般备份监测",
+        "title": "星球大战重制版：Knights of the Old Republic 与 Morrowind 重新发布",
+        "summary": "微软在游戏大奖之前发布了《星球大战：Knights of the Old Republic》重制版的预告片和图片，但没有官方来源确认这些内容的合法性。同时，《上古卷轴III：Morrowind》再次被提及为原版Xbox的经典游戏，激发了新的兴趣，尽管商业影响仍待验证。读者可以关注这些进展，同时对官方确认保持谨慎。",
+        "verdict": "信息来自IGN France的出版物；尚未发布官方确认。传闻仍需确认。",
+        "tip": "请核查微软和贝塞斯达的官方公告以获取最终更新。",
+        "ai_notice": "文章使用groq根据所示来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261210T103954-72a94ca1-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261210T103954-72a94ca1.mp3"
+  },
+  {
     "id": "20261209T185137-9c82b190",
     "date": "2026-12-09T18:51+00:00",
     "theme": "Calendrier des sorties jeux vidéo 2026 et annonces",
@@ -2517,92 +2604,5 @@
       }
     },
     "audio_url": "audio/20261130T100137-c7ef27ce.mp3"
-  },
-  {
-    "id": "20261130T094618-6da6f644",
-    "date": "2026-11-30T09:46+00:00",
-    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
-    "title": "Red Dead Redemption 2 sur Steam, mais l’avenir de GTA 6 reste incertain",
-    "summary": "Sur Steam, Red Dead Redemption 2 a atteint un nouveau pic de joueurs alors que le portage officiel de GTA 6 sur PC n’est pas encore disponible. Le succès commercial de GTA 6 dépendra notamment de la réception de ses contenus, dont la musique de Carly Rae Jepsen, dont l’engagement n’est pas encore mesurable. Les lecteurs intéressés par les tendances de streaming et l’impact des collaborations musicales sur les ventes de jeux restent dans l’attente de données concrètes.",
-    "verdict": "Les sources consultées indiquent un pic d’activité sur Steam pour Red Dead Redemption 2, mais ne précisent pas l’impact commercial de GTA 6 ni la mesure de l’engagement de Carly Rae Jepsen.",
-    "tip": "Surveillez les prochaines publications d’IGN France et d’autres médias spécialisés pour des chiffres de ventes et des retours d’expérience sur GTA 6.",
-    "sources": [
-      {
-        "title": "En attendant le portage officiel de GTA 6 sur PC, Red Dead Redemption 2 atteint un nouveau pic de joueurs sur Steam",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 30 Nov 2026 09:26:12 +0000",
-        "description": "On se remet en selle.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94331/en-attendant-le-portage-officiel-de-gta-6-sur-pc-red-dead-redemption-2-atteint-un-nouveau-pic-de-jou",
-        "source_type": "media"
-      },
-      {
-        "title": "« Je vais devenir une joueuse sur le tard ! » — Carly Rae Jepsen réagit après le buzz de son morceau « Run Away With Me » dans GTA 6",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 30 Nov 2026 08:59:28 +0000",
-        "description": "On ne s'est toujours pas remis de la séquence.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94327/je-vais-devenir-une-joueuse-sur-le-tard--carly-rae-jepsen-reagit-apres-le-buzz-de-son-morceau-run-aw",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Technology, AI and video games — general backup watch",
-        "title": "Red Dead Redemption 2 on Steam, but the future of GTA 6 remains uncertain",
-        "summary": "On Steam, Red Dead Redemption 2 reached a new peak of players while the official PC port of GTA 6 is not yet available. The commercial success of GTA 6 will depend in particular on the reception of its content, including the music of Carly Rae Jepsen, whose engagement is not yet measurable. Readers interested in streaming trends and the impact of musical collaborations on game sales remain awaiting concrete data.",
-        "verdict": "Sources consulted indicate a peak in activity on Steam for Red Dead Redemption 2, but do not specify the commercial impact of GTA 6 or the measurement of Carly Rae Jepsen's engagement.",
-        "tip": "Watch for upcoming releases from IGN France and other specialized media for sales figures and user feedback on GTA 6.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261130T094618-6da6f644-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
-        "title": "Red Dead Redemption 2 en Steam, pero el futuro de GTA 6 sigue incierto",
-        "summary": "En Steam, Red Dead Redemption 2 alcanzó un nuevo pico de jugadores mientras que el port oficial de GTA 6 para PC aún no está disponible. El éxito comercial de GTA 6 dependerá en particular de la recepción de su contenido, incluida la música de Carly Rae Jepsen, cuyo compromiso aún no es medible. Los lectores interesados en las tendencias de streaming y el impacto de las colaboraciones musicales en las ventas de juegos siguen esperando datos concretos.",
-        "verdict": "Las fuentes consultadas indican un pico de actividad en Steam para Red Dead Redemption 2, pero no especifican el impacto comercial de GTA 6 ni la medición del compromiso de Carly Rae Jepsen.",
-        "tip": "Observa las próximas publicaciones de IGN France y otros medios especializados para cifras de ventas y comentarios sobre GTA 6.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261130T094618-6da6f644-es.mp3"
-      },
-      "de": {
-        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
-        "title": "Red Dead Redemption 2 auf Steam, aber die Zukunft von GTA 6 bleibt unsicher",
-        "summary": "Auf Steam erreichte Red Dead Redemption 2 einen neuen Spielerhochpunkt, während die offizielle PC-Portierung von GTA 6 noch nicht verfügbar ist. Der kommerzielle Erfolg von GTA 6 wird unter anderem von der Aufnahme seiner Inhalte abhängen, einschließlich der Musik von Carly Rae Jepsen, deren Engagement noch nicht messbar ist. Leser, die an Streaming-Trends und der Wirkung musikalischer Kooperationen auf Spieleverkäufe interessiert sind, warten weiterhin auf konkrete Daten.",
-        "verdict": "Die konsultierten Quellen weisen auf einen Aktivitätspeak auf Steam für Red Dead Redemption 2 hin, geben jedoch keine Angaben zum kommerziellen Einfluss von GTA 6 oder zur Messung des Engagements von Carly Rae Jepsen.",
-        "tip": "Behalte die kommenden Veröffentlichungen von IGN France und anderen Fachmedien im Auge, um Verkaufszahlen und Nutzerfeedback zu GTA 6 zu erhalten.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261130T094618-6da6f644-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
-        "title": "Red Dead Redemption 2 na Steam, mas o futuro de GTA 6 permanece incerto",
-        "summary": "Na Steam, Red Dead Redemption 2 atingiu um novo pico de jogadores enquanto a versão oficial para PC de GTA 6 ainda não está disponível. O sucesso comercial de GTA 6 dependerá em particular da recepção de seu conteúdo, incluindo a música de Carly Rae Jepsen, cujo engajamento ainda não é mensurável. Leitores interessados nas tendências de streaming e no impacto das colaborações musicais nas vendas de jogos continuam aguardando dados concretos.",
-        "verdict": "As fontes consultadas indicam um pico de atividade na Steam para Red Dead Redemption 2, mas não especificam o impacto comercial de GTA 6 nem a medição do engajamento de Carly Rae Jepsen.",
-        "tip": "Acompanhe as próximas publicações da IGN France e de outras mídias especializadas para obter números de vendas e feedback sobre GTA 6.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261130T094618-6da6f644-pt.mp3"
-      },
-      "ar": {
-        "theme": "التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
-        "title": "Red Dead Redemption 2 على Steam، لكن مستقبل GTA 6 لا يزال غير مؤكد",
-        "summary": "على Steam، حقق Red Dead Redemption 2 ذروة جديدة من اللاعبين بينما لا يزال النسخة الرسمية للكمبيوتر الشخصي من GTA 6 غير متاحة. سيعتمد النجاح التجاري لـ GTA 6 على حد كبير على استجابة محتواه، بما في ذلك موسيقى Carly Rae Jepsen، التي لا يمكن قياس التفاعل معها بعد. يظل القراء المهتمون باتجاهات البث وتأثير التعاونات الموسيقية على مبيعات الألعاب في انتظار بيانات ملموسة.",
-        "verdict": "المصادر التي تم استشارتها تشير إلى ذروة نشاط على Steam لـ Red Dead Redemption 2، لكنها لا تحدد التأثير التجاري لـ GTA 6 أو قياس التفاعل مع Carly Rae Jepsen.",
-        "tip": "تابع المنشورات القادمة من IGN France ووسائل الإعلام المتخصصة الأخرى للحصول على أرقام المبيعات وردود الفعل حول GTA 6.",
-        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261130T094618-6da6f644-ar.mp3"
-      },
-      "zh": {
-        "theme": "技术、人工智能与电子游戏——一般备份监测",
-        "title": "Red Dead Redemption 2 在 Steam 上，但 GTA 6 的未来仍不确定",
-        "summary": "在 Steam 上，Red Dead Redemption 2 达到新的玩家峰值，而 GTA 6 的官方 PC 版尚未推出。GTA 6 的商业成功将主要取决于其内容的接受度，包括 Carly Rae Jepsen 的音乐，其参与度尚未可测。对流媒体趋势和音乐合作对游戏销量影响感兴趣的读者仍在等待具体数据。",
-        "verdict": "所咨询的来源显示 Red Dead Redemption 2 在 Steam 上出现了活动峰值，但未说明 GTA 6 的商业影响或 Carly Rae Jepsen 参与度的测量。",
-        "tip": "关注 IGN France 及其他专业媒体的后续发布，以获取 GTA 6 的销量数据和用户反馈。",
-        "ai_notice": "文章在 groq 的帮助下根据所述来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261130T094618-6da6f644-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261130T094618-6da6f644.mp3"
   }
 ]
