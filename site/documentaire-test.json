@@ -1,188 +1,188 @@
 {
-  "created_at": "2026-12-09T11:48:04.710919+00:00",
-  "expires_at": "2027-01-08T11:48:04.710919+00:00",
-  "audio_file": "documentaire-test-20261209T114804Z.mp3",
-  "video_file": "documentaire-test-20261209T114804Z.mp4",
-  "archive_file": "documentaire-test-20261209T114804Z.md",
+  "created_at": "2026-12-10T11:52:16.618202+00:00",
+  "expires_at": "2027-01-09T11:52:16.618202+00:00",
+  "audio_file": "documentaire-test-20261210T115216Z.mp3",
+  "video_file": "documentaire-test-20261210T115216Z.mp4",
+  "archive_file": "documentaire-test-20261210T115216Z.md",
   "title": "Les actualités Tech & Gaming : quatre dossiers à vérifier",
   "retention_days": 30,
   "translations": {
     "en": {
       "name": "English",
-      "audio": "documentaire-en-20261209T114804Z.mp3",
-      "video": "documentaire-en-20261209T114804Z.mp4",
-      "subtitles": "documentaire-en-20261209T114804Z.vtt",
+      "audio": "documentaire-en-20261210T115216Z.mp3",
+      "video": "documentaire-en-20261210T115216Z.mp4",
+      "subtitles": "documentaire-en-20261210T115216Z.vtt",
       "text": {
-        "title": "Tech & Gaming News: Four Files to Verify",
-        "intro": "This documentary compiles four recent files already published by the Observatory. The summaries, verdicts and tips are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain indicated.",
+        "title": "Tech & Gaming News: Four Stories to Verify",
+        "intro": "This documentary compiles four recent stories already published by the Observatory. The summaries, verdicts, and tips are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain noted.",
         "chapters": [
           {
-            "title": "PlayStation and CD Projekt: a marketing partnership without a clear release date",
-            "summary": "PlayStation announced a marketing partnership with CD Projekt for \"The Witcher 4\", but no official release date is specified. The game could be promoted on multiple platforms, although details remain vague. Meanwhile, a conspiracy theory about GTA 6 circulates on IGN France, with no concrete evidence. Readers can therefore follow the evolution of these announcements, but no official confirmation is available to date.",
-            "verdict": "The information comes exclusively from IGN France articles. The release date of The Witcher 4 and availability on all platforms are not confirmed. The conspiracy theory about GTA 6 remains unverified.",
-            "tip": "Watch official statements from CD Projekt and Sony for updates on The Witcher 4 release. Remain skeptical of uncorroborated rumors."
+            "title": "Star Wars Remake: Knights of the Old Republic and Morrowind Relaunched",
+            "summary": "Microsoft released a trailer and images of the remake of *Star Wars: Knights of the Old Republic* just before the Game Awards, but no official source has confirmed the legitimacy of this content. Meanwhile, *The Elder Scrolls III: Morrowind* is again cited as a cult game of the original Xbox, sparking renewed interest, though commercial impact remains to be verified. Readers can follow these developments while remaining cautious about official confirmations.",
+            "verdict": "The information comes from IGN France publications; no official confirmation has been released. Rumors remain to be confirmed.",
+            "tip": "Check official Microsoft and Bethesda press releases for definitive updates."
           },
           {
-            "title": "Upcoming Releases: Ancestors, Rewinding and a South of Midnight series",
-            "summary": "Trailers released by IGN France announce the upcoming release of Ancestors: The Humankind Odyssey on PS5, Xbox Series X|S, Nintendo Switch 2 and PC, as well as Rewinding Cadence, a time-loop RPG planned exclusively for PC. In parallel, South of Midnight is presented as a source of inspiration for a TV series by Higher Ground studio, but production details remain to be specified, introducing uncertainty about the project's actual realization.",
+            "title": "Edge of Memories Already Available, VR Early Access",
+            "summary": "Edge of Memories, an action‑adventure RPG from Midgar Studio, is already released on PS5, Xbox Series X|S, and PC via Steam, as confirmed by IGN France’s official trailer. Meanwhile, three VR titles – *Two Point Hospital: Mixed Reality Edition*, *The Rifted Skies*, and *Drifters: Blackout Crew* – are announced in early access, with release dates slated between March 2027 and January 2027, but no official confirmation is yet available. Readers can therefore enjoy Edge of Memories immediately, while the VR games remain to be watched for first release dates.",
+            "verdict": "The information comes from reliable media sources, but no primary editorial source has confirmed the exact dates of the VR titles.",
+            "tip": "Check the publishers’ official sites for updates on VR release dates."
+          },
+          {
+            "title": "Technology Watch: Sources to Consult",
+            "summary": "The consulted feeds provided links to publications on technology, artificial intelligence, and video games. This backup summary does not confirm any announcement, date, availability, price, or specific feature: the detailed items must be verified directly in the original articles. This selection serves as a documentary entry point and does not replace reading the sources.",
+            "verdict": "Links are available, but no precise announcement is validated by this summary.",
+            "tip": "Open the original articles and verify each important piece of information in its primary source."
+          },
+          {
+            "title": "Upcoming Releases: Ancestors, Rewinding, and a South of Midnight Series",
+            "summary": "Trailers released by IGN France announce the upcoming release of *Ancestors: The Humankind Odyssey* on PS5, Xbox Series X|S, Nintendo Switch 2, and PC, as well as *Rewinding Cadence*, a time‑loop RPG slated exclusively for PC. In parallel, *South of Midnight* is presented as inspiration for a TV series by Higher Ground studio, but production details remain to be clarified, introducing uncertainty about the project's actual realization.",
             "verdict": "The information comes from media sources (IGN France) and does not constitute official publisher announcements.",
-            "tip": "Release dates and series details remain unknown; the consulted sources do not document these elements."
-          },
-          {
-            "title": "Unity Spark facilitates rapid game creation, but its impact on quality remains to be verified",
-            "summary": "Unity Spark allows designing games in a few hours, as shown by Egor who created a Viking game for his partner. The blog highlights the importance of sound for beginners, without detailing how these tips improve the experience. Users can thus launch projects quickly, but the added value in terms of gameplay is not yet demonstrated.",
-            "verdict": "The consulted sources do not confirm the real impact of Unity Spark on gameplay quality.",
-            "tip": "To delve deeper, consult user feedback and case studies published by Unity."
-          },
-          {
-            "title": "Gaming and Video Games: Unconfirmed Numerical Details",
-            "summary": "The consulted sources mention Gaming and video games, but they do not provide enough information to confirm the advanced numerical characteristics. Performance, compatibility and technical specifications must be verified in official datasheets.",
-            "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
-            "tip": "Consult official announcements and technical sheets before adopting precise figures."
+            "tip": "Release dates and series details remain unknown; the sources consulted here do not document these elements."
           }
         ]
       }
     },
     "es": {
       "name": "Español",
-      "audio": "documentaire-es-20261209T114804Z.mp3",
-      "video": "documentaire-es-20261209T114804Z.mp4",
-      "subtitles": "documentaire-es-20261209T114804Z.vtt",
+      "audio": "documentaire-es-20261210T115216Z.mp3",
+      "video": "documentaire-es-20261210T115216Z.mp4",
+      "subtitles": "documentaire-es-20261210T115216Z.vtt",
       "text": {
         "title": "Noticias de Tecnología y Juegos: cuatro archivos a verificar",
         "intro": "Este documental compila cuatro archivos recientes ya publicados por el Observatorio. Los resúmenes, veredictos y consejos se repiten sin añadir nuevos hechos. Los enlaces permiten consultar las fuentes originales y las incertidumbres siguen señaladas.",
         "chapters": [
           {
-            "title": "PlayStation y CD Projekt: una asociación de marketing sin fecha de lanzamiento clara",
-            "summary": "PlayStation anunció una asociación de marketing con CD Projekt para \"The Witcher 4\", pero no se especifica una fecha de lanzamiento oficial. El juego podría promocionarse en varias plataformas, aunque los detalles siguen siendo confusos. Paralelamente, una teoría de conspiración sobre GTA 6 circula en IGN France, sin pruebas concretas. Los lectores pueden seguir la evolución de estos anuncios, pero no hay confirmación oficial hasta la fecha.",
-            "verdict": "La información proviene exclusivamente de artículos de IGN France. La fecha de lanzamiento de The Witcher 4 y la disponibilidad en todas las plataformas no están confirmadas. La teoría de conspiración sobre GTA 6 sigue sin verificar.",
-            "tip": "Supervisa los comunicados oficiales de CD Projekt y Sony para actualizaciones sobre el lanzamiento de The Witcher 4. Mantente escéptico ante rumores no corroborados."
+            "title": "Remake de Star Wars: Knights of the Old Republic y Morrowind reactivados",
+            "summary": "Microsoft difundió un tráiler e imágenes del remake de *Star Wars: Knights of the Old Republic* justo antes de los Game Awards, pero ninguna fuente oficial confirmó la legitimidad de estos contenidos. Paralelamente, *The Elder Scrolls III: Morrowind* se menciona nuevamente como un juego culto de la Xbox original, generando un resurgimiento de interés, aunque el impacto comercial sigue por verificar. Los lectores pueden seguir estos desarrollos manteniéndose cautelosos ante las confirmaciones oficiales.",
+            "verdict": "La información proviene de publicaciones IGN France; no se ha publicado confirmación oficial. Los rumores siguen por confirmar.",
+            "tip": "Verifique los comunicados oficiales de Microsoft y Bethesda para actualizaciones definitivas."
+          },
+          {
+            "title": "Edge of Memories ya disponible, VR en acceso anticipado",
+            "summary": "Edge of Memories, RPG de acción-aventura de Midgar Studio, ya salió en PS5, Xbox Series X|S y PC vía Steam, como confirma el tráiler oficial de IGN France. Paralelamente, tres títulos VR – *Two Point Hospital: Mixed Reality Edition*, *The Rifted Skies* y *Drifters: Blackout Crew* – se anuncian en acceso anticipado, con fechas previstas entre marzo 2027 y enero 2027, pero aún no hay confirmación oficial. Los lectores pueden disfrutar inmediatamente de Edge of Memories, mientras que los juegos VR seguirán bajo vigilancia para las primeras fechas de lanzamiento.",
+            "verdict": "La información proviene de fuentes mediáticas fiables, pero ninguna fuente editorial primaria confirmó las fechas exactas de los títulos VR.",
+            "tip": "Verifique los sitios oficiales de los editores para actualizaciones de fechas de lanzamiento de los juegos VR."
+          },
+          {
+            "title": "Vigilancia tecnológica: fuentes a consultar",
+            "summary": "Los flujos consultados proporcionaron enlaces a publicaciones sobre tecnología, inteligencia artificial y videojuegos. Este resumen de respaldo no confirma ninguna anuncio, fecha, disponibilidad, precio o característica precisa: los elementos detallados deben verificarse directamente en los artículos originales. Esta selección sirve como punto de entrada documental y no reemplaza la lectura de las fuentes.",
+            "verdict": "Los enlaces están disponibles, pero ninguna anuncio preciso está validado por este resumen.",
+            "tip": "Abra los artículos originales y verifique cada información importante en su fuente primaria."
           },
           {
             "title": "Novedades próximas: Ancestors, Rewinding y una serie South of Midnight",
-            "summary": "Los tráileres publicados por IGN France anuncian la próxima salida de Ancestors: The Humankind Odyssey en PS5, Xbox Series X|S, Nintendo Switch 2 y PC, así como la de Rewinding Cadence, un RPG de bucle temporal previsto solo para PC. Paralelamente, South of Midnight se presenta como fuente de inspiración para una serie de televisión por el estudio Higher Ground, pero los detalles de la producción siguen por definir, lo que introduce incertidumbre sobre la realización efectiva de este proyecto.",
+            "summary": "Los trailers publicados por IGN France anuncian la próxima salida de *Ancestors: The Humankind Odyssey* en PS5, Xbox Series X|S, Nintendo Switch 2 y PC, así como la de *Rewinding Cadence*, un RPG con bucle temporal previsto solo para PC. Paralelamente, *South of Midnight* se presenta como fuente de inspiración para una serie televisiva por el estudio Higher Ground, pero los detalles de la producción siguen por precisar, lo que introduce incertidumbre sobre la realización efectiva de este proyecto.",
             "verdict": "La información proviene de fuentes mediáticas (IGN France) y no constituye anuncios oficiales del editor.",
             "tip": "Las fechas de lanzamiento y los detalles de la serie siguen desconocidos; las fuentes consultadas aquí no documentan estos elementos."
-          },
-          {
-            "title": "Unity Spark facilita la creación rápida de juegos, pero su impacto en la calidad sigue por verificar",
-            "summary": "Unity Spark permite diseñar juegos en pocas horas, como muestra Egor que creó un juego vikingo para su pareja. El blog destaca la importancia del sonido para principiantes, sin detallar cómo estos consejos mejoran la experiencia. Los usuarios pueden lanzar proyectos rápidamente, pero el valor añadido en términos de jugabilidad aún no se ha demostrado.",
-            "verdict": "Las fuentes consultadas no confirman el impacto real de Unity Spark en la calidad del juego.",
-            "tip": "Para profundizar, consulta los comentarios de usuarios y estudios de caso publicados por Unity."
-          },
-          {
-            "title": "Gaming y videojuegos: datos numéricos no confirmados",
-            "summary": "Las fuentes consultadas mencionan Gaming y videojuegos, pero no proporcionan suficientes elementos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
-            "verdict": "Los números y características detalladas no están establecidos por las fuentes consultadas.",
-            "tip": "Consulta anuncios y fichas técnicas oficiales antes de aceptar cifras precisas."
           }
         ]
       }
     },
     "de": {
       "name": "Deutsch",
-      "audio": "documentaire-de-20261209T114804Z.mp3",
-      "video": "documentaire-de-20261209T114804Z.mp4",
-      "subtitles": "documentaire-de-20261209T114804Z.vtt",
+      "audio": "documentaire-de-20261210T115216Z.mp3",
+      "video": "documentaire-de-20261210T115216Z.mp4",
+      "subtitles": "documentaire-de-20261210T115216Z.vtt",
       "text": {
         "title": "Tech & Gaming Nachrichten: vier Fälle zu prüfen",
-        "intro": "Dieses Dokument sammelt vier aktuelle Fälle, die bereits vom Observatorium veröffentlicht wurden. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten wiedergegeben. Die Links ermöglichen die Konsultation der Originalquellen, und Unsicherheiten bleiben gekennzeichnet.",
+        "intro": "Dieser Dokumentarfilm fasst vier aktuelle Fälle zusammen, die bereits vom Observatorium veröffentlicht wurden. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten wiedergegeben. Die Links ermöglichen die Konsultation der Originalquellen, und Unsicherheiten bleiben gekennzeichnet.",
         "chapters": [
           {
-            "title": "PlayStation und CD Projekt: eine Marketingpartnerschaft ohne klare Veröffentlichungsdatum",
-            "summary": "PlayStation kündigte eine Marketingpartnerschaft mit CD Projekt für \"The Witcher 4\" an, jedoch ist kein offizielles Veröffentlichungsdatum angegeben. Das Spiel könnte auf mehreren Plattformen beworben werden, obwohl die Details unklar bleiben. Gleichzeitig kursiert eine Verschwörungstheorie zu GTA 6 auf IGN France, ohne konkrete Beweise. Leser können die Entwicklung dieser Ankündigungen verfolgen, aber es gibt noch keine offizielle Bestätigung.",
-            "verdict": "Die Informationen stammen ausschließlich von IGN France-Artikeln. Das Veröffentlichungsdatum von The Witcher 4 und die Verfügbarkeit auf allen Plattformen sind nicht bestätigt. Die Verschwörungstheorie zu GTA 6 bleibt unverifiziert.",
-            "tip": "Beobachten Sie die offiziellen Mitteilungen von CD Projekt und Sony für Updates zur Veröffentlichung von The Witcher 4. Bleiben Sie skeptisch gegenüber nicht bekräftigten Gerüchten."
+            "title": "Remake von Star Wars: Knights of the Old Republic und Morrowind neu aufgelegt",
+            "summary": "Microsoft veröffentlichte ein Trailer und Bilder des Remakes von *Star Wars: Knights of the Old Republic* kurz vor den Game Awards, jedoch hat keine offizielle Quelle die Legitimität dieser Inhalte bestätigt. Gleichzeitig wird *The Elder Scrolls III: Morrowind* erneut als Kultspiel der Original-Xbox genannt, was ein erneutes Interesse weckt, obwohl die kommerzielle Wirkung noch zu prüfen ist. Die Leser können diese Entwicklungen verfolgen, sollten aber bei offiziellen Bestätigungen vorsichtig bleiben.",
+            "verdict": "Die Informationen stammen von IGN France; es wurde keine offizielle Bestätigung veröffentlicht. Die Gerüchte bleiben zu bestätigen.",
+            "tip": "Überprüfen Sie die offiziellen Mitteilungen von Microsoft und Bethesda für endgültige Updates."
+          },
+          {
+            "title": "Edge of Memories bereits verfügbar, VR in Vorabzugang",
+            "summary": "Edge of Memories, ein Action‑Adventure RPG von Midgar Studio, ist bereits auf PS5, Xbox Series X|S und PC über Steam erhältlich, wie das offizielle Trailer von IGN France bestätigt. Gleichzeitig werden drei VR-Titel – *Two Point Hospital: Mixed Reality Edition*, *The Rifted Skies* und *Drifters: Blackout Crew* – im Vorabzugang angekündigt, mit geplanten Daten zwischen März 2027 und Januar 2027, jedoch gibt es noch keine offizielle Bestätigung. Die Leser können Edge of Memories sofort genießen, während die VR-Spiele weiterhin auf die ersten Veröffentlichungsdaten warten.",
+            "verdict": "Die Informationen stammen aus zuverlässigen Medienquellen, jedoch hat keine primäre Quelle die genauen Daten der VR-Titel bestätigt.",
+            "tip": "Überprüfen Sie die offiziellen Websites der Publisher für Updates zu den Veröffentlichungsdaten der VR-Spiele."
+          },
+          {
+            "title": "Technologisches Monitoring: zu konsultierende Quellen",
+            "summary": "Die konsultierten Feeds lieferten Links zu Veröffentlichungen über Technologie, künstliche Intelligenz und Videospiele. Diese Notfallzusammenfassung bestätigt keine Ankündigung, Datum, Verfügbarkeit, Preis oder spezifische Eigenschaft: die detaillierten Elemente müssen direkt in den Originalartikeln überprüft werden. Diese Auswahl dient als dokumentarischer Einstiegspunkt und ersetzt nicht das Lesen der Quellen.",
+            "verdict": "Die Links sind verfügbar, jedoch ist keine präzise Ankündigung durch diese Zusammenfassung bestätigt.",
+            "tip": "Öffnen Sie die Originalartikel und überprüfen Sie jede wichtige Information in ihrer Primärquelle."
           },
           {
             "title": "Neuerscheinungen: Ancestors, Rewinding und eine Serie South of Midnight",
-            "summary": "Die von IGN France veröffentlichten Trailer kündigen die bevorstehende Veröffentlichung von Ancestors: The Humankind Odyssey auf PS5, Xbox Series X|S, Nintendo Switch 2 und PC an, sowie Rewinding Cadence, ein Zeitreise-RPG, das ausschließlich für PC geplant ist. Parallel dazu wird South of Midnight als Inspirationsquelle für eine Fernsehserie des Studios Higher Ground präsentiert, jedoch bleiben die Produktionsdetails unklar, was Unsicherheit hinsichtlich der tatsächlichen Umsetzung des Projekts schafft.",
+            "summary": "Die von IGN France veröffentlichten Trailer kündigen die bevorstehende Veröffentlichung von *Ancestors: The Humankind Odyssey* auf PS5, Xbox Series X|S, Nintendo Switch 2 und PC sowie von *Rewinding Cadence*, einem Zeitreise‑RPG, das ausschließlich für PC geplant ist, an. Gleichzeitig wird *South of Midnight* als Inspirationsquelle für eine Fernsehserie des Studios Higher Ground präsentiert, jedoch bleiben die Produktionsdetails unklar, was Unsicherheit hinsichtlich der tatsächlichen Realisierung dieses Projekts schafft.",
             "verdict": "Die Informationen stammen aus Medienquellen (IGN France) und stellen keine offiziellen Ankündigungen des Publishers dar.",
             "tip": "Die Veröffentlichungsdaten und Details der Serie sind unbekannt; die hier konsultierten Quellen dokumentieren diese Elemente nicht."
-          },
-          {
-            "title": "Unity Spark erleichtert die schnelle Spieleentwicklung, aber die Auswirkung auf die Qualität muss noch überprüft werden",
-            "summary": "Unity Spark ermöglicht die Erstellung von Spielen in wenigen Stunden, wie Egor zeigt, der ein Wikinger-Spiel für seine Partnerin erstellt hat. Der Blog betont die Bedeutung von Audio für Anfänger, ohne zu erläutern, wie diese Ratschläge das Erlebnis verbessern. Benutzer können Projekte schnell starten, aber der Mehrwert in Bezug auf Gameplay wurde noch nicht demonstriert.",
-            "verdict": "Die konsultierten Quellen bestätigen nicht die tatsächliche Auswirkung von Unity Spark auf die Gameplay-Qualität.",
-            "tip": "Um mehr zu erfahren, konsultieren Sie Nutzerfeedback und von Unity veröffentlichte Fallstudien."
-          },
-          {
-            "title": "Gaming und Videospiele: nicht bestätigte Zahlen",
-            "summary": "Die konsultierten Quellen erwähnen Gaming und Videospiele, liefern jedoch nicht genügend Informationen, um die angegebenen quantitativen Merkmale zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen müssen in offiziellen Datenblättern überprüft werden.",
-            "verdict": "Die detaillierten Zahlen und Merkmale sind in den konsultierten Quellen nicht festgelegt.",
-            "tip": "Konsultieren Sie Ankündigungen und offizielle technische Datenblätter, bevor Sie genaue Zahlen festhalten."
           }
         ]
       }
     },
     "ar": {
       "name": "العربية",
-      "audio": "documentaire-ar-20261209T114804Z.mp3",
-      "video": "documentaire-ar-20261209T114804Z.mp4",
-      "subtitles": "documentaire-ar-20261209T114804Z.vtt",
+      "audio": "documentaire-ar-20261210T115216Z.mp3",
+      "video": "documentaire-ar-20261210T115216Z.mp4",
+      "subtitles": "documentaire-ar-20261210T115216Z.vtt",
       "text": {
         "title": "أخبار التقنية والألعاب: أربعة ملفات للتحقق",
         "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقب. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل الشكوك معلقة.",
         "chapters": [
           {
-            "title": "PlayStation و CD Projekt: شراكة تسويقية بدون تاريخ إصدار واضح",
-            "summary": "أعلنت PlayStation شراكة تسويقية مع CD Projekt لـ \"The Witcher 4\"، لكن لم يُحدد تاريخ إصدار رسمي. قد يُروج للعبة على منصات متعددة، رغم أن التفاصيل غير واضحة. في الوقت نفسه، تنتشر نظرية مؤامرة حول GTA 6 على IGN France، دون دليل ملموس. يمكن للقراء متابعة تطور هذه الإعلانات، لكن لا توجد تأكيدات رسمية حتى الآن.",
-            "verdict": "المعلومات مأخوذة حصراً من مقالات IGN France. تاريخ إصدار The Witcher 4 وتوفره على جميع المنصات غير مؤكدة. نظرية المؤامرة حول GTA 6 غير مؤكدة.",
-            "tip": "راقب البيانات الرسمية من CD Projekt وسوني لتحديثات إصدار The Witcher 4. كن متشككاً تجاه الشائعات غير المؤكدة."
+            "title": "إعادة إنتاج Star Wars: Knights of the Old Republic و Morrowind",
+            "summary": "أصدر مايكروسوفت مقطعًا دعائيًا وصورًا لإعادة إنتاج *Star Wars: Knights of the Old Republic* قبل جوائز الألعاب، لكن لم تؤكد أي مصدر رسمي شرعية هذه المحتويات. في الوقت نفسه، يُذكر *The Elder Scrolls III: Morrowind* مرة أخرى كأحد ألعاب Xbox الأصلية، مما يثير اهتمامًا جديدًا، على الرغم من أن الأثر التجاري لا يزال بحاجة للتحقق. يمكن للقراء متابعة هذه التطورات مع البقاء حذرين تجاه التأكيدات الرسمية.",
+            "verdict": "المعلومات مأخوذة من منشورات IGN France؛ لم تُنشر أي تأكيد رسمي. لا تزال الشائعات بحاجة إلى تأكيد.",
+            "tip": "تحقق من البيانات الرسمية لمايكروسوفت وبيثيسدا للحصول على التحديثات النهائية."
+          },
+          {
+            "title": "Edge of Memories متاح بالفعل، VR في الوصول المسبق",
+            "summary": "Edge of Memories، لعبة RPG من Midgar Studio، تم إصدارها بالفعل على PS5، Xbox Series X|S، وPC عبر Steam، كما يؤكد مقطع IGN France الرسمي. في الوقت نفسه، تم الإعلان عن ثلاثة ألعاب VR – Two Point Hospital: Mixed Reality Edition، The Rifted Skies، وDrifters: Blackout Crew – في الوصول المسبق، مع تواريخ متوقعة بين مارس 2027 ويناير 2027، لكن لا توجد تأكيدات رسمية بعد. يمكن للقراء الاستمتاع بـ Edge of Memories فورًا، بينما ستظل ألعاب VR تحت المراقبة لتحديد تواريخ الإصدار الأولى.",
+            "verdict": "المعلومات مأخوذة من مصادر إعلامية موثوقة، لكن لا توجد مصدر أساسي أكد تواريخ ألعاب VR.",
+            "tip": "تحقق من مواقع الناشرين الرسمية للحصول على تحديثات تواريخ إصدار ألعاب VR."
+          },
+          {
+            "title": "المراقبة التكنولوجية: مصادر للرجوع إليها",
+            "summary": "قدمت التدفقات التي تم الاطلاع عليها روابط إلى منشورات حول التكنولوجيا، والذكاء الاصطناعي، وألعاب الفيديو. لا يؤكد هذا الملخص أي إعلان، تاريخ، توفر، سعر أو ميزة محددة: يجب التحقق من العناصر المفصلة مباشرة في المقالات الأصلية. تُعد هذه الاختيار نقطة دخول وثائقية ولا تحل محل قراءة المصادر.",
+            "verdict": "الروابط متاحة، لكن لا يتم تأكيد أي إعلان محدد في هذا الملخص.",
+            "tip": "افتح المقالات الأصلية وتحقق من كل معلومة مهمة في المصدر الأساسي."
           },
           {
             "title": "الابتكارات القادمة: Ancestors، Rewinding و سلسلة South of Midnight",
-            "summary": "المرئيات التي نشرها IGN France تشير إلى صدور \"Ancestors: The Humankind Odyssey\" على PS5، Xbox Series X|S، Nintendo Switch 2 وPC، بالإضافة إلى \"Rewinding Cadence\"، RPG مع حلقة زمنية مخصص للـ PC فقط. في الوقت نفسه، يُقدّم South of Midnight كمصدر إلهام لمسلسل تلفزيوني من قبل استوديو Higher Ground، لكن تفاصيل الإنتاج غير محددة، ما يضيف عدم يقين حول تنفيذ المشروع.",
+            "summary": "أفصح مقاطع IGN France عن صدور قادم لـ Ancestors: The Humankind Odyssey على PS5، Xbox Series X|S، Nintendo Switch 2، وPC، وكذلك Rewinding Cadence، RPG مع حلقة زمنية مخصصة فقط للـ PC. في الوقت نفسه، يُقدّم South of Midnight كمصدر إلهام لمسلسل تلفزيوني من قبل استوديو Higher Ground، لكن تفاصيل الإنتاج لا تزال غير محددة، ما يضيف عدم يقين حول تنفيذ هذا المشروع.",
             "verdict": "المعلومات مأخوذة من مصادر إعلامية (IGN France) ولا تشكل إعلانات رسمية للناشر.",
-            "tip": "تواريخ الإصدار وتفاصيل السلسلة غير معروفة؛ المصادر التي استُخدمت هنا لا توثق هذه العناصر."
-          },
-          {
-            "title": "Unity Spark يسهل إنشاء الألعاب بسرعة، لكن تأثيره على الجودة لا يزال غير مؤكد",
-            "summary": "يتيح Unity Spark تصميم ألعاب في غضون ساعات، كما أظهر إيغور الذي أنشأ لعبة فيكينية لرفيقه. يبرز المدونة أهمية الصوت للمبتدئين، دون توضيح كيف تُحسّن هذه النصائح التجربة. يمكن للمستخدمين إطلاق مشاريع بسرعة، لكن قيمة الإضافة من حيث اللعب لم تُثبت بعد.",
-            "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد التأثير الحقيقي لـ Unity Spark على جودة اللعب.",
-            "tip": "للتعمق، راجع تعليقات المستخدمين ودراسات الحالة المنشورة من Unity."
-          },
-          {
-            "title": "الألعاب والفيزياء: تفاصيل رقمية غير مؤكدة",
-            "summary": "المصادر التي تم الاطلاع عليها تشير إلى الألعاب والفيزياء، لكنها لا توفر عناصر كافية لتأكيد الخصائص الرقمية المقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الوثائق الرسمية.",
-            "verdict": "الأرقام والخصائص المفصلة غير مثبتة من قبل المصادر التي تم الاطلاع عليها.",
-            "tip": "راجع الإعلانات والوثائق التقنية الرسمية قبل اعتماد أرقام دقيقة."
+            "tip": "تواريخ الإصدار وتفاصيل السلسلة لا تزال غير معروفة؛ المصادر التي تم الاطلاع عليها هنا لا توثق هذه العناصر."
           }
         ]
       }
     },
     "zh": {
       "name": "中文",
-      "audio": "documentaire-zh-20261209T114804Z.mp3",
-      "video": "documentaire-zh-20261209T114804Z.mp4",
-      "subtitles": "documentaire-zh-20261209T114804Z.vtt",
+      "audio": "documentaire-zh-20261210T115216Z.mp3",
+      "video": "documentaire-zh-20261210T115216Z.mp4",
+      "subtitles": "documentaire-zh-20261210T115216Z.vtt",
       "text": {
         "title": "科技与游戏新闻：四个待核实的专题",
-        "intro": "本纪录片汇编了四个已由观察站发布的最新专题。摘要、结论和建议均按原文复述，不添加新事实。链接可供查阅原始来源，未确定信息仍标注。",
+        "intro": "本纪录片汇总了四个最近已发布的专题，摘要、结论和建议均不添加新事实。链接可供查阅原始来源，未确定信息仍标注。",
         "chapters": [
           {
-            "title": "PlayStation 与 CD Projekt：无明确发布日期的营销合作",
-            "summary": "PlayStation 宣布与 CD Projekt 合作推广《The Witcher 4》，但未公布官方发布日期。游戏可能在多平台上线，细节仍不清晰。同时，IGN France 上流传关于 GTA 6 的阴谋论，缺乏确凿证据。读者可关注这些公告的进展，但截至目前尚无官方确认。",
-            "verdict": "信息仅来自 IGN France 文章。The Witcher 4 的发布日期及所有平台可用性未得到确认。GTA 6 的阴谋论未被验证。",
-            "tip": "关注 CD Projekt 与 Sony 的官方公告，获取 The Witcher 4 的更新。对未证实的传闻保持怀疑态度。"
+            "title": "星球大战重制版：旧共和国骑士与《魔兽世界》重启",
+            "summary": "微软在游戏大奖前发布了《星球大战：旧共和国骑士》重制版的预告片和图片，但官方尚未确认这些内容的真实性。与此同时，《上古卷轴III：晨风》再次被提及为原版Xbox的经典游戏，激起了新的兴趣，商业影响仍待验证。读者可以关注这些进展，但需保持对官方确认的谨慎。",
+            "verdict": "信息来自IGN France的发布；未有官方确认。传闻仍待证实。",
+            "tip": "请核查微软和贝塞斯达的官方公告以获取最终更新。"
           },
           {
-            "title": "即将推出的内容：Ancestors、Rewinding 与 South of Midnight 系列",
-            "summary": "IGN France 发布的预告片宣布《Ancestors: The Humankind Odyssey》将登陆 PS5、Xbox Series X|S、Nintendo Switch 2 和 PC，以及仅限 PC 的时间循环 RPG《Rewinding Cadence》。与此同时，South of Midnight 被 Higher Ground 工作室视为电视系列的灵感来源，但制作细节尚待确认，导致项目实现的可能性存在不确定性。",
+            "title": "《记忆之境》已上线，VR游戏抢先体验",
+            "summary": "Midgar Studio的动作冒险RPG《记忆之境》已在PS5、Xbox Series X|S和Steam PC上发布，IGN France的官方预告片已确认。与此同时，三款VR游戏——《两点医院：混合现实版》、《裂空之雾》和《漂移者：黑暗编队》——已宣布抢先体验，预计发布日期在2027年3月至2027年1月之间，但尚无官方确认。读者可立即体验《记忆之境》，而VR游戏的正式发布日期仍需关注。",
+            "verdict": "信息来自可靠媒体来源，但未有原始编辑来源确认VR游戏的确切发布日期。",
+            "tip": "请查看发行商的官方网站以获取VR游戏发布日期的最新更新。"
+          },
+          {
+            "title": "技术监测：可参考的来源",
+            "summary": "所查询的流媒体提供了关于技术、人工智能和电子游戏的文章链接。本备份摘要不确认任何公告、日期、可用性、价格或具体特征：详细信息需直接在原始文章中核实。本选择为文档入口点，不能替代阅读原始来源。",
+            "verdict": "链接可用，但本摘要未验证任何具体公告。",
+            "tip": "打开原始文章并在其原始来源中核实每条重要信息。"
+          },
+          {
+            "title": "即将推出的内容：Ancestors、Rewinding与South of Midnight系列",
+            "summary": "IGN France发布的预告片宣布《Ancestors：人类的奥德赛》将在PS5、Xbox Series X|S、Nintendo Switch 2和PC上推出，以及仅限PC的时间循环RPG《Rewinding Cadence》。与此同时，South of Midnight被视为Higher Ground工作室电视系列的灵感来源，但制作细节仍待确认，导致项目实际实现存在不确定性。",
             "verdict": "信息来自媒体来源（IGN France），并非官方发行商公告。",
             "tip": "发布日期和系列细节未知；此处引用的来源未记录这些信息。"
-          },
-          {
-            "title": "Unity Spark 加速游戏制作，但对质量的影响待验证",
-            "summary": "Unity Spark 让用户在数小时内创建游戏，Egor 以此为伴侣制作了一个维京主题游戏。博客强调音效对初学者的重要性，却未说明这些建议如何提升体验。用户可快速启动项目，但其在游戏玩法方面的增值尚未得到证明。",
-            "verdict": "所查资料未确认 Unity Spark 对游戏玩法质量的真实影响。",
-            "tip": "欲深入了解，请参考 Unity 发布的用户反馈和案例研究。"
-          },
-          {
-            "title": "游戏与电子游戏：未确认的数值细节",
-            "summary": "所查资料提及游戏与电子游戏，但未提供足够信息以确认所述数值特性。性能、兼容性和技术规格需在官方资料中核实。",
-            "verdict": "所述数字和详细特性未被所查资料确立。",
-            "tip": "在采纳具体数字前，请查阅官方公告和技术规格表。"
           }
         ]
       }
