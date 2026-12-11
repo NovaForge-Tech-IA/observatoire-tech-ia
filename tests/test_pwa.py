@@ -107,7 +107,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
             self.assertIn(label, html)
         self.assertIn("Sur l’écran d’accueil", html)
         compact = re.sub(r"\s+", "", html)
-        self.assertIn(".install-app[hidden]{display:none!important}", compact)
+        self.assertIn(".install-app[hidden]{display:none!important;}", compact)
 
     def test_homepage_registers_service_worker_and_manifest(self):
         html = (SITE / "index.html").read_text(encoding="utf-8")
@@ -279,7 +279,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn(
             "ne s’agit pas d’une détection automatique du contenu", safety_text
         )
-        self.assertIn("ne demande pas le GPS", safety)
+        self.assertIn("ne demande pas le GPS", safety_text)
         self.assertIn("VPN", safety)
 
     def test_member_blocking_is_available_and_privately_managed(self):
@@ -293,7 +293,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         safety = (SITE / "securite.html").read_text(encoding="utf-8")
         safety_text = " ".join(re.sub(r"<[^>]+>", " ", safety).split())
         self.assertIn("disponible par pseudonyme dans l’espace communauté", safety_text)
-        self.assertIn('ne filtre pas encore les publications', safety)
+        self.assertIn("ne filtre pas encore les publications", safety_text)
         self.assertIn('zyveriq-public-v21', worker)
 
     def test_region_preferences_offer_ten_languages_and_no_gps(self):

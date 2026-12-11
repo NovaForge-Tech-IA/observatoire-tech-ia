@@ -76,7 +76,7 @@ class PublicChallengeRegressionTests(unittest.TestCase):
         self.assertIn('version:1,completed:[...challengeState]', self.compact)
         self.assertIn("data.version!==1", self.compact)
         self.assertIn("data.completed.length!==6", self.compact)
-        self.assertIn('typeof value==="boolean"', self.compact)
+        self.assertIn('typeofvalue==="boolean"', self.compact)
         self.assertIn('file.size>8192', self.compact)
 
     def test_challenge_backup_controls_are_translated_in_seven_languages(self):
