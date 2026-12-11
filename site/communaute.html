@@ -257,11 +257,7 @@
               for="club-description"
               >Description</label
             ><textarea id="club-description" maxlength="240"></textarea
-            ><label for="club-policy">Adhésion</label
-            ><select id="club-policy">
-              <option value="open">Ouverte</option>
-              <option value="approval">Sur approbation</option></select
-            ><button type="submit">Créer le club</button>
+            ><p class="muted">L’adhésion aux clubs créés ici est ouverte.</p><button type="submit">Créer le club</button>
           </form>
         </section>
         <section class="card" id="report-card">
@@ -463,7 +459,7 @@
                     "/submissions",
                   {
                     method: "POST",
-                    body: JSON.stringify({ content: area.value }),
+                    body: JSON.stringify({ text: area.value }),
                   },
                 );
                 area.value = "";
@@ -486,39 +482,34 @@
           headers: { Authorization: "Bearer " + token },
         });
         const data = await response.json();
-        if (!response.ok) throw Error("Clubs indisponibles.");
+        if (!response.ok) throw Error(data.error || "Clubs indisponibles.");
         const box = $("clubs");
         box.replaceChildren();
         if (!data.items?.length) {
           box.textContent = "Aucun club public pour le moment.";
+          return;
         }
         for (const club of data.items) {
           const button = document.createElement("button");
-          button.textContent =
-            club.join_policy === "approval"
-              ? "Demander à rejoindre"
-              : "Rejoindre";
+          button.textContent = "Rejoindre";
           button.className = "secondary";
           button.disabled = !token;
           button.addEventListener("click", async () => {
             button.disabled = true;
             try {
-              const result = await api("/v1/clubs/" + club.id + "/join", {
+              await api("/v1/clubs/" + club.id + "/join", {
                 method: "POST",
                 body: "{}",
               });
-              status(
-                result.membership_status === "pending"
-                  ? "Demande envoyée au responsable du club."
-                  : "Tu as rejoint le club.",
-              );
-            } catch (e) {
-              status(e.message);
+              status("Tu as rejoint le club.");
+              await loadClubs();
+            } catch (error) {
+              status(error.message);
             } finally {
               button.disabled = false;
             }
           });
-          const node = item(
+          item(
             box,
             club.name,
             club.description +
@@ -529,41 +520,6 @@
               " membres",
             button,
           );
-          if (token) {
-            try {
-              const pending = await api(
-                "/v1/clubs/" + club.id + "/members/pending",
-              );
-              for (const member of pending.items) {
-                const approve = document.createElement("button");
-                approve.className = "secondary";
-                approve.textContent = "Accepter " + member.pseudonym;
-                approve.addEventListener("click", async () => {
-                  approve.disabled = true;
-                  try {
-                    await api(
-                      "/v1/clubs/" +
-                        club.id +
-                        "/members/" +
-                        member.id +
-                        "/approve",
-                      { method: "POST", body: "{}" },
-                    );
-                    status("Demande acceptée.");
-                    await loadClubs();
-                  } catch (e) {
-                    status(e.message);
-                  } finally {
-                    approve.disabled = false;
-                  }
-                });
-                node.append(approve);
-              }
-            } catch (error) {
-              if (error.message !== "forbidden")
-                console.warn("Pending club members unavailable");
-            }
-          }
         }
       }
       async function loadBlockedMembers() {
@@ -604,7 +560,7 @@
         });
       }
       async function loadSubmissions() {
-        const data = await api("/v1/submissions/me");
+        const data = await api("/v1/me/submissions");
         const box = $("submissions");
         box.replaceChildren();
         if (!data.items.length) {
@@ -729,6 +685,21 @@
         }
         $("moderation-card").classList.toggle("hidden", !permitted);
       }
+      async function enableMemberWorkspace(profile) {
+        $("profile-data").textContent = profile.pseudonym;
+        $("pseudonym").value = profile.pseudonym;
+        $("profile-form").classList.remove("hidden");
+        $("club-form").classList.remove("hidden");
+        $("report-form").classList.remove("hidden");
+        $("block-form").classList.remove("hidden");
+        $("report-hint").classList.add("hidden");
+        await Promise.all([
+          loadSubmissions(),
+          loadClubs(),
+          loadModeration(),
+          loadBlockedMembers(),
+        ]);
+      }
       async function init() {
         if (localE2E) {
           $("auth-needed").style.display = "block";
@@ -748,8 +719,7 @@
           },
           true,
         );
-        const authenticated = await client.isAuthenticated();
-        if (!authenticated) {
+        if (!(await client.isAuthenticated())) {
           $("auth-needed").style.display = "block";
           status(
             "Compte obligatoire : crée un compte ou connecte-toi pour accéder à la communauté.",
@@ -757,42 +727,48 @@
           return;
         }
         token = await client.getAccessToken(RESOURCE);
-        await Promise.all([loadLeaderboard(), loadChallenges(), loadClubs()]);
-        const data = await api("/v1/me");
-        $("profile-data").textContent =
-          data.profile.pseudonym +
-          " · " +
-          data.profile.points +
-          " points · " +
-          data.profile.clubs +
-          " clubs";
-        $("pseudonym").value = data.profile.pseudonym;
-        $("profile-form").classList.remove("hidden");
-        $("club-form").classList.remove("hidden");
-        $("report-form").classList.remove("hidden");
-        $("block-form").classList.remove("hidden");
-        $("report-hint").classList.add("hidden");
-        await Promise.all([
-          loadSubmissions(),
-          loadChallenges(),
-          loadClubs(),
-          loadModeration(),
-          loadBlockedMembers(),
-        ]);
+        await Promise.all([loadLeaderboard(), loadChallenges()]);
+        const identity = await api("/v1/me");
+        if (
+          identity?.ok !== true ||
+          identity.authenticated !== true ||
+          typeof identity.subject !== "string"
+        ) {
+          throw new Error("Identité non confirmée par l’API.");
+        }
+        let profile;
+        try {
+          const profileData = await api("/v1/profile");
+          profile = profileData.profile;
+        } catch (error) {
+          if (error.message !== "profile_not_found") throw error;
+          $("profile-data").textContent =
+            "Identité vérifiée. Choisis un pseudonyme pour créer ton profil.";
+          $("pseudonym").value = "";
+          $("profile-form").classList.remove("hidden");
+          status("Connexion confirmée. Il reste à créer ton profil.");
+          return;
+        }
+        await enableMemberWorkspace(profile);
         status(
-          "Connecté : compte, défis, clubs et classement synchronisés avec l'API.",
+          "Connecté : compte, défis, clubs et classement synchronisés avec l’API.",
         );
       }
       $("profile-form").addEventListener("submit", async (e) => {
         e.preventDefault();
+        const button = $("profile-form").querySelector("button");
+        button.disabled = true;
         try {
-          await api("/v1/me", {
-            method: "PATCH",
+          const result = await api("/v1/profile", {
+            method: "PUT",
             body: JSON.stringify({ pseudonym: $("pseudonym").value }),
           });
-          status("Pseudonyme mis à jour.");
-        } catch (err) {
-          status(err.message);
+          await enableMemberWorkspace(result.profile);
+          status("Pseudonyme enregistré. Ton profil est prêt.");
+        } catch (error) {
+          status(error.message);
+        } finally {
+          button.disabled = false;
         }
       });
       $("club-form").addEventListener("submit", async (e) => {
@@ -804,7 +780,7 @@
               name: $("club-name").value,
               theme: $("club-theme").value,
               description: $("club-description").value,
-              join_policy: $("club-policy").value,
+              member_limit: 20,
             }),
           });
           $("club-form").reset();
