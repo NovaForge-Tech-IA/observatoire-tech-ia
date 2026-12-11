@@ -249,6 +249,11 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('id="block-form"', page)
         self.assertIn('id="block-list"', page)
         self.assertIn('/v1/blocks', page)
+        self.assertIn('Connecte-toi pour consulter le classement', page)
+        self.assertNotIn('Le classement public reste consultable', page)
+        safety = (SITE / "securite.html").read_text(encoding="utf-8")
+        self.assertIn('disponible par pseudonyme dans l’espace communauté', safety)
+        self.assertIn('ne filtre pas encore les publications', safety)
         self.assertIn('zyveriq-public-v21', worker)
 
 
