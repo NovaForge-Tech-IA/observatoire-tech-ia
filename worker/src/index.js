@@ -533,7 +533,12 @@ async function blocks(request, env, headers, url) {
     if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) {
       return jsonError("content_type_required", 415, headers);
     }
-    const limited = await consumeActionLimit(env, user.id, "member_blocks", 10, 3600);
+    let limited;
+    try {
+      limited = await consumeActionLimit(env, user.id, "member_blocks", 10, 3600);
+    } catch {
+      return jsonError("rate_limit_unavailable", 503, headers);
+    }
     if (!limited) return jsonError("rate_limited", 429, { ...headers, "Retry-After": String(retryAfterSeconds(3600)) });
     const data = await parseBody(request, 1000, headers);
     if (data instanceof Response) return data;
