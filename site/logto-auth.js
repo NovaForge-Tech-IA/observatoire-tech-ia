@@ -21,7 +21,7 @@
         window.history.replaceState({}, document.title, callbackUri);
       }
       return Object.freeze({
-        async isAuthenticated() { return Boolean(client.isAuthenticated); },
+        async isAuthenticated() { return Boolean(await client.isAuthenticated()); },
         async getAccessToken() { return client.getAccessToken(config.apiResource); },
         async signIn(mode = "login", redirectUri = callbackUri) {
           return client.signIn({ redirectUri, firstScreen: mode === "signup" ? "register" : "sign_in" });
