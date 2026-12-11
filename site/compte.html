@@ -85,7 +85,7 @@ button:focus-visible,.back:focus-visible,select:focus-visible{outline:3px solid 
 </main>
 <script type="module">
 import LogtoClient from "https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm";
-const config={endpoint:"https://1669gw.logto.app",appId:"qq99i86exo8gmfriu34r3",resources:["https://zyveriq-api.novaforge-tech-ia.workers.dev"]};
+const config={endpoint:"https://1669gw.logto.app",appId:"qq99i86exo8gmfriu34r3",resources:["https://zyveriq-api.ahmedgeu1277.workers.dev"]};
 const client=new LogtoClient(config,true);
 const redirectUri=new URL("./compte.html",location.href).href;
 const homeUri=new URL("./index.html",location.href).href;
@@ -141,7 +141,7 @@ async function render(){
  el("continue-link").href=getSafeReturnTarget();
  // Le profil API est facultatif : une panne ne doit pas masquer une connexion Logto valide.
  try{
-  const token=await client.getAccessToken("https://zyveriq-api.novaforge-tech-ia.workers.dev");
+  const token=await client.getAccessToken("https://zyveriq-api.ahmedgeu1277.workers.dev");
   const response=await fetch(apiBase+"/v1/me",{headers:{Authorization:"Bearer "+token},signal:AbortSignal.timeout(6000)});
   if(response.ok){
    const data=await response.json();
