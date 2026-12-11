@@ -140,3 +140,17 @@ test("region endpoint returns only an approximate country code without storing l
   assert.equal(unavailable.status, 200);
   assert.equal((await unavailable.json()).country, null);
 });
+
+test("edge IP rate limiter rejects bursts before route processing", async () => {
+  const response = await worker.fetch(new Request("https://api.example.test/v1/region", {
+    headers: { "CF-Connecting-IP": "203.0.113.80" }
+  }), {
+    API_IP_RATE_LIMITER: { async limit({ key }) {
+      assert.equal(key, "203.0.113.80");
+      return { success: false };
+    } }
+  });
+  assert.equal(response.status, 429);
+  assert.equal(response.headers.get("Retry-After"), "60");
+  assert.deepEqual(await response.json(), { ok: false, error: "rate_limited" });
+});
