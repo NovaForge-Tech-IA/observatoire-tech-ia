@@ -262,3 +262,15 @@ if __name__ == "__main__":
         self.assertIn("apiResource:", config)
         self.assertIn("https://zyveriq-api.ahmedgeu1277.workers.dev", config)
 
+
+    def test_privacy_choices_are_available_and_do_not_load_tracking(self):
+        consent = (SITE / "privacy-consent.js").read_text(encoding="utf-8")
+        home = (SITE / "index.html").read_text(encoding="utf-8")
+        worker = (SITE / "sw.js").read_text(encoding="utf-8")
+        self.assertIn("zyveriq.privacy.v1", consent)
+        self.assertIn("Tout refuser", consent)
+        self.assertIn("Personnaliser", consent)
+        self.assertIn("privacy-consent.js", home)
+        self.assertIn('"./privacy-consent.js"', worker)
+        self.assertNotIn("google-analytics", consent.lower())
+
