@@ -113,7 +113,7 @@ async function profile(request, env, headers) {
         "SELECT id, pseudonym, created_at FROM users WHERE auth_subject = ? AND status = 'active'"
       ).bind(identity.subject).first();
       if (!user) return jsonError("profile_not_found", 404, headers);
-      return Response.json({ ok: true, profile: user }, { headers });
+      return Response.json({ ok: true, authenticated: true, profile: user }, { headers });
     } catch (error) {
       console.error("Profile read failed");
       return jsonError("service_unavailable", 503, headers);
@@ -150,7 +150,7 @@ async function profile(request, env, headers) {
       "SELECT id, pseudonym, created_at FROM users WHERE auth_subject = ? AND status = 'active'"
     ).bind(identity.subject).first();
     if (!user) return jsonError("account_unavailable", 403, headers);
-    return Response.json({ ok: true, profile: user }, { headers });
+    return Response.json({ ok: true, authenticated: true, profile: user }, { headers });
   } catch (error) {
     const message = String(error?.message || "");
     if (/UNIQUE constraint failed: users\.pseudonym_normalized/i.test(message)) {
