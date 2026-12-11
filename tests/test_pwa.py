@@ -40,8 +40,8 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('id="zone-connecte" class="state-panel" hidden', account)
         self.assertIn('id="zone-erreur" class="state-panel" hidden', account)
         self.assertIn('firstScreen:"register"', account)
-        self.assertIn('getSafeReturnTarget()', account)
-        self.assertIn('target.origin===location.origin', account)
+        self.assertIn("getSafeReturnTarget()", account)
+        self.assertIn("target.origin===location.origin", account)
 
     def test_required_legal_and_safety_pages_are_linked_and_precached(self):
         required = (
@@ -82,7 +82,9 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertTrue((SITE / manifest["icons"][0]["src"]).is_file())
 
     def test_manifest_declares_installable_icon_sizes(self):
-        manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
+        manifest = json.loads(
+            (SITE / "manifest.webmanifest").read_text(encoding="utf-8")
+        )
         sizes = {size for icon in manifest["icons"] for size in icon["sizes"].split()}
         self.assertIn("192x192", sizes)
         self.assertIn("512x512", sizes)
@@ -93,8 +95,8 @@ class ProgressiveWebAppTests(unittest.TestCase):
         html = (SITE / "index.html").read_text(encoding="utf-8")
         self.assertIn('id="install-app"', html)
         self.assertIn('data-i18n="installApp"', html)
-        self.assertIn('beforeinstallprompt', html)
-        self.assertIn('appinstalled', html)
+        self.assertIn("beforeinstallprompt", html)
+        self.assertIn("appinstalled", html)
         for label in (
             "Installer l’application",
             "Install app",
@@ -122,7 +124,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
     def test_service_worker_only_caches_same_origin_get_requests(self):
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
         self.assertIn('request.method !== "GET"', worker)
-        self.assertIn('new URL(request.url).origin !== self.location.origin', worker)
+        self.assertIn("new URL(request.url).origin !== self.location.origin", worker)
         self.assertIn('request.mode === "navigate"', worker)
         self.assertIn('caches.match("./offline.html")', worker)
         self.assertIn('name.startsWith("nexora-public-")', worker)
@@ -134,7 +136,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
     def test_media_range_requests_bypass_cache_api(self):
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
         self.assertIn('request.headers.has("range")', worker)
-        self.assertIn('event.respondWith(fetch(request))', worker)
+        self.assertIn("event.respondWith(fetch(request))", worker)
         self.assertIn("Cache API ne peut pas les stocker", worker)
 
     def test_homepage_links_to_the_translated_project_workshop(self):
@@ -177,9 +179,9 @@ class ProgressiveWebAppTests(unittest.TestCase):
     def test_browser_workshop_unity_template_contains_project_files(self):
         page = (SITE / "atelier.html").read_text(encoding="utf-8")
         self.assertIn('"unity-3d":{', page)
-        self.assertIn('ProjectSettings/ProjectVersion.txt', page)
-        self.assertIn('Assets/Scripts/PlayerController.cs', page)
-        self.assertIn('m_EditorVersion: 2022.3.20f1', page)
+        self.assertIn("ProjectSettings/ProjectVersion.txt", page)
+        self.assertIn("Assets/Scripts/PlayerController.cs", page)
+        self.assertIn("m_EditorVersion: 2022.3.20f1", page)
 
     def test_browser_workshop_supports_seven_languages_and_rejects_bad_names(self):
         page = (SITE / "atelier.html").read_text(encoding="utf-8")
@@ -190,7 +192,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
 
     def test_browser_workshop_embedded_templates_do_not_close_outer_script(self):
         page = (SITE / "atelier.html").read_text(encoding="utf-8")
-        self.assertIn('<\\/script>', page)
+        self.assertIn("<\\/script>", page)
         self.assertNotIn('src="app.js"></script>', page)
         self.assertNotIn('src="game.js" defer></script>', page)
 
@@ -287,14 +289,14 @@ class ProgressiveWebAppTests(unittest.TestCase):
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
         self.assertIn('id="block-form"', page)
         self.assertIn('id="block-list"', page)
-        self.assertIn('/v1/blocks', page)
-        self.assertIn('Connecte-toi pour consulter le classement', page)
-        self.assertNotIn('Le classement public reste consultable', page)
+        self.assertIn("/v1/blocks", page)
+        self.assertIn("Connecte-toi pour consulter le classement", page)
+        self.assertNotIn("Le classement public reste consultable", page)
         safety = (SITE / "securite.html").read_text(encoding="utf-8")
         safety_text = " ".join(re.sub(r"<[^>]+>", " ", safety).split())
         self.assertIn("disponible par pseudonyme dans l’espace communauté", safety_text)
         self.assertIn("ne filtre pas encore les publications", safety_text)
-        self.assertIn('zyveriq-public-v21', worker)
+        self.assertIn("zyveriq-public-v21", worker)
 
     def test_region_preferences_offer_ten_languages_and_no_gps(self):
         page = (SITE / "region.html").read_text(encoding="utf-8")

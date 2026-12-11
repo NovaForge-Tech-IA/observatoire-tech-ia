@@ -38,9 +38,9 @@ class PublicChallengeRegressionTests(unittest.TestCase):
     def setUpClass(cls):
         from pathlib import Path
 
-        cls.html = (Path(__file__).resolve().parents[1] / "site" / "index.html").read_text(
-            encoding="utf-8"
-        )
+        cls.html = (
+            Path(__file__).resolve().parents[1] / "site" / "index.html"
+        ).read_text(encoding="utf-8")
         cls.compact = re.sub(r"\s+", "", cls.html)
 
     def test_six_challenges_have_unique_buttons_and_content_ids(self):
@@ -51,7 +51,9 @@ class PublicChallengeRegressionTests(unittest.TestCase):
             self.assertIn(f'id="challenge-desc-{index}"', self.html)
 
     def test_challenge_points_total_one_hundred(self):
-        start = self.compact.index("constchallengePoints=[") + len("constchallengePoints=[")
+        start = self.compact.index("constchallengePoints=[") + len(
+            "constchallengePoints=["
+        )
         end = self.compact.index("];", start)
         points = [int(value.strip()) for value in self.compact[start:end].split(",")]
         self.assertEqual(len(points), 6)
@@ -68,16 +70,18 @@ class PublicChallengeRegressionTests(unittest.TestCase):
 
     def test_progress_is_local_and_reset_clears_all_six(self):
         self.assertIn('localStorage.setItem("nexora-challenges-v1"', self.compact)
-        self.assertIn("letchallengeState=[false,false,false,false,false,false]", self.compact)
+        self.assertIn(
+            "letchallengeState=[false,false,false,false,false,false]", self.compact
+        )
         self.assertIn("challengeState=Array(6).fill(false)", self.compact)
         self.assertIn("cen'estpasunclassementmondial", self.compact)
 
     def test_challenge_backup_is_versioned_and_validated(self):
-        self.assertIn('version:1,completed:[...challengeState]', self.compact)
+        self.assertIn("version:1,completed:[...challengeState]", self.compact)
         self.assertIn("data.version!==1", self.compact)
         self.assertIn("data.completed.length!==6", self.compact)
         self.assertIn('typeofvalue==="boolean"', self.compact)
-        self.assertIn('file.size>8192', self.compact)
+        self.assertIn("file.size>8192", self.compact)
 
     def test_challenge_backup_controls_are_translated_in_seven_languages(self):
         self.assertIn('id="challenge-export"', self.html)
@@ -88,10 +92,11 @@ class PublicChallengeRegressionTests(unittest.TestCase):
         self.assertEqual(block.count('export:"'), 7)
         self.assertEqual(block.count('import:"'), 7)
 
-
     def test_live_translation_coverage_counts_text_and_audio_for_six_languages(self):
         self.assertIn('id="translation-coverage"', self.html)
-        self.assertIn('consttranslationLanguages=["en","es","de","pt","ar","zh"]', self.compact)
+        self.assertIn(
+            'consttranslationLanguages=["en","es","de","pt","ar","zh"]', self.compact
+        )
         self.assertIn('["title","summary","verdict","tip","audio_url"]', self.compact)
-        self.assertIn('coverageLabel:', self.html)
+        self.assertIn("coverageLabel:", self.html)
 
