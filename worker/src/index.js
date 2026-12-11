@@ -34,6 +34,24 @@ async function parseBody(request, maxBytes, headers) {
 }
 
 
+async function requireActiveProfile(request, env, headers) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return { response };
+  }
+  try {
+    const user = await env.DB.prepare(
+      "SELECT id, pseudonym FROM users WHERE auth_subject = ? AND status = 'active'"
+    ).bind(identity.subject).first();
+    if (!user) return { response: jsonError("profile_required", 403, headers) };
+    return { user, identity };
+  } catch {
+    return { response: jsonError("service_unavailable", 503, headers) };
+  }
+}
+
 async function findModerator(env, subject) {
   // Only the exact subject in a Cloudflare secret can claim the first admin role.
   if (env.INITIAL_ADMIN_AUTH_SUBJECT && subject === env.INITIAL_ADMIN_AUTH_SUBJECT) {
@@ -145,8 +163,9 @@ async function profile(request, env, headers) {
 
 
 async function clubs(request, env, headers, url) {
-  // Le catalogue public est consultable sans compte ; créer un club reste protégé.
   if (request.method === "GET") {
+    const auth = await requireActiveProfile(request, env, headers);
+    if (auth.response) return auth.response;
     const rawLimit = url.searchParams.get("limit");
     const limit = rawLimit === null ? 20 : Number(rawLimit);
     if (!Number.isInteger(limit) || limit < 1 || limit > 50) return jsonError("invalid_limit", 400, headers);
@@ -460,7 +479,9 @@ async function memberProgress(request, env, headers) {
   }
 }
 
-async function leaderboard(url, env, headers) {
+async function leaderboard(request, url, env, headers) {
+  const auth = await requireActiveProfile(request, env, headers);
+  if (auth.response) return auth.response;
   const rawLimit = url.searchParams.get("limit");
   const limit = rawLimit === null ? 20 : Number(rawLimit);
   if (!Number.isInteger(limit) || limit < 1 || limit > 50) {
@@ -472,10 +493,15 @@ async function leaderboard(url, env, headers) {
        FROM users u
        LEFT JOIN points_ledger p ON p.user_id = u.id
        WHERE u.status = 'active'
+         AND NOT EXISTS (
+           SELECT 1 FROM user_blocks b
+           WHERE (b.blocker_user_id = ? AND b.blocked_user_id = u.id)
+              OR (b.blocker_user_id = u.id AND b.blocked_user_id = ?)
+         )
        GROUP BY u.id, u.pseudonym
        ORDER BY points DESC, u.pseudonym_normalized ASC
        LIMIT ?`
-    ).bind(limit).all();
+    ).bind(auth.user.id, auth.user.id, limit).all();
     const items = (result.results || []).map((row, index) => ({
       rank: index + 1, pseudonym: row.pseudonym, points: Number(row.points || 0)
     }));
@@ -760,7 +786,7 @@ export default {
     const headers=responseHeaders(origin);
     if(request.method==="OPTIONS"){
       if(!ALLOWED_ORIGINS.has(origin)) return new Response(null,{status:403,headers});
-      headers["Access-Control-Allow-Methods"]="GET, POST, PUT, OPTIONS";
+      headers["Access-Control-Allow-Methods"]="GET, POST, PATCH, PUT, OPTIONS";
       headers["Access-Control-Allow-Headers"]="Authorization, Content-Type";
       headers["Access-Control-Max-Age"]="86400";
       return new Response(null,{status:204,headers});
@@ -797,7 +823,7 @@ export default {
     if(url.pathname==="/v1/me/clubs") return myClubs(request,env,headers);
     if(url.pathname==="/v1/leaderboard"){
       if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
-      return leaderboard(url,env,headers);
+      return leaderboard(request,url,env,headers);
     }
     const submissionMatch=url.pathname.match(/^\/v1\/challenges\/([a-zA-Z0-9_-]{1,80})\/submissions$/);
     if(submissionMatch) return submitChallenge(request,env,headers,submissionMatch[1]);
@@ -811,7 +837,7 @@ export default {
     let database="unavailable";
     try{await env.DB.prepare("SELECT 1 AS ok").first();database="connected";}
     catch(error){console.error("D1 health check failed");}
-    return Response.json({ok:database==="connected",service:"Zyveriq API",status:"online",database,version:"0.3.0"},{
+    return Response.json({ok:database==="connected",service:"Zyveriq API",status:"online",database,version:"1.0.0"},{
       status:database==="connected"?200:503,headers
     });
   }
