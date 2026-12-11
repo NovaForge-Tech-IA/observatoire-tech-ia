@@ -513,6 +513,69 @@ async function leaderboard(request, url, env, headers) {
 }
 
 
+async function moderateReports(request, env, headers, url) {
+  const identity = await verifyBearerToken(request, env);
+  if (!identity.ok) {
+    const response = jsonError(identity.error, identity.status, headers);
+    if (identity.status === 401) response.headers.set("WWW-Authenticate", "Bearer");
+    return response;
+  }
+  let moderator;
+  try {
+    moderator = await findModerator(env, identity.subject);
+  } catch {
+    return jsonError("service_unavailable", 503, headers);
+  }
+  if (!moderator) return jsonError("moderator_required", 403, headers);
+
+  if (url.pathname === "/v1/moderation/reports" && request.method === "GET") {
+    try {
+      const result = await env.DB.prepare(
+        `SELECT r.id, r.target_type, r.target_id, r.reason_code, r.status, r.created_at,
+                reporter.pseudonym AS reporter_pseudonym,
+                target.pseudonym AS reported_pseudonym,
+                CASE WHEN r.reason_code IN ('child_safety','threats','violence') THEN 'urgent'
+                     WHEN r.reason_code IN ('harassment','privacy','impersonation') THEN 'high'
+                     ELSE 'standard' END AS review_priority
+         FROM moderation_reports r
+         LEFT JOIN users reporter ON reporter.id = r.reporter_user_id
+         LEFT JOIN users target ON target.id = r.reported_user_id
+         WHERE r.status IN ('open','reviewing')
+         ORDER BY CASE WHEN r.reason_code IN ('child_safety','threats','violence') THEN 0
+                       WHEN r.reason_code IN ('harassment','privacy','impersonation') THEN 1
+                       ELSE 2 END, r.created_at ASC LIMIT 100`
+      ).all();
+      return Response.json({ ok: true, items: result.results || [] }, { headers });
+    } catch {
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
+
+  const match = url.pathname.match(/^\/v1\/moderation\/reports\/([0-9a-f-]{36})$/i);
+  if (match && request.method === "PATCH") {
+    const data = await parseBody(request, 1000, headers);
+    if (data instanceof Response) return data;
+    const status = data.status;
+    if (!["reviewing", "resolved", "dismissed"].includes(status)) {
+      return jsonError("invalid_status", 400, headers);
+    }
+    try {
+      const limited = await consumeActionLimit(env, moderator.id, "review_reports", 60, 3600);
+      if (!limited) return jsonError("rate_limited", 429, { ...headers, "Retry-After": String(retryAfterSeconds(3600)) });
+      const result = await env.DB.prepare(
+        "UPDATE moderation_reports SET status = ?, resolved_at = CASE WHEN ? IN ('resolved','dismissed') THEN ? ELSE NULL END WHERE id = ? AND status IN ('open','reviewing')"
+      ).bind(status, status, new Date().toISOString(), match[1]).run();
+      if (!Number(result.meta?.changes || 0)) return jsonError("report_not_found", 404, headers);
+      return Response.json({ ok: true, status }, { headers });
+    } catch {
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
+
+  return jsonError("not_found", 404, headers);
+}
+
+
 async function report(request, env, headers) {
   const auth = await requireActiveProfile(request, env, headers);
   if (auth.response) return auth.response;
@@ -914,6 +977,7 @@ export default {
     }
     if(url.pathname==="/v1/blocks" || url.pathname.startsWith("/v1/blocks/")) return blocks(request,env,headers,url);
     if(url.pathname==="/v1/reports") return report(request,env,headers);
+    if(url.pathname==="/v1/moderation/reports" || url.pathname.startsWith("/v1/moderation/reports/")) return moderateReports(request,env,headers,url);
     if(url.pathname==="/v1/profile") return profile(request,env,headers);
     if(url.pathname==="/v1/clubs") return clubs(request,env,headers,url);
     const joinMatch=url.pathname.match(/^\/v1\/clubs\/([0-9a-f-]{36})\/join$/i);
