@@ -816,3 +816,62 @@ test("only moderators can approve a proposal and approval creates a public chall
     assert.equal(statements[1].values[4], statements[1].values[0]);
   });
 });
+
+test("members can submit a rate-limited report about an active profile", async () => {
+  await withVerifiedIdentity(async token => {
+    const statements = [];
+    const database = {
+      prepare(sql) {
+        return {
+          bind(...values) {
+            return {
+              async first() {
+                if (sql.includes("auth_subject")) return { id: "reporter-1", pseudonym: "Reporter" };
+                if (sql.includes("pseudonym_normalized")) return { id: "reported-2" };
+                throw new Error("Unexpected query: " + sql);
+              },
+              async run() {
+                statements.push({ sql, values });
+                return { meta: { changes: 1 } };
+              }
+            };
+          }
+        };
+      }
+    };
+    const response = await worker.fetch(new Request("https://api.example.test/v1/reports", {
+      method: "POST",
+      headers: { Authorization: "Bearer " + token, "Content-Type": "application/json", Origin: ORIGIN },
+      body: JSON.stringify({ target_type: "profile", target_id: "Nova", reason_code: "harassment" })
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 201);
+    assert.deepEqual(await response.json(), { ok: true, status: "open" });
+    assert.match(statements[0].sql, /INSERT INTO api_action_limits/);
+    assert.match(statements[1].sql, /INSERT INTO moderation_reports/);
+    assert.deepEqual(statements[1].values.slice(1), ["reporter-1", "reported-2", "profile", "Nova", "harassment"]);
+  });
+});
+
+test("reports reject unsupported target types and reasons before consuming a quota", async () => {
+  await withVerifiedIdentity(async token => {
+    const calls = [];
+    const database = {
+      prepare(sql) {
+        return {
+          bind(...values) {
+            calls.push({ sql, values });
+            return { async first() { return { id: "reporter-1", pseudonym: "Reporter" }; } };
+          }
+        };
+      }
+    };
+    const response = await worker.fetch(new Request("https://api.example.test/v1/reports", {
+      method: "POST",
+      headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
+      body: JSON.stringify({ target_type: "message", target_id: "message-1", reason_code: "harassment" })
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 400);
+    assert.deepEqual(await response.json(), { ok: false, error: "invalid_report" });
+    assert.equal(calls.length, 1);
+  });
+});
