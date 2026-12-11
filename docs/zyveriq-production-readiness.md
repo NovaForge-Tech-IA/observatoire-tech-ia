@@ -6,9 +6,13 @@ Périmètre : stabilisation et sécurité uniquement. Ce document ne constitue p
 ## 1. État vérifié
 
 - La PR #108 est une branche de travail ; ne pas supposer que ses changements sont en production.
-- Sur le commit contrôlé `bbbf4dc32bd80c1cb323a84e6f91313c406b810e`, les trois workflows GitHub rapportés étaient terminés avec succès : tests Worker, tests/qualité, analyse avancée.
+- Sur le commit du dossier initial `4737bb37fd6520c150aae565267f87263db23695`, les trois workflows GitHub ont terminé avec succès : tests Worker, tests/qualité et analyse avancée. Tous les jobs inclus dans ces trois workflows étaient verts.
+- Une correction supplémentaire a ensuite été préparée sur la branche : les routes API doivent refuser le service (503) si le limiteur IP est absent ou si l'adresse IP d'exécution n'est pas disponible ; les routes authentifiées doivent également refuser le service si le limiteur utilisateur est absent. Les tests de cette nouvelle correction doivent être relancés avant validation.
 - La migration `worker/migrations/0004_user_blocks.sql` crée la table `user_blocks` et son index. Elle n'a pas été appliquée à la base de production lors de cet audit.
-- Les limites configurées dans Wrangler (300 requêtes/IP/minute et 120 requêtes/utilisateur/minute) ne deviennent actives qu'après déploiement du Worker avec les bindings correspondants.
+- Les limites configurées dans Wrangler (300 requêtes/IP/minute et 120 requêtes/utilisateur/minute) ne deviennent actives qu'après déploiement du Worker avec les bindings correspondants. L'audit Cloudflare du 11 décembre 2026 a confirmé que les deux bindings ne sont pas présents sur le Worker actuellement déployé.
+- L'audit Cloudflare confirme que l'adresse workers.dev active est `zyveriq-api.ahmedgeu1277.workers.dev`, tandis que `AUTH_AUDIENCE` vaut `https://zyveriq-api.novaforge-tech-ia.workers.dev`. Cet écart est un blocage à résoudre avec un test Logto de bout en bout ; le domaine ne doit pas être modifié sans décision explicite.
+- L'observabilité du Worker est activée pour les journaux, mais les traces sont désactivées et la rédaction automatique des chaînes de requête est actuellement désactivée sur la configuration déployée. La branche prépare `redact_query_string: true`, à valider et déployer séparément après les tests.
+- Le Worker déployé utilise une version dont l'annotation Git est `5b74b8c761a8c0125f964444c64edd5c7a912c5e`, différente de la branche PR #108. Ne pas confondre l'état de la branche avec la production.
 - La connexion Logto de bout en bout avec un vrai compte et le parcours de restauration D1 restent à tester.
 - Les pages juridiques sont des brouillons et doivent être relues/validées par un adulte responsable et un professionnel compétent avant lancement public.
 
@@ -17,7 +21,10 @@ Périmètre : stabilisation et sécurité uniquement. Ce document ne constitue p
 Ne pas déployer tant que chaque point n'est pas vérifié et consigné :
 
 - [ ] Confirmer que la PR et son commit de tête sont ceux qui ont été testés ; relancer CI après tout nouveau commit.
-- [ ] Vérifier que les deux `namespace_id` Rate Limiting sont uniques dans le compte Cloudflare et que la version Wrangler utilisée prend en charge les bindings.
+- [ ] Vérifier que les deux `namespace_id` Rate Limiting sont uniques dans le compte Cloudflare et que la version Wrangler utilisée prend en charge les bindings (Wrangler 4.36.0 ou ultérieur selon la documentation consultée).
+- [ ] Résoudre et tester l'écart entre le hostname Worker actuellement actif et `AUTH_AUDIENCE`, sans changer le domaine sans autorisation explicite.
+- [ ] Confirmer que le paramètre de rédaction des chaînes de requête est pris en charge par la version Wrangler du projet et activé après un déploiement autorisé.
+- [ ] Décider si les traces doivent être activées ; ne pas les activer sans définir la minimisation et la rétention des données.
 - [ ] Vérifier les quotas, leurs limites réelles et leurs effets sur les utilisateurs partageant une même adresse IP.
 - [ ] Effectuer un test de connexion Logto complet en environnement de préproduction : connexion, callback, jeton, audience, issuer, expiration, déconnexion et refus d'un jeton invalide.
 - [ ] Vérifier CORS, les origines autorisées, les méthodes HTTP et les permissions de chaque route protégée.
@@ -63,6 +70,8 @@ Ne pas placer de nom de base sensible, identifiant de compte, jeton ou secret da
 - [ ] Refus des accès sans authentification et sans scope requis.
 - [ ] CORS limité aux origines exactes nécessaires.
 - [ ] Limites par IP et par compte testées, y compris les réponses 429/503.
+- [ ] Absence d'un binding de limitation vérifiée comme un échec fermé (503), jamais comme une désactivation silencieuse du quota.
+- [ ] Chaînes de requête sensibles masquées dans les journaux et aucun jeton placé dans les URL.
 - [ ] Limites spécifiques prévues pour les opérations coûteuses.
 - [ ] Taille, type et contenu des corps de requête validés côté serveur.
 - [ ] Sauvegarde/restauration et suppression des données testées.
@@ -77,6 +86,8 @@ Ne pas placer de nom de base sensible, identifiant de compte, jeton ou secret da
 - Le blocage dans la table D1 ne signifie pas que les publications, commentaires, messages privés ou vidéos sont prêts.
 - Aucun lancement de messagerie ou d'upload vidéo ouvert n'est couvert par ce dossier.
 - Un résultat CI vert ne prouve pas la conformité juridique, la sécurité absolue ni le bon fonctionnement de tous les parcours réels.
+- Le Worker déployé a encore un écart hostname/audience et ne possède pas les bindings de quotas préparés sur la branche : l'authentification réelle et les quotas de production ne sont donc pas considérés comme validés.
+- Le fichier `worker/package.json` ne déclare pas de dépendance Wrangler ; la version réellement utilisée par les workflows de validation doit être identifiée avant de considérer la configuration Rate Limiting prête à déployer.
 
 ## 7. Décision de mise en production
 
