@@ -840,4 +840,5 @@ if(!localE2E){
 (()=>{const form=document.getElementById("quick-search-wrap"),input=document.getElementById("quick-search"),target=document.getElementById("article-search");if(!form||!input||!target)return;form.addEventListener("submit",event=>{event.preventDefault();target.value=input.value.trim();target.dispatchEvent(new Event("input",{bubbles:true}));document.getElementById("publications")?.scrollIntoView({behavior:"smooth"});target.focus({preventScroll:true});});input.addEventListener("input",()=>{if(!input.value){target.value="";target.dispatchEvent(new Event("input",{bubbles:true}));}});})();
 </script>
 <script src="./zyveriq-scroll-story.js" defer></script>
+<script src="./privacy-consent.js" defer></script>
 </body></html>
