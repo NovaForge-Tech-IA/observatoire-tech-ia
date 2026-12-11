@@ -68,6 +68,7 @@
     if (progressSection) progressSection.hidden = false;
     setAuthStatus("Connecté avec le pseudonyme « " + profile.pseudonym + " ». Tu peux créer un club ou rejoindre un club ouvert.");
     renderClubs(window.__zyveriqPublicClubs || []);
+    loadLeaderboard();
     loadMemberProgress();
   }
 
@@ -378,5 +379,4 @@
   });
 
   loadClubs();
-  loadLeaderboard();
 })();
