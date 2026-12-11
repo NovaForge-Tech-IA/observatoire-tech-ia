@@ -181,9 +181,7 @@
 
   async function loadLeaderboard() {
     try {
-      const response = await fetch(API + "/v1/leaderboard?limit=20", {
-        headers: { Accept: "application/json" }, cache: "no-store", credentials: "omit"
-      });
+      const response = await api("/v1/leaderboard?limit=20");
       if (!response.ok) throw new Error("HTTP " + response.status);
       const data = await response.json();
       if (!data || data.ok !== true || !Array.isArray(data.items)) throw new Error("invalid response");
