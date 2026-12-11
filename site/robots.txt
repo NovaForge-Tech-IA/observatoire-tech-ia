@@ -5,6 +5,11 @@ Disallow: /observatoire-tech-ia/site/communaute.html
 Disallow: /observatoire-tech-ia/site/clubs.html
 Disallow: /observatoire-tech-ia/site/moderation.html
 Disallow: /observatoire-tech-ia/site/region.html
+Disallow: /observatoire-tech-ia/site/atelier.html
+Disallow: /observatoire-tech-ia/site/editeur.html
+Disallow: /observatoire-tech-ia/site/espace.html
+Disallow: /observatoire-tech-ia/site/methode.html
+Disallow: /observatoire-tech-ia/site/documentaire-test.html
 Disallow: /observatoire-tech-ia/site/.laboratoire_prive/
 
 User-agent: GPTBot
