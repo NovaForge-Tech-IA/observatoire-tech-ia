@@ -126,8 +126,8 @@ test("challenge catalogue requires an authenticated account", async () => {
 
 test("challenge catalogue rejects unauthenticated malformed requests before database access", async () => {
   const response = await worker.fetch(
-    new Request("https://api.example.test/v1/challenges?limit=500"),
-    { DB: {} }
+    new Request("https://api.example.test/v1/challenges?limit=500", { headers: { "CF-Connecting-IP": "203.0.113.10" } }),
+    { DB: {}, API_IP_RATE_LIMITER: { async limit() { return { success: true }; } } }
   );
   assert.equal(response.status, 401);
   assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
@@ -135,13 +135,13 @@ test("challenge catalogue rejects unauthenticated malformed requests before data
 
 
 test("region endpoint returns only an approximate country code without storing location", async () => {
-  const locatedRequest = new Request("https://api.example.test/v1/region");
+  const locatedRequest = new Request("https://api.example.test/v1/region", { headers: { "CF-Connecting-IP": "203.0.113.11" } });
   Object.defineProperty(locatedRequest, "cf", { value: { country: "FR" } });
   const limiter = { async limit() { return { success: true }; } };
   const response = await worker.fetch(locatedRequest, { API_IP_RATE_LIMITER: limiter });
   assert.equal(response.status, 200);
   assert.deepEqual(await response.json(), { ok: true, country: "FR", source: "edge_estimate", approximate: true, stored: false, gpsRequested: false });
-  const unavailable = await worker.fetch(new Request("https://api.example.test/v1/region"), { API_IP_RATE_LIMITER: limiter });
+  const unavailable = await worker.fetch(new Request("https://api.example.test/v1/region", { headers: { "CF-Connecting-IP": "203.0.113.12" } }), { API_IP_RATE_LIMITER: limiter });
   assert.equal(unavailable.status, 200);
   assert.equal((await unavailable.json()).country, null);
 });
