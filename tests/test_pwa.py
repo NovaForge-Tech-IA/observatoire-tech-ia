@@ -199,7 +199,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("client.getAccessToken(RESOURCE)", page)
         self.assertIn("/v1/me", page)
         self.assertIn("/v1/challenges", page)
-        self.assertIn("/v1/submissions/me", page)
+        self.assertIn("/v1/me/submissions", page)
         self.assertIn("/v1/clubs", page)
         self.assertIn("/v1/leaderboard", page)
         self.assertIn("/v1/reports", page)
