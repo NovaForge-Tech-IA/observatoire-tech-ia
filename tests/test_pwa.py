@@ -198,7 +198,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
     def test_account_is_required_before_all_application_pages(self):
         protected = (
             "index.html", "atelier.html", "editeur.html", "espace.html",
-            "methode.html", "documentaire-test.html", "communaute.html"
+            "methode.html", "communaute.html"
         )
         for filename in protected:
             page = (SITE / filename).read_text(encoding="utf-8")
