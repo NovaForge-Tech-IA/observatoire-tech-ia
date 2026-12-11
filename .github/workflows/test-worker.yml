@@ -32,3 +32,28 @@ jobs:
       - name: Exécuter les tests du Worker
         working-directory: worker
         run: npm test
+
+      - name: Installer Wrangler pour le test D1 local
+        run: npx --yes wrangler@4 --version
+      - name: Appliquer toutes les migrations sur une D1 locale jetable
+        working-directory: worker
+        run: npx --yes wrangler@4 d1 migrations apply zyveriq-main --local --config wrangler.jsonc
+      - name: Vérifier les tables issues des migrations
+        working-directory: worker
+        shell: bash
+        run: |
+          set -euo pipefail
+          schema="$(npx --yes wrangler@4 d1 execute zyveriq-main --local --config wrangler.jsonc --command "SELECT name FROM sqlite_master WHERE type='table' ORDER BY name;")"
+          for table in users clubs challenges challenge_submissions feedback_comments feedback_ratings challenge_proposals club_points_ledger api_action_limits user_blocks; do
+            if ! grep -q "$table" <<<"$schema"; then
+              echo "Table manquante après migration locale : $table"
+              echo "$schema"
+              exit 1
+            fi
+          done
+          columns="$(npx --yes wrangler@4 d1 execute zyveriq-main --local --config wrangler.jsonc --command "PRAGMA table_info(users);")"
+          grep -q "role" <<<"$columns"
+          submission_columns="$(npx --yes wrangler@4 d1 execute zyveriq-main --local --config wrangler.jsonc --command "PRAGMA table_info(challenge_submissions);")"
+          grep -q "submission_text" <<<"$submission_columns"
+          grep -q "club_id" <<<"$submission_columns"
+          echo "Schéma D1 local vérifié."
