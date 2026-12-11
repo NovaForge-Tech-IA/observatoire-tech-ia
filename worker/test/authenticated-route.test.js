@@ -941,3 +941,29 @@ test("moderators can resolve an open report", async () => {
     assert.equal(statements[1].values[3], id);
   });
 });
+
+test("verified profile endpoint explicitly confirms authentication for the moderator page", async () => {
+  await withVerifiedIdentity(async token => {
+    const database = {
+      prepare(sql) {
+        return {
+          bind() {
+            return {
+              async first() {
+                assert.match(sql, /auth_subject/);
+                return { id: "member-1", pseudonym: "Member", created_at: "2026-12-11T00:00:00.000Z" };
+              }
+            };
+          }
+        };
+      }
+    };
+    const response = await worker.fetch(new Request("https://api.example.test/v1/me", {
+      headers: { Authorization: "Bearer " + token, Origin: ORIGIN }
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 200);
+    const body = await response.json();
+    assert.equal(body.authenticated, true);
+    assert.deepEqual(body.profile, { id: "member-1", pseudonym: "Member", created_at: "2026-12-11T00:00:00.000Z" });
+  });
+});
