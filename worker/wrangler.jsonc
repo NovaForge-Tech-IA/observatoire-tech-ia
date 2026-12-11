@@ -3,6 +3,18 @@
   "name": "zyveriq-api",
   "main": "src/index.js",
   "compatibility_date": "2026-11-29",
+  "ratelimits": [
+    {
+      "name": "API_IP_RATE_LIMITER",
+      "namespace_id": "1080108",
+      "simple": { "limit": 300, "period": 60 }
+    },
+    {
+      "name": "API_USER_RATE_LIMITER",
+      "namespace_id": "1080109",
+      "simple": { "limit": 120, "period": 60 }
+    }
+  ],
   "observability": {
     "enabled": true,
     "logs": {
