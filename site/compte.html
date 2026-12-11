@@ -143,12 +143,26 @@ async function render(){
  // Le profil API est facultatif : une panne ne doit pas masquer une connexion Logto valide.
  try{
   const token=await client.getAccessToken("https://zyveriq-api.ahmedgeu1277.workers.dev");
-  const response=await fetch(apiBase+"/v1/me",{headers:{Authorization:"Bearer "+token},signal:AbortSignal.timeout(6000)});
+  const headers={Authorization:"Bearer "+token};
+  const response=await fetch(apiBase+"/v1/me",{headers,signal:AbortSignal.timeout(6000)});
   if(response.ok){
-   const data=await response.json();
-   if(data?.profile&&typeof data.profile.pseudonym==="string"){
-    el("profile-title").textContent=data.profile.pseudonym;
-    el("profile-description").textContent=t().description+" Points : "+Number(data.profile.points||0)+" · Clubs : "+Number(data.profile.clubs||0);
+   const identity=await response.json();
+   if(identity?.ok===true&&identity.authenticated===true&&typeof identity.subject==="string"){
+    const profileResponse=await fetch(apiBase+"/v1/profile",{headers,signal:AbortSignal.timeout(6000)});
+    if(profileResponse.ok){
+     const profileData=await profileResponse.json();
+     if(profileData?.ok===true&&typeof profileData.profile?.pseudonym==="string"){
+      el("profile-title").textContent=profileData.profile.pseudonym;
+     }else{
+      el("profile-description").textContent=t().apiLimited;
+     }
+    }else if(profileResponse.status===404){
+     el("profile-description").textContent="Identité vérifiée. Ton profil public pourra être créé dans l’espace Communauté.";
+    }else{
+     el("profile-description").textContent=t().apiLimited;
+    }
+   }else{
+    el("profile-description").textContent=t().apiLimited;
    }
   }else{
    el("profile-description").textContent=t().apiLimited;
