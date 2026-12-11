@@ -356,6 +356,7 @@
       const $ = (id) => document.getElementById(id);
       const status = (text) => ($("status").textContent = text);
       let token = null;
+      let profileReady = false;
       async function api(path, options = {}) {
         if (!token) throw new Error("Connexion requise.");
         const response = await fetch(API + path, {
@@ -437,13 +438,13 @@
               " points · " +
               challenge.difficulty,
           );
-          if (token) {
+          if (profileReady) {
             const form = document.createElement("form");
             const label = document.createElement("label");
             label.textContent = "Ta participation";
             const area = document.createElement("textarea");
             area.required = true;
-            area.minLength = 10;
+            area.minLength = 30;
             area.maxLength = 3000;
             area.placeholder = "Décris ton travail (10 à 3000 caractères)…";
             const button = document.createElement("button");
@@ -568,7 +569,7 @@
           return;
         }
         data.items.forEach((s) =>
-          item(box, s.title, s.status + " · " + s.awarded_points + " points"),
+          item(box, s.challenge_title, s.status + " · " + s.awarded_points + " points"),
         );
       }
       async function loadModeration() {
@@ -625,7 +626,7 @@
             node.append(button);
           });
         } catch (error) {
-          if (error.message !== "forbidden")
+          if (error.message !== "forbidden" && error.message !== "moderator_required")
             status("Signalements : " + error.message);
         }
         try {
@@ -646,7 +647,7 @@
             text.style.whiteSpace = "pre-wrap";
             const node = item(
               box,
-              submission.title + " · " + submission.pseudonym,
+              submission.challenge_title + " · " + submission.participant,
               "Envoyée le " + submission.submitted_at,
               text,
             );
@@ -661,11 +662,11 @@
                 button.disabled = true;
                 try {
                   const result = await api(
-                    "/v1/moderation/submissions/" + submission.id,
-                    { method: "PATCH", body: JSON.stringify({ decision }) },
+                    "/v1/moderation/submissions/" + submission.id + "/review",
+                    { method: "POST", body: JSON.stringify({ status: decision }) },
                   );
                   status(
-                    result.status === "approved"
+                    result.submission?.status === "approved"
                       ? "Participation validée : points attribués."
                       : "Participation refusée.",
                   );
@@ -686,6 +687,7 @@
         $("moderation-card").classList.toggle("hidden", !permitted);
       }
       async function enableMemberWorkspace(profile) {
+        profileReady = true;
         $("profile-data").textContent = profile.pseudonym;
         $("pseudonym").value = profile.pseudonym;
         $("profile-form").classList.remove("hidden");
@@ -694,6 +696,8 @@
         $("block-form").classList.remove("hidden");
         $("report-hint").classList.add("hidden");
         await Promise.all([
+          loadLeaderboard(),
+          loadChallenges(),
           loadSubmissions(),
           loadClubs(),
           loadModeration(),
@@ -727,7 +731,7 @@
           return;
         }
         token = await client.getAccessToken(RESOURCE);
-        await Promise.all([loadLeaderboard(), loadChallenges()]);
+        await loadChallenges();
         const identity = await api("/v1/me");
         if (
           identity?.ok !== true ||
