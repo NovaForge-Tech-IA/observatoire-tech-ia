@@ -953,3 +953,44 @@ test("identity endpoint explicitly confirms authentication for the moderator pag
     assert.equal(body.subject, "auth0|test-user-1");
   });
 });
+
+
+test("public club catalogue can be read without an authenticated profile", async () => {
+  const database = {
+    prepare(sql) {
+      assert.match(sql, /WHERE c\.visibility = 'public' AND c\.status = 'active'/);
+      return {
+        bind(limit) {
+          assert.equal(limit, 5);
+          return {
+            async all() {
+              return {
+                results: [{
+                  id: "club-public-1",
+                  name: "Atelier IA",
+                  description: "Créer ensemble",
+                  theme: "ai",
+                  member_limit: 12,
+                  member_count: 2,
+                  collective_points: 35,
+                  created_at: "2026-12-11T00:00:00.000Z"
+                }]
+              };
+            }
+          };
+        }
+      };
+    }
+  };
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/clubs?limit=5"),
+    { DB: database }
+  );
+  assert.equal(response.status, 200);
+  const body = await response.json();
+  assert.equal(body.ok, true);
+  assert.equal(body.count, 1);
+  assert.equal(body.items[0].name, "Atelier IA");
+  assert.equal(body.items[0].member_count, 2);
+  assert.equal(body.items[0].collective_points, 35);
+});
