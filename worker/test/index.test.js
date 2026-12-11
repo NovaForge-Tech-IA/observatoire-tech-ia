@@ -140,3 +140,34 @@ test("region endpoint returns only an approximate country code without storing l
   assert.equal(unavailable.status, 200);
   assert.equal((await unavailable.json()).country, null);
 });
+
+test("API edge quota rejects excess requests before route/database work", async () => {
+  let receivedKey = null;
+  const env = {
+    API_IP_RATE_LIMITER: {
+      async limit(input) { receivedKey = input.key; return { success: false }; }
+    }
+  };
+  const request = new Request("https://api.example.test/v1/region", {
+    headers: { "CF-Connecting-IP": "203.0.113.8" }
+  });
+  const response = await worker.fetch(request, env);
+  assert.equal(receivedKey, "203.0.113.8");
+  assert.equal(response.status, 429);
+  assert.equal(response.headers.get("Retry-After"), "60");
+  assert.deepEqual(await response.json(), { ok: false, error: "rate_limited" });
+});
+
+test("API edge quota permits requests below the threshold", async () => {
+  const env = {
+    API_IP_RATE_LIMITER: {
+      async limit(input) { assert.equal(input.key, "203.0.113.9"); return { success: true }; }
+    }
+  };
+  const request = new Request("https://api.example.test/v1/region", {
+    headers: { "CF-Connecting-IP": "203.0.113.9" }
+  });
+  const response = await worker.fetch(request, env);
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).ok, true);
+});
