@@ -875,3 +875,69 @@ test("reports reject unsupported target types and reasons before consuming a quo
     assert.equal(calls.length, 1);
   });
 });
+
+test("moderators can list open member reports", async () => {
+  await withVerifiedIdentity(async token => {
+    const database = {
+      prepare(sql) {
+        return {
+          bind() {
+            return {
+              async first() {
+                if (sql.includes("role IN")) return { id: "moderator-1", role: "moderator" };
+                throw new Error("Unexpected query: " + sql);
+              },
+              async all() {
+                assert.match(sql, /FROM moderation_reports/);
+                return { results: [{ id: "report-1", target_type: "profile", status: "open", review_priority: "high" }] };
+              }
+            };
+          }
+        };
+      }
+    };
+    const response = await worker.fetch(new Request("https://api.example.test/v1/moderation/reports", {
+      headers: { Authorization: "Bearer " + token, Origin: ORIGIN }
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 200);
+    assert.deepEqual((await response.json()).items[0], {
+      id: "report-1", target_type: "profile", status: "open", review_priority: "high"
+    });
+  });
+});
+
+test("moderators can resolve an open report", async () => {
+  await withVerifiedIdentity(async token => {
+    const statements = [];
+    const database = {
+      prepare(sql) {
+        return {
+          bind(...values) {
+            return {
+              async first() {
+                if (sql.includes("role IN")) return { id: "moderator-1", role: "moderator" };
+                throw new Error("Unexpected query: " + sql);
+              },
+              async run() {
+                statements.push({ sql, values });
+                return { meta: { changes: 1 } };
+              }
+            };
+          }
+        };
+      }
+    };
+    const id = "123e4567-e89b-42d3-a456-426614174001";
+    const response = await worker.fetch(new Request("https://api.example.test/v1/moderation/reports/" + id, {
+      method: "PATCH",
+      headers: { Authorization: "Bearer " + token, "Content-Type": "application/json", Origin: ORIGIN },
+      body: JSON.stringify({ status: "resolved" })
+    }), authenticatedEnv(database));
+    assert.equal(response.status, 200);
+    assert.deepEqual(await response.json(), { ok: true, status: "resolved" });
+    assert.match(statements[0].sql, /INSERT INTO api_action_limits/);
+    assert.match(statements[1].sql, /UPDATE moderation_reports/);
+    assert.equal(statements[1].values[0], "resolved");
+    assert.equal(statements[1].values[3], id);
+  });
+});
