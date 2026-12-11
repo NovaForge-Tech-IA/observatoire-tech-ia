@@ -117,7 +117,7 @@ test("preflight accepts only the configured site origin", async () => {
 
 test("challenge catalogue requires an authenticated account", async () => {
   const response = await worker.fetch(
-    new Request("https://api.example.test/v1/challenges?limit=5"),
+    new Request("https://api.example.test/v1/challenges?limit=5", { headers: { "CF-Connecting-IP": "203.0.113.9" } }),
     { DB: {}, API_IP_RATE_LIMITER: { async limit() { return { success: true }; } } }
   );
   assert.equal(response.status, 401);
