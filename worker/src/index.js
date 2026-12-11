@@ -4,6 +4,7 @@ import { consumeActionLimit, retryAfterSeconds } from "./rate-limit.js";
 
 const ALLOWED_ORIGINS = new Set([
   "https://novaforge-tech-ia.github.io",
+  "https://ahmedgeu1277-tech.github.io",
   "http://127.0.0.1:4173"
 ]);
 
@@ -24,6 +25,14 @@ function responseHeaders(origin) {
 function jsonError(error, status, headers) {
   return Response.json({ ok: false, error }, { status, headers });
 }
+async function parseBody(request, maxBytes, headers) {
+  const parsed = await readLimitedJson(request, maxBytes);
+  if (!parsed.error) return parsed.data;
+  if (parsed.error === "payload_too_large") return jsonError("payload_too_large", 413, headers);
+  if (parsed.error === "invalid_content_length") return jsonError("invalid_content_length", 400, headers);
+  return jsonError("invalid_json", 400, headers);
+}
+
 
 async function findModerator(env, subject) {
   // Only the exact subject in a Cloudflare secret can claim the first admin role.
@@ -755,6 +764,12 @@ export default {
       headers["Access-Control-Allow-Headers"]="Authorization, Content-Type";
       headers["Access-Control-Max-Age"]="86400";
       return new Response(null,{status:204,headers});
+    }
+    if (url.pathname === "/v1/region") {
+      if (request.method !== "GET") return jsonError("method_not_allowed", 405, { ...headers, Allow: "GET, OPTIONS" });
+      const country = typeof request.cf?.country === "string" && /^[A-Z]{2}$/.test(request.cf.country) && request.cf.country !== "XX"
+        ? request.cf.country : null;
+      return Response.json({ ok: true, country, source: country ? "edge_estimate" : "unavailable", approximate: true, stored: false, gpsRequested: false }, { headers });
     }
     if(url.pathname==="/v1/profile") return profile(request,env,headers);
     if(url.pathname==="/v1/clubs") return clubs(request,env,headers,url);
