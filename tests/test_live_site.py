@@ -99,4 +99,3 @@ class PublicChallengeRegressionTests(unittest.TestCase):
         )
         self.assertIn('["title","summary","verdict","tip","audio_url"]', self.compact)
         self.assertIn("coverageLabel:", self.html)
-
