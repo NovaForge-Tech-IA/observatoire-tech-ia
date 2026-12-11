@@ -1,42 +1,354 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f3ee"><meta name="description" content="Choisir la langue et la région d’utilisation de Zyveriq."><link rel="stylesheet" href="./zyveriq.css"><title>Langue et région — Zyveriq</title><style>
-body{margin:0;background:#f5f3ee;color:#202b25;font-family:system-ui,sans-serif}.wrap{max-width:760px;margin:auto;padding:28px 18px 110px}.panel{background:#fffefa;border:1px solid #deded4;border-radius:18px;padding:clamp(20px,4vw,36px)}h1{font-size:clamp(30px,5vw,44px);letter-spacing:-.04em}.muted{color:#66736a;line-height:1.7}label{display:block;font-weight:650;margin:20px 0 7px}select,button{font:inherit;padding:12px;border:1px solid #cfd5cc;border-radius:10px;background:white;color:#202b25;width:100%}button{margin-top:18px;background:#365d48;color:white;border:0;font-weight:700}.notice{padding:14px;background:#f3f5ef;border-radius:12px;line-height:1.65;margin-top:18px}a{color:#365d9b}
-</style></head><body><main class="wrap"><p><a href="./index.html">← Zyveriq</a></p><section class="panel"><p class="muted">ZYVERIQ · PRÉFÉRENCES</p><h1 id="title">Langue et région</h1><p id="intro" class="muted">Choisis la langue de l’interface et la région dans laquelle tu utilises principalement le service.</p>
-<label id="language-label" for="language">Langue de l’interface</label><select id="language"><option value="fr">Français</option><option value="en">English</option><option value="es">Español</option><option value="de">Deutsch</option><option value="pt">Português</option><option value="ar">العربية</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="hi">हिन्दी</option></select>
-<label id="region-label" for="region">Région d’utilisation</label><select id="region"><option value="europe">Europe</option><option value="africa">Afrique</option><option value="asia">Asie</option><option value="middle-east">Moyen-Orient</option><option value="americas">Amériques</option><option value="oceania">Océanie</option></select>
-<p id="estimate" class="notice" role="status">Pays estimé : vérification en cours…</p><p id="disclaimer" class="muted">L’estimation réseau est approximative et peut être faussée par un VPN ou un réseau mobile. Elle ne demande pas le GPS, ne prouve pas ta résidence et ne détermine pas seule les règles applicables.</p><button id="save" type="button">Enregistrer mes préférences</button><p id="saved" class="muted" role="status" aria-live="polite"></p></section></main>
-<script>
-const API="https://zyveriq-api.ahmedgeu1277.workers.dev/v1/region";
-const translations={
-fr:{title:"Langue et région",intro:"Choisis la langue de l’interface et la région dans laquelle tu utilises principalement le service.",language:"Langue de l’interface",region:"Région d’utilisation",estimate:"Pays estimé par le réseau : ",unknown:"Pays non disponible",disclaimer:"L’estimation réseau est approximative et peut être faussée par un VPN ou un réseau mobile. Elle ne demande pas le GPS, ne prouve pas ta résidence et ne détermine pas seule les règles applicables.",save:"Enregistrer mes préférences",saved:"Préférences enregistrées sur cet appareil."},
-en:{title:"Language and region",intro:"Choose your interface language and the region where you mainly use the service.",language:"Interface language",region:"Region of use",estimate:"Network-estimated country: ",unknown:"Country unavailable",disclaimer:"The network estimate is approximate and may be affected by a VPN or mobile network. It does not request GPS, prove residence, or determine applicable laws by itself.",save:"Save my preferences",saved:"Preferences saved on this device."},
-es:{title:"Idioma y región",intro:"Elige el idioma de la interfaz y la región donde utilizas principalmente el servicio.",language:"Idioma de la interfaz",region:"Región de uso",estimate:"País estimado por la red: ",unknown:"País no disponible",disclaimer:"La estimación de red es aproximada y puede verse afectada por una VPN o una red móvil. No solicita GPS, no prueba la residencia ni determina por sí sola las leyes aplicables.",save:"Guardar preferencias",saved:"Preferencias guardadas en este dispositivo."},
-de:{title:"Sprache und Region",intro:"Wähle die Sprache der Oberfläche und die Region, in der du den Dienst hauptsächlich nutzt.",language:"Sprache der Oberfläche",region:"Nutzungsregion",estimate:"Vom Netzwerk geschätztes Land: ",unknown:"Land nicht verfügbar",disclaimer:"Die Netzwerkschätzung ist ungenau und kann durch VPN oder Mobilfunk beeinflusst werden. Sie fragt kein GPS ab, beweist keinen Wohnsitz und bestimmt nicht allein geltende Gesetze.",save:"Einstellungen speichern",saved:"Einstellungen auf diesem Gerät gespeichert."},
-pt:{title:"Idioma e região",intro:"Escolhe o idioma da interface e a região onde utilizas principalmente o serviço.",language:"Idioma da interface",region:"Região de utilização",estimate:"País estimado pela rede: ",unknown:"País indisponível",disclaimer:"A estimativa da rede é aproximada e pode ser afetada por VPN ou rede móvel. Não pede GPS, não prova residência nem determina, por si só, as leis aplicáveis.",save:"Guardar preferências",saved:"Preferências guardadas neste dispositivo."},
-ar:{title:"اللغة والمنطقة",intro:"اختر لغة الواجهة والمنطقة التي تستخدم فيها الخدمة غالباً.",language:"لغة الواجهة",region:"منطقة الاستخدام",estimate:"الدولة المقدّرة عبر الشبكة: ",unknown:"الدولة غير متاحة",disclaimer:"تقدير الشبكة تقريبي وقد يتأثر باستخدام VPN أو شبكة الهاتف. لا يطلب GPS ولا يثبت الإقامة ولا يحدد القوانين وحده.",save:"حفظ التفضيلات",saved:"تم حفظ التفضيلات على هذا الجهاز."},
-zh:{title:"语言和地区",intro:"选择界面语言以及你主要使用本服务的地区。",language:"界面语言",region:"使用地区",estimate:"网络估计国家/地区：",unknown:"国家/地区不可用",disclaimer:"网络估计仅供参考，可能受 VPN 或移动网络影响。不会请求 GPS，也不能证明居住地或单独决定适用法律。",save:"保存偏好",saved:"偏好已保存在此设备。"},
-ja:{title:"言語と地域",intro:"表示言語と、主にサービスを利用する地域を選択してください。",language:"表示言語",region:"利用地域",estimate:"ネットワークによる推定国：",unknown:"国を取得できません",disclaimer:"ネットワークによる推定は概算で、VPNやモバイル回線の影響を受けます。GPSは要求せず、居住地の証明や適用法の単独判断には使いません。",save:"設定を保存",saved:"この端末に設定を保存しました。"},
-ko:{title:"언어 및 지역",intro:"인터페이스 언어와 주로 서비스를 이용하는 지역을 선택하세요.",language:"인터페이스 언어",region:"이용 지역",estimate:"네트워크 추정 국가: ",unknown:"국가 정보를 사용할 수 없음",disclaimer:"네트워크 추정은 대략적이며 VPN 또는 모바일 네트워크의 영향을 받을 수 있습니다. GPS를 요청하지 않으며 거주지를 증명하거나 적용 법률을 단독으로 결정하지 않습니다.",save:"환경설정 저장",saved:"이 기기에 환경설정을 저장했습니다."},
-hi:{title:"भाषा और क्षेत्र",intro:"इंटरफ़ेस की भाषा और वह क्षेत्र चुनें जहाँ आप मुख्य रूप से सेवा का उपयोग करते हैं।",language:"इंटरफ़ेस भाषा",region:"उपयोग का क्षेत्र",estimate:"नेटवर्क से अनुमानित देश: ",unknown:"देश उपलब्ध नहीं",disclaimer:"नेटवर्क का अनुमान लगभग होता है और VPN या मोबाइल नेटवर्क से प्रभावित हो सकता है। यह GPS नहीं मांगता, निवास का प्रमाण नहीं है और अकेले लागू कानून तय नहीं करता।",save:"प्राथमिकताएँ सहेजें",saved:"इस डिवाइस पर प्राथमिकताएँ सहेजी गईं।"}
-};
-const $=id=>document.getElementById(id);
-const regionNames={
-fr:["Europe","Afrique","Asie","Moyen-Orient","Amériques","Océanie"],
-en:["Europe","Africa","Asia","Middle East","Americas","Oceania"],
-es:["Europa","África","Asia","Oriente Medio","Américas","Oceanía"],
-de:["Europa","Afrika","Asien","Naher Osten","Amerika","Ozeanien"],
-pt:["Europa","África","Ásia","Médio Oriente","Américas","Oceânia"],
-ar:["أوروبا","أفريقيا","آسيا","الشرق الأوسط","الأمريكتان","أوقيانوسيا"],
-zh:["欧洲","非洲","亚洲","中东","美洲","大洋洲"],
-ja:["ヨーロッパ","アフリカ","アジア","中東","南北アメリカ","オセアニア"],
-ko:["유럽","아프리카","아시아","중동","아메리카","오세아니아"],
-hi:["यूरोप","अफ्रीका","एशिया","मध्य पूर्व","अमेरिका","ओशिनिया"]
-};
-let country=null;
-function applyLanguage(code){const t=translations[code]||translations.fr;const names=regionNames[code]||regionNames.fr;[...$("region").options].forEach((option,index)=>option.textContent=names[index]);document.documentElement.lang=code;document.documentElement.dir=code==="ar"?"rtl":"ltr";$("title").textContent=t.title;$("intro").textContent=t.intro;$("language-label").textContent=t.language;$("region-label").textContent=t.region;$("disclaimer").textContent=t.disclaimer;$("save").textContent=t.save;$("saved").textContent="";$("estimate").textContent=t.estimate+(country||t.unknown);}
-try{const saved=JSON.parse(localStorage.getItem("zyveriq.preferences.v1")||"{}");const detected=(navigator.language||"fr").slice(0,2).toLowerCase();$("language").value=translations[saved.language]?saved.language:(translations[detected]?detected:"fr");if(saved.region)$("region").value=saved.region;}catch{$("language").value="fr";}
-$("language").addEventListener("change",()=>applyLanguage($("language").value));
-$("save").addEventListener("click",()=>{const preferences={language:$("language").value,region:$("region").value};localStorage.setItem("zyveriq.preferences.v1",JSON.stringify(preferences));applyLanguage(preferences.language);});
-applyLanguage($("language").value);
-fetch(API,{headers:{Accept:"application/json"},cache:"no-store"}).then(r=>r.ok?r.json():null).then(data=>{country=data?.country||null;applyLanguage($("language").value);}).catch(()=>{country=null;applyLanguage($("language").value);});
-</script></body></html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f5f3ee" />
+    <meta
+      name="description"
+      content="Choisir la langue et la région d’utilisation de Zyveriq."
+    />
+    <link rel="stylesheet" href="./zyveriq.css" />
+    <title>Langue et région — Zyveriq</title>
+    <style>
+      body {
+        margin: 0;
+        background: #f5f3ee;
+        color: #202b25;
+        font-family: system-ui, sans-serif;
+      }
+      .wrap {
+        max-width: 760px;
+        margin: auto;
+        padding: 28px 18px 110px;
+      }
+      .panel {
+        background: #fffefa;
+        border: 1px solid #deded4;
+        border-radius: 18px;
+        padding: clamp(20px, 4vw, 36px);
+      }
+      h1 {
+        font-size: clamp(30px, 5vw, 44px);
+        letter-spacing: -0.04em;
+      }
+      .muted {
+        color: #66736a;
+        line-height: 1.7;
+      }
+      label {
+        display: block;
+        font-weight: 650;
+        margin: 20px 0 7px;
+      }
+      select,
+      button {
+        font: inherit;
+        padding: 12px;
+        border: 1px solid #cfd5cc;
+        border-radius: 10px;
+        background: white;
+        color: #202b25;
+        width: 100%;
+      }
+      button {
+        margin-top: 18px;
+        background: #365d48;
+        color: white;
+        border: 0;
+        font-weight: 700;
+      }
+      .notice {
+        padding: 14px;
+        background: #f3f5ef;
+        border-radius: 12px;
+        line-height: 1.65;
+        margin-top: 18px;
+      }
+      a {
+        color: #365d9b;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <p><a href="./index.html">← Zyveriq</a></p>
+      <section class="panel">
+        <p class="muted">ZYVERIQ · PRÉFÉRENCES</p>
+        <h1 id="title">Langue et région</h1>
+        <p id="intro" class="muted">
+          Choisis la langue de l’interface et la région dans laquelle tu
+          utilises principalement le service.
+        </p>
+        <label id="language-label" for="language">Langue de l’interface</label
+        ><select id="language">
+          <option value="fr">Français</option>
+          <option value="en">English</option>
+          <option value="es">Español</option>
+          <option value="de">Deutsch</option>
+          <option value="pt">Português</option>
+          <option value="ar">العربية</option>
+          <option value="zh">中文</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+          <option value="hi">हिन्दी</option>
+        </select>
+        <label id="region-label" for="region">Région d’utilisation</label
+        ><select id="region">
+          <option value="europe">Europe</option>
+          <option value="africa">Afrique</option>
+          <option value="asia">Asie</option>
+          <option value="middle-east">Moyen-Orient</option>
+          <option value="americas">Amériques</option>
+          <option value="oceania">Océanie</option>
+        </select>
+        <p id="estimate" class="notice" role="status">
+          Pays estimé : vérification en cours…
+        </p>
+        <p id="disclaimer" class="muted">
+          L’estimation réseau est approximative et peut être faussée par un VPN
+          ou un réseau mobile. Elle ne demande pas le GPS, ne prouve pas ta
+          résidence et ne détermine pas seule les règles applicables.
+        </p>
+        <button id="save" type="button">Enregistrer mes préférences</button>
+        <p id="saved" class="muted" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+    <script>
+      const API = "https://zyveriq-api.ahmedgeu1277.workers.dev/v1/region";
+      const translations = {
+        fr: {
+          title: "Langue et région",
+          intro:
+            "Choisis la langue de l’interface et la région dans laquelle tu utilises principalement le service.",
+          language: "Langue de l’interface",
+          region: "Région d’utilisation",
+          estimate: "Pays estimé par le réseau : ",
+          unknown: "Pays non disponible",
+          disclaimer:
+            "L’estimation réseau est approximative et peut être faussée par un VPN ou un réseau mobile. Elle ne demande pas le GPS, ne prouve pas ta résidence et ne détermine pas seule les règles applicables.",
+          save: "Enregistrer mes préférences",
+          saved: "Préférences enregistrées sur cet appareil.",
+        },
+        en: {
+          title: "Language and region",
+          intro:
+            "Choose your interface language and the region where you mainly use the service.",
+          language: "Interface language",
+          region: "Region of use",
+          estimate: "Network-estimated country: ",
+          unknown: "Country unavailable",
+          disclaimer:
+            "The network estimate is approximate and may be affected by a VPN or mobile network. It does not request GPS, prove residence, or determine applicable laws by itself.",
+          save: "Save my preferences",
+          saved: "Preferences saved on this device.",
+        },
+        es: {
+          title: "Idioma y región",
+          intro:
+            "Elige el idioma de la interfaz y la región donde utilizas principalmente el servicio.",
+          language: "Idioma de la interfaz",
+          region: "Región de uso",
+          estimate: "País estimado por la red: ",
+          unknown: "País no disponible",
+          disclaimer:
+            "La estimación de red es aproximada y puede verse afectada por una VPN o una red móvil. No solicita GPS, no prueba la residencia ni determina por sí sola las leyes aplicables.",
+          save: "Guardar preferencias",
+          saved: "Preferencias guardadas en este dispositivo.",
+        },
+        de: {
+          title: "Sprache und Region",
+          intro:
+            "Wähle die Sprache der Oberfläche und die Region, in der du den Dienst hauptsächlich nutzt.",
+          language: "Sprache der Oberfläche",
+          region: "Nutzungsregion",
+          estimate: "Vom Netzwerk geschätztes Land: ",
+          unknown: "Land nicht verfügbar",
+          disclaimer:
+            "Die Netzwerkschätzung ist ungenau und kann durch VPN oder Mobilfunk beeinflusst werden. Sie fragt kein GPS ab, beweist keinen Wohnsitz und bestimmt nicht allein geltende Gesetze.",
+          save: "Einstellungen speichern",
+          saved: "Einstellungen auf diesem Gerät gespeichert.",
+        },
+        pt: {
+          title: "Idioma e região",
+          intro:
+            "Escolhe o idioma da interface e a região onde utilizas principalmente o serviço.",
+          language: "Idioma da interface",
+          region: "Região de utilização",
+          estimate: "País estimado pela rede: ",
+          unknown: "País indisponível",
+          disclaimer:
+            "A estimativa da rede é aproximada e pode ser afetada por VPN ou rede móvel. Não pede GPS, não prova residência nem determina, por si só, as leis aplicáveis.",
+          save: "Guardar preferências",
+          saved: "Preferências guardadas neste dispositivo.",
+        },
+        ar: {
+          title: "اللغة والمنطقة",
+          intro: "اختر لغة الواجهة والمنطقة التي تستخدم فيها الخدمة غالباً.",
+          language: "لغة الواجهة",
+          region: "منطقة الاستخدام",
+          estimate: "الدولة المقدّرة عبر الشبكة: ",
+          unknown: "الدولة غير متاحة",
+          disclaimer:
+            "تقدير الشبكة تقريبي وقد يتأثر باستخدام VPN أو شبكة الهاتف. لا يطلب GPS ولا يثبت الإقامة ولا يحدد القوانين وحده.",
+          save: "حفظ التفضيلات",
+          saved: "تم حفظ التفضيلات على هذا الجهاز.",
+        },
+        zh: {
+          title: "语言和地区",
+          intro: "选择界面语言以及你主要使用本服务的地区。",
+          language: "界面语言",
+          region: "使用地区",
+          estimate: "网络估计国家/地区：",
+          unknown: "国家/地区不可用",
+          disclaimer:
+            "网络估计仅供参考，可能受 VPN 或移动网络影响。不会请求 GPS，也不能证明居住地或单独决定适用法律。",
+          save: "保存偏好",
+          saved: "偏好已保存在此设备。",
+        },
+        ja: {
+          title: "言語と地域",
+          intro: "表示言語と、主にサービスを利用する地域を選択してください。",
+          language: "表示言語",
+          region: "利用地域",
+          estimate: "ネットワークによる推定国：",
+          unknown: "国を取得できません",
+          disclaimer:
+            "ネットワークによる推定は概算で、VPNやモバイル回線の影響を受けます。GPSは要求せず、居住地の証明や適用法の単独判断には使いません。",
+          save: "設定を保存",
+          saved: "この端末に設定を保存しました。",
+        },
+        ko: {
+          title: "언어 및 지역",
+          intro: "인터페이스 언어와 주로 서비스를 이용하는 지역을 선택하세요.",
+          language: "인터페이스 언어",
+          region: "이용 지역",
+          estimate: "네트워크 추정 국가: ",
+          unknown: "국가 정보를 사용할 수 없음",
+          disclaimer:
+            "네트워크 추정은 대략적이며 VPN 또는 모바일 네트워크의 영향을 받을 수 있습니다. GPS를 요청하지 않으며 거주지를 증명하거나 적용 법률을 단독으로 결정하지 않습니다.",
+          save: "환경설정 저장",
+          saved: "이 기기에 환경설정을 저장했습니다.",
+        },
+        hi: {
+          title: "भाषा और क्षेत्र",
+          intro:
+            "इंटरफ़ेस की भाषा और वह क्षेत्र चुनें जहाँ आप मुख्य रूप से सेवा का उपयोग करते हैं।",
+          language: "इंटरफ़ेस भाषा",
+          region: "उपयोग का क्षेत्र",
+          estimate: "नेटवर्क से अनुमानित देश: ",
+          unknown: "देश उपलब्ध नहीं",
+          disclaimer:
+            "नेटवर्क का अनुमान लगभग होता है और VPN या मोबाइल नेटवर्क से प्रभावित हो सकता है। यह GPS नहीं मांगता, निवास का प्रमाण नहीं है और अकेले लागू कानून तय नहीं करता।",
+          save: "प्राथमिकताएँ सहेजें",
+          saved: "इस डिवाइस पर प्राथमिकताएँ सहेजी गईं।",
+        },
+      };
+      const $ = (id) => document.getElementById(id);
+      const regionNames = {
+        fr: [
+          "Europe",
+          "Afrique",
+          "Asie",
+          "Moyen-Orient",
+          "Amériques",
+          "Océanie",
+        ],
+        en: ["Europe", "Africa", "Asia", "Middle East", "Americas", "Oceania"],
+        es: [
+          "Europa",
+          "África",
+          "Asia",
+          "Oriente Medio",
+          "Américas",
+          "Oceanía",
+        ],
+        de: ["Europa", "Afrika", "Asien", "Naher Osten", "Amerika", "Ozeanien"],
+        pt: [
+          "Europa",
+          "África",
+          "Ásia",
+          "Médio Oriente",
+          "Américas",
+          "Oceânia",
+        ],
+        ar: [
+          "أوروبا",
+          "أفريقيا",
+          "آسيا",
+          "الشرق الأوسط",
+          "الأمريكتان",
+          "أوقيانوسيا",
+        ],
+        zh: ["欧洲", "非洲", "亚洲", "中东", "美洲", "大洋洲"],
+        ja: [
+          "ヨーロッパ",
+          "アフリカ",
+          "アジア",
+          "中東",
+          "南北アメリカ",
+          "オセアニア",
+        ],
+        ko: ["유럽", "아프리카", "아시아", "중동", "아메리카", "오세아니아"],
+        hi: ["यूरोप", "अफ्रीका", "एशिया", "मध्य पूर्व", "अमेरिका", "ओशिनिया"],
+      };
+      let country = null;
+      function applyLanguage(code) {
+        const t = translations[code] || translations.fr;
+        const names = regionNames[code] || regionNames.fr;
+        [...$("region").options].forEach(
+          (option, index) => (option.textContent = names[index]),
+        );
+        document.documentElement.lang = code;
+        document.documentElement.dir = code === "ar" ? "rtl" : "ltr";
+        $("title").textContent = t.title;
+        $("intro").textContent = t.intro;
+        $("language-label").textContent = t.language;
+        $("region-label").textContent = t.region;
+        $("disclaimer").textContent = t.disclaimer;
+        $("save").textContent = t.save;
+        $("saved").textContent = "";
+        $("estimate").textContent = t.estimate + (country || t.unknown);
+      }
+      try {
+        const saved = JSON.parse(
+          localStorage.getItem("zyveriq.preferences.v1") || "{}",
+        );
+        const detected = (navigator.language || "fr").slice(0, 2).toLowerCase();
+        $("language").value = translations[saved.language]
+          ? saved.language
+          : translations[detected]
+            ? detected
+            : "fr";
+        if (saved.region) $("region").value = saved.region;
+      } catch {
+        $("language").value = "fr";
+      }
+      $("language").addEventListener("change", () =>
+        applyLanguage($("language").value),
+      );
+      $("save").addEventListener("click", () => {
+        const preferences = {
+          language: $("language").value,
+          region: $("region").value,
+        };
+        localStorage.setItem(
+          "zyveriq.preferences.v1",
+          JSON.stringify(preferences),
+        );
+        applyLanguage(preferences.language);
+      });
+      applyLanguage($("language").value);
+      fetch(API, { headers: { Accept: "application/json" }, cache: "no-store" })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => {
+          country = data?.country || null;
+          applyLanguage($("language").value);
+        })
+        .catch(() => {
+          country = null;
+          applyLanguage($("language").value);
+        });
+    </script>
+  </body>
+</html>

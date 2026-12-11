@@ -1,8 +1,10 @@
 export async function readLimitedJson(request, maxBytes) {
   const declaredLength = request.headers.get("Content-Length");
   if (declaredLength !== null) {
-    if (!/^\d+$/.test(declaredLength)) return { error: "invalid_content_length" };
-    if (Number(declaredLength) > maxBytes) return { error: "payload_too_large" };
+    if (!/^\d+$/.test(declaredLength))
+      return { error: "invalid_content_length" };
+    if (Number(declaredLength) > maxBytes)
+      return { error: "payload_too_large" };
   }
 
   if (!request.body) return { error: "invalid_json" };

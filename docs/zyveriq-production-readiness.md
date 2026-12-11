@@ -47,6 +47,7 @@ Ne pas déployer tant que chaque point n'est pas vérifié et consigné :
 8. Ne pas lancer de migration en production avant réussite documentée de cette restauration.
 
 Commandes indicatives à adapter et valider sur une base non-production :
+
 - `wrangler d1 export <DATABASE_NAME> --remote --output <BACKUP_FILE>`
 - Restaurer uniquement dans une base de test dédiée, après vérification de la syntaxe de la version Wrangler installée.
 

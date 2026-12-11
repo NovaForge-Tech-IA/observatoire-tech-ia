@@ -15,19 +15,19 @@ function envWithDatabase(result = { ok: 1 }) {
           async first() {
             if (result instanceof Error) throw result;
             return result;
-          }
+          },
         };
-      }
-    }
+      },
+    },
   };
 }
 
 test("health responds with connected database and safe headers", async () => {
   const response = await worker.fetch(
     new Request("https://api.example.test/health", {
-      headers: { Origin: ORIGIN }
+      headers: { Origin: ORIGIN },
     }),
-    envWithDatabase()
+    envWithDatabase(),
   );
 
   assert.equal(response.status, 200);
@@ -35,22 +35,28 @@ test("health responds with connected database and safe headers", async () => {
   assert.equal(response.headers.get("Cache-Control"), "no-store");
   assert.equal(response.headers.get("X-Content-Type-Options"), "nosniff");
   assert.equal(response.headers.get("X-Frame-Options"), "DENY");
-  assert.equal(response.headers.get("Strict-Transport-Security"), "max-age=31536000");
-  assert.equal(response.headers.get("Permissions-Policy"), "camera=(), microphone=(), geolocation=()");
+  assert.equal(
+    response.headers.get("Strict-Transport-Security"),
+    "max-age=31536000",
+  );
+  assert.equal(
+    response.headers.get("Permissions-Policy"),
+    "camera=(), microphone=(), geolocation=()",
+  );
   assert.equal(response.headers.get("Referrer-Policy"), "no-referrer");
   assert.deepEqual(await response.json(), {
     ok: true,
     service: "Zyveriq API",
     status: "online",
     database: "connected",
-    version: "1.0.0"
+    version: "1.0.0",
   });
 });
 
 test("health reports database outage without leaking internal error", async () => {
   const response = await worker.fetch(
     new Request("https://api.example.test/health"),
-    envWithDatabase(new Error("private database detail"))
+    envWithDatabase(new Error("private database detail")),
   );
 
   assert.equal(response.status, 503);
@@ -63,7 +69,7 @@ test("health reports database outage without leaking internal error", async () =
 test("unknown routes return JSON 404", async () => {
   const response = await worker.fetch(
     new Request("https://api.example.test/private"),
-    envWithDatabase()
+    envWithDatabase(),
   );
   assert.equal(response.status, 404);
   assert.deepEqual(await response.json(), { ok: false, error: "not_found" });
@@ -72,13 +78,13 @@ test("unknown routes return JSON 404", async () => {
 test("unsupported methods return 405 and Allow header", async () => {
   const response = await worker.fetch(
     new Request("https://api.example.test/health", { method: "POST" }),
-    envWithDatabase()
+    envWithDatabase(),
   );
   assert.equal(response.status, 405);
   assert.equal(response.headers.get("Allow"), "GET, OPTIONS");
   assert.deepEqual(await response.json(), {
     ok: false,
-    error: "method_not_allowed"
+    error: "method_not_allowed",
   });
 });
 
@@ -86,30 +92,36 @@ test("preflight accepts only the configured site origin", async () => {
   const allowed = await worker.fetch(
     new Request("https://api.example.test/health", {
       method: "OPTIONS",
-      headers: { Origin: ORIGIN }
+      headers: { Origin: ORIGIN },
     }),
-    envWithDatabase()
+    envWithDatabase(),
   );
   assert.equal(allowed.status, 204);
   assert.equal(allowed.headers.get("Access-Control-Allow-Origin"), ORIGIN);
-  assert.equal(allowed.headers.get("Access-Control-Allow-Methods"), "GET, POST, PATCH, OPTIONS");
+  assert.equal(
+    allowed.headers.get("Access-Control-Allow-Methods"),
+    "GET, POST, PATCH, OPTIONS",
+  );
 
   const local = await worker.fetch(
     new Request("https://api.example.test/health", {
       method: "OPTIONS",
-      headers: { Origin: LOCAL_TEST_ORIGIN }
+      headers: { Origin: LOCAL_TEST_ORIGIN },
     }),
-    envWithDatabase()
+    envWithDatabase(),
   );
   assert.equal(local.status, 204);
-  assert.equal(local.headers.get("Access-Control-Allow-Origin"), LOCAL_TEST_ORIGIN);
+  assert.equal(
+    local.headers.get("Access-Control-Allow-Origin"),
+    LOCAL_TEST_ORIGIN,
+  );
 
   const denied = await worker.fetch(
     new Request("https://api.example.test/health", {
       method: "OPTIONS",
-      headers: { Origin: "https://attacker.example" }
+      headers: { Origin: "https://attacker.example" },
     }),
-    envWithDatabase()
+    envWithDatabase(),
   );
   assert.equal(denied.status, 403);
   assert.equal(denied.headers.get("Access-Control-Allow-Origin"), null);
@@ -117,8 +129,17 @@ test("preflight accepts only the configured site origin", async () => {
 
 test("challenge catalogue requires an authenticated account", async () => {
   const response = await worker.fetch(
-    new Request("https://api.example.test/v1/challenges?limit=5", { headers: { "CF-Connecting-IP": "203.0.113.9" } }),
-    { DB: {}, API_IP_RATE_LIMITER: { async limit() { return { success: true }; } } }
+    new Request("https://api.example.test/v1/challenges?limit=5", {
+      headers: { "CF-Connecting-IP": "203.0.113.9" },
+    }),
+    {
+      DB: {},
+      API_IP_RATE_LIMITER: {
+        async limit() {
+          return { success: true };
+        },
+      },
+    },
   );
   assert.equal(response.status, 401);
   assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
@@ -126,41 +147,78 @@ test("challenge catalogue requires an authenticated account", async () => {
 
 test("challenge catalogue rejects unauthenticated malformed requests before database access", async () => {
   const response = await worker.fetch(
-    new Request("https://api.example.test/v1/challenges?limit=500", { headers: { "CF-Connecting-IP": "203.0.113.10" } }),
-    { DB: {}, API_IP_RATE_LIMITER: { async limit() { return { success: true }; } } }
+    new Request("https://api.example.test/v1/challenges?limit=500", {
+      headers: { "CF-Connecting-IP": "203.0.113.10" },
+    }),
+    {
+      DB: {},
+      API_IP_RATE_LIMITER: {
+        async limit() {
+          return { success: true };
+        },
+      },
+    },
   );
   assert.equal(response.status, 401);
   assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
 });
 
-
 test("region endpoint returns only an approximate country code without storing location", async () => {
-  const locatedRequest = new Request("https://api.example.test/v1/region", { headers: { "CF-Connecting-IP": "203.0.113.11" } });
+  const locatedRequest = new Request("https://api.example.test/v1/region", {
+    headers: { "CF-Connecting-IP": "203.0.113.11" },
+  });
   Object.defineProperty(locatedRequest, "cf", { value: { country: "FR" } });
-  const limiter = { async limit() { return { success: true }; } };
-  const response = await worker.fetch(locatedRequest, { API_IP_RATE_LIMITER: limiter });
+  const limiter = {
+    async limit() {
+      return { success: true };
+    },
+  };
+  const response = await worker.fetch(locatedRequest, {
+    API_IP_RATE_LIMITER: limiter,
+  });
   assert.equal(response.status, 200);
-  assert.deepEqual(await response.json(), { ok: true, country: "FR", source: "edge_estimate", approximate: true, stored: false, gpsRequested: false });
-  const unavailable = await worker.fetch(new Request("https://api.example.test/v1/region", { headers: { "CF-Connecting-IP": "203.0.113.12" } }), { API_IP_RATE_LIMITER: limiter });
+  assert.deepEqual(await response.json(), {
+    ok: true,
+    country: "FR",
+    source: "edge_estimate",
+    approximate: true,
+    stored: false,
+    gpsRequested: false,
+  });
+  const unavailable = await worker.fetch(
+    new Request("https://api.example.test/v1/region", {
+      headers: { "CF-Connecting-IP": "203.0.113.12" },
+    }),
+    { API_IP_RATE_LIMITER: limiter },
+  );
   assert.equal(unavailable.status, 200);
   assert.equal((await unavailable.json()).country, null);
 });
 
 test("API routes fail closed when the IP rate limiter binding is missing", async () => {
-  const response = await worker.fetch(new Request("https://api.example.test/v1/region"), {});
+  const response = await worker.fetch(
+    new Request("https://api.example.test/v1/region"),
+    {},
+  );
   assert.equal(response.status, 503);
-  assert.deepEqual(await response.json(), { ok: false, error: "rate_limit_unavailable" });
+  assert.deepEqual(await response.json(), {
+    ok: false,
+    error: "rate_limit_unavailable",
+  });
 });
 
 test("API edge quota rejects excess requests before route/database work", async () => {
   let receivedKey = null;
   const env = {
     API_IP_RATE_LIMITER: {
-      async limit(input) { receivedKey = input.key; return { success: false }; }
-    }
+      async limit(input) {
+        receivedKey = input.key;
+        return { success: false };
+      },
+    },
   };
   const request = new Request("https://api.example.test/v1/region", {
-    headers: { "CF-Connecting-IP": "203.0.113.8" }
+    headers: { "CF-Connecting-IP": "203.0.113.8" },
   });
   const response = await worker.fetch(request, env);
   assert.equal(receivedKey, "203.0.113.8");
@@ -172,23 +230,25 @@ test("API edge quota rejects excess requests before route/database work", async 
 test("API edge quota permits requests below the threshold", async () => {
   const env = {
     API_IP_RATE_LIMITER: {
-      async limit(input) { assert.equal(input.key, "203.0.113.9"); return { success: true }; }
-    }
+      async limit(input) {
+        assert.equal(input.key, "203.0.113.9");
+        return { success: true };
+      },
+    },
   };
   const request = new Request("https://api.example.test/v1/region", {
-    headers: { "CF-Connecting-IP": "203.0.113.9" }
+    headers: { "CF-Connecting-IP": "203.0.113.9" },
   });
   const response = await worker.fetch(request, env);
   assert.equal(response.status, 200);
   assert.equal((await response.json()).ok, true);
 });
 
-
 test("bounded JSON reader rejects declared oversized payloads before reading", async () => {
   const request = new Request("https://api.example.test/v1/test", {
     method: "POST",
     headers: { "Content-Type": "application/json", "Content-Length": "5001" },
-    body: "{}"
+    body: "{}",
   });
   const result = await readLimitedJson(request, 5000);
   assert.deepEqual(result, { error: "payload_too_large" });
@@ -200,13 +260,13 @@ test("bounded JSON reader stops streaming when the byte limit is exceeded", asyn
       controller.enqueue(new TextEncoder().encode('{"message":"'));
       controller.enqueue(new Uint8Array(64).fill(97));
       controller.close();
-    }
+    },
   });
   const request = new Request("https://api.example.test/v1/test", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: stream,
-    duplex: "half"
+    duplex: "half",
   });
   const result = await readLimitedJson(request, 32);
   assert.deepEqual(result, { error: "payload_too_large" });
@@ -215,13 +275,17 @@ test("bounded JSON reader stops streaming when the byte limit is exceeded", asyn
 test("bounded JSON reader rejects malformed UTF-8 and malformed JSON", async () => {
   const invalidUtf8 = new Request("https://api.example.test/v1/test", {
     method: "POST",
-    body: new Uint8Array([0xc3, 0x28])
+    body: new Uint8Array([0xc3, 0x28]),
   });
-  assert.deepEqual(await readLimitedJson(invalidUtf8, 32), { error: "invalid_json" });
+  assert.deepEqual(await readLimitedJson(invalidUtf8, 32), {
+    error: "invalid_json",
+  });
 
   const invalidJson = new Request("https://api.example.test/v1/test", {
     method: "POST",
-    body: "{"
+    body: "{",
   });
-  assert.deepEqual(await readLimitedJson(invalidJson, 32), { error: "invalid_json" });
+  assert.deepEqual(await readLimitedJson(invalidJson, 32), {
+    error: "invalid_json",
+  });
 });
