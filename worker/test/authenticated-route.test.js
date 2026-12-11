@@ -881,15 +881,15 @@ test("moderators can list open member reports", async () => {
     const database = {
       prepare(sql) {
         return {
+          async all() {
+            assert.match(sql, /FROM moderation_reports/);
+            return { results: [{ id: "report-1", target_type: "profile", status: "open", review_priority: "high" }] };
+          },
           bind() {
             return {
               async first() {
                 if (sql.includes("role IN")) return { id: "moderator-1", role: "moderator" };
                 throw new Error("Unexpected query: " + sql);
-              },
-              async all() {
-                assert.match(sql, /FROM moderation_reports/);
-                return { results: [{ id: "report-1", target_type: "profile", status: "open", review_priority: "high" }] };
               }
             };
           }
