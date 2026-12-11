@@ -513,6 +513,48 @@ async function leaderboard(request, url, env, headers) {
 }
 
 
+async function report(request, env, headers) {
+  const auth = await requireActiveProfile(request, env, headers);
+  if (auth.response) return auth.response;
+  if (request.method !== "POST") return jsonError("method_not_allowed", 405, { ...headers, Allow: "POST, OPTIONS" });
+  if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) {
+    return jsonError("content_type_required", 415, headers);
+  }
+  const data = await parseBody(request, 1500, headers);
+  if (data instanceof Response) return data;
+  const type = data.target_type;
+  const id = typeof data.target_id === "string" ? data.target_id.trim() : "";
+  const reason = typeof data.reason_code === "string" ? data.reason_code.trim() : "";
+  const allowedReasons = new Set([
+    "spam", "harassment", "inappropriate", "cheating", "threats",
+    "violence", "privacy", "impersonation", "child_safety", "other"
+  ]);
+  if (!["profile", "club", "submission"].includes(type) ||
+      !/^[a-zA-Z0-9_-]{1,80}$/.test(id) ||
+      !allowedReasons.has(reason)) {
+    return jsonError("invalid_report", 400, headers);
+  }
+  try {
+    const limited = await consumeActionLimit(env, auth.user.id, "reports", 3, 3600);
+    if (!limited) return jsonError("rate_limited", 429, { ...headers, "Retry-After": String(retryAfterSeconds(3600)) });
+    let reportedUserId = null;
+    if (type === "profile") {
+      const target = await env.DB.prepare(
+        "SELECT id FROM users WHERE (id = ? OR pseudonym_normalized = ?) AND status = 'active'"
+      ).bind(id, id.normalize("NFC").toLowerCase()).first();
+      if (!target) return jsonError("target_not_found", 404, headers);
+      reportedUserId = target.id;
+    }
+    await env.DB.prepare(
+      "INSERT INTO moderation_reports (id, reporter_user_id, reported_user_id, target_type, target_id, reason_code) VALUES (?, ?, ?, ?, ?, ?)"
+    ).bind(crypto.randomUUID(), auth.user.id, reportedUserId, type, id, reason).run();
+    return Response.json({ ok: true, status: "open" }, { status: 201, headers });
+  } catch {
+    return jsonError("service_unavailable", 503, headers);
+  }
+}
+
+
 async function blocks(request, env, headers, url) {
   const auth = await requireActiveProfile(request, env, headers);
   if (auth.response) return auth.response;
@@ -871,6 +913,7 @@ export default {
       return Response.json({ ok: true, country, source: country ? "edge_estimate" : "unavailable", approximate: true, stored: false, gpsRequested: false }, { headers });
     }
     if(url.pathname==="/v1/blocks" || url.pathname.startsWith("/v1/blocks/")) return blocks(request,env,headers,url);
+    if(url.pathname==="/v1/reports") return report(request,env,headers);
     if(url.pathname==="/v1/profile") return profile(request,env,headers);
     if(url.pathname==="/v1/clubs") return clubs(request,env,headers,url);
     const joinMatch=url.pathname.match(/^\/v1\/clubs\/([0-9a-f-]{36})\/join$/i);
