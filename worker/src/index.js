@@ -849,6 +849,16 @@ export default {
       headers["Access-Control-Max-Age"]="86400";
       return new Response(null,{status:204,headers});
     }
+    if (url.pathname.startsWith("/v1/") && env.API_IP_RATE_LIMITER) {
+      const ip = request.headers.get("CF-Connecting-IP");
+      if (!ip) return jsonError("client_ip_unavailable", 503, headers);
+      try {
+        const { success } = await env.API_IP_RATE_LIMITER.limit({ key: ip });
+        if (!success) return jsonError("rate_limited", 429, { ...headers, "Retry-After": "60" });
+      } catch {
+        return jsonError("rate_limit_unavailable", 503, headers);
+      }
+    }
     if (url.pathname === "/v1/region") {
       if (request.method !== "GET") return jsonError("method_not_allowed", 405, { ...headers, Allow: "GET, OPTIONS" });
       const country = typeof request.cf?.country === "string" && /^[A-Z]{2}$/.test(request.cf.country) && request.cf.country !== "XX"
