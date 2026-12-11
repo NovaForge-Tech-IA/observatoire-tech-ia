@@ -1,0 +1,47 @@
+name: Vérification automatique du code
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: code-review-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pre-commit:
+    name: Analyse des fichiers modifiés
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Installer pre-commit
+        run: python -m pip install --disable-pip-version-check pre-commit==4.5.0
+      - name: Déterminer les fichiers modifiés
+        id: changed
+        shell: bash
+        run: |
+          git fetch origin main --depth=1
+          mapfile -d '' files < <(git diff --name-only -z --diff-filter=ACMRT origin/main...HEAD)
+          if [ "${#files[@]}" -eq 0 ]; then
+            echo "Aucun fichier à analyser."
+            echo "has_files=false" >> "$GITHUB_OUTPUT"
+          else
+            printf '%s\n' "${files[@]}"
+            printf '%s\n' "${files[@]}" > /tmp/changed-files.txt
+            echo "has_files=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Ruff, Prettier et contrôles de fichiers
+        if: steps.changed.outputs.has_files == 'true'
+        run: |
+          mapfile -t files < /tmp/changed-files.txt
+          pre-commit run --show-diff-on-failure --files "${files[@]}"
