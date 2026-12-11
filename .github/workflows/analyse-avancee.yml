@@ -408,7 +408,7 @@ jobs:
             echo "Aucun fichier à analyser."
             echo "has_files=false" >> "$GITHUB_OUTPUT"
           else
-            printf '%s\\n' "${files[@]}" > /tmp/changed-files.txt
+            printf '%s\n' "${files[@]}" > /tmp/changed-files.txt
             echo "has_files=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Ruff, Prettier et contrôles de fichiers
