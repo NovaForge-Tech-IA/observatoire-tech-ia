@@ -950,6 +950,6 @@ test("identity endpoint explicitly confirms authentication for the moderator pag
     assert.equal(response.status, 200);
     const body = await response.json();
     assert.equal(body.authenticated, true);
-    assert.equal(body.subject, "auth0|test-user");
+    assert.equal(body.subject, "auth0|test-user-1");
   });
 });
