@@ -252,9 +252,6 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("ne demande pas le GPS", safety)
         self.assertIn("VPN", safety)
 
-if __name__ == "__main__":
-    unittest.main()
-
     def test_logto_wrapper_checks_the_sdk_authentication_method(self):
         wrapper = (SITE / "logto-auth.js").read_text(encoding="utf-8")
         config = (SITE / "auth-config.js").read_text(encoding="utf-8")
@@ -274,3 +271,5 @@ if __name__ == "__main__":
         self.assertIn('"./privacy-consent.js"', worker)
         self.assertNotIn("google-analytics", consent.lower())
 
+if __name__ == "__main__":
+    unittest.main()
