@@ -254,3 +254,11 @@ class ProgressiveWebAppTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def test_logto_wrapper_checks_the_sdk_authentication_method(self):
+        wrapper = (SITE / "logto-auth.js").read_text(encoding="utf-8")
+        config = (SITE / "auth-config.js").read_text(encoding="utf-8")
+        self.assertIn("return Boolean(await client.isAuthenticated());", wrapper)
+        self.assertIn("apiResource:", config)
+        self.assertIn("https://zyveriq-api.ahmedgeu1277.workers.dev", config)
+
