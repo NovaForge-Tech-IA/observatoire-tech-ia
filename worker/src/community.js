@@ -1,7 +1,11 @@
 const encoder = new TextEncoder();
 let jwksCache = { expires: 0, keys: [] };
 
-const fail = (error, status, headers) => Response.json({ ok: false, error }, { status, headers });
+const fail = (error, status, headers) => {
+  const responseHeaders = { ...headers };
+  if (status === 429) responseHeaders["Retry-After"] = "60";
+  return Response.json({ ok: false, error }, { status, headers: responseHeaders });
+};
 const ok = (data, status, headers) => Response.json({ ok: true, ...data }, { status: status || 200, headers });
 const clean = (value, max, min = 0) => {
   if (typeof value !== "string") return null;
