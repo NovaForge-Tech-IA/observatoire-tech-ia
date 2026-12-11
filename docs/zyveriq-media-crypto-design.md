@@ -65,6 +65,23 @@ Ne pas empiler 16 chiffrements artificiels : cela augmente les risques d'erreur 
 - Les vidéos ne doivent pas être mises en cache par le service worker.
 - Ajouter signalement, blocage, suppression, modération humaine, protection contre le spam et contrôles adaptés aux mineurs avant d'activer les téléversements publics.
 
+
+## Quotas API et anti-abus — branche de travail
+
+Le Worker ajoute deux plafonds Cloudflare par fenêtre de 60 secondes :
+- **Par adresse IP : 300 unités/minute**, partagées entre les routes API. Le contrôle est effectué avant l'accès aux routes et à D1. Les pré-vérifications CORS et la route de santé ne consomment pas ce quota.
+- **Par compte authentifié : 120 unités/minute**, sur les routes qui vérifient le jeton du compte.
+- Les actions sensibles conservent des plafonds plus stricts par opération dans D1 : signalements, participations, création de clubs et blocages. Ces plafonds horaires/quotidiens ne sont pas remplacés par les plafonds minute.
+- En dépassement, l'API renvoie HTTP 429 et `Retry-After: 60`. Si le service de limitation configuré échoue, l'API concernée répond temporairement 503 plutôt que de laisser passer sans protection.
+
+### Limites connues et protections complémentaires
+- Le Rate Limiting binding Cloudflare est **approximatif et compté séparément par centre de données Cloudflare** : il réduit les rafales, mais ne constitue pas un compteur strict mondial. Des requêtes peuvent dépasser le seuil pendant la propagation des compteurs.
+- Le plafond IP peut être partagé par des personnes derrière le même réseau (famille, école, entreprise). Il faut surveiller les faux positifs et ajuster prudemment le seuil.
+- Ce mécanisme intervient après le démarrage du Worker. Il ne remplace pas les protections Cloudflare DDoS/WAF/règles de limitation au bord du réseau, ni les plafonds de dépenses et d'usage du compte.
+- Les limites doivent être calibrées avec des tests de charge et des mesures réelles avant ouverture large. Ne jamais bloquer un compte sur la seule base d'une adresse IP partagée.
+- Les opérations coûteuses (recherche lourde, génération IA, traitement vidéo, upload, messages) devront recevoir des coûts pondérés et des quotas spécifiques avant leur activation.
+- Ces bindings sont configurés dans Wrangler mais ne sont pas actifs en production tant que le Worker n'a pas été déployé avec cette configuration.
+
 ## Ordre de réalisation
 1. Choisir et auditer la bibliothèque E2EE; ne pas créer un chiffrement maison.
 2. Construire et tester le cycle de vie des identités et appareils.
