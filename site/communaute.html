@@ -194,6 +194,11 @@
         Participe aux défis, progresse avec des points attribués après
         validation, rejoins des clubs et consulte le classement.
       </p>
+      <nav aria-label="Raccourcis communauté" style="display:flex;gap:10px;flex-wrap:wrap;margin:16px 0">
+        <a class="button" href="./clubs.html">Explorer les clubs</a>
+        <a class="button secondary" href="./region.html">Préférences internationales</a>
+        <a class="button secondary" href="./securite.html">Sécurité et règles</a>
+      </nav>
       <div id="status" role="status" aria-live="polite">
         Chargement de la communauté…
       </div>
@@ -346,7 +351,7 @@
     </main>
     <script type="module">
       const API = "https://zyveriq-api.ahmedgeu1277.workers.dev";
-      const RESOURCE = "https://zyveriq-api.novaforge-tech-ia.workers.dev";
+      const RESOURCE = "https://zyveriq-api.ahmedgeu1277.workers.dev";
       let client = null;
       const localE2E =
         location.hostname === "127.0.0.1" && location.port === "4173";
