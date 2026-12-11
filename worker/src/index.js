@@ -167,8 +167,6 @@ async function profile(request, env, headers) {
 
 async function clubs(request, env, headers, url) {
   if (request.method === "GET") {
-    const auth = await requireActiveProfile(request, env, headers);
-    if (auth.response) return auth.response;
     const rawLimit = url.searchParams.get("limit");
     const limit = rawLimit === null ? 20 : Number(rawLimit);
     if (!Number.isInteger(limit) || limit < 1 || limit > 50) return jsonError("invalid_limit", 400, headers);
