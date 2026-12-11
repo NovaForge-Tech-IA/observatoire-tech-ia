@@ -70,6 +70,14 @@ async function profile(claims, env) {
 export async function requireUser(request, env) {
   const claims = await verify(request, env);
   if (!claims) return { ok: false, error: "unauthorized", status: 401 };
+  if (env.API_USER_RATE_LIMITER) {
+    try {
+      const { success } = await env.API_USER_RATE_LIMITER.limit({ key: claims.sub });
+      if (!success) return { ok: false, error: "rate_limited", status: 429 };
+    } catch {
+      return { ok: false, error: "rate_limit_unavailable", status: 503 };
+    }
+  }
   try {
     const user = await profile(claims, env);
     return { ok: true, claims, user };
@@ -267,11 +275,9 @@ export async function handleCommunity(request, env, headers, url) {
   const prefixes = ["/v1/me","/v1/submissions","/v1/challenges/","/v1/clubs","/v1/blocks","/v1/reports","/v1/moderation"];
   if (!prefixes.some(prefix => url.pathname === prefix || url.pathname.startsWith(prefix))) return null;
   if (!["GET","POST","PATCH"].includes(request.method)) return fail("method_not_allowed",405,{...headers,Allow:"GET, POST, PATCH, OPTIONS"});
-  const claims = await verify(request,env);
-  if (!claims) return fail("unauthorized",401,headers);
-  let user;
-  try { user = await profile(claims,env); }
-  catch (error) { return fail(error.message === "account_restricted" ? "account_restricted" : "profile_unavailable",error.message === "account_restricted" ? 403 : 503,headers); }
+  const auth = await requireUser(request, env);
+  if (!auth.ok) return fail(auth.error, auth.status, headers);
+  const { claims, user } = auth;
   try {
     if (url.pathname === "/v1/me" && request.method === "GET") return await myProfile(user,env,headers);
     if (url.pathname === "/v1/blocks" || url.pathname.startsWith("/v1/blocks/")) return await blocks(request,url,user,env,headers);
