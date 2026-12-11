@@ -1,3 +1,4 @@
+import { readLimitedJson } from "../src/body.js";
 import test from "node:test";
 import assert from "node:assert/strict";
 import worker from "../src/index.js";
@@ -170,4 +171,47 @@ test("API edge quota permits requests below the threshold", async () => {
   const response = await worker.fetch(request, env);
   assert.equal(response.status, 200);
   assert.equal((await response.json()).ok, true);
+});
+
+
+test("bounded JSON reader rejects declared oversized payloads before reading", async () => {
+  const request = new Request("https://api.example.test/v1/test", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "Content-Length": "5001" },
+    body: "{}"
+  });
+  const result = await readLimitedJson(request, 5000);
+  assert.deepEqual(result, { error: "payload_too_large" });
+});
+
+test("bounded JSON reader stops streaming when the byte limit is exceeded", async () => {
+  const stream = new ReadableStream({
+    start(controller) {
+      controller.enqueue(new TextEncoder().encode('{"message":"'));
+      controller.enqueue(new Uint8Array(64).fill(97));
+      controller.close();
+    }
+  });
+  const request = new Request("https://api.example.test/v1/test", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: stream,
+    duplex: "half"
+  });
+  const result = await readLimitedJson(request, 32);
+  assert.deepEqual(result, { error: "payload_too_large" });
+});
+
+test("bounded JSON reader rejects malformed UTF-8 and malformed JSON", async () => {
+  const invalidUtf8 = new Request("https://api.example.test/v1/test", {
+    method: "POST",
+    body: new Uint8Array([0xc3, 0x28])
+  });
+  assert.deepEqual(await readLimitedJson(invalidUtf8, 32), { error: "invalid_json" });
+
+  const invalidJson = new Request("https://api.example.test/v1/test", {
+    method: "POST",
+    body: "{"
+  });
+  assert.deepEqual(await readLimitedJson(invalidJson, 32), { error: "invalid_json" });
 });
