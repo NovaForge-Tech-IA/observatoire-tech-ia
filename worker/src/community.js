@@ -1,3 +1,4 @@
+import { readLimitedJson } from "./body.js";
 const encoder = new TextEncoder();
 let jwksCache = { expires: 0, keys: [] };
 
@@ -50,9 +51,10 @@ async function verify(request, env) {
 const scope = (claims, wanted) => typeof claims.scope === "string" && claims.scope.split(/\s+/).includes(wanted);
 async function readBody(request, max, headers) {
   if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) return { response: fail("content_type_required", 415, headers) };
-  const raw = await request.text();
-  if (raw.length > max) return { response: fail("payload_too_large", 413, headers) };
-  try { return { data: JSON.parse(raw) }; } catch { return { response: fail("invalid_json", 400, headers) }; }
+  const parsed = await readLimitedJson(request, max);
+  if (parsed.error === "payload_too_large") return { response: fail("payload_too_large", 413, headers) };
+  if (parsed.error) return { response: fail(parsed.error, 400, headers) };
+  return { data: parsed.data };
 }
 async function profile(claims, env) {
   let user = await env.DB.prepare("SELECT id,pseudonym,status,created_at FROM users WHERE auth_subject=?").bind(claims.sub).first();
