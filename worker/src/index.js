@@ -610,6 +610,18 @@ async function report(request, env, headers) {
       ).bind(id, id.normalize("NFC").toLowerCase()).first();
       if (!target) return jsonError("target_not_found", 404, headers);
       reportedUserId = target.id;
+    } else if (type === "club") {
+      const target = await env.DB.prepare(
+        "SELECT owner_user_id FROM clubs WHERE id = ? AND status = 'active'"
+      ).bind(id).first();
+      if (!target) return jsonError("target_not_found", 404, headers);
+      reportedUserId = target.owner_user_id;
+    } else if (type === "submission") {
+      const target = await env.DB.prepare(
+        "SELECT user_id FROM challenge_submissions WHERE id = ?"
+      ).bind(id).first();
+      if (!target) return jsonError("target_not_found", 404, headers);
+      reportedUserId = target.user_id;
     }
     await env.DB.prepare(
       "INSERT INTO moderation_reports (id, reporter_user_id, reported_user_id, target_type, target_id, reason_code) VALUES (?, ?, ?, ?, ?, ?)"
