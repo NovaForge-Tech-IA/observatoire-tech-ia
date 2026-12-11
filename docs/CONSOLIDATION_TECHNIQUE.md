@@ -30,6 +30,15 @@ Elle ne réajoute PAS `submission_text`, `membership_status` ou `api_rate_limits
 - Les préférences régionales enregistrées en localStorage ne sont pas synchronisées entre appareils.
 - Ne pas fusionner tant que les tests positifs authentifiés, les tests de schéma et les parcours navigateur ne sont pas verts.
 
+## Éléments déjà intégrés dans la branche
+- Backend communautaire et authentification JWT RS256.
+- Lecture JSON limitée en octets et tests dédiés.
+- Limites Cloudflare par IP et par sujet JWT, configurées dans Wrangler.
+- Blocage/déblocage des membres, avec filtrage du classement dans les deux sens.
+- Pages Compte, Clubs, Modération, Communauté, Sécurité et Préférences internationales.
+- Service Worker mis à jour en v22 pour précacher ces pages et leurs scripts.
+- Le point d'accès du Worker est harmonisé sur `zyveriq-api.ahmedgeu1277.workers.dev`.
+
 ## Prochaines étapes
 1. Intégrer le code d'authentification et les routes communautaires sans écraser les protections de requêtes et de limites.
 2. Ajouter des tests D1 réalistes pour profils, clubs, adhésions, participations, points, propositions, modération et blocage.
