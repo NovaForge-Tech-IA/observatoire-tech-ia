@@ -79,3 +79,12 @@ test("does not fetch an HTTP JWKS URL", async () => {
   }), c.env, async () => { throw new Error("must not fetch"); });
   assert.equal(result.status, 503);
 });
+
+test("returns 429 when the configured per-account rate limit is exhausted", async () => {
+  const c = await setup();
+  c.env.API_USER_RATE_LIMITER = { async limit() { return { success: false }; } };
+  const result = await verifyBearerToken(new Request("https://api.example.test/v1/me", {
+    headers: { Authorization: "Bearer " + await c.token() }
+  }), c.env, c.fetcher);
+  assert.deepEqual(result, { ok: false, status: 429, error: "rate_limited" });
+});
