@@ -132,6 +132,22 @@ export default {
     const url=new URL(request.url);
     const origin=request.headers.get("Origin")||"";
     const headers=responseHeaders(origin);
+    // Edge quota: protects every API route from bursts before database work.
+    // Cloudflare counters are approximate and scoped per edge location.
+    if (url.pathname.startsWith("/v1/") && env.API_IP_RATE_LIMITER) {
+      const ip = request.headers.get("CF-Connecting-IP");
+      if (ip) {
+        try {
+          const { success } = await env.API_IP_RATE_LIMITER.limit({ key: ip });
+          if (!success) {
+            headers["Retry-After"] = "60";
+            return jsonError("rate_limited", 429, headers);
+          }
+        } catch {
+          return jsonError("rate_limit_unavailable", 503, headers);
+        }
+      }
+    }
     if(request.method==="OPTIONS"){
       if(!ALLOWED_ORIGINS.has(origin)) return new Response(null,{status:403,headers});
       headers["Access-Control-Allow-Methods"]="GET, POST, PATCH, OPTIONS";
