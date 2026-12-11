@@ -6,7 +6,7 @@ Le dépôt utilise **pre-commit** comme contrôle avant commit et dans GitHub Ac
 - Ruff : erreurs et règles de qualité Python, sans modifier automatiquement le code.
 - Ruff format : formatage Python.
 - Prettier : JavaScript, TypeScript, HTML, CSS, JSON, YAML et Markdown.
-- pre-commit-hooks : YAML/JSON valides, conflits Git, clés privées, fins de ligne et espaces.
+- pre-commit-hooks : YAML/JSON valides, conflits Git, clés privées, syntaxe Python, fichiers volumineux et espaces.
 
 CodeQL, Bandit, Gitleaks, pip-audit et les tests existants restent complémentaires.
 
