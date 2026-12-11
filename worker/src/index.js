@@ -1,3 +1,4 @@
+import { readLimitedJson } from "./body.js";
 import { handleCommunity, requireUser } from "./community.js";
 const ALLOWED_ORIGINS = new Set([
   "https://novaforge-tech-ia.github.io",
@@ -89,10 +90,10 @@ async function feedback(request, env, headers) {
   if (request.method !== "POST") return jsonError("method_not_allowed",405,{...headers,Allow:"GET, POST, OPTIONS"});
   const contentType=request.headers.get("Content-Type")||"";
   if (!contentType.toLowerCase().includes("application/json")) return jsonError("content_type_required",415,headers);
-  const raw=await request.text();
-  if (raw.length>5000) return jsonError("payload_too_large",413,headers);
-  let data;
-  try { data=JSON.parse(raw); } catch { return jsonError("invalid_json",400,headers); }
+  const parsed = await readLimitedJson(request, 5000);
+  if (parsed.error === "payload_too_large") return jsonError("payload_too_large",413,headers);
+  if (parsed.error) return jsonError(parsed.error,400,headers);
+  const data = parsed.data;
   if (typeof data.website==="string"&&data.website.trim()) return Response.json({ok:true,accepted:true},{status:202,headers});
   const message=typeof data.message==="string"?data.message.trim():"";
   const pseudonym=typeof data.pseudonym==="string"?data.pseudonym.trim():"";
