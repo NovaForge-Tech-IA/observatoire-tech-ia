@@ -111,22 +111,22 @@ test("preflight accepts only the configured site origin", async () => {
   assert.equal(denied.headers.get("Access-Control-Allow-Origin"), null);
 });
 
-test("challenge catalogue requires an authenticated account", async () => {
+test("public challenge catalogue returns an empty list when no rows are available", async () => {
   const response = await worker.fetch(
     new Request("https://api.example.test/v1/challenges?limit=5"),
-    { DB: {} }
+    { DB: { prepare() { return { bind() { return { async all() { return { results: [] }; } }; } }; } } }
   );
-  assert.equal(response.status, 401);
-  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), { ok: true, count: 0, items: [] });
 });
 
-test("challenge catalogue rejects unauthenticated malformed requests before database access", async () => {
+test("public challenge catalogue rejects invalid limits before database access", async () => {
   const response = await worker.fetch(
     new Request("https://api.example.test/v1/challenges?limit=500"),
     { DB: {} }
   );
-  assert.equal(response.status, 401);
-  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+  assert.equal(response.status, 400);
+  assert.deepEqual(await response.json(), { ok: false, error: "invalid_limit" });
 });
 
 
