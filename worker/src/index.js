@@ -596,7 +596,7 @@ async function report(request, env, headers) {
     "violence", "privacy", "impersonation", "child_safety", "other"
   ]);
   if (!["profile", "club", "submission"].includes(type) ||
-      !/^[a-zA-Z0-9_-]{1,80}$/.test(id) ||
+      !/^[\p{L}\p{N}_-]{1,80}$/u.test(id) ||
       !allowedReasons.has(reason)) {
     return jsonError("invalid_report", 400, headers);
   }
