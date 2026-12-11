@@ -118,7 +118,7 @@ test("preflight accepts only the configured site origin", async () => {
 test("challenge catalogue requires an authenticated account", async () => {
   const response = await worker.fetch(
     new Request("https://api.example.test/v1/challenges?limit=5"),
-    { DB: {} }
+    { DB: {}, API_IP_RATE_LIMITER: { async limit() { return { success: true }; } } }
   );
   assert.equal(response.status, 401);
   assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
@@ -137,12 +137,19 @@ test("challenge catalogue rejects unauthenticated malformed requests before data
 test("region endpoint returns only an approximate country code without storing location", async () => {
   const locatedRequest = new Request("https://api.example.test/v1/region");
   Object.defineProperty(locatedRequest, "cf", { value: { country: "FR" } });
-  const response = await worker.fetch(locatedRequest, {});
+  const limiter = { async limit() { return { success: true }; } };
+  const response = await worker.fetch(locatedRequest, { API_IP_RATE_LIMITER: limiter });
   assert.equal(response.status, 200);
   assert.deepEqual(await response.json(), { ok: true, country: "FR", source: "edge_estimate", approximate: true, stored: false, gpsRequested: false });
-  const unavailable = await worker.fetch(new Request("https://api.example.test/v1/region"), {});
+  const unavailable = await worker.fetch(new Request("https://api.example.test/v1/region"), { API_IP_RATE_LIMITER: limiter });
   assert.equal(unavailable.status, 200);
   assert.equal((await unavailable.json()).country, null);
+});
+
+test("API routes fail closed when the IP rate limiter binding is missing", async () => {
+  const response = await worker.fetch(new Request("https://api.example.test/v1/region"), {});
+  assert.equal(response.status, 503);
+  assert.deepEqual(await response.json(), { ok: false, error: "rate_limit_unavailable" });
 });
 
 test("API edge quota rejects excess requests before route/database work", async () => {
