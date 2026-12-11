@@ -66,6 +66,14 @@ export async function verifyBearerToken(request, env, fetcher = fetch) {
       "RSASSA-PKCS1-v1_5", publicKey, decodeBase64Url(encodedSignature), signedContent
     );
     if (!valid) throw new Error("invalid_signature");
+    if (env.API_USER_RATE_LIMITER) {
+      try {
+        const { success } = await env.API_USER_RATE_LIMITER.limit({ key: claims.sub });
+        if (!success) return { ok: false, status: 429, error: "rate_limited" };
+      } catch {
+        return { ok: false, status: 503, error: "rate_limit_unavailable" };
+      }
+    }
     return { ok: true, subject: claims.sub };
   } catch {
     // Never disclose token, key, claim, or provider details to the caller.
