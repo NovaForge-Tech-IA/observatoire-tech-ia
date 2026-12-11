@@ -98,7 +98,11 @@
   };
   const t = copy[language] || copy.fr;
   const read = () => {
-    try { return JSON.parse(localStorage.getItem(KEY) || "null"); } catch { return null; }
+    try {
+      const value = localStorage.getItem(KEY);
+      if (value) return JSON.parse(value);
+    } catch {}
+    try { return JSON.parse(sessionStorage.getItem(KEY) || "null"); } catch { return null; }
   };
   const save = (analytics) => {
     const value = { essential: true, analytics: Boolean(analytics), updatedAt: new Date().toISOString() };
