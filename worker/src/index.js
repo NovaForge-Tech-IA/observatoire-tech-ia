@@ -132,6 +132,13 @@ export default {
     const url=new URL(request.url);
     const origin=request.headers.get("Origin")||"";
     const headers=responseHeaders(origin);
+    if(request.method==="OPTIONS"){
+      if(!ALLOWED_ORIGINS.has(origin)) return new Response(null,{status:403,headers});
+      headers["Access-Control-Allow-Methods"]="GET, POST, PATCH, OPTIONS";
+      headers["Access-Control-Allow-Headers"]="Authorization, Content-Type";
+      headers["Access-Control-Max-Age"]="86400";
+      return new Response(null,{status:204,headers});
+    }
     // Edge quota: protects every API route from bursts before database work.
     // Cloudflare counters are approximate and scoped per edge location.
     if (url.pathname.startsWith("/v1/") && env.API_IP_RATE_LIMITER) {
@@ -147,13 +154,6 @@ export default {
           return jsonError("rate_limit_unavailable", 503, headers);
         }
       }
-    }
-    if(request.method==="OPTIONS"){
-      if(!ALLOWED_ORIGINS.has(origin)) return new Response(null,{status:403,headers});
-      headers["Access-Control-Allow-Methods"]="GET, POST, PATCH, OPTIONS";
-      headers["Access-Control-Allow-Headers"]="Authorization, Content-Type";
-      headers["Access-Control-Max-Age"]="86400";
-      return new Response(null,{status:204,headers});
     }
     if(url.pathname==="/v1/region"){
       if(request.method!=="GET")return jsonError("method_not_allowed",405,{...headers,Allow:"GET, OPTIONS"});
