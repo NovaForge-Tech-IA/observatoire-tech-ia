@@ -63,7 +63,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("BROUILLON — NE PAS CONSIDÉRER COMME UNE NOTICE FINALE", privacy)
         self.assertIn("ne constitue pas encore un contrat", terms)
         self.assertIn("harcèlement", rules)
-        self.assertIn("ne sont pas encore implémentés", safety)
+        self.assertIn("ne sont pas encore disponibles", safety)
 
     def test_manifest_is_valid_and_scoped_to_site(self):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
