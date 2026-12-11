@@ -145,18 +145,18 @@ export default {
     }
     // Edge quota: protects every API route from bursts before database work.
     // Cloudflare counters are approximate and scoped per edge location.
-    if (url.pathname.startsWith("/v1/") && env.API_IP_RATE_LIMITER) {
+    if (url.pathname.startsWith("/v1/")) {
+      if (!env.API_IP_RATE_LIMITER) return jsonError("rate_limit_unavailable", 503, headers);
       const ip = request.headers.get("CF-Connecting-IP");
-      if (ip) {
-        try {
-          const { success } = await env.API_IP_RATE_LIMITER.limit({ key: ip });
-          if (!success) {
-            headers["Retry-After"] = "60";
-            return jsonError("rate_limited", 429, headers);
-          }
-        } catch {
-          return jsonError("rate_limit_unavailable", 503, headers);
+      if (!ip) return jsonError("client_ip_unavailable", 503, headers);
+      try {
+        const { success } = await env.API_IP_RATE_LIMITER.limit({ key: ip });
+        if (!success) {
+          headers["Retry-After"] = "60";
+          return jsonError("rate_limited", 429, headers);
         }
+      } catch {
+        return jsonError("rate_limit_unavailable", 503, headers);
       }
     }
     if(url.pathname==="/v1/region"){
