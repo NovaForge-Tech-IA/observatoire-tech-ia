@@ -76,13 +76,14 @@ async function profile(claims, env) {
 export async function requireUser(request, env) {
   const claims = await verify(request, env);
   if (!claims) return { ok: false, error: "unauthorized", status: 401 };
-  if (env.API_USER_RATE_LIMITER) {
-    try {
-      const { success } = await env.API_USER_RATE_LIMITER.limit({ key: claims.sub });
-      if (!success) return { ok: false, error: "rate_limited", status: 429 };
-    } catch {
-      return { ok: false, error: "rate_limit_unavailable", status: 503 };
-    }
+  if (!env.API_USER_RATE_LIMITER) {
+    return { ok: false, error: "rate_limit_unavailable", status: 503 };
+  }
+  try {
+    const { success } = await env.API_USER_RATE_LIMITER.limit({ key: claims.sub });
+    if (!success) return { ok: false, error: "rate_limited", status: 429 };
+  } catch {
+    return { ok: false, error: "rate_limit_unavailable", status: 503 };
   }
   try {
     const user = await profile(claims, env);
