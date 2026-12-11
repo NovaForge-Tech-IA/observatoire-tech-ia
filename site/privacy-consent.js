@@ -113,7 +113,7 @@
   };
   const style = document.createElement("style");
   style.textContent = `
-    .zy-privacy-panel{position:fixed;z-index:10000;left:50%;bottom:18px;transform:translateX(-50%);width:min(620px,calc(100% - 24px));padding:18px;border:1px solid #cbd5ca;border-radius:16px;background:#fffefa;color:#24352b;box-shadow:0 16px 50px #101a1730;font:14px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+    .zy-privacy-panel{position:fixed;z-index:10000;left:50%;bottom:76px;transform:translateX(-50%);width:min(620px,calc(100% - 24px));padding:18px;border:1px solid #cbd5ca;border-radius:16px;background:#fffefa;color:#24352b;box-shadow:0 16px 50px #101a1730;font:14px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
     .zy-privacy-panel h2{margin:0 0 7px;font-size:17px;line-height:1.3}
     .zy-privacy-panel p{margin:0 0 12px;color:#59685e;font-size:12px}
     .zy-privacy-panel .zy-privacy-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
@@ -122,8 +122,8 @@
     .zy-privacy-panel label{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:650;margin:10px 0}
     .zy-privacy-panel input{accent-color:#315c43}
     .zy-privacy-panel .zy-privacy-note{font-size:11px;color:#69756b}
-    .zy-privacy-settings{position:fixed;z-index:9998;right:12px;bottom:12px;opacity:.94}
-    @media(prefers-color-scheme:dark){.zy-privacy-panel{background:#1b2430;color:#f1f5f2;border-color:#3a4b40}.zy-privacy-panel p,.zy-privacy-panel .zy-privacy-note{color:#c1ccc4}.zy-privacy-panel button,.zy-privacy-settings{background:#27352e;color:#f1f5f2;border-color:#53675a}.zy-privacy-panel button.primary{background:#4b7959;border-color:#4b7959}}
+    .zy-privacy-settings{position:fixed;z-index:9998;right:12px;bottom:76px;opacity:.94}
+    @media(min-width:760px){.zy-privacy-panel{bottom:18px}.zy-privacy-settings{bottom:12px}}\n    @media(prefers-color-scheme:dark){.zy-privacy-panel{background:#1b2430;color:#f1f5f2;border-color:#3a4b40}.zy-privacy-panel p,.zy-privacy-panel .zy-privacy-note{color:#c1ccc4}.zy-privacy-panel button,.zy-privacy-settings{background:#27352e;color:#f1f5f2;border-color:#53675a}.zy-privacy-panel button.primary{background:#4b7959;border-color:#4b7959}}
     @media(prefers-reduced-motion:no-preference){.zy-privacy-panel{animation:zy-privacy-in .2s ease-out}@keyframes zy-privacy-in{from{opacity:0;translate:0 8px}to{opacity:1;translate:0 0}}}
   `;
   document.head.append(style);
