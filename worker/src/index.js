@@ -513,6 +513,64 @@ async function leaderboard(request, url, env, headers) {
 }
 
 
+async function blocks(request, env, headers, url) {
+  const auth = await requireActiveProfile(request, env, headers);
+  if (auth.response) return auth.response;
+  const user = auth.user;
+
+  if (url.pathname === "/v1/blocks" && request.method === "GET") {
+    try {
+      const rows = await env.DB.prepare(
+        "SELECT u.id, u.pseudonym, b.created_at FROM user_blocks b JOIN users u ON u.id = b.blocked_user_id WHERE b.blocker_user_id = ? ORDER BY b.created_at DESC LIMIT 100"
+      ).bind(user.id).all();
+      return Response.json({ ok: true, items: rows.results || [] }, { headers });
+    } catch {
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
+
+  if (url.pathname === "/v1/blocks" && request.method === "POST") {
+    if (!(request.headers.get("Content-Type") || "").toLowerCase().includes("application/json")) {
+      return jsonError("content_type_required", 415, headers);
+    }
+    const limited = await consumeActionLimit(env, user.id, "member_blocks", 10, 3600);
+    if (!limited) return jsonError("rate_limited", 429, { ...headers, "Retry-After": String(retryAfterSeconds(3600)) });
+    const data = await parseBody(request, 1000, headers);
+    if (data instanceof Response) return data;
+    const pseudonym = typeof data.pseudonym === "string" ? data.pseudonym.normalize("NFC").trim() : "";
+    if (!/^[\p{L}\p{N}_-]{3,24}$/u.test(pseudonym)) return jsonError("invalid_pseudonym", 400, headers);
+    try {
+      const target = await env.DB.prepare(
+        "SELECT id, pseudonym FROM users WHERE pseudonym_normalized = ? AND status = 'active'"
+      ).bind(pseudonym.toLowerCase()).first();
+      if (!target) return jsonError("member_not_found", 404, headers);
+      if (target.id === user.id) return jsonError("cannot_block_self", 400, headers);
+      const result = await env.DB.prepare(
+        "INSERT OR IGNORE INTO user_blocks (blocker_user_id, blocked_user_id) VALUES (?, ?)"
+      ).bind(user.id, target.id).run();
+      const alreadyBlocked = Number(result.meta?.changes || 0) === 0;
+      return Response.json({ ok: true, blocked: true, already_blocked: alreadyBlocked, pseudonym: target.pseudonym }, { status: alreadyBlocked ? 200 : 201, headers });
+    } catch {
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
+
+  const remove = url.pathname.match(/^\/v1\/blocks\/([0-9a-f-]{36})\/remove$/i);
+  if (remove && request.method === "POST") {
+    try {
+      const result = await env.DB.prepare(
+        "DELETE FROM user_blocks WHERE blocker_user_id = ? AND blocked_user_id = ?"
+      ).bind(user.id, remove[1]).run();
+      return Response.json({ ok: true, blocked: false, removed: Number(result.meta?.changes || 0) > 0 }, { headers });
+    } catch {
+      return jsonError("service_unavailable", 503, headers);
+    }
+  }
+
+  return jsonError("method_not_allowed", 405, { ...headers, Allow: "GET, POST, OPTIONS" });
+}
+
+
 async function moderateSubmissions(request, env, headers, url, submissionId = null) {
   const identity = await verifyBearerToken(request, env);
   if (!identity.ok) {
@@ -797,6 +855,7 @@ export default {
         ? request.cf.country : null;
       return Response.json({ ok: true, country, source: country ? "edge_estimate" : "unavailable", approximate: true, stored: false, gpsRequested: false }, { headers });
     }
+    if(url.pathname==="/v1/blocks" || url.pathname.startsWith("/v1/blocks/")) return blocks(request,env,headers,url);
     if(url.pathname==="/v1/profile") return profile(request,env,headers);
     if(url.pathname==="/v1/clubs") return clubs(request,env,headers,url);
     const joinMatch=url.pathname.match(/^\/v1\/clubs\/([0-9a-f-]{36})\/join$/i);
