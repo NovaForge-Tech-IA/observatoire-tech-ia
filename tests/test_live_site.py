@@ -1,3 +1,4 @@
+import re
 import unittest
 
 from scripts.check_live_site import safe_article_audio_path
@@ -40,6 +41,7 @@ class PublicChallengeRegressionTests(unittest.TestCase):
         cls.html = (Path(__file__).resolve().parents[1] / "site" / "index.html").read_text(
             encoding="utf-8"
         )
+        cls.compact = re.sub(r"\s+", "", cls.html)
 
     def test_six_challenges_have_unique_buttons_and_content_ids(self):
         self.assertEqual(self.html.count('data-challenge-index="'), 6)
@@ -49,46 +51,47 @@ class PublicChallengeRegressionTests(unittest.TestCase):
             self.assertIn(f'id="challenge-desc-{index}"', self.html)
 
     def test_challenge_points_total_one_hundred(self):
-        start = self.html.index("const challengePoints=[") + len("const challengePoints=[")
-        end = self.html.index("];", start)
-        points = [int(value.strip()) for value in self.html[start:end].split(",")]
+        start = self.compact.index("constchallengePoints=[") + len("constchallengePoints=[")
+        end = self.compact.index("];", start)
+        points = [int(value.strip()) for value in self.compact[start:end].split(",")]
         self.assertEqual(len(points), 6)
         self.assertEqual(sum(points), 100)
 
     def test_all_seven_languages_define_six_challenge_tasks(self):
-        start = self.html.index("const challengeUi={") + len("const challengeUi={")
-        end = self.html.index("};", start)
-        block = self.html[start:end]
+        start = self.compact.index("constchallengeUi={") + len("constchallengeUi={")
+        end = self.compact.index("};", start)
+        block = self.compact[start:end]
         for language in ("fr", "en", "es", "de", "pt", "ar", "zh"):
             self.assertIn(f"{language}:{{", block)
         self.assertEqual(block.count(",tasks:["), 7)
         self.assertEqual(block.count("extraTasks:["), 7)
 
     def test_progress_is_local_and_reset_clears_all_six(self):
-        self.assertIn('localStorage.setItem("nexora-challenges-v1"', self.html)
-        self.assertIn("challengeState=Array(6).fill(false)", self.html)
-        self.assertIn("ce n'est pas un classement mondial", self.html)
+        self.assertIn('localStorage.setItem("nexora-challenges-v1"', self.compact)
+        self.assertIn("letchallengeState=[false,false,false,false,false,false]", self.compact)
+        self.assertIn("challengeState=Array(6).fill(false)", self.compact)
+        self.assertIn("cen'estpasunclassementmondial", self.compact)
 
     def test_challenge_backup_is_versioned_and_validated(self):
-        self.assertIn('version:1,completed:[...challengeState]', self.html)
-        self.assertIn("data.version!==1", self.html)
-        self.assertIn("data.completed.length!==6", self.html)
-        self.assertIn('typeof value==="boolean"', self.html)
-        self.assertIn('file.size>8192', self.html)
+        self.assertIn('version:1,completed:[...challengeState]', self.compact)
+        self.assertIn("data.version!==1", self.compact)
+        self.assertIn("data.completed.length!==6", self.compact)
+        self.assertIn('typeof value==="boolean"', self.compact)
+        self.assertIn('file.size>8192', self.compact)
 
     def test_challenge_backup_controls_are_translated_in_seven_languages(self):
         self.assertIn('id="challenge-export"', self.html)
         self.assertIn('id="challenge-import-file"', self.html)
-        start = self.html.index("const challengeUi={")
-        end = self.html.index("const challengePoints", start)
-        block = self.html[start:end]
+        start = self.compact.index("constchallengeUi={")
+        end = self.compact.index("constchallengePoints", start)
+        block = self.compact[start:end]
         self.assertEqual(block.count('export:"'), 7)
         self.assertEqual(block.count('import:"'), 7)
 
 
     def test_live_translation_coverage_counts_text_and_audio_for_six_languages(self):
         self.assertIn('id="translation-coverage"', self.html)
-        self.assertIn('const translationLanguages=["en","es","de","pt","ar","zh"]', self.html)
-        self.assertIn('["title","summary","verdict","tip","audio_url"]', self.html)
+        self.assertIn('consttranslationLanguages=["en","es","de","pt","ar","zh"]', self.compact)
+        self.assertIn('["title","summary","verdict","tip","audio_url"]', self.compact)
         self.assertIn('coverageLabel:', self.html)
 

@@ -1,4 +1,5 @@
 import json
+import re
 import unittest
 from pathlib import Path
 
@@ -67,7 +68,8 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("BROUILLON — NE PAS CONSIDÉRER COMME UNE NOTICE FINALE", privacy)
         self.assertIn("ne constitue pas encore un contrat", terms)
         self.assertIn("harcèlement", rules)
-        self.assertIn("ne sont pas encore disponibles", safety)
+        safety_text = " ".join(re.sub(r"<[^>]+>", " ", safety).split())
+        self.assertIn("ne sont pas encore disponibles", safety_text)
 
     def test_manifest_is_valid_and_scoped_to_site(self):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
@@ -102,12 +104,13 @@ class ProgressiveWebAppTests(unittest.TestCase):
         ):
             self.assertIn(label, html)
         self.assertIn("Sur l’écran d’accueil", html)
-        self.assertIn(".install-app[hidden]{display:none!important}", html)
+        compact = re.sub(r"\s+", "", html)
+        self.assertIn(".install-app[hidden]{display:none!important}", compact)
 
     def test_homepage_registers_service_worker_and_manifest(self):
         html = (SITE / "index.html").read_text(encoding="utf-8")
         self.assertIn('rel="manifest" href="./manifest.webmanifest"', html)
-        self.assertIn('navigator.serviceWorker.register("./sw.js"', html)
+        self.assertIn('navigator.serviceWorker.register("./sw.js"', re.sub(r"\s+", "", html))
         self.assertIn('location.protocol === "https:"', html)
         self.assertIn('"127.0.0.1"', html)
 
@@ -251,12 +254,13 @@ class ProgressiveWebAppTests(unittest.TestCase):
         home = (SITE / "index.html").read_text(encoding="utf-8")
         self.assertNotIn("VERSION ALPHA · EN DÉVELOPPEMENT", home)
         self.assertIn("SITE PUBLIC · MÉDIAS EN LIGNE", home)
-        self.assertIn('rel="canonical" href="https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/index.html"', home)
+        self.assertIn('rel="canonical"href="https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/index.html"', re.sub(r"\s+", "", home))
 
     def test_safety_page_explains_human_review_and_region_estimate_limits(self):
         safety = (SITE / "securite.html").read_text(encoding="utf-8")
-        self.assertIn("examine le contexte", safety)
-        self.assertIn("ne s’agit pas d’une détection automatique du contenu", safety)
+        safety_text = " ".join(re.sub(r"<[^>]+>", " ", safety).split())
+        self.assertIn("examine le contexte", safety_text)
+        self.assertIn("ne s’agit pas d’une détection automatique du contenu", safety_text)
         self.assertIn("ne demande pas le GPS", safety)
         self.assertIn("VPN", safety)
 
@@ -269,7 +273,8 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('Connecte-toi pour consulter le classement', page)
         self.assertNotIn('Le classement public reste consultable', page)
         safety = (SITE / "securite.html").read_text(encoding="utf-8")
-        self.assertIn('disponible par pseudonyme dans l’espace communauté', safety)
+        safety_text = " ".join(re.sub(r"<[^>]+>", " ", safety).split())
+        self.assertIn("disponible par pseudonyme dans l’espace communauté", safety_text)
         self.assertIn('ne filtre pas encore les publications', safety)
         self.assertIn('zyveriq-public-v21', worker)
 

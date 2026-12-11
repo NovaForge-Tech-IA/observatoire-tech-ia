@@ -31,7 +31,7 @@ class UnslopDesignTests(unittest.TestCase):
 
     def test_homepage_loads_unslop_styles_after_its_inline_styles(self):
         html = (SITE / "index.html").read_text(encoding="utf-8")
-        self.assertIn('<link rel="stylesheet" href="./unslop.css">', html)
+        self.assertRegex(html, r'<link\s+rel="stylesheet"\s+href="./unslop\.css"\s*/?>')
         self.assertTrue((SITE / "unslop.css").is_file())
         self.assertLess(html.index("</style>"), html.index("./unslop.css"))
 
