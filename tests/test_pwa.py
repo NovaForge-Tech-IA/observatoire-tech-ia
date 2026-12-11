@@ -32,7 +32,6 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('id="club-form"', community)
         self.assertIn('id="report-form"', community)
 
-
     def test_account_page_shows_only_the_current_auth_state(self):
         account = (SITE / "compte.html").read_text(encoding="utf-8")
         self.assertIn('id="zone-chargement"', account)
@@ -44,7 +43,12 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('target.origin===location.origin', account)
 
     def test_required_legal_and_safety_pages_are_linked_and_precached(self):
-        required = ("confidentialite.html", "conditions.html", "regles-communaute.html", "securite.html")
+        required = (
+            "confidentialite.html",
+            "conditions.html",
+            "regles-communaute.html",
+            "securite.html",
+        )
         home = (SITE / "index.html").read_text(encoding="utf-8")
         account = (SITE / "compte.html").read_text(encoding="utf-8")
         community = (SITE / "communaute.html").read_text(encoding="utf-8")
@@ -87,8 +91,15 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('data-i18n="installApp"', html)
         self.assertIn('beforeinstallprompt', html)
         self.assertIn('appinstalled', html)
-        for label in ("Installer l’application", "Install app", "Instalar la aplicación",
-                      "App installieren", "Instalar aplicação", "تثبيت التطبيق", "安装应用"):
+        for label in (
+            "Installer l’application",
+            "Install app",
+            "Instalar la aplicación",
+            "App installieren",
+            "Instalar aplicação",
+            "تثبيت التطبيق",
+            "安装应用",
+        ):
             self.assertIn(label, html)
         self.assertIn("Sur l’écran d’accueil", html)
         self.assertIn(".install-app[hidden]{display:none!important}", html)
@@ -134,7 +145,17 @@ class ProgressiveWebAppTests(unittest.TestCase):
 
     def test_browser_workshop_offers_all_eight_project_templates(self):
         page = (SITE / "atelier.html").read_text(encoding="utf-8")
-        for template in ("site", "webapp", "jeu-web", "godot-2d", "godot-3d", "unity-3d", "logiciel-python", "video", "audio"):
+        for template in (
+            "site",
+            "webapp",
+            "jeu-web",
+            "godot-2d",
+            "godot-3d",
+            "unity-3d",
+            "logiciel-python",
+            "video",
+            "audio",
+        ):
             self.assertIn(f'["{template}"', page)
 
     def test_browser_workshop_unity_template_contains_project_files(self):
@@ -162,7 +183,6 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("MODE HORS LIGNE", page)
         self.assertIn("pas encore enregistrée", page)
 
-
     def test_account_page_uses_logto_and_is_part_of_the_pwa(self):
         page = (SITE / "compte.html").read_text(encoding="utf-8")
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
@@ -181,8 +201,6 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("./communaute.html", navigation)
         self.assertIn("./communaute.html", worker)
 
-
-
     def test_community_page_connects_real_account_challenges_and_clubs_api(self):
         page = (SITE / "communaute.html").read_text(encoding="utf-8")
         self.assertIn("client.getAccessToken(RESOURCE)", page)
@@ -197,8 +215,12 @@ class ProgressiveWebAppTests(unittest.TestCase):
 
     def test_account_is_required_before_all_application_pages(self):
         protected = (
-            "index.html", "atelier.html", "editeur.html", "espace.html",
-            "methode.html", "communaute.html"
+            "index.html",
+            "atelier.html",
+            "editeur.html",
+            "espace.html",
+            "methode.html",
+            "communaute.html",
         )
         for filename in protected:
             page = (SITE / filename).read_text(encoding="utf-8")
@@ -225,14 +247,11 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("ne garantit pas une conformité mondiale", privacy)
         self.assertIn("n’est pas encore disponible", functioning)
 
-
-
     def test_public_homepage_status_and_canonical_url_are_current(self):
         home = (SITE / "index.html").read_text(encoding="utf-8")
         self.assertNotIn("VERSION ALPHA · EN DÉVELOPPEMENT", home)
         self.assertIn("SITE PUBLIC · MÉDIAS EN LIGNE", home)
         self.assertIn('rel="canonical" href="https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/index.html"', home)
-
 
     def test_safety_page_explains_human_review_and_region_estimate_limits(self):
         safety = (SITE / "securite.html").read_text(encoding="utf-8")
@@ -240,8 +259,6 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("ne s’agit pas d’une détection automatique du contenu", safety)
         self.assertIn("ne demande pas le GPS", safety)
         self.assertIn("VPN", safety)
-
-
 
     def test_member_blocking_is_available_and_privately_managed(self):
         page = (SITE / "communaute.html").read_text(encoding="utf-8")
@@ -256,12 +273,22 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('ne filtre pas encore les publications', safety)
         self.assertIn('zyveriq-public-v21', worker)
 
-
     def test_region_preferences_offer_ten_languages_and_no_gps(self):
         page = (SITE / "region.html").read_text(encoding="utf-8")
         home = (SITE / "index.html").read_text(encoding="utf-8")
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
-        for language in ("fr", "en", "es", "de", "pt", "ar", "zh", "ja", "ko", "hi"):
+        for language in (
+            "fr",
+            "en",
+            "es",
+            "de",
+            "pt",
+            "ar",
+            "zh",
+            "ja",
+            "ko",
+            "hi",
+        ):
             self.assertIn(f'value="{language}"', page)
         self.assertIn("/v1/region", page)
         self.assertNotIn("getCurrentPosition", page)
