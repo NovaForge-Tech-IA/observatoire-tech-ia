@@ -1,0 +1,132 @@
+:root{--club-ink:#24352b;--club-muted:#69756b;--club-line:#dce2d8;--club-card:#fffefa}
+body{margin:0;background:#f3f3ec;color:var(--club-ink)}
+.zy-page-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px max(18px,calc((100% - 1120px)/2));background:rgba(255,254,250,.94);border-bottom:1px solid var(--club-line)}
+.zy-page-header .brand-lockup{display:flex;align-items:center;gap:10px;text-decoration:none}.zy-page-header .brand-mark{width:34px;height:34px;object-fit:contain}
+.zy-page-header .brand-word{font:700 14px/1 system-ui,sans-serif;letter-spacing:.13em;color:#294735}.zy-back-link{font-size:12px;font-weight:700;color:#476a50;text-decoration:none}
+.zy-page{width:min(1120px,calc(100% - 32px));margin:42px auto 110px}.zy-eyebrow{margin:0 0 9px;color:#57765c;font-size:10px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+.zy-page h1{margin:0;font:500 clamp(36px,6vw,58px)/1.04 Georgia,serif;letter-spacing:-.04em;color:#24352b}
+.zy-lead{max-width:720px;color:var(--club-muted);font-size:15px;line-height:1.8;margin:16px 0 24px}
+.zy-status{display:flex;align-items:center;gap:13px;padding:15px 17px;border:1px solid #e6ddc6;border-radius:12px;background:#f7f2e7;margin:24px 0 38px}
+.zy-status-dot{width:9px;height:9px;border-radius:50%;background:#b18a4a;flex:none}.zy-status strong,.zy-status span{display:block}
+.zy-status strong{font-size:13px;color:#66522d}.zy-status div span{margin-top:4px;color:#786b4f;font-size:12px;line-height:1.5}
+.zy-section-heading{display:flex;align-items:end;justify-content:space-between;margin-bottom:16px}.zy-section-heading h2,.zy-leaderboard h2{margin:0;font:500 clamp(24px,4vw,32px)/1.1 Georgia,serif;color:#24352b}
+.zy-division-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.zy-division-card{position:relative;min-width:0;padding:18px 15px 16px;border:1px solid var(--club-line);border-radius:13px;background:var(--club-card);box-shadow:0 5px 18px #24312808}
+.zy-rank-index{position:absolute;top:13px;right:14px;color:#a1a99e;font-size:10px;font-weight:800;letter-spacing:.1em}
+.zy-rank-symbol{display:grid;place-items:center;width:42px;height:42px;margin:2px 0 17px;border:1px solid currentColor;border-radius:13px;font:500 22px Georgia,serif}
+.zy-division-card h3{margin:0 0 8px;font:500 21px Georgia,serif;color:#29392e}.zy-division-card p{min-height:68px;margin:0;color:var(--club-muted);font-size:12px;line-height:1.65}
+.zy-rank-state{display:inline-flex;margin-top:13px;padding:6px 8px;border-radius:30px;background:#f0f2ed;color:#647166;font-size:10px;font-weight:750}
+[data-rank="bronze"] .zy-rank-symbol{color:#9a6946;background:#f8eee6}[data-rank="argent"] .zy-rank-symbol{color:#78838c;background:#f0f2f4}
+[data-rank="or"] .zy-rank-symbol{color:#a17b36;background:#faf4e5}[data-rank="diamant"] .zy-rank-symbol{color:#54818a;background:#eaf3f4}
+[data-rank="maitre"] .zy-rank-symbol{color:#77649a;background:#f0edf7}
+.zy-leaderboard{display:grid;grid-template-columns:1fr minmax(260px,.8fr);gap:22px;align-items:center;margin-top:34px;padding:23px;border:1px solid var(--club-line);border-radius:15px;background:#fffefa}
+.zy-muted{max-width:520px;color:var(--club-muted);font-size:13px;line-height:1.7}.zy-empty-state{display:grid;justify-items:center;text-align:center;padding:22px;border:1px dashed #d9dfd6;border-radius:12px;background:#fafbf8}
+.zy-empty-state>span{font-size:26px;color:#9aa69a}.zy-empty-state strong{margin:8px 0 4px;font-size:13px}.zy-empty-state p{margin:0;color:var(--club-muted);font-size:11px;line-height:1.6}
+.zy-page-footnote{margin:22px 0 0;color:#7a8379;font-size:11px;line-height:1.65}
+@media(max-width:900px){.zy-division-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.zy-page{margin-top:28px}.zy-division-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.zy-division-card p{min-height:0}.zy-leaderboard{grid-template-columns:1fr;padding:17px}.zy-page-header{padding:12px 16px}}
+@media(max-width:380px){.zy-division-grid{grid-template-columns:1fr}.zy-division-card{display:grid;grid-template-columns:46px 1fr;column-gap:12px;align-items:center}.zy-rank-symbol{grid-row:span 2;margin:0}.zy-division-card h3{align-self:end}.zy-division-card p{grid-column:2;min-height:0}.zy-rank-state{grid-column:2;justify-self:start}}
+@media(prefers-reduced-motion:reduce){.zy-page *{scroll-behavior:auto!important;transition:none!important}}
+
+.zy-club-list{margin-top:38px}
+.zy-account-link{display:inline-flex;padding:9px 13px;border:1px solid var(--club-line);border-radius:9px;background:var(--club-card);color:#476a50;text-decoration:none;font-size:12px;font-weight:750}
+.zy-club-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.zy-club-card{min-width:0;padding:17px;border:1px solid var(--club-line);border-radius:13px;background:var(--club-card)}
+.zy-club-card h3{margin:0 0 7px;font:500 21px Georgia,serif}
+.zy-club-card p{margin:0;color:var(--club-muted);font-size:12px;line-height:1.65;overflow-wrap:anywhere}
+.zy-club-meta{display:flex;justify-content:space-between;gap:8px;margin-top:13px;color:var(--club-muted);font-size:11px}
+.zy-club-join{display:inline-flex;margin-top:13px;padding:8px 11px;border:1px solid var(--club-line);border-radius:8px;background:#f0f3ed;color:#3d6547;text-decoration:none;font-size:11px;font-weight:800}
+.zy-api-error{color:#8b493c!important}
+.zy-leaderboard-list{display:grid;gap:8px;list-style:none;padding:0;margin:0}
+.zy-leaderboard-row{display:grid;grid-template-columns:42px 1fr auto;align-items:center;gap:10px;padding:10px;border:1px solid var(--club-line);border-radius:9px;background:#fafbf8;font-size:12px}
+.zy-leaderboard-rank{color:#68806a;font-weight:850}
+.zy-leaderboard-points{font-weight:800;white-space:nowrap}
+@media(max-width:850px){.zy-division-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.zy-club-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.zy-club-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.zy-division-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.zy-division-grid{width:100%;min-width:0}.zy-division-card{width:100%;min-width:0;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}}
+/* Les animations 3D globales ne doivent pas élargir les cartes sur petits écrans. */
+.zy-page .zy-reveal{transform:none!important;backface-visibility:visible!important}
+@media(max-width:480px){.zy-page{width:calc(100% - 32px);max-width:100%;box-sizing:border-box}.zy-page section,.zy-page .zy-section-heading,.zy-page .zy-division-grid{min-width:0;max-width:100%;box-sizing:border-box}.zy-page .zy-division-card{transform:none!important}}
+
+.zy-club-actions{display:grid;grid-template-columns:1fr minmax(250px,.8fr);gap:20px;align-items:start;margin:34px 0;padding:22px;border:1px solid var(--club-line);border-radius:15px;background:#fffefa}
+.zy-club-actions h2{margin:0;font:500 clamp(24px,4vw,32px)/1.1 Georgia,serif}
+.zy-club-auth{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.zy-club-auth button,.zy-club-form button{min-height:42px;padding:10px 13px;border:1px solid #294b38;border-radius:9px;background:#294b38;color:white;font:700 12px system-ui,sans-serif;cursor:pointer}
+.zy-club-auth button:nth-child(2){background:#fffefa;color:#294b38}
+.zy-club-auth button:disabled,.zy-club-form button:disabled{opacity:.5;cursor:not-allowed}
+.zy-club-auth button[hidden]{display:none}
+#clubs-auth-status{grid-column:1/-1;margin:4px 0;color:var(--club-muted);font-size:12px;line-height:1.6}
+#clubs-auth-status[role=alert]{color:#8b493c}
+.zy-club-form{grid-column:1/-1;display:grid;gap:9px;padding:17px;border:1px solid var(--club-line);border-radius:12px;background:#fafbf8}
+.zy-club-form[hidden]{display:none}
+.zy-club-form h3{margin:0 0 4px;font:500 20px Georgia,serif}
+.zy-club-form label{font-size:12px;font-weight:750;color:#415646}
+.zy-club-form input,.zy-club-form textarea{box-sizing:border-box;width:100%;min-height:42px;padding:10px 11px;border:1px solid #cbd5ca;border-radius:8px;background:white;color:#24352b;font:13px system-ui,sans-serif}
+.zy-club-form textarea{resize:vertical}
+.zy-club-form p{margin:0;color:var(--club-muted);font-size:12px;line-height:1.5}
+.zy-club-join:disabled{opacity:.65;cursor:default}
+.zy-club-join:is(button){cursor:pointer}
+@media(max-width:700px){.zy-club-actions{grid-template-columns:1fr;padding:17px}.zy-club-auth{grid-template-columns:1fr 1fr}}
+@media(max-width:420px){.zy-club-auth{grid-template-columns:1fr}}
+
+
+/* Progression personnelle : chiffres calculés par l'API, visibles uniquement après connexion. */
+.zy-member-progress{margin:28px 0;padding:22px;border:1px solid var(--club-line);border-radius:15px;background:#fffefa}
+.zy-member-progress[hidden]{display:none}
+.zy-member-progress>.zy-section-heading{margin-bottom:8px}
+.zy-progress-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}
+.zy-progress-stats article{min-width:0;padding:14px;border:1px solid var(--club-line);border-radius:10px;background:#fafbf8}
+.zy-progress-stats span{display:block;color:var(--club-muted);font-size:11px}
+.zy-progress-stats strong{display:block;margin-top:7px;color:var(--club-ink);font-size:24px;letter-spacing:-.04em}
+.zy-progress-level{padding:16px;border:1px solid var(--club-line);border-radius:11px;background:#fafbf8}
+.zy-progress-level-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.zy-progress-level-heading h3{margin:5px 0 0;font:500 22px Georgia,serif;color:var(--club-ink)}
+.zy-progress-caption{color:var(--club-muted);font-size:9px;font-weight:850;letter-spacing:.14em}
+.zy-progress-level-heading>strong{font-size:14px;color:#476a50}
+.zy-progress-level progress{display:block;width:100%;height:12px;margin:14px 0 9px;overflow:hidden;border:0;border-radius:20px;background:#e8ece5;accent-color:#537a5b}
+.zy-progress-level progress::-webkit-progress-bar{border-radius:20px;background:#e8ece5}
+.zy-progress-level progress::-webkit-progress-value{border-radius:20px;background:#537a5b}
+.zy-progress-level progress::-moz-progress-bar{border-radius:20px;background:#537a5b}
+.zy-progress-level>p{margin:0;font-size:12px;line-height:1.6}
+.zy-division-card.is-current{border-color:#64866a;box-shadow:0 0 0 2px #64866a22,0 6px 18px #2431280b}
+.zy-division-card.is-current .zy-rank-state{background:#e8f1e7;color:#365b3d}
+@media(max-width:700px){.zy-progress-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.zy-member-progress{padding:16px}}
+@media(prefers-color-scheme:dark){
+ .zy-member-progress,.zy-progress-stats article,.zy-progress-level{background:#252d3b;border-color:#424d60}
+ .zy-progress-stats strong,.zy-progress-level-heading h3{color:#f2f5fc}
+ .zy-progress-level progress,.zy-progress-level progress::-webkit-progress-bar{background:#414b5b}
+ .zy-progress-level progress::-webkit-progress-value,.zy-progress-level progress::-moz-progress-bar{background:#8da98d}
+ .zy-division-card.is-current{border-color:#8da98d}
+ .zy-division-card.is-current .zy-rank-state{background:#344a3b;color:#d4ead4}
+}
+
+/* Badges personnels calculés à partir des validations et points confirmés par l’API. */
+.zy-badges-panel{margin-top:18px}
+.zy-badges-panel h3{margin:0 0 5px;font:500 21px Georgia,serif;color:var(--club-ink)}
+.zy-badges-panel>p{margin:0 0 12px;font-size:12px;line-height:1.6}
+.zy-badge-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}
+.zy-badge-card{display:flex;min-width:0;min-height:145px;flex-direction:column;align-items:flex-start;gap:7px;padding:12px;border:1px solid var(--club-line);border-radius:11px;background:#fafbf8}
+.zy-badge-symbol{display:grid;width:30px;height:30px;place-items:center;border-radius:50%;background:#e5eee4;color:#365b3d;font-size:17px;font-weight:900}
+.zy-badge-card strong{font-size:12px;color:var(--club-ink)}
+.zy-badge-card p{flex:1;margin:0;color:var(--club-muted);font-size:10px;line-height:1.5}
+.zy-badge-state{font-size:9px;font-weight:850;letter-spacing:.04em;text-transform:uppercase}
+.zy-badge-card.is-unlocked{border-color:#9bb99a;background:#f2f7ef}
+.zy-badge-card.is-unlocked .zy-badge-state{color:#365b3d}
+.zy-badge-card.is-locked{opacity:.68}
+.zy-badge-card.is-locked .zy-badge-symbol{background:#e9e9e5;color:#777d74}
+@media(max-width:850px){.zy-badge-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.zy-badge-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-color-scheme:dark){.zy-badge-card{background:#252d3b;border-color:#424d60}.zy-badge-card strong{color:#f2f5fc}.zy-badge-card.is-unlocked{background:#293c32;border-color:#658c6c}.zy-badge-card.is-unlocked .zy-badge-state{color:#c4e3c7}.zy-badge-symbol{background:#344a3b;color:#d4ead4}.zy-badge-card.is-locked .zy-badge-symbol{background:#414957;color:#bac2ce}}
+
+/* Objectifs collectifs : paliers symboliques calculés sur les points validés des membres. */
+.zy-club-goal{display:grid;gap:7px;margin:12px 0;padding:12px;border:1px solid var(--club-line);border-radius:12px;background:#f7f8f3}
+.zy-club-goal-title{font-size:12px;color:var(--club-ink)}
+.zy-club-goal-score{font-size:11px;font-weight:800;color:var(--club-ink)}
+.zy-club-goal-bar{width:100%;height:8px;accent-color:#62866a}
+.zy-club-goal-note{margin:0;color:var(--club-muted);font-size:10px;line-height:1.5}
+.zy-club-goal-rewards{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.zy-club-goal-rewards li{padding:5px 7px;border-radius:20px;background:#e9eae5;color:#777d74;font-size:9px;font-weight:750}
+.zy-club-goal-rewards li.is-achieved{background:#e2eee1;color:#365b3d}
+@media(prefers-color-scheme:dark){.zy-club-goal{background:#252d3b;border-color:#424d60}.zy-club-goal-title,.zy-club-goal-score{color:#f2f5fc}.zy-club-goal-rewards li{background:#414957;color:#bac2ce}.zy-club-goal-rewards li.is-achieved{background:#344a3b;color:#d4ead4}}
