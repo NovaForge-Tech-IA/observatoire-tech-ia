@@ -34,6 +34,9 @@ test("health responds with connected database and safe headers", async () => {
   assert.equal(response.headers.get("Access-Control-Allow-Origin"), ORIGIN);
   assert.equal(response.headers.get("Cache-Control"), "no-store");
   assert.equal(response.headers.get("X-Content-Type-Options"), "nosniff");
+  assert.equal(response.headers.get("X-Frame-Options"), "DENY");
+  assert.equal(response.headers.get("Strict-Transport-Security"), "max-age=31536000");
+  assert.equal(response.headers.get("Permissions-Policy"), "camera=(), microphone=(), geolocation=()");
   assert.equal(response.headers.get("Referrer-Policy"), "no-referrer");
   assert.deepEqual(await response.json(), {
     ok: true,
