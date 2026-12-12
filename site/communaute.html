@@ -1,146 +1,846 @@
 <!doctype html>
 <html lang="fr">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f3ee"><meta name="description" content="Communauté Zyveriq : défis, clubs, classement et sécurité.">
-<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="stylesheet" href="./zyveriq.css">
-<title>Communauté — Zyveriq</title>
-<style>
-:root{color-scheme:light;--bg:#f5f3ee;--panel:#fffefa;--line:#deded4;--text:#202b25;--muted:#66736a;--accent:#58765d}
-body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:1050px;margin:auto;padding:30px 18px 120px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-h1{font-size:clamp(30px,5vw,46px);letter-spacing:-.04em;margin:12px 0}.lead{color:var(--muted);line-height:1.65;max-width:70ch}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px;margin-top:22px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 10px 32px #1f2d2309}
-h2{font-size:19px;margin:0 0 14px}.muted{color:var(--muted);font-size:13px;line-height:1.6}
-label{display:block;font-size:13px;font-weight:650;margin:12px 0 5px}
-input,textarea,select{box-sizing:border-box;width:100%;border:1px solid var(--line);border-radius:10px;padding:11px;background:white;color:var(--text);font:inherit}
-textarea{min-height:90px;resize:vertical}
-button,.button{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--accent);border-radius:10px;padding:10px 14px;background:var(--accent);color:white;font-weight:700;font-size:13px;cursor:pointer;text-decoration:none;margin-top:10px}
-button:disabled{opacity:.55;cursor:wait}.secondary{background:white;color:var(--text);border-color:var(--line)}
-.item{padding:13px 0;border-top:1px solid var(--line)}.item:first-child{border-top:0}.item strong{display:block}.item p{margin:5px 0;color:var(--muted);font-size:13px;line-height:1.55}
-.pill{display:inline-block;background:#edf2eb;border-radius:20px;padding:3px 8px;font-size:11px;color:#425b46}
-#status{padding:12px;border-radius:10px;background:#edf2eb;color:#405844;font-size:13px;margin:18px 0}
-#auth-needed{display:none}.hidden{display:none!important}.rank{font-weight:800;min-width:30px;display:inline-block}
-@media(min-width:850px){main{padding-top:46px}}
-</style>
- <script type="module" src="./auth-guard.js"></script>
-</head>
-<body>
-<main>
-<header class="top"><a href="./index.html" style="font-weight:850;letter-spacing:.05em;color:inherit;text-decoration:none">ZYVERIQ</a><a class="button secondary" href="./compte.html">Mon compte</a></header>
-<p class="pill">ESPACE COMMUNAUTAIRE</p><h1>La communauté Zyveriq</h1>
-<p class="lead">Participe aux défis, progresse avec des points attribués après validation, rejoins des clubs et consulte le classement.</p>
-<div id="status" role="status" aria-live="polite">Chargement de la communauté…</div>
-<section id="auth-needed" class="card"><h2>Connecte-toi pour participer</h2><p class="muted">Le classement public reste consultable. Pour créer un profil, participer aux défis ou rejoindre un club, connecte-toi d'abord.</p><a class="button" href="./compte.html">Se connecter</a></section>
-<div class="grid">
-<section class="card" id="profile-card"><h2>Mon profil</h2><div id="profile-data" class="muted">Connexion requise.</div>
-<form id="profile-form" class="hidden"><label for="pseudonym">Pseudonyme public</label><input id="pseudonym" minlength="3" maxlength="24" required pattern="[\p{L}\p{N} _.-]+" autocomplete="nickname"><button type="submit">Enregistrer le pseudonyme</button></form></section>
-<section class="card"><h2>Classement</h2><p class="muted">Points gagnés sur les défis validés.</p><div id="leaderboard" class="muted">Chargement…</div></section>
-<section class="card"><h2>Défis ouverts</h2><div id="challenges" class="muted">Chargement…</div></section>
-<section class="card" id="submissions-card"><h2>Mes participations</h2><div id="submissions" class="muted">Connexion requise.</div></section>
-<section class="card"><h2>Clubs publics</h2><div id="clubs" class="muted">Chargement…</div>
-<form id="club-form" class="hidden"><h3>Créer un club</h3><label for="club-name">Nom</label><input id="club-name" maxlength="40" minlength="3" required><label for="club-theme">Thème</label><input id="club-theme" maxlength="40" required><label for="club-description">Description</label><textarea id="club-description" maxlength="240"></textarea><label for="club-policy">Adhésion</label><select id="club-policy"><option value="open">Ouverte</option><option value="approval">Sur approbation</option></select><button type="submit">Créer le club</button></form></section>
-<section class="card" id="report-card"><h2>Signaler un problème</h2><p class="muted">Les signalements sont transmis à l'équipe de modération.</p><form id="report-form" class="hidden"><label for="report-type">Type</label><select id="report-type"><option value="profile">Profil</option><option value="club">Club</option><option value="submission">Participation</option></select><label for="report-id">Identifiant de l'élément</label><input id="report-id" maxlength="80" required><label for="report-reason">Motif (code court)</label><select id="report-reason"><option value="spam">Spam</option><option value="harassment">Harcèlement</option><option value="inappropriate">Contenu inapproprié</option><option value="cheating">Triche</option><option value="threats">Menaces</option><option value="violence">Violence</option><option value="privacy">Atteinte à la vie privée</option><option value="impersonation">Usurpation d’identité</option><option value="child_safety">Sécurité d’un mineur</option><option value="other">Autre</option></select><button type="submit">Envoyer le signalement</button></form><p id="report-hint" class="muted">Connecte-toi pour signaler un contenu.</p></section>
-<section class="card hidden" id="moderation-card"><h2>Modération</h2><p class="muted">Réservé aux comptes auxquels les permissions de modération ont été attribuées.</p><div id="reports-list"></div></section>
-</div>
-<footer class="legal-footer"><nav class="zy-legal-links" aria-label="Informations et sécurité"><a href="./confidentialite.html">Confidentialité</a><a href="./conditions.html">Conditions d’utilisation</a><a href="./regles-communaute.html">Règles de la communauté</a><a href="./securite.html">Sécurité</a></nav></footer><style>.legal-footer{margin:28px 0 90px;padding:18px;border-top:1px solid var(--line)}.legal-footer .zy-legal-links{display:flex;flex-wrap:wrap;gap:12px 18px;font-size:12px}.legal-footer a{color:var(--text)}</style></main>
-<script type="module">
-const API="https://zyveriq-api.ahmedgeu1277.workers.dev";
-const RESOURCE="https://zyveriq-api.novaforge-tech-ia.workers.dev";
-let client=null;
-const localE2E=location.hostname==="127.0.0.1"&&location.port==="4173";
-const $=id=>document.getElementById(id);
-const status=(text)=>$("status").textContent=text;
-let token=null;
-async function api(path,options={}) {
- if(!token) throw new Error("Connexion requise.");
- const response=await fetch(API+path,{...options,headers:{"Content-Type":"application/json","Authorization":"Bearer "+token,...(options.headers||{})}});
- const data=await response.json().catch(()=>({}));
- if(!response.ok) throw new Error(data.error||"Erreur API ("+response.status+")");
- return data;
-}
-function item(container,title,description,extra) {
- const node=document.createElement("div");node.className="item";
- const strong=document.createElement("strong");strong.textContent=title;node.append(strong);
- if(description){const p=document.createElement("p");p.textContent=description;node.append(p);}
- if(extra)node.append(extra);container.append(node);return node;
-}
-async function loadLeaderboard(){
- try{const response=await fetch(API+"/v1/leaderboard?limit=20",{headers:{Authorization:"Bearer "+token}});const data=await response.json();if(!response.ok)throw Error();
- const box=$("leaderboard");box.replaceChildren();
- if(!data.items?.length){box.textContent="Le classement apparaîtra après les premiers défis validés.";return;}
- data.items.forEach((row,index)=>{const line=document.createElement("div");line.className="item";const name=document.createElement("strong");name.textContent=(index+1)+". "+row.pseudonym;const points=document.createElement("p");points.textContent=row.points+" points";line.append(name,points);box.append(line);});
- }catch{$("leaderboard").textContent="Classement temporairement indisponible.";}
-}
-async function loadChallenges(){
- const response=await fetch(API+"/v1/challenges?limit=30",{headers:{Authorization:"Bearer "+token}});const data=await response.json();if(!response.ok)throw Error("Défis indisponibles.");
- const box=$("challenges");box.replaceChildren();
- if(!data.items?.length){box.textContent="Aucun défi ouvert pour le moment.";return;}
- for(const challenge of data.items){
-  const node=item(box,challenge.title,challenge.description+" · "+challenge.points+" points · "+challenge.difficulty);
-  if(token){const form=document.createElement("form");const label=document.createElement("label");label.textContent="Ta participation";const area=document.createElement("textarea");area.required=true;area.minLength=10;area.maxLength=3000;area.placeholder="Décris ton travail (10 à 3000 caractères)…";const button=document.createElement("button");button.textContent="Envoyer pour validation";form.append(label,area,button);form.addEventListener("submit",async e=>{e.preventDefault();button.disabled=true;try{await api("/v1/challenges/"+encodeURIComponent(challenge.id)+"/submissions",{method:"POST",body:JSON.stringify({content:area.value})});area.value="";status("Participation envoyée. Les points seront attribués après validation.");await loadSubmissions();}catch(err){status(err.message);}finally{button.disabled=false;}});node.append(form);}
- }
-}
-async function loadClubs(){
- const response=await fetch(API+"/v1/clubs",{headers:{Authorization:"Bearer "+token}});const data=await response.json();if(!response.ok)throw Error("Clubs indisponibles.");
- const box=$("clubs");box.replaceChildren();
- if(!data.items?.length){box.textContent="Aucun club public pour le moment.";}
- for(const club of data.items){
-  const button=document.createElement("button");button.textContent=club.join_policy==="approval"?"Demander à rejoindre":"Rejoindre";button.className="secondary";button.disabled=!token;
-  button.addEventListener("click",async()=>{button.disabled=true;try{const result=await api("/v1/clubs/"+club.id+"/join",{method:"POST",body:"{}"});status(result.membership_status==="pending"?"Demande envoyée au responsable du club.":"Tu as rejoint le club.");}catch(e){status(e.message);}finally{button.disabled=false;}});
-  const node=item(box,club.name,club.description+" · "+club.member_count+"/"+club.member_limit+" membres",button);
-  if(token){try{const pending=await api("/v1/clubs/"+club.id+"/members/pending");for(const member of pending.items){const approve=document.createElement("button");approve.className="secondary";approve.textContent="Accepter "+member.pseudonym;approve.addEventListener("click",async()=>{approve.disabled=true;try{await api("/v1/clubs/"+club.id+"/members/"+member.id+"/approve",{method:"POST",body:"{}"});status("Demande acceptée.");await loadClubs();}catch(e){status(e.message);}finally{approve.disabled=false;}});node.append(approve);}}catch(error){if(error.message!=="forbidden")console.warn("Pending club members unavailable");}}
- }
-}
-async function loadSubmissions(){
- const data=await api("/v1/submissions/me");const box=$("submissions");box.replaceChildren();
- if(!data.items.length){box.textContent="Tu n'as pas encore envoyé de participation.";return;}
- data.items.forEach(s=>item(box,s.title,s.status+" · "+s.awarded_points+" points"));
-}
-async function loadModeration(){
- const box=$("reports-list");box.replaceChildren();let permitted=false;
- try{
-  const data=await api("/v1/moderation/reports");permitted=true;
-  const heading=document.createElement("h3");heading.textContent="Signalements";box.append(heading);
-  if(!data.items.length){const empty=document.createElement("p");empty.className="muted";empty.textContent="Aucun signalement en attente.";box.append(empty);}
-  data.items.forEach(report=>{
-   const select=document.createElement("select");
-   ["reviewing","resolved","dismissed"].forEach(value=>{const option=document.createElement("option");option.value=value;option.textContent=value;select.append(option);});
-   const button=document.createElement("button");button.textContent="Mettre à jour";
-   button.addEventListener("click",async()=>{try{await api("/v1/moderation/reports/"+report.id,{method:"PATCH",body:JSON.stringify({status:select.value})});status("Signalement mis à jour.");await loadModeration();}catch(e){status(e.message);}});
-   const node=item(box,report.target_type+" · "+report.target_id,report.reason_code+" · "+report.status+" · priorité "+(report.review_priority||"standard")+(report.reported_pseudonym?" · membre : "+report.reported_pseudonym:""),select);node.append(button);
-  });
- }catch(error){if(error.message!=="forbidden")status("Signalements : "+error.message);}
- try{
-  const data=await api("/v1/moderation/submissions");permitted=true;
-  const heading=document.createElement("h3");heading.textContent="Participations à valider";box.append(heading);
-  if(!data.items.length){const empty=document.createElement("p");empty.className="muted";empty.textContent="Aucune participation en attente.";box.append(empty);}
-  data.items.forEach(submission=>{
-   const text=document.createElement("p");text.textContent=submission.submission_text;text.style.whiteSpace="pre-wrap";
-   const node=item(box,submission.title+" · "+submission.pseudonym,"Envoyée le "+submission.submitted_at,text);
-   for(const decision of ["approved","rejected"]){const button=document.createElement("button");button.className=decision==="approved"?"":"secondary";button.textContent=decision==="approved"?"Valider et attribuer les points":"Refuser";button.addEventListener("click",async()=>{button.disabled=true;try{const result=await api("/v1/moderation/submissions/"+submission.id,{method:"PATCH",body:JSON.stringify({decision})});status(result.status==="approved"?"Participation validée : points attribués.":"Participation refusée.");await loadModeration();}catch(e){status(e.message);}finally{button.disabled=false;}});node.append(button);}
-  });
- }catch(error){if(error.message!=="forbidden")status("Participations : "+error.message);}
- $("moderation-card").classList.toggle("hidden",!permitted);
-}
-async function init(){
- if(localE2E){$("auth-needed").style.display="block";status("Mode de test local : authentification de production inchangée.");return;}
- const {default:LogtoClient}=await import("https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm");
- client=new LogtoClient({endpoint:"https://1669gw.logto.app",appId:"qq99i86exo8gmfriu34r3",resources:[RESOURCE]},true);
- const authenticated=await client.isAuthenticated();
- if(!authenticated){$("auth-needed").style.display="block";status("Compte obligatoire : crée un compte ou connecte-toi pour accéder à la communauté.");return;}
- token=await client.getAccessToken(RESOURCE);
- await Promise.all([loadLeaderboard(),loadChallenges(),loadClubs()]);
- const data=await api("/v1/me");$("profile-data").textContent=data.profile.pseudonym+" · "+data.profile.points+" points · "+data.profile.clubs+" clubs";
- $("pseudonym").value=data.profile.pseudonym;$("profile-form").classList.remove("hidden");$("club-form").classList.remove("hidden");$("report-form").classList.remove("hidden");$("report-hint").classList.add("hidden");
- await Promise.all([loadSubmissions(),loadChallenges(),loadClubs(),loadModeration()]);
- status("Connecté : compte, défis, clubs et classement synchronisés avec l'API.");
-}
-$("profile-form").addEventListener("submit",async e=>{e.preventDefault();try{await api("/v1/me",{method:"PATCH",body:JSON.stringify({pseudonym:$("pseudonym").value})});status("Pseudonyme mis à jour.");}catch(err){status(err.message);}});
-$("club-form").addEventListener("submit",async e=>{e.preventDefault();try{await api("/v1/clubs",{method:"POST",body:JSON.stringify({name:$("club-name").value,theme:$("club-theme").value,description:$("club-description").value,join_policy:$("club-policy").value})});$("club-form").reset();status("Club créé.");await loadClubs();}catch(err){status(err.message);}});
-$("report-form").addEventListener("submit",async e=>{e.preventDefault();try{await api("/v1/reports",{method:"POST",body:JSON.stringify({target_type:$("report-type").value,target_id:$("report-id").value,reason_code:$("report-reason").value})});$("report-form").reset();status("Signalement transmis à la modération.");}catch(err){status(err.message);}});
-try{await init();}catch(error){console.error("Community loading failed",error);status("Connexion ou API indisponible : "+error.message);}
-</script>
-<script src="./navigation.js" defer></script>
-</body></html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f5f3ee" />
+    <meta
+      name="description"
+      content="Communauté Zyveriq : défis, clubs, classement et sécurité."
+    />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./zyveriq.css" />
+    <title>Communauté — Zyveriq</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f5f3ee;
+        --panel: #fffefa;
+        --line: #deded4;
+        --text: #202b25;
+        --muted: #66736a;
+        --accent: #58765d;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family:
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          sans-serif;
+      }
+      main {
+        max-width: 1050px;
+        margin: auto;
+        padding: 30px 18px 120px;
+      }
+      .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      h1 {
+        font-size: clamp(30px, 5vw, 46px);
+        letter-spacing: -0.04em;
+        margin: 12px 0;
+      }
+      .lead {
+        color: var(--muted);
+        line-height: 1.65;
+        max-width: 70ch;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+        gap: 16px;
+        margin-top: 22px;
+      }
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 20px;
+        box-shadow: 0 10px 32px #1f2d2309;
+      }
+      h2 {
+        font-size: 19px;
+        margin: 0 0 14px;
+      }
+      .muted {
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.6;
+      }
+      label {
+        display: block;
+        font-size: 13px;
+        font-weight: 650;
+        margin: 12px 0 5px;
+      }
+      input,
+      textarea,
+      select {
+        box-sizing: border-box;
+        width: 100%;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 11px;
+        background: white;
+        color: var(--text);
+        font: inherit;
+      }
+      textarea {
+        min-height: 90px;
+        resize: vertical;
+      }
+      button,
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid var(--accent);
+        border-radius: 10px;
+        padding: 10px 14px;
+        background: var(--accent);
+        color: white;
+        font-weight: 700;
+        font-size: 13px;
+        cursor: pointer;
+        text-decoration: none;
+        margin-top: 10px;
+      }
+      button:disabled {
+        opacity: 0.55;
+        cursor: wait;
+      }
+      .secondary {
+        background: white;
+        color: var(--text);
+        border-color: var(--line);
+      }
+      .item {
+        padding: 13px 0;
+        border-top: 1px solid var(--line);
+      }
+      .item:first-child {
+        border-top: 0;
+      }
+      .item strong {
+        display: block;
+      }
+      .item p {
+        margin: 5px 0;
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.55;
+      }
+      .pill {
+        display: inline-block;
+        background: #edf2eb;
+        border-radius: 20px;
+        padding: 3px 8px;
+        font-size: 11px;
+        color: #425b46;
+      }
+      #status {
+        padding: 12px;
+        border-radius: 10px;
+        background: #edf2eb;
+        color: #405844;
+        font-size: 13px;
+        margin: 18px 0;
+      }
+      #auth-needed {
+        display: none;
+      }
+      .hidden {
+        display: none !important;
+      }
+      .rank {
+        font-weight: 800;
+        min-width: 30px;
+        display: inline-block;
+      }
+      @media (min-width: 850px) {
+        main {
+          padding-top: 46px;
+        }
+      }
+    </style>
+    <script type="module" src="./auth-guard.js"></script>
+  </head>
+  <body>
+    <main>
+      <header class="top">
+        <a
+          href="./index.html"
+          style="
+            font-weight: 850;
+            letter-spacing: 0.05em;
+            color: inherit;
+            text-decoration: none;
+          "
+          >ZYVERIQ</a
+        ><a class="button secondary" href="./compte.html">Mon compte</a>
+      </header>
+      <p class="pill">ESPACE COMMUNAUTAIRE</p>
+      <h1>La communauté Zyveriq</h1>
+      <p class="lead">
+        Participe aux défis, progresse avec des points attribués après
+        validation, rejoins des clubs et consulte le classement.
+      </p>
+      <nav aria-label="Raccourcis communauté" style="display:flex;gap:10px;flex-wrap:wrap;margin:16px 0">
+        <a class="button" href="./clubs.html">Explorer les clubs</a>
+        <a class="button secondary" href="./region.html">Préférences internationales</a>
+        <a class="button secondary" href="./securite.html">Sécurité et règles</a>
+        <a class="button secondary" href="./moderation.html">Espace modération</a>
+      </nav>
+      <div id="status" role="status" aria-live="polite">
+        Chargement de la communauté…
+      </div>
+      <section id="auth-needed" class="card">
+        <h2>Connecte-toi pour participer</h2>
+        <p class="muted">
+          Connecte-toi pour consulter le classement, créer un profil, participer
+          aux défis, rejoindre des clubs et gérer tes blocages.
+        </p>
+        <a class="button" href="./compte.html">Se connecter</a>
+      </section>
+      <div class="grid">
+        <section class="card" id="profile-card">
+          <h2>Mon profil</h2>
+          <div id="profile-data" class="muted">Connexion requise.</div>
+          <form id="profile-form" class="hidden">
+            <label for="pseudonym">Pseudonyme public</label
+            ><input
+              id="pseudonym"
+              minlength="3"
+              maxlength="24"
+              required
+              pattern="[\p{L}\p{N} _.-]+"
+              autocomplete="nickname"
+            /><button type="submit">Enregistrer le pseudonyme</button>
+          </form>
+        </section>
+        <section class="card">
+          <h2>Classement</h2>
+          <p class="muted">Points gagnés sur les défis validés.</p>
+          <div id="leaderboard" class="muted">Chargement…</div>
+        </section>
+        <section class="card">
+          <h2>Défis ouverts</h2>
+          <div id="challenges" class="muted">Chargement…</div>
+        </section>
+        <section class="card" id="submissions-card">
+          <h2>Mes participations</h2>
+          <div id="submissions" class="muted">Connexion requise.</div>
+        </section>
+        <section class="card">
+          <h2>Clubs publics</h2>
+          <div id="clubs" class="muted">Chargement…</div>
+          <form id="club-form" class="hidden">
+            <h3>Créer un club</h3>
+            <label for="club-name">Nom</label
+            ><input
+              id="club-name"
+              maxlength="40"
+              minlength="3"
+              required
+            /><label for="club-theme">Thème</label
+            ><input id="club-theme" maxlength="40" required /><label
+              for="club-description"
+              >Description</label
+            ><textarea id="club-description" maxlength="240"></textarea
+            ><p class="muted">L’adhésion aux clubs créés ici est ouverte.</p><button type="submit">Créer le club</button>
+          </form>
+        </section>
+        <section class="card" id="report-card">
+          <h2>Signaler un problème</h2>
+          <p class="muted">
+            Les signalements sont transmis à l'équipe de modération.
+          </p>
+          <form id="report-form" class="hidden">
+            <label for="report-type">Type</label
+            ><select id="report-type">
+              <option value="profile">Profil</option>
+              <option value="club">Club</option>
+              <option value="submission">Participation</option></select
+            ><label for="report-id">Identifiant de l'élément</label
+            ><input id="report-id" maxlength="80" required /><label
+              for="report-reason"
+              >Motif (code court)</label
+            ><select id="report-reason">
+              <option value="spam">Spam</option>
+              <option value="harassment">Harcèlement</option>
+              <option value="inappropriate">Contenu inapproprié</option>
+              <option value="cheating">Triche</option>
+              <option value="threats">Menaces</option>
+              <option value="violence">Violence</option>
+              <option value="privacy">Atteinte à la vie privée</option>
+              <option value="impersonation">Usurpation d’identité</option>
+              <option value="child_safety">Sécurité d’un mineur</option>
+              <option value="other">Autre</option></select
+            ><button type="submit">Envoyer le signalement</button>
+          </form>
+          <p id="report-hint" class="muted">
+            Connecte-toi pour signaler un contenu.
+          </p>
+        </section>
+        <section class="card" id="block-card">
+          <h2>Personnes bloquées</h2>
+          <p class="muted">
+            Bloque un membre avec son pseudonyme. Le blocage est privé et tu
+            peux le retirer à tout moment. Les personnes bloquées sont masquées
+            de ton classement.
+          </p>
+          <form id="block-form" class="hidden">
+            <label for="block-pseudonym">Pseudonyme du membre</label
+            ><input
+              id="block-pseudonym"
+              maxlength="24"
+              minlength="3"
+              required
+              autocomplete="off"
+            /><button type="submit">Bloquer ce membre</button>
+          </form>
+          <div id="block-list" class="muted">
+            Connecte-toi pour gérer tes blocages.
+          </div>
+        </section>
+        <section class="card hidden" id="moderation-card">
+          <h2>Modération</h2>
+          <p class="muted">
+            Réservé aux comptes auxquels les permissions de modération ont été
+            attribuées.
+          </p>
+          <div id="reports-list"></div>
+        </section>
+      </div>
+      <footer class="legal-footer">
+        <nav class="zy-legal-links" aria-label="Informations et sécurité">
+          <a href="./confidentialite.html">Confidentialité</a
+          ><a href="./conditions.html">Conditions d’utilisation</a
+          ><a href="./regles-communaute.html">Règles de la communauté</a
+          ><a href="./securite.html">Sécurité</a>
+        </nav>
+      </footer>
+      <style>
+        .legal-footer {
+          margin: 28px 0 90px;
+          padding: 18px;
+          border-top: 1px solid var(--line);
+        }
+        .legal-footer .zy-legal-links {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 12px 18px;
+          font-size: 12px;
+        }
+        .legal-footer a {
+          color: var(--text);
+        }
+      </style>
+    </main>
+    <script type="module">
+      const API = "https://zyveriq-api.ahmedgeu1277.workers.dev";
+      const RESOURCE = "https://zyveriq-api.ahmedgeu1277.workers.dev";
+      let client = null;
+      const localE2E =
+        location.hostname === "127.0.0.1" && location.port === "4173";
+      const $ = (id) => document.getElementById(id);
+      const status = (text) => ($("status").textContent = text);
+      let token = null;
+      let profileReady = false;
+      async function api(path, options = {}) {
+        if (!token) throw new Error("Connexion requise.");
+        const response = await fetch(API + path, {
+          ...options,
+          headers: {
+            "Content-Type": "application/json",
+            Authorization: "Bearer " + token,
+            ...(options.headers || {}),
+          },
+        });
+        const data = await response.json().catch(() => ({}));
+        if (!response.ok)
+          throw new Error(data.error || "Erreur API (" + response.status + ")");
+        return data;
+      }
+      function item(container, title, description, extra) {
+        const node = document.createElement("div");
+        node.className = "item";
+        const strong = document.createElement("strong");
+        strong.textContent = title;
+        node.append(strong);
+        if (description) {
+          const p = document.createElement("p");
+          p.textContent = description;
+          node.append(p);
+        }
+        if (extra) node.append(extra);
+        container.append(node);
+        return node;
+      }
+      async function loadLeaderboard() {
+        try {
+          const response = await fetch(API + "/v1/leaderboard?limit=20", {
+            headers: { Authorization: "Bearer " + token },
+          });
+          const data = await response.json();
+          if (!response.ok) throw Error();
+          const box = $("leaderboard");
+          box.replaceChildren();
+          if (!data.items?.length) {
+            box.textContent =
+              "Le classement apparaîtra après les premiers défis validés.";
+            return;
+          }
+          data.items.forEach((row, index) => {
+            const line = document.createElement("div");
+            line.className = "item";
+            const name = document.createElement("strong");
+            name.textContent = index + 1 + ". " + row.pseudonym;
+            const points = document.createElement("p");
+            points.textContent = row.points + " points";
+            line.append(name, points);
+            box.append(line);
+          });
+        } catch {
+          $("leaderboard").textContent =
+            "Classement temporairement indisponible.";
+        }
+      }
+      async function loadChallenges() {
+        const response = await fetch(API + "/v1/challenges?limit=30", {
+          headers: { Authorization: "Bearer " + token },
+        });
+        const data = await response.json();
+        if (!response.ok) throw Error("Défis indisponibles.");
+        const box = $("challenges");
+        box.replaceChildren();
+        if (!data.items?.length) {
+          box.textContent = "Aucun défi ouvert pour le moment.";
+          return;
+        }
+        for (const challenge of data.items) {
+          const node = item(
+            box,
+            challenge.title,
+            challenge.description +
+              " · " +
+              challenge.points +
+              " points · " +
+              challenge.difficulty,
+          );
+          if (profileReady) {
+            const form = document.createElement("form");
+            const label = document.createElement("label");
+            label.textContent = "Ta participation";
+            const area = document.createElement("textarea");
+            area.required = true;
+            area.minLength = 30;
+            area.maxLength = 3000;
+            area.placeholder = "Décris ton travail (10 à 3000 caractères)…";
+            const button = document.createElement("button");
+            button.textContent = "Envoyer pour validation";
+            form.append(label, area, button);
+            form.addEventListener("submit", async (e) => {
+              e.preventDefault();
+              button.disabled = true;
+              try {
+                await api(
+                  "/v1/challenges/" +
+                    encodeURIComponent(challenge.id) +
+                    "/submissions",
+                  {
+                    method: "POST",
+                    body: JSON.stringify({ text: area.value }),
+                  },
+                );
+                area.value = "";
+                status(
+                  "Participation envoyée. Les points seront attribués après validation.",
+                );
+                await loadSubmissions();
+              } catch (err) {
+                status(err.message);
+              } finally {
+                button.disabled = false;
+              }
+            });
+            node.append(form);
+          }
+        }
+      }
+      async function loadClubs() {
+        const response = await fetch(API + "/v1/clubs", {
+          headers: { Authorization: "Bearer " + token },
+        });
+        const data = await response.json();
+        if (!response.ok) throw Error(data.error || "Clubs indisponibles.");
+        const box = $("clubs");
+        box.replaceChildren();
+        if (!data.items?.length) {
+          box.textContent = "Aucun club public pour le moment.";
+          return;
+        }
+        for (const club of data.items) {
+          const button = document.createElement("button");
+          button.textContent = "Rejoindre";
+          button.className = "secondary";
+          button.disabled = !token;
+          button.addEventListener("click", async () => {
+            button.disabled = true;
+            try {
+              await api("/v1/clubs/" + club.id + "/join", {
+                method: "POST",
+                body: "{}",
+              });
+              status("Tu as rejoint le club.");
+              await loadClubs();
+            } catch (error) {
+              status(error.message);
+            } finally {
+              button.disabled = false;
+            }
+          });
+          item(
+            box,
+            club.name,
+            club.description +
+              " · " +
+              club.member_count +
+              "/" +
+              club.member_limit +
+              " membres",
+            button,
+          );
+        }
+      }
+      async function loadBlockedMembers() {
+        const box = $("block-list");
+        box.replaceChildren();
+        const data = await api("/v1/blocks");
+        if (!data.items.length) {
+          box.textContent = "Aucun membre bloqué.";
+          return;
+        }
+        data.items.forEach((member) => {
+          const button = document.createElement("button");
+          button.className = "secondary";
+          button.textContent = "Débloquer";
+          button.addEventListener("click", async () => {
+            button.disabled = true;
+            try {
+              await api(
+                "/v1/blocks/" + encodeURIComponent(member.id) + "/remove",
+                { method: "POST", body: "{}" },
+              );
+              status("Membre débloqué.");
+              await loadBlockedMembers();
+              await loadLeaderboard();
+            } catch (e) {
+              status(e.message);
+            } finally {
+              button.disabled = false;
+            }
+          });
+          item(
+            box,
+            member.pseudonym,
+            "Bloqué le " +
+              new Date(member.created_at).toLocaleDateString("fr-FR"),
+            button,
+          );
+        });
+      }
+      async function loadSubmissions() {
+        const data = await api("/v1/me/submissions");
+        const box = $("submissions");
+        box.replaceChildren();
+        if (!data.items.length) {
+          box.textContent = "Tu n'as pas encore envoyé de participation.";
+          return;
+        }
+        data.items.forEach((s) =>
+          item(box, s.challenge_title, s.status + " · " + s.awarded_points + " points"),
+        );
+      }
+      async function loadModeration() {
+        const box = $("reports-list");
+        box.replaceChildren();
+        let permitted = false;
+        try {
+          const data = await api("/v1/moderation/reports");
+          permitted = true;
+          const heading = document.createElement("h3");
+          heading.textContent = "Signalements";
+          box.append(heading);
+          if (!data.items.length) {
+            const empty = document.createElement("p");
+            empty.className = "muted";
+            empty.textContent = "Aucun signalement en attente.";
+            box.append(empty);
+          }
+          data.items.forEach((report) => {
+            const select = document.createElement("select");
+            ["reviewing", "resolved", "dismissed"].forEach((value) => {
+              const option = document.createElement("option");
+              option.value = value;
+              option.textContent = value;
+              select.append(option);
+            });
+            const button = document.createElement("button");
+            button.textContent = "Mettre à jour";
+            button.addEventListener("click", async () => {
+              try {
+                await api("/v1/moderation/reports/" + report.id, {
+                  method: "PATCH",
+                  body: JSON.stringify({ status: select.value }),
+                });
+                status("Signalement mis à jour.");
+                await loadModeration();
+              } catch (e) {
+                status(e.message);
+              }
+            });
+            const node = item(
+              box,
+              report.target_type + " · " + report.target_id,
+              report.reason_code +
+                " · " +
+                report.status +
+                " · priorité " +
+                (report.review_priority || "standard") +
+                (report.reported_pseudonym
+                  ? " · membre : " + report.reported_pseudonym
+                  : ""),
+              select,
+            );
+            node.append(button);
+          });
+        } catch (error) {
+          if (error.message !== "forbidden" && error.message !== "moderator_required")
+            status("Signalements : " + error.message);
+        }
+        try {
+          const data = await api("/v1/moderation/submissions");
+          permitted = true;
+          const heading = document.createElement("h3");
+          heading.textContent = "Participations à valider";
+          box.append(heading);
+          if (!data.items.length) {
+            const empty = document.createElement("p");
+            empty.className = "muted";
+            empty.textContent = "Aucune participation en attente.";
+            box.append(empty);
+          }
+          data.items.forEach((submission) => {
+            const text = document.createElement("p");
+            text.textContent = submission.submission_text;
+            text.style.whiteSpace = "pre-wrap";
+            const node = item(
+              box,
+              submission.challenge_title + " · " + submission.participant,
+              "Envoyée le " + submission.submitted_at,
+              text,
+            );
+            for (const decision of ["approved", "rejected"]) {
+              const button = document.createElement("button");
+              button.className = decision === "approved" ? "" : "secondary";
+              button.textContent =
+                decision === "approved"
+                  ? "Valider et attribuer les points"
+                  : "Refuser";
+              button.addEventListener("click", async () => {
+                button.disabled = true;
+                try {
+                  const result = await api(
+                    "/v1/moderation/submissions/" + submission.id + "/review",
+                    { method: "POST", body: JSON.stringify({ status: decision }) },
+                  );
+                  status(
+                    result.submission?.status === "approved"
+                      ? "Participation validée : points attribués."
+                      : "Participation refusée.",
+                  );
+                  await loadModeration();
+                } catch (e) {
+                  status(e.message);
+                } finally {
+                  button.disabled = false;
+                }
+              });
+              node.append(button);
+            }
+          });
+        } catch (error) {
+          if (error.message !== "forbidden")
+            status("Participations : " + error.message);
+        }
+        $("moderation-card").classList.toggle("hidden", !permitted);
+      }
+      async function enableMemberWorkspace(profile) {
+        profileReady = true;
+        $("profile-data").textContent = profile.pseudonym;
+        $("pseudonym").value = profile.pseudonym;
+        $("profile-form").classList.remove("hidden");
+        $("club-form").classList.remove("hidden");
+        $("report-form").classList.remove("hidden");
+        $("block-form").classList.remove("hidden");
+        $("report-hint").classList.add("hidden");
+        await Promise.all([
+          loadLeaderboard(),
+          loadChallenges(),
+          loadSubmissions(),
+          loadClubs(),
+          loadModeration(),
+          loadBlockedMembers(),
+        ]);
+      }
+      async function init() {
+        if (localE2E) {
+          $("auth-needed").style.display = "block";
+          status(
+            "Mode de test local : authentification de production inchangée.",
+          );
+          return;
+        }
+        const { default: LogtoClient } = await import(
+          "https://cdn.jsdelivr.net/npm/@logto/browser@3.1.2/+esm"
+        );
+        client = new LogtoClient(
+          {
+            endpoint: "https://1669gw.logto.app",
+            appId: "qq99i86exo8gmfriu34r3",
+            resources: [RESOURCE],
+          },
+          true,
+        );
+        if (!(await client.isAuthenticated())) {
+          $("auth-needed").style.display = "block";
+          status(
+            "Compte obligatoire : crée un compte ou connecte-toi pour accéder à la communauté.",
+          );
+          return;
+        }
+        token = await client.getAccessToken(RESOURCE);
+        await loadChallenges();
+        const identity = await api("/v1/me");
+        if (
+          identity?.ok !== true ||
+          identity.authenticated !== true ||
+          typeof identity.subject !== "string"
+        ) {
+          throw new Error("Identité non confirmée par l’API.");
+        }
+        let profile;
+        try {
+          const profileData = await api("/v1/profile");
+          profile = profileData.profile;
+        } catch (error) {
+          if (error.message !== "profile_not_found") throw error;
+          $("profile-data").textContent =
+            "Identité vérifiée. Choisis un pseudonyme pour créer ton profil.";
+          $("pseudonym").value = "";
+          $("profile-form").classList.remove("hidden");
+          status("Connexion confirmée. Il reste à créer ton profil.");
+          return;
+        }
+        await enableMemberWorkspace(profile);
+        status(
+          "Connecté : compte, défis, clubs et classement synchronisés avec l’API.",
+        );
+      }
+      $("profile-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const button = $("profile-form").querySelector("button");
+        button.disabled = true;
+        try {
+          const result = await api("/v1/profile", {
+            method: "PUT",
+            body: JSON.stringify({ pseudonym: $("pseudonym").value }),
+          });
+          await enableMemberWorkspace(result.profile);
+          status("Pseudonyme enregistré. Ton profil est prêt.");
+        } catch (error) {
+          status(error.message);
+        } finally {
+          button.disabled = false;
+        }
+      });
+      $("club-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        try {
+          await api("/v1/clubs", {
+            method: "POST",
+            body: JSON.stringify({
+              name: $("club-name").value,
+              theme: $("club-theme").value,
+              description: $("club-description").value,
+              member_limit: 20,
+            }),
+          });
+          $("club-form").reset();
+          status("Club créé.");
+          await loadClubs();
+        } catch (err) {
+          status(err.message);
+        }
+      });
+      $("block-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const button = $("block-form").querySelector("button");
+        button.disabled = true;
+        try {
+          const result = await api("/v1/blocks", {
+            method: "POST",
+            body: JSON.stringify({ pseudonym: $("block-pseudonym").value }),
+          });
+          $("block-form").reset();
+          status(
+            result.already_blocked
+              ? "Ce membre est déjà bloqué."
+              : "Membre bloqué.",
+          );
+          await loadBlockedMembers();
+          await loadLeaderboard();
+        } catch (err) {
+          status(err.message);
+        } finally {
+          button.disabled = false;
+        }
+      });
+      $("report-form").addEventListener("submit", async (e) => {
+        e.preventDefault();
+        try {
+          await api("/v1/reports", {
+            method: "POST",
+            body: JSON.stringify({
+              target_type: $("report-type").value,
+              target_id: $("report-id").value,
+              reason_code: $("report-reason").value,
+            }),
+          });
+          $("report-form").reset();
+          status("Signalement transmis à la modération.");
+        } catch (err) {
+          status(err.message);
+        }
+      });
+      try {
+        await init();
+      } catch (error) {
+        console.error("Community loading failed", error);
+        status("Connexion ou API indisponible : " + error.message);
+      }
+    </script>
+    <script src="./navigation.js" defer></script>
+  </body>
+</html>

@@ -1,5 +1,11 @@
 /* Zyveriq — navigation persistante en bas de chaque page. */
 (() => {
+  if (!document.querySelector("script[data-zyveriq-privacy]")) {
+    const privacy = document.createElement("script");
+    privacy.src = "./privacy-consent.js";
+    privacy.dataset.zyveriqPrivacy = "true";
+    document.head.append(privacy);
+  }
   if (document.querySelector(".zy-bottom-nav")) return;
   const labels = {
     fr: ["Accueil", "Actualités", "Défis", "Atelier", "Pilotage", "Compte", "Communauté"],

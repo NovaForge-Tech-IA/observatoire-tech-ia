@@ -22,8 +22,10 @@ test("leaderboard requires an authenticated account", async () => {
   assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
 });
 
-test("public club catalogue requires an authenticated account", async () => {
+test("public club catalogue can be read without an authenticated account", async () => {
   const response = await worker.fetch(new Request("https://api.example.test/v1/clubs"), { DB: db() });
-  assert.equal(response.status, 401);
-  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+  assert.equal(response.status, 200);
+  const body = await response.json();
+  assert.equal(body.ok, true);
+  assert.equal(body.count, 1);
 });

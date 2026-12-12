@@ -17,7 +17,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("./ville.html", dashboard)
         self.assertNotIn("Ville virtuelle", dashboard)
         self.assertNotIn("./ville.html", worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v19"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v22"', worker)
 
     def test_homepage_has_real_account_community_and_challenge_actions(self):
         home = (SITE / "index.html").read_text(encoding="utf-8")
@@ -64,6 +64,17 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("ne constitue pas encore un contrat", terms)
         self.assertIn("harcèlement", rules)
         self.assertIn("ne sont pas encore implémentés", safety)
+
+
+    def test_new_account_community_and_region_pages_are_precached(self):
+        worker = (SITE / "sw.js").read_text(encoding="utf-8")
+        for filename in ("compte.html", "communaute.html", "clubs.html",
+                         "moderation.html", "region.html", "securite.html"):
+            self.assertTrue((SITE / filename).is_file(), filename)
+            self.assertIn('"./' + filename + '"', worker)
+        for filename in ("auth-config.js", "logto-auth.js", "clubs.js",
+                         "moderation.js", "auth-guard.js"):
+            self.assertIn('"./' + filename + '"', worker)
 
     def test_manifest_is_valid_and_scoped_to_site(self):
         manifest = json.loads((SITE / "manifest.webmanifest").read_text(encoding="utf-8"))
@@ -188,7 +199,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("client.getAccessToken(RESOURCE)", page)
         self.assertIn("/v1/me", page)
         self.assertIn("/v1/challenges", page)
-        self.assertIn("/v1/submissions/me", page)
+        self.assertIn("/v1/me/submissions", page)
         self.assertIn("/v1/clubs", page)
         self.assertIn("/v1/leaderboard", page)
         self.assertIn("/v1/reports", page)
@@ -212,7 +223,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('accountPage.searchParams.set("returnTo", requestedPath)', guard)
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
         self.assertIn('"./auth-guard.js"', worker)
-        self.assertIn('const CACHE_NAME = "zyveriq-public-v19"', worker)
+        self.assertIn('const CACHE_NAME = "zyveriq-public-v22"', worker)
 
     def test_functioning_page_is_precached_and_privacy_review_cycle_is_declared(self):
         worker = (SITE / "sw.js").read_text(encoding="utf-8")
@@ -240,6 +251,25 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn("ne déterminent pas seuls", safety)
         self.assertIn("ne demande pas le GPS", safety)
         self.assertIn("VPN", safety)
+
+    def test_logto_wrapper_checks_the_sdk_authentication_method(self):
+        wrapper = (SITE / "logto-auth.js").read_text(encoding="utf-8")
+        config = (SITE / "auth-config.js").read_text(encoding="utf-8")
+        self.assertIn("return Boolean(await client.isAuthenticated());", wrapper)
+        self.assertIn("apiResource:", config)
+        self.assertIn("https://zyveriq-api.ahmedgeu1277.workers.dev", config)
+
+
+    def test_privacy_choices_are_available_and_do_not_load_tracking(self):
+        consent = (SITE / "privacy-consent.js").read_text(encoding="utf-8")
+        home = (SITE / "index.html").read_text(encoding="utf-8")
+        worker = (SITE / "sw.js").read_text(encoding="utf-8")
+        self.assertIn("zyveriq.privacy.v1", consent)
+        self.assertIn("Tout refuser", consent)
+        self.assertIn("Personnaliser", consent)
+        self.assertIn("privacy-consent.js", home)
+        self.assertIn('"./privacy-consent.js"', worker)
+        self.assertNotIn("google-analytics", consent.lower())
 
 if __name__ == "__main__":
     unittest.main()

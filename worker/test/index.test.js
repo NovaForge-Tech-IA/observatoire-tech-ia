@@ -33,6 +33,8 @@ test("health responds with connected database and safe headers", async () => {
   assert.equal(response.headers.get("Access-Control-Allow-Origin"), ORIGIN);
   assert.equal(response.headers.get("Cache-Control"), "no-store");
   assert.equal(response.headers.get("X-Content-Type-Options"), "nosniff");
+  assert.equal(response.headers.get("X-Frame-Options"), "DENY");
+  assert.equal(response.headers.get("Permissions-Policy"), "camera=(), microphone=(), geolocation=()");
   assert.equal(response.headers.get("Referrer-Policy"), "no-referrer");
   assert.deepEqual(await response.json(), {
     ok: true,
@@ -88,7 +90,7 @@ test("preflight accepts only the configured site origin", async () => {
   );
   assert.equal(allowed.status, 204);
   assert.equal(allowed.headers.get("Access-Control-Allow-Origin"), ORIGIN);
-  assert.equal(allowed.headers.get("Access-Control-Allow-Methods"), "GET, POST, PATCH, OPTIONS");
+  assert.equal(allowed.headers.get("Access-Control-Allow-Methods"), "GET, POST, PATCH, PUT, OPTIONS");
 
   const local = await worker.fetch(
     new Request("https://api.example.test/health", {
@@ -111,22 +113,22 @@ test("preflight accepts only the configured site origin", async () => {
   assert.equal(denied.headers.get("Access-Control-Allow-Origin"), null);
 });
 
-test("challenge catalogue requires an authenticated account", async () => {
+test("public challenge catalogue returns an empty list when no rows are available", async () => {
   const response = await worker.fetch(
     new Request("https://api.example.test/v1/challenges?limit=5"),
-    { DB: {} }
+    { DB: { prepare() { return { bind() { return { async all() { return { results: [] }; } }; } }; } } }
   );
-  assert.equal(response.status, 401);
-  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), { ok: true, count: 0, items: [] });
 });
 
-test("challenge catalogue rejects unauthenticated malformed requests before database access", async () => {
+test("public challenge catalogue rejects invalid limits before database access", async () => {
   const response = await worker.fetch(
     new Request("https://api.example.test/v1/challenges?limit=500"),
     { DB: {} }
   );
-  assert.equal(response.status, 401);
-  assert.deepEqual(await response.json(), { ok: false, error: "unauthorized" });
+  assert.equal(response.status, 400);
+  assert.deepEqual(await response.json(), { ok: false, error: "invalid_limit" });
 });
 
 
@@ -139,4 +141,18 @@ test("region endpoint returns only an approximate country code without storing l
   const unavailable = await worker.fetch(new Request("https://api.example.test/v1/region"), {});
   assert.equal(unavailable.status, 200);
   assert.equal((await unavailable.json()).country, null);
+});
+
+test("edge IP rate limiter rejects bursts before route processing", async () => {
+  const response = await worker.fetch(new Request("https://api.example.test/v1/region", {
+    headers: { "CF-Connecting-IP": "203.0.113.80" }
+  }), {
+    API_IP_RATE_LIMITER: { async limit({ key }) {
+      assert.equal(key, "203.0.113.80");
+      return { success: false };
+    } }
+  });
+  assert.equal(response.status, 429);
+  assert.equal(response.headers.get("Retry-After"), "60");
+  assert.deepEqual(await response.json(), { ok: false, error: "rate_limited" });
 });
