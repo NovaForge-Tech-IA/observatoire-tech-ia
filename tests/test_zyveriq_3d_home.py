@@ -27,7 +27,8 @@ class Zyveriq3DHomeTests(unittest.TestCase):
     def test_motion_respects_reduced_motion_preference(self):
         self.assertIn("@media (prefers-reduced-motion: reduce)", CSS)
         self.assertIn('"(prefers-reduced-motion: reduce)"', JS)
-        self.assertIn("if (!brand || reduceMotion) return;", JS)
+        self.assertIn("if (!brand) return;", JS)
+        self.assertIn("if (!reduceMotion) {", JS)
 
     def test_scene_stays_responsive(self):
         self.assertIn("@media (max-width: 900px)", CSS)
