@@ -8,15 +8,13 @@
       const rect = scene.getBoundingClientRect();
       const x = (event.clientX - rect.left) / rect.width - 0.5;
       const y = (event.clientY - rect.top) / rect.height - 0.5;
-      scene.style.setProperty("--scene-tilt-x", (y * -5).toFixed(2) + "deg");
-      scene.style.setProperty("--scene-tilt-y", (x * 7).toFixed(2) + "deg");
       scene.style.transform = "translateY(-50%) rotateX(" + (y * -3).toFixed(2) + "deg) rotateY(" + (x * 4).toFixed(2) + "deg)";
     }, { passive: true });
     scene.addEventListener("pointerleave", () => {
       scene.style.transform = "translateY(-50%)";
     }, { passive: true });
   }
-  if (!brand || reduceMotion) return;
+  if (!brand) return;
   const homeLink = brand.getAttribute("href");
   const current = window.location.pathname;
   const isHome = current.endsWith("/index.html") || current.endsWith("/");
@@ -26,9 +24,11 @@
   brand.addEventListener("click", (event) => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    brand.classList.remove("zy-logo-surprise");
-    void brand.offsetWidth;
-    brand.classList.add("zy-logo-surprise");
+    if (!reduceMotion) {
+      brand.classList.remove("zy-logo-surprise");
+      void brand.offsetWidth;
+      brand.classList.add("zy-logo-surprise");
+    }
     if (!toast) {
       toast = document.createElement("div");
       toast.className = "zy-secret-spark";
