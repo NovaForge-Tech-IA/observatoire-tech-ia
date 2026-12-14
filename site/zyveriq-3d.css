@@ -1,5 +1,6 @@
 /* Zyveriq — scène 3D d'accueil, légère et accessible. */
 .hero {
+  display: block !important;
   position: relative !important;
   isolation: isolate;
   overflow: hidden;
