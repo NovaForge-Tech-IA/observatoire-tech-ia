@@ -58,3 +58,10 @@ Aucun test applicatif n'a été modifié ni ajouté : le seul échec de test tro
 
 ## Conclusion
 Aucune fonctionnalité n'est déclarée terminée. Les constats sont reproductibles à partir des runs et fichiers cités ; disponibilité publique, Bandit, pip-audit, état exhaustif des workflows de main et décision d'accès au documentaire restent non confirmés.
+
+
+## Addendum — mouvement de main pendant le cycle
+Après la création de la branche et de la PR #113, `main` a avancé d'un commit : `49ca3f2dff5ecfa15747b3391210ec93a6acb334` (« Nettoyer les archives documentaires de plus de 30 jours », 16 décembre 2026). Le compare confirme un seul commit en avance et aucun commit de retard par rapport à la référence initiale. Ce commit supprime cinq anciens fichiers MP3 d'archives dans `site/audio/`. La PR #113 cible désormais cette tête de main et GitHub indique `mergeable=true`; aucun rebase n'a été nécessaire ni effectué. Le run CI de la PR #113 n'était pas encore disponible lors de la vérification.
+
+## Addendum — Dependabot
+La recherche des PR ouvertes du bot a fait ressortir notamment #13 (actions/checkout), #15 (huggingface-hub), #17 (Pillow), #18 (Groq) et #19 (Requests). Ces PR datent de fin novembre et restent ouvertes dans les résultats consultés. Leur existence n'indique pas qu'elles soient des alertes de vulnérabilité : il s'agit de mises à jour de versions proposées. Examiner leurs tests, compatibilités et éventuels conflits avant toute approbation.
