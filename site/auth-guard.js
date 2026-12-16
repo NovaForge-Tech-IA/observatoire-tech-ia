@@ -5,7 +5,7 @@ if (!localE2E) {
   const client = new LogtoClient({
     endpoint: "https://1669gw.logto.app",
     appId: "qq99i86exo8gmfriu34r3",
-    resources: ["https://zyveriq-api.novaforge-tech-ia.workers.dev"]
+    resources: ["https://zyveriq-api.ahmedgeu1277.workers.dev"]
   }, true);
   const accountPage = new URL("./compte.html", location.href);
   const requestedPath = location.pathname + location.search + location.hash;

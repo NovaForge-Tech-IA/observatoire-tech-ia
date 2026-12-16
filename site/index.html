@@ -7,6 +7,7 @@
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./zyveriq.css">
+<link rel="stylesheet" href="./zyveriq-scroll-story.css">
 <meta name="theme-color" content="#f7f8fc" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#171b26" media="(prefers-color-scheme: dark)">
 <meta name="mobile-web-app-capable" content="yes">
@@ -19,7 +20,7 @@
 <meta property="og:site_name" content="Zyveriq">
 <meta property="og:title" content="Zyveriq — Technologie, IA et gaming">
 <meta property="og:description" content="Actualités, analyses et documentaires sur la technologie, l’intelligence artificielle et les jeux vidéo.">
-<meta property="og:url" content="https://novaforge-tech-ia.github.io/observatoire-tech-ia/">
+<meta property="og:url" content="https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/index.html">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Zyveriq — Tech, IA & Gaming">
 <meta name="twitter:description" content="Actualités, analyses et documentaires sur la technologie, l’IA et les jeux vidéo.">
@@ -698,7 +699,7 @@ if ("serviceWorker" in navigator && (location.protocol === "https:" || ["localho
 <script src="./zyveriq-motion.js" defer></script>
 
 <script type="module">
-const RESOURCE="https://zyveriq-api.novaforge-tech-ia.workers.dev";
+const RESOURCE="https://zyveriq-api.ahmedgeu1277.workers.dev";
 const localE2E=location.hostname==="127.0.0.1"&&location.port==="4173";
 let accessToken="";
 if(!localE2E){
@@ -838,4 +839,6 @@ if(!localE2E){
 <script>
 (()=>{const form=document.getElementById("quick-search-wrap"),input=document.getElementById("quick-search"),target=document.getElementById("article-search");if(!form||!input||!target)return;form.addEventListener("submit",event=>{event.preventDefault();target.value=input.value.trim();target.dispatchEvent(new Event("input",{bubbles:true}));document.getElementById("publications")?.scrollIntoView({behavior:"smooth"});target.focus({preventScroll:true});});input.addEventListener("input",()=>{if(!input.value){target.value="";target.dispatchEvent(new Event("input",{bubbles:true}));}});})();
 </script>
+<script src="./zyveriq-scroll-story.js" defer></script>
+<script src="./privacy-consent.js" defer></script>
 </body></html>
