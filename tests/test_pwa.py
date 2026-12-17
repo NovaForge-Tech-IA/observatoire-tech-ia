@@ -36,12 +36,17 @@ class ProgressiveWebAppTests(unittest.TestCase):
     def test_authentication_audience_matches_the_deployed_api_host(self):
         guard = (SITE / "auth-guard.js").read_text(encoding="utf-8")
         account = (SITE / "compte.html").read_text(encoding="utf-8")
+        community = (SITE / "communaute.html").read_text(encoding="utf-8")
+        home = (SITE / "index.html").read_text(encoding="utf-8")
         api = "https://zyveriq-api.ahmedgeu1277.workers.dev"
         self.assertIn(f'resources: ["{api}"]', guard)
         self.assertIn(f'resources:["{api}"]', account)
         self.assertIn(f'getAccessToken("{api}")', account)
         self.assertIn(f'const apiBase="{api}"', account)
-        self.assertNotIn("zyveriq-api.novaforge-tech-ia.workers.dev", guard + account)
+        self.assertIn(f'const API="{api}"', community)
+        self.assertIn(f'const RESOURCE="{api}"', community)
+        self.assertIn(f'const RESOURCE="{api}"', home)
+        self.assertNotIn("zyveriq-api.novaforge-tech-ia.workers.dev", guard + account + community + home)
 
     def test_control_centre_checks_all_core_pages_and_assets(self):
         dashboard = (SITE / "espace.html").read_text(encoding="utf-8")
