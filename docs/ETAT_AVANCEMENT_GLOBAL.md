@@ -1,5 +1,34 @@
 # État d'avancement global du projet
 
+## Audit technique — 17 décembre 2026
+
+### Vérifications confirmées
+- Sur le commit `f85880c`, la suite automatique a réussi : **301 tests Python**, diagnostic du dépôt, Ruff, Bandit, Gitleaks, CodeQL Python/JavaScript et Playwright.
+- Le cycle de publication IA du 17 décembre a terminé avec succès et a créé le commit `886cb14`. Les journaux confirment un appel réel à **Groq** pour rédiger un article, analyser les sources et traduire les contenus en six langues supplémentaires. Sept fichiers audio (français + six langues) ont été produits pour l'article publié.
+- Le diagnostic de ce cycle a confirmé 20 thèmes, 30 articles, 73 sources, 30 fichiers audio, 18 médias documentaires et 8 profils d'agents.
+- L'API Cloudflare `zyveriq-api` est déployée et liée à la base D1 `zyveriq-main`. Le Worker assure les fonctions de compte/communauté, défis, clubs, signalements, retours et contrôle de santé.
+- Les pages d'accueil, de compte et de communauté utilisent désormais la même audience API pour les jetons d'accès. Des tests de non-régression couvrent cette cohérence.
+
+### Fournisseurs IA : état exact
+- Groq est le fournisseur principal du workflow quotidien et son utilisation réelle est confirmée par les journaux du 17 décembre.
+- Le client Hugging Face est intégré à `ai_providers.py`, et le mécanisme de repli Groq vers Hugging Face est couvert par des tests automatisés simulés.
+- Le workflow de test réel Hugging Face est volontairement conditionné par la variable GitHub `ENABLE_HUGGINGFACE_LIVE_TEST=true`, car le fournisseur peut exiger des crédits prépayés. Aucun test payant ne doit être lancé sans confirmation du budget.
+- Le workflow hebdomadaire prévoit l'ordre `groq,huggingface`; le workflow quotidien utilise Groq seul par défaut. Les journaux du dernier cycle quotidien confirment donc Groq, pas un appel Hugging Face réel.
+- Le Worker Cloudflare ne possède actuellement pas de secrets Groq/Hugging Face et son code ne propose pas encore de route IA interactive. Les secrets disponibles dans ce Worker sont limités à la protection anti-abus des retours. Les clés GitHub ne sont pas automatiquement accessibles depuis Cloudflare.
+
+### Fonctions encore incomplètes
+- L'éditeur visuel est local au navigateur : il exporte du HTML mais ne publie pas dans un espace cloud.
+- L'atelier prépare des modèles et des archives ZIP localement ; il ne constitue pas encore un service de génération IA interactif hébergé.
+- Le tableau de bord privé et les missions persistantes ne sont pas un service permanent autonome.
+- Les textes de confidentialité et de conditions restent des documents de préparation, pas des notices juridiques finales.
+- Les traductions de l'interface sont disponibles en sept langues, mais les articles/documentaires ne sont pas systématiquement traduits intégralement avec médias synchronisés.
+
+### Publication
+- Le commit `886cb14` contient la publication IA la plus récente. Le déploiement GitHub Pages et le contrôle de disponibilité associés doivent être vérifiés séparément avant d'annoncer la mise en ligne de ce commit.
+- Les succès de tests ci-dessus concernent les commits et exécutions indiqués ; ils ne prouvent pas que chaque fonction du produit est achevée ou disponible en permanence.
+
+---
+
 Dernière évaluation fonctionnelle détaillée : 22 novembre 2026. Audits précédents : 18 et 19 novembre 2026.
 
 ## Audit complémentaire du 19 novembre 2026
