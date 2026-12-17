@@ -33,6 +33,36 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertIn('id="report-form"', community)
 
 
+    def test_authentication_audience_matches_the_deployed_api_host(self):
+        guard = (SITE / "auth-guard.js").read_text(encoding="utf-8")
+        account = (SITE / "compte.html").read_text(encoding="utf-8")
+        api = "https://zyveriq-api.ahmedgeu1277.workers.dev"
+        self.assertIn(f'resources: ["{api}"]', guard)
+        self.assertIn(f'resources:["{api}"]', account)
+        self.assertIn(f'getAccessToken("{api}")', account)
+        self.assertIn(f'const apiBase="{api}"', account)
+        self.assertNotIn("zyveriq-api.novaforge-tech-ia.workers.dev", guard + account)
+
+    def test_control_centre_checks_all_core_pages_and_assets(self):
+        dashboard = (SITE / "espace.html").read_text(encoding="utf-8")
+        for path in (
+            "./index.html", "./espace.html", "./atelier.html", "./editeur.html",
+            "./methode.html", "./documentaire-test.html", "./communaute.html",
+            "./compte.html", "./fonctionnement.html", "./conditions.html",
+            "./confidentialite.html", "./regles-communaute.html", "./securite.html",
+            "./offline.html", "./manifest.webmanifest", "./articles.json",
+            "./documentaire-test.json", "./sw.js", "./auth-guard.js",
+            "./navigation.js", "./zyveriq.css", "./zyveriq-motion.js",
+            "./atelier-pro.js", "./atelier-pro.css", "./logo.svg", "./icon.svg",
+        ):
+            self.assertIn(f'"{path}"', dashboard, path)
+        for label in (
+            "Neuf modèles de projets", "Nine project templates",
+            "Nueve plantillas", "Neun Projektvorlagen", "Nove modelos",
+            "تسعة قوالب مشاريع", "九种项目模板",
+        ):
+            self.assertIn(label, dashboard)
+
     def test_account_page_shows_only_the_current_auth_state(self):
         account = (SITE / "compte.html").read_text(encoding="utf-8")
         self.assertIn('id="zone-chargement"', account)
@@ -132,7 +162,7 @@ class ProgressiveWebAppTests(unittest.TestCase):
         self.assertNotIn("fetch(", page)
         self.assertNotIn("XMLHttpRequest", page)
 
-    def test_browser_workshop_offers_all_eight_project_templates(self):
+    def test_browser_workshop_offers_all_nine_project_templates(self):
         page = (SITE / "atelier.html").read_text(encoding="utf-8")
         for template in ("site", "webapp", "jeu-web", "godot-2d", "godot-3d", "unity-3d", "logiciel-python", "video", "audio"):
             self.assertIn(f'["{template}"', page)
