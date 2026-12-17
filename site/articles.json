@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261217T214526-4861a2e2",
+    "date": "2026-12-17T21:45+00:00",
+    "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
+    "title": "Précommandes Panini X GTA 6 et impact des ventes sur consoles",
+    "summary": "Les cartes Panini X GTA 6 ouvrent les précommandes le 18 décembre, mais les stocks restent limités, ce qui laisse planer l’incertitude sur la disponibilité réelle. Les chiffres de vente de GTA 6 aux États‑Unis montrent un effet positif sur les ventes de PS5 et de Xbox Series X et S, bien que les détails précis restent à confirmer. Les lecteurs intéressés par les collectibles et les tendances de marché devront surveiller les mises à jour de disponibilité.",
+    "verdict": "Les informations proviennent d’IGN France, source fiable pour les annonces de précommandes et de ventes.",
+    "tip": "Vérifiez régulièrement les sites de vente et les communiqués officiels pour connaître la disponibilité exacte des cartes Panini.",
+    "sources": [
+      {
+        "title": "Les précommandes pour les cartes Panini X GTA 6 ouvrent le 18 décembre ; avec des stocks limités disponibles sur l'IGN Store",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Thu, 17 Dec 2026 18:01:37 +0000",
+        "description": "C'est tentant, mais faites quand même gaffe au frais de port.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94946/les-precommandes-pour-les-cartes-panini-x-gta-6-ouvrent-le-18-decembre-avec-des-stocks-limites-dispo",
+        "source_type": "media"
+      },
+      {
+        "title": "Les résultats des ventes de GTA 6 aux États-Unis ont été dévoilés ; l’impact positif sur la PS5 et les Xbox Series X et S a été confirmé",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Thu, 17 Dec 2026 15:37:00 +0000",
+        "description": "Rondement mené.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94942/les-resultats-des-ventes-de-gta-6-aux-etats-unis-ont-ete-devoiles-limpact-positif-sur-la-ps5-et-les",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Gaming and video games — general watch (backup research)",
+        "title": "Panini X GTA 6 Pre‑orders and Impact on Console Sales",
+        "summary": "Panini X GTA 6 cards open pre‑orders on December 18, but stock remains limited, leaving uncertainty about actual availability. GTA 6 sales figures in the United States show a positive effect on PS5 and Xbox Series X and S sales, though precise details remain to be confirmed. Readers interested in collectibles and market trends should monitor availability updates.",
+        "verdict": "Information comes from IGN France, a reliable source for pre‑order announcements and sales.",
+        "tip": "Regularly check sales sites and official statements to know the exact availability of Panini cards.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
+        "audio_url": "audio/20261217T214526-4861a2e2-en.mp3"
+      },
+      "es": {
+        "theme": "Gaming y videojuegos — vigilancia general (búsqueda de respaldo)",
+        "title": "Pre‑ordenes Panini X GTA 6 e impacto en las ventas de consolas",
+        "summary": "Las cartas Panini X GTA 6 abren las pre‑ordenes el 18 de diciembre, pero el stock sigue siendo limitado, lo que deja incertidumbre sobre la disponibilidad real. Los datos de ventas de GTA 6 en Estados Unidos muestran un efecto positivo en las ventas de PS5 y Xbox Series X y S, aunque los detalles precisos aún deben confirmarse. Los lectores interesados en coleccionables y tendencias de mercado deben vigilar las actualizaciones de disponibilidad.",
+        "verdict": "La información proviene de IGN France, fuente fiable para anuncios de pre‑ordenes y ventas.",
+        "tip": "Verifique regularmente los sitios de venta y los comunicados oficiales para conocer la disponibilidad exacta de las cartas Panini.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261217T214526-4861a2e2-es.mp3"
+      },
+      "de": {
+        "theme": "Gaming und Videospiele — allgemeine Beobachtung (Backup-Forschung)",
+        "title": "Panini X GTA 6 Vorbestellungen und Einfluss auf Konsolenv Verkäufe",
+        "summary": "Panini X GTA 6 Karten öffnen die Vorbestellungen am 18. Dezember, aber der Bestand bleibt begrenzt, was Unsicherheit über die tatsächliche Verfügbarkeit lässt. Die Verkaufszahlen von GTA 6 in den USA zeigen einen positiven Effekt auf PS5- und Xbox Series X- und S-Verkäufe, obwohl die genauen Details noch bestätigt werden müssen. Leser, die an Sammlerstücken und Markttrends interessiert sind, sollten die Verfügbarkeitsupdates beobachten.",
+        "verdict": "Die Informationen stammen von IGN France, einer zuverlässigen Quelle für Vorbestellungsankündigungen und Verkäufe.",
+        "tip": "Überprüfen Sie regelmäßig Verkaufsseiten und offizielle Mitteilungen, um die genaue Verfügbarkeit der Panini-Karten zu erfahren.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261217T214526-4861a2e2-de.mp3"
+      },
+      "pt": {
+        "theme": "Jogos e videogames — monitoramento geral (pesquisa de backup)",
+        "title": "Pré‑encomendas Panini X GTA 6 e impacto nas vendas de consoles",
+        "summary": "Os cartões Panini X GTA 6 abrem as pré‑encomendas em 18 de dezembro, mas o estoque permanece limitado, deixando a disponibilidade real incerta. Os números de vendas do GTA 6 nos EUA mostram um efeito positivo nas vendas de PS5 e Xbox Series X e S, embora os detalhes precisos ainda devam ser confirmados. Os leitores interessados em colecionáveis e tendências de mercado devem monitorar as atualizações de disponibilidade.",
+        "verdict": "As informações vêm da IGN France, fonte confiável para anúncios de pré‑encomendas e vendas.",
+        "tip": "Verifique regularmente os sites de venda e os comunicados oficiais para saber a disponibilidade exata dos cartões Panini.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261217T214526-4861a2e2-pt.mp3"
+      },
+      "ar": {
+        "theme": "الألعاب وألعاب الفيديو — مراقبة عامة (بحث احتياطي)",
+        "title": "الطلبات المسبقة لبطاقات بانيني X GTA 6 وتأثيرها على مبيعات الكونسول",
+        "summary": "تفتح بطاقات بانيني X GTA 6 الطلبات المسبقة في 18 ديسمبر، لكن المخزون يظل محدودًا، مما يترك عدم يقين حول التوفر الفعلي. تُظهر أرقام مبيعات GTA 6 في الولايات المتحدة تأثيرًا إيجابيًا على مبيعات PS5 و Xbox Series X و S، على الرغم من أن التفاصيل الدقيقة لا تزال بحاجة إلى تأكيد. يجب على القراء المهتمين بالقطع التذكارية واتجاهات السوق مراقبة تحديثات التوفر.",
+        "verdict": "المعلومات تأتي من IGN France، مصدر موثوق للإعلانات عن الطلبات المسبقة والمبيعات.",
+        "tip": "تحقق بانتظام من مواقع البيع والبيانات الرسمية لمعرفة التوفر الدقيق لبطاقات بانيني.",
+        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261217T214526-4861a2e2-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏与电子游戏 — 一般监测（备份研究）",
+        "title": "Panini X GTA 6 预售及对主机销量的影响",
+        "summary": "Panini X GTA 6 卡片将于12月18日开启预售，但库存仍有限，导致实际可用性存在不确定性。美国 GTA 6 的销量数据显示对 PS5 和 Xbox Series X 与 S 的销量产生积极影响，尽管具体细节仍待确认。对收藏品和市场趋势感兴趣的读者应关注可用性更新。",
+        "verdict": "信息来自 IGN France，可靠的预售和销量公告来源。",
+        "tip": "定期检查销售网站和官方公告，以了解 Panini 卡片的确切可用性。",
+        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261217T214526-4861a2e2-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261217T214526-4861a2e2.mp3"
+  },
+  {
     "id": "20261217T175314-af220f5c",
     "date": "2026-12-17T17:53+00:00",
     "theme": "Technologies d’IA et innovations disruptives dans le gaming",
@@ -2638,92 +2725,5 @@
       }
     },
     "audio_url": "audio/20261130T115152-85182973.mp3"
-  },
-  {
-    "id": "20261130T102421-d87f7137",
-    "date": "2026-11-30T10:24+00:00",
-    "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
-    "title": "Red Dead Redemption 2 voit un pic de joueurs pendant l’attente de GTA 6",
-    "summary": "Sur Steam, Red Dead Redemption 2 a récemment enregistré un nouveau pic de joueurs, signe d’une forte demande pour les titres Rockstar alors que GTA 6 n’est pas encore disponible sur PC. Le pic reste de courte durée, les données de suivi étant encore limitées. Le buzz autour de la musique de Carly Rae Jepsen dans GTA 6 a généré des réactions positives, mais son influence réelle sur les ventes ou l’engagement reste à confirmer.",
-    "verdict": "Les sources consultées indiquent un pic de joueurs pour Red Dead Redemption 2 et un buzz musical autour de GTA 6, sans preuve d’impact commercial concret.",
-    "tip": "Surveillez les prochaines publications de Steam et les analyses de Rockstar pour savoir si le pic se maintient et si le contenu musical influence réellement les ventes.",
-    "sources": [
-      {
-        "title": "En attendant le portage officiel de GTA 6 sur PC, Red Dead Redemption 2 atteint un nouveau pic de joueurs sur Steam",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 30 Nov 2026 09:26:12 +0000",
-        "description": "On se remet en selle.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94331/en-attendant-le-portage-officiel-de-gta-6-sur-pc-red-dead-redemption-2-atteint-un-nouveau-pic-de-jou",
-        "source_type": "media"
-      },
-      {
-        "title": "« Je vais devenir une joueuse sur le tard ! » — Carly Rae Jepsen réagit après le buzz de son morceau « Run Away With Me » dans GTA 6",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 30 Nov 2026 08:59:28 +0000",
-        "description": "On ne s'est toujours pas remis de la séquence.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94327/je-vais-devenir-une-joueuse-sur-le-tard--carly-rae-jepsen-reagit-apres-le-buzz-de-son-morceau-run-aw",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Gaming and video games — general monitoring (backup research)",
-        "title": "Red Dead Redemption 2 sees a player spike while waiting for GTA 6",
-        "summary": "On Steam, Red Dead Redemption 2 recently recorded a new player peak, indicating strong demand for Rockstar titles while GTA 6 is not yet available on PC. The peak is short‑lived, with tracking data still limited. The buzz around Carly Rae Jepsen’s music in GTA 6 generated positive reactions, but its real influence on sales or engagement remains to be confirmed.",
-        "verdict": "Sources consulted indicate a player spike for Red Dead Redemption 2 and musical buzz around GTA 6, with no concrete evidence of commercial impact.",
-        "tip": "Watch upcoming Steam releases and Rockstar analyses to see if the spike holds and whether the musical content truly affects sales.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
-        "audio_url": "audio/20261130T102421-d87f7137-en.mp3"
-      },
-      "es": {
-        "theme": "Gaming y videojuegos — monitoreo general (búsqueda de respaldo)",
-        "title": "Red Dead Redemption 2 registra un pico de jugadores mientras esperan GTA 6",
-        "summary": "En Steam, Red Dead Redemption 2 registró recientemente un nuevo pico de jugadores, señal de una fuerte demanda por los títulos de Rockstar mientras GTA 6 aún no está disponible en PC. El pico es de corta duración, con datos de seguimiento aún limitados. El rumor sobre la música de Carly Rae Jepsen en GTA 6 generó reacciones positivas, pero su influencia real en ventas o compromiso sigue por confirmarse.",
-        "verdict": "Las fuentes consultadas indican un pico de jugadores para Red Dead Redemption 2 y un rumor musical alrededor de GTA 6, sin evidencia concreta de impacto comercial.",
-        "tip": "Supervisa las próximas publicaciones de Steam y los análisis de Rockstar para saber si el pico se mantiene y si el contenido musical influye realmente en las ventas.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261130T102421-d87f7137-es.mp3"
-      },
-      "de": {
-        "theme": "Gaming und Videospiele — allgemeine Überwachung (Backup-Forschung)",
-        "title": "Red Dead Redemption 2 verzeichnet einen Spieleranstieg während der Wartezeit auf GTA 6",
-        "summary": "Auf Steam hat Red Dead Redemption 2 kürzlich einen neuen Spieleranstieg verzeichnet, was auf eine starke Nachfrage nach Rockstar-Titeln hinweist, während GTA 6 noch nicht für PC verfügbar ist. Der Anstieg ist kurzlebig, die Tracking-Daten sind noch begrenzt. Der Hype um Carly Rae Jepsens Musik in GTA 6 sorgte für positive Reaktionen, aber ihr tatsächlicher Einfluss auf Verkäufe oder Engagement ist noch zu bestätigen.",
-        "verdict": "Die konsultierten Quellen zeigen einen Spieleranstieg für Red Dead Redemption 2 und einen musikalischen Hype um GTA 6, ohne konkrete Beweise für einen kommerziellen Einfluss.",
-        "tip": "Beobachte die kommenden Steam-Veröffentlichungen und Rockstar-Analysen, um zu sehen, ob der Anstieg anhält und ob der musikalische Inhalt tatsächlich die Verkäufe beeinflusst.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261130T102421-d87f7137-de.mp3"
-      },
-      "pt": {
-        "theme": "Jogos e videogames — monitoramento geral (pesquisa de backup)",
-        "title": "Red Dead Redemption 2 registra pico de jogadores enquanto aguardam GTA 6",
-        "summary": "No Steam, Red Dead Redemption 2 registrou recentemente um novo pico de jogadores, sinalizando forte demanda por títulos da Rockstar enquanto GTA 6 ainda não está disponível para PC. O pico é de curta duração, com dados de rastreamento ainda limitados. O burburinho em torno da música de Carly Rae Jepsen em GTA 6 gerou reações positivas, mas sua real influência nas vendas ou engajamento permanece a ser confirmada.",
-        "verdict": "As fontes consultadas indicam um pico de jogadores para Red Dead Redemption 2 e um burburinho musical em torno de GTA 6, sem evidência concreta de impacto comercial.",
-        "tip": "Acompanhe as próximas publicações do Steam e análises da Rockstar para saber se o pico se mantém e se o conteúdo musical realmente influencia as vendas.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261130T102421-d87f7137-pt.mp3"
-      },
-      "ar": {
-        "theme": "الألعاب وألعاب الفيديو — المراقبة العامة (البحث الاحتياطي)",
-        "title": "رِيد دِد رِيدمبشن 2 يلاحظ ارتفاعًا في اللاعبين أثناء انتظار GTA 6",
-        "summary": "على Steam، سجل رِيد دِد رِيدمبشن 2 مؤخرًا ارتفاعًا جديدًا في اللاعبين، مما يشير إلى طلب قوي على عناوين Rockstar بينما لا يزال GTA 6 غير متاح على PC. الارتفاع قصير الأمد، مع بيانات تتبع محدودة حتى الآن. أثار الضجة حول موسيقى Carly Rae Jepsen في GTA 6 ردود فعل إيجابية، لكن تأثيرها الحقيقي على المبيعات أو التفاعل ما زال بحاجة إلى تأكيد.",
-        "verdict": "المصادر التي تم استشارتها تشير إلى ارتفاع اللاعبين في رِيد دِد رِيدمبشن 2 وضجة موسيقية حول GTA 6، دون دليل ملموس على تأثير تجاري.",
-        "tip": "راقب منشورات Steam القادمة وتحليلات Rockstar لمعرفة ما إذا كان الارتفاع مستمرًا وما إذا كان المحتوى الموسيقي يؤثر فعليًا على المبيعات.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261130T102421-d87f7137-ar.mp3"
-      },
-      "zh": {
-        "theme": "游戏与视频游戏——一般监测（备份研究）",
-        "title": "Red Dead Redemption 2 在等待 GTA 6 时出现玩家峰值",
-        "summary": "在 Steam 上，Red Dead Redemption 2 最近记录了新的玩家峰值，表明对 Rockstar 标题的强劲需求，而 GTA 6 仍未在 PC 上发布。峰值持续时间短，跟踪数据仍有限。关于 Carly Rae Jepsen 在 GTA 6 中的音乐的热议产生了积极反应，但其对销售或参与度的实际影响仍需确认。",
-        "verdict": "所咨询的来源显示 Red Dead Redemption 2 出现玩家峰值，GTA 6 周围出现音乐热议，但没有具体证据表明商业影响。",
-        "tip": "关注即将发布的 Steam 内容和 Rockstar 的分析，以了解峰值是否持续以及音乐内容是否真正影响销售。",
-        "ai_notice": "文章使用 groq 根据所述来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261130T102421-d87f7137-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261130T102421-d87f7137.mp3"
   }
 ]
