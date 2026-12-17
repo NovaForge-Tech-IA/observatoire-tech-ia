@@ -148,5 +148,6 @@ small{color:#9eafd0}
   applyContentLanguage(saved);
 })();
 </script>
+<script type="module" src="./auth-guard.js"></script>
 </body>
 </html>
