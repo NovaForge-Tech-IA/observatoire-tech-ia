@@ -148,6 +148,7 @@ small{color:#9eafd0}
   applyContentLanguage(saved);
 })();
 </script>
+<!-- Contrôle de session obligatoire également sur la page documentaire générée. -->
 <script type="module" src="./auth-guard.js"></script>
 </body>
 </html>
