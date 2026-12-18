@@ -1,188 +1,188 @@
 {
-  "created_at": "2026-12-17T17:42:59.407189+00:00",
-  "expires_at": "2027-01-16T17:42:59.407189+00:00",
-  "audio_file": "documentaire-test-20261217T174259Z.mp3",
-  "video_file": "documentaire-test-20261217T174259Z.mp4",
-  "archive_file": "documentaire-test-20261217T174259Z.md",
+  "created_at": "2026-12-18T16:14:06.532031+00:00",
+  "expires_at": "2027-01-17T16:14:06.532031+00:00",
+  "audio_file": "documentaire-test-20261218T161406Z.mp3",
+  "video_file": "documentaire-test-20261218T161406Z.mp4",
+  "archive_file": "documentaire-test-20261218T161406Z.md",
   "title": "Les actualités Tech & Gaming : quatre dossiers à vérifier",
   "retention_days": 30,
   "translations": {
     "en": {
       "name": "English",
-      "audio": "documentaire-en-20261217T174259Z.mp3",
-      "video": "documentaire-en-20261217T174259Z.mp4",
-      "subtitles": "documentaire-en-20261217T174259Z.vtt",
+      "audio": "documentaire-en-20261218T161406Z.mp3",
+      "video": "documentaire-en-20261218T161406Z.mp4",
+      "subtitles": "documentaire-en-20261218T161406Z.vtt",
       "text": {
-        "title": "Tech & Gaming News: Four Stories to Verify",
-        "intro": "This documentary compiles four recent stories already published by the Observatory. The summaries, verdicts and tips are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain noted.",
+        "title": "Tech & Gaming News: Four Files to Verify",
+        "intro": "This documentary compiles four recent files already published by the Observatory. The summaries, verdicts and tips are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain indicated.",
         "chapters": [
           {
-            "title": "Star Wars Remake: Knights of the Old Republic and Morrowind Relaunched",
-            "summary": "Microsoft released a trailer and images of the remake of *Star Wars: Knights of the Old Republic* just before the Game Awards, but no official source has confirmed the legitimacy of this content. Meanwhile, *The Elder Scrolls III: Morrowind* is again cited as a cult game of the original Xbox, sparking renewed interest, though commercial impact remains to be verified. Readers can therefore follow these developments while remaining cautious about official confirmations.",
-            "verdict": "The information comes from IGN France publications; no official confirmation has been released. The rumors remain to be confirmed.",
-            "tip": "Check official Microsoft and Bethesda press releases for definitive updates."
+            "title": "Technology, AI and Video Games: Unconfirmed Numerical Details",
+            "summary": "The consulted sources mention Technology, AI and video games, but they do not provide enough information to confirm the advanced numerical characteristics. Performance, compatibility and technical specifications must be verified in the official datasheets.",
+            "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
+            "tip": "Consult official announcements and technical sheets before adopting precise figures."
           },
           {
-            "title": "Edge of Memories Already Available, VR Early Access",
-            "summary": "Edge of Memories, an action‑adventure RPG from Midgar Studio, is already released on PS5, Xbox Series X|S and PC via Steam, as confirmed by IGN France’s official trailer. Meanwhile, three VR titles – *Two Point Hospital: Mixed Reality Edition*, *The Rifted Skies* and *Drifters: Blackout Crew* – are announced in early access, with release dates slated between March 2027 and January 2027, but no official confirmation is yet available. Readers can therefore enjoy Edge of Memories immediately, while the VR games remain to be monitored for first release dates.",
-            "verdict": "The information comes from reliable media sources, but no primary editorial source has confirmed the exact dates of the VR titles.",
-            "tip": "Check the publishers’ official sites for updates on VR release dates."
+            "title": "Panini X GTA 6 Pre‑orders and Impact of Sales on Consoles",
+            "summary": "Panini X GTA 6 cards open pre‑orders on December 18, but stocks remain limited, leaving uncertainty about actual availability. GTA 6 sales figures in the United States show a positive effect on PS5 and Xbox Series X and S sales, although precise details remain to be confirmed. Readers interested in collectibles and market trends should monitor availability updates.",
+            "verdict": "The information comes from IGN France, a reliable source for pre‑order announcements and sales.",
+            "tip": "Regularly check sales sites and official press releases to know the exact availability of Panini cards."
           },
           {
-            "title": "Technology Watch: Sources to Consult",
-            "summary": "The consulted feeds provided links to publications on technology, artificial intelligence and video games. This backup summary does not confirm any announcement, date, availability, price or specific feature: the detailed items must be verified directly in the original articles. This selection serves as a documentary entry point and does not replace reading the sources.",
-            "verdict": "The links are available, but no precise announcement is validated by this summary.",
-            "tip": "Open the original articles and verify each important piece of information in its primary source."
+            "title": "CD Projekt and GTA 6: New Directions and Commercial Impact",
+            "summary": "CD Projekt has set up a team dedicated to side quests of The Witcher 4, inspired by Red Dead Redemption 2, which could enrich the game's narrative. Meanwhile, GTA 6 sales figures in the United States show a positive effect on PS5 and Xbox Series X/S consoles, although the exact amounts remain unknown. Readers can expect a deeper narrative experience and a strengthened market dynamic, but the release date of The Witcher 4 remains unconfirmed.",
+            "verdict": "The information comes from IGN France articles; no official source has confirmed the release date of The Witcher 4 or detailed GTA 6 sales figures.",
+            "tip": "Check official statements from CD Projekt and Rockstar for precise updates."
           },
           {
-            "title": "Upcoming Releases: Ancestors, Rewinding and a South of Midnight Series",
-            "summary": "Trailers released by IGN France announce the upcoming release of *Ancestors: The Humankind Odyssey* on PS5, Xbox Series X|S, Nintendo Switch 2 and PC, as well as *Rewinding Cadence*, a time‑loop RPG slated exclusively for PC. In parallel, *South of Midnight* is presented as an inspiration for a TV series by Higher Ground studio, but production details remain to be specified, introducing uncertainty about the project's actual realization.",
-            "verdict": "The information comes from media sources (IGN France) and does not constitute official publisher announcements.",
-            "tip": "Release dates and series details remain unknown; the sources consulted here do not document these elements."
+            "title": "CD Projekt and GTA 6: New Teams and Sales Figures",
+            "summary": "CD Projekt reportedly set up a team entirely dedicated to side quests of The Witcher 4, inspired by Red Dead Redemption 2, according to an IGN France article, without official confirmation. Additionally, GTA 6 sales in the United States, announced by the same media, appear to have a positive effect on PS5 and Xbox Series X/S consoles, although the precise figures remain unclear. Both pieces of information remain to be confirmed by the publishers.",
+            "verdict": "The claims come from IGN France articles; no official confirmation has been published.",
+            "tip": "Readers should remain vigilant about technical details and exact figures, which have not yet been released by the publishers."
           }
         ]
       }
     },
     "es": {
       "name": "Español",
-      "audio": "documentaire-es-20261217T174259Z.mp3",
-      "video": "documentaire-es-20261217T174259Z.mp4",
-      "subtitles": "documentaire-es-20261217T174259Z.vtt",
+      "audio": "documentaire-es-20261218T161406Z.mp3",
+      "video": "documentaire-es-20261218T161406Z.mp4",
+      "subtitles": "documentaire-es-20261218T161406Z.vtt",
       "text": {
-        "title": "Noticias de Tecnología y Juegos: cuatro archivos a verificar",
-        "intro": "Este documental compila cuatro archivos recientes ya publicados por el Observatorio. Los resúmenes, veredictos y consejos se repiten sin añadir nuevos hechos. Los enlaces permiten consultar las fuentes originales y las incertidumbres siguen señaladas.",
+        "title": "Noticias de Tecnología y Juegos: cuatro dossiers a verificar",
+        "intro": "Este documental compila cuatro dossiers recientes ya publicados por el Observatorio. Los resúmenes, veredictos y consejos se repiten sin añadir nuevos hechos. Los enlaces permiten consultar las fuentes originales y las incertidumbres siguen señaladas.",
         "chapters": [
           {
-            "title": "Remake de Star Wars: Knights of the Old Republic y Morrowind reactivados",
-            "summary": "Microsoft difundió un tráiler e imágenes del remake de *Star Wars: Knights of the Old Republic* justo antes de los Game Awards, pero ninguna fuente oficial confirmó la legitimidad de estos contenidos. Paralelamente, *The Elder Scrolls III: Morrowind* vuelve a citarse como un juego culto de la Xbox original, generando un resurgimiento de interés, aunque el impacto comercial sigue por verificar. Los lectores pueden seguir estos desarrollos manteniéndose cautelosos ante las confirmaciones oficiales.",
-            "verdict": "La información proviene de publicaciones IGN France; no se ha publicado ninguna confirmación oficial. Los rumores siguen por confirmar.",
-            "tip": "Verifique los comunicados oficiales de Microsoft y Bethesda para las actualizaciones definitivas."
+            "title": "Tecnología, IA y videojuegos: datos numéricos no confirmados",
+            "summary": "Las fuentes consultadas mencionan Tecnología, IA y videojuegos, pero no proporcionan suficientes elementos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
+            "verdict": "Los números y características detalladas no están establecidos por las fuentes consultadas.",
+            "tip": "Consultar los anuncios y fichas técnicas oficiales antes de fijar cifras precisas."
           },
           {
-            "title": "Edge of Memories ya disponible, VR en acceso anticipado",
-            "summary": "Edge of Memories, RPG de acción-aventura de Midgar Studio, ya salió en PS5, Xbox Series X|S y PC vía Steam, como confirma el tráiler oficial de IGN France. Paralelamente, tres títulos VR – *Two Point Hospital: Mixed Reality Edition*, *The Rifted Skies* y *Drifters: Blackout Crew* – se anuncian en acceso anticipado, con fechas previstas entre marzo 2027 y enero 2027, pero aún no hay confirmación oficial. Los lectores pueden disfrutar inmediatamente de Edge of Memories, mientras que los juegos VR seguirán bajo vigilancia para las primeras fechas de lanzamiento.",
-            "verdict": "La información proviene de fuentes mediáticas fiables, pero ninguna fuente editorial primaria confirmó las fechas exactas de los títulos VR.",
-            "tip": "Verifique los sitios oficiales de los editores para las actualizaciones de fechas de lanzamiento de los juegos VR."
+            "title": "Preordenes Panini X GTA 6 y el impacto de las ventas en consolas",
+            "summary": "Las cartas Panini X GTA 6 abren las preordenes el 18 diciembre, pero los stocks siguen limitados, lo que deja la incertidumbre sobre la disponibilidad real. Los números de venta de GTA 6 en EE. UU. muestran un efecto positivo en las ventas de PS5 y Xbox Series X y S, aunque los detalles precisos aún deben confirmarse. Los lectores interesados en coleccionables y tendencias de mercado deberán vigilar las actualizaciones de disponibilidad.",
+            "verdict": "La información proviene de IGN France, fuente fiable para los anuncios de preordenes y ventas.",
+            "tip": "Verifique regularmente los sitios de venta y los comunicados oficiales para conocer la disponibilidad exacta de las cartas Panini."
           },
           {
-            "title": "Vigilancia tecnológica: fuentes a consultar",
-            "summary": "Los flujos consultados proporcionaron enlaces a publicaciones sobre tecnología, inteligencia artificial y videojuegos. Este resumen de respaldo no confirma ninguna anuncio, fecha, disponibilidad, precio o característica precisa: los elementos detallados deben verificarse directamente en los artículos originales. Esta selección sirve como punto de entrada documental y no reemplaza la lectura de las fuentes.",
-            "verdict": "Los enlaces están disponibles, pero ninguna anuncio preciso está validado por este resumen.",
-            "tip": "Abra los artículos originales y verifique cada información importante en su fuente primaria."
+            "title": "CD Projekt y GTA 6: nuevas orientaciones y repercusiones comerciales",
+            "summary": "CD Projekt ha creado un equipo dedicado a las misiones secundarias de *The Witcher 4*, inspirándose en *Red Dead Redemption 2*, lo que podría enriquecer la narrativa del título. Paralelamente, los números de venta de *GTA 6* en EE. UU. muestran un efecto positivo en las consolas PS5 y Xbox Series X / S, aunque los montos precisos siguen desconocidos. Los lectores pueden esperar una experiencia narrativa más profunda y una dinámica de mercado reforzada, pero la fecha de lanzamiento de *The Witcher 4* sigue sin confirmarse.",
+            "verdict": "La información proviene de artículos IGN France; ninguna fuente oficial ha confirmado la fecha de lanzamiento de *The Witcher 4* ni detallado los números de venta de *GTA 6*.",
+            "tip": "Verificar los comunicados oficiales de CD Projekt y Rockstar para actualizaciones precisas."
           },
           {
-            "title": "Novedades por venir: Ancestors, Rewinding y una serie South of Midnight",
-            "summary": "Los trailers publicados por IGN France anuncian la próxima salida de *Ancestors: The Humankind Odyssey* en PS5, Xbox Series X|S, Nintendo Switch 2 y PC, así como la de *Rewinding Cadence*, un RPG con bucle temporal previsto solo para PC. Paralelamente, *South of Midnight* se presenta como fuente de inspiración para una serie televisiva por el estudio Higher Ground, pero los detalles de la producción siguen por precisar, lo que introduce incertidumbre sobre la realización efectiva de este proyecto.",
-            "verdict": "La información proviene de fuentes mediáticas (IGN France) y no constituye anuncios oficiales del editor.",
-            "tip": "Las fechas de lanzamiento y los detalles de la serie siguen desconocidos; las fuentes consultadas aquí no documentan estos elementos."
+            "title": "CD Projekt y GTA 6: nuevos equipos y cifras de ventas",
+            "summary": "CD Projekt habría creado un equipo totalmente dedicado a las misiones secundarias de *The Witcher 4*, inspirado por *Red Dead Redemption 2*, según un artículo IGN France, sin confirmación oficial. Además, las ventas de *GTA 6* en EE. UU., anunciadas por el mismo medio, parecen tener un efecto positivo en las consolas PS5 y Xbox Series X / S, aunque los números precisos siguen difusos. La información necesita confirmación por parte de los editores.",
+            "verdict": "Las afirmaciones provienen de artículos IGN France; no se ha publicado confirmación oficial.",
+            "tip": "Los lectores deben mantenerse vigilantes respecto a los detalles técnicos y cifras exactas, que aún no han sido publicadas por los editores."
           }
         ]
       }
     },
     "de": {
       "name": "Deutsch",
-      "audio": "documentaire-de-20261217T174259Z.mp3",
-      "video": "documentaire-de-20261217T174259Z.mp4",
-      "subtitles": "documentaire-de-20261217T174259Z.vtt",
+      "audio": "documentaire-de-20261218T161406Z.mp3",
+      "video": "documentaire-de-20261218T161406Z.mp4",
+      "subtitles": "documentaire-de-20261218T161406Z.vtt",
       "text": {
-        "title": "Tech & Gaming Nachrichten: vier Fälle zu prüfen",
-        "intro": "Dieses Dokument sammelt vier aktuelle Fälle, die bereits vom Observatorium veröffentlicht wurden. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten wiedergegeben. Die Links ermöglichen die Konsultation der Originalquellen, und Unsicherheiten bleiben gekennzeichnet.",
+        "title": "Tech & Gaming Nachrichten: vier zu prüfende Fälle",
+        "intro": "Dieser Dokumentarfilm fasst vier kürzlich veröffentlichte Fälle des Observatoriums zusammen. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten wiedergegeben. Die Links ermöglichen die Konsultation der Originalquellen, und Unsicherheiten bleiben gekennzeichnet.",
         "chapters": [
           {
-            "title": "Remake von Star Wars: Knights of the Old Republic und Morrowind neu gestartet",
-            "summary": "Microsoft hat einen Trailer und Bilder des Remakes von Star Wars: Knights of the Old Republic vor den Game Awards veröffentlicht, aber keine offizielle Quelle hat die Legitimität dieser Inhalte bestätigt. Gleichzeitig wird The Elder Scrolls III: Morrowind erneut als Kultspiel der Original-Xbox genannt, was ein erneutes Interesse weckt, obwohl die kommerzielle Wirkung noch überprüft werden muss. Die Leser können diese Entwicklungen verfolgen, sollten aber bei offiziellen Bestätigungen vorsichtig bleiben.",
-            "verdict": "Die Informationen stammen von IGN France; es wurde keine offizielle Bestätigung veröffentlicht. Die Gerüchte bleiben zu bestätigen.",
-            "tip": "Überprüfen Sie die offiziellen Mitteilungen von Microsoft und Bethesda für endgültige Updates."
+            "title": "Technologie, KI und Videospiele: nicht bestätigte Zahlen",
+            "summary": "Die konsultierten Quellen erwähnen Technologie, KI und Videospiele, liefern jedoch nicht genügend Informationen, um die angegebenen Zahlen zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen müssen in den offiziellen Datenblättern überprüft werden.",
+            "verdict": "Die detaillierten Zahlen und Merkmale sind in den konsultierten Quellen nicht belegt.",
+            "tip": "Konsultieren Sie die offiziellen Ankündigungen und technischen Datenblätter, bevor Sie genaue Zahlen festhalten."
           },
           {
-            "title": "Edge of Memories bereits verfügbar, VR in Vorabzugang",
-            "summary": "Edge of Memories, ein action‑adventure RPG von Midgar Studio, ist bereits auf PS5, Xbox Series X|S und PC über Steam erschienen, wie der offizielle Trailer von IGN France bestätigt. Gleichzeitig werden drei VR-Titel – Two Point Hospital: Mixed Reality Edition, The Rifted Skies und Drifters: Blackout Crew – im Vorabzugang angekündigt, mit geplanten Daten zwischen März 2027 und Januar 2027, aber es gibt noch keine offizielle Bestätigung. Die Leser können Edge of Memories sofort genießen, während die VR-Spiele weiterhin auf die ersten Veröffentlichungsdaten warten.",
-            "verdict": "Die Informationen stammen aus zuverlässigen Medienquellen, aber keine primäre Quelle hat die genauen Daten der VR-Titel bestätigt.",
-            "tip": "Überprüfen Sie die offiziellen Websites der Publisher für Updates zu den Veröffentlichungsdaten der VR-Spiele."
+            "title": "Panini X GTA 6 Vorbestellungen und Auswirkungen auf Konsolenv Verkäufe",
+            "summary": "Die Panini X GTA 6 Karten öffnen die Vorbestellungen am 18. Dezember, jedoch bleiben die Bestände begrenzt, was die tatsächliche Verfügbarkeit unsicher macht. Die Verkaufszahlen von GTA 6 in den USA zeigen einen positiven Effekt auf PS5- und Xbox Series X und S Verkäufe, obwohl die genauen Details noch bestätigt werden müssen. Interessierte Leser, die sich für Sammlerstücke und Markttrends interessieren, sollten die Verfügbarkeitsupdates beobachten.",
+            "verdict": "Die Informationen stammen von IGN France, einer zuverlässigen Quelle für Vorbestellungsankündigungen und Verkaufszahlen.",
+            "tip": "Überprüfen Sie regelmäßig Verkaufsseiten und offizielle Mitteilungen, um die genaue Verfügbarkeit der Panini Karten zu erfahren."
           },
           {
-            "title": "Technologisches Monitoring: zu konsultierende Quellen",
-            "summary": "Die konsultierten Feeds lieferten Links zu Veröffentlichungen über Technologie, künstliche Intelligenz und Videospiele. Diese Notfallzusammenfassung bestätigt keine Ankündigung, Datum, Verfügbarkeit, Preis oder spezifische Eigenschaft: die detaillierten Elemente müssen direkt in den Originalartikeln überprüft werden. Diese Auswahl dient als dokumentarischer Einstiegspunkt und ersetzt nicht das Lesen der Quellen.",
-            "verdict": "Die Links sind verfügbar, aber keine präzise Ankündigung wurde durch diese Zusammenfassung bestätigt.",
-            "tip": "Öffnen Sie die Originalartikel und überprüfen Sie jede wichtige Information in ihrer Primärquelle."
+            "title": "CD Projekt und GTA 6: neue Richtungen und kommerzielle Auswirkungen",
+            "summary": "CD Projekt hat ein Team für Nebenquests von *The Witcher 4* eingerichtet, inspiriert von *Red Dead Redemption 2*, was die Erzählung des Titels bereichern könnte. Gleichzeitig zeigen die Verkaufszahlen von *GTA 6* in den USA einen positiven Effekt auf PS5- und Xbox Series X / S, obwohl die genauen Beträge unbekannt sind. Leser können eine tiefere narrative Erfahrung und eine stärkere Marktdynamik erwarten, aber das Veröffentlichungsdatum von *The Witcher 4* bleibt unbestätigt.",
+            "verdict": "Die Informationen stammen aus IGN France Artikeln; keine offizielle Quelle hat das Veröffentlichungsdatum von *The Witcher 4* bestätigt oder die Verkaufszahlen von *GTA 6* detailliert.",
+            "tip": "Überprüfen Sie die offiziellen Mitteilungen von CD Projekt und Rockstar für präzise Updates."
           },
           {
-            "title": "Neuerscheinungen: Ancestors, Rewinding und eine South of Midnight-Serie",
-            "summary": "Die von IGN France veröffentlichten Trailer kündigen die bevorstehende Veröffentlichung von Ancestors: The Humankind Odyssey auf PS5, Xbox Series X|S, Nintendo Switch 2 und PC sowie die von Rewinding Cadence, einem zeitlichen Loop‑RPG, ausschließlich für PC an. Gleichzeitig wird South of Midnight als Inspirationsquelle für eine Fernsehserie des Studios Higher Ground präsentiert, aber die Produktionsdetails müssen noch geklärt werden, was Unsicherheit hinsichtlich der tatsächlichen Realisierung dieses Projekts einführt.",
-            "verdict": "Die Informationen stammen aus Medienquellen (IGN France) und stellen keine offiziellen Ankündigungen des Publishers dar.",
-            "tip": "Die Veröffentlichungsdaten und Details der Serie sind unbekannt; die hier konsultierten Quellen dokumentieren diese Elemente nicht."
+            "title": "CD Projekt und GTA 6: neue Teams und Verkaufszahlen",
+            "summary": "CD Projekt hat angeblich ein komplett dediziertes Team für Nebenquests von *The Witcher 4* eingerichtet, inspiriert von *Red Dead Redemption 2*, laut einem IGN France Artikel, ohne offizielle Bestätigung. Darüber hinaus scheinen die in den USA verkauften *GTA 6* Verkäufe, laut demselben Medium, einen positiven Effekt auf PS5- und Xbox Series X / S zu haben, obwohl die genauen Zahlen unklar bleiben. Beide Informationen müssen von den Publishern bestätigt werden.",
+            "verdict": "Die Behauptungen stammen aus IGN France Artikeln; es wurde keine offizielle Bestätigung veröffentlicht.",
+            "tip": "Leser sollten wachsam bleiben bezüglich technischer Details und exakter Zahlen, die noch nicht von den Publishern veröffentlicht wurden."
           }
         ]
       }
     },
     "ar": {
       "name": "العربية",
-      "audio": "documentaire-ar-20261217T174259Z.mp3",
-      "video": "documentaire-ar-20261217T174259Z.mp4",
-      "subtitles": "documentaire-ar-20261217T174259Z.vtt",
+      "audio": "documentaire-ar-20261218T161406Z.mp3",
+      "video": "documentaire-ar-20261218T161406Z.mp4",
+      "subtitles": "documentaire-ar-20261218T161406Z.vtt",
       "text": {
         "title": "أخبار التقنية والألعاب: أربعة ملفات للتحقق",
-        "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقب. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل الشكوك معلقة.",
+        "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقب. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل عدم اليقين موضحة.",
         "chapters": [
           {
-            "title": "إعادة إنتاج Star Wars: Knights of the Old Republic و Morrowind",
-            "summary": "أصدر مايكروسوفت مقطعًا دعائيًا وصورًا لإعادة إنتاج *Star Wars: Knights of the Old Republic* قبل جوائز الألعاب، لكن لم تؤكد أي مصدر رسمي شرعية هذه المحتويات. في الوقت نفسه، يُذكر *The Elder Scrolls III: Morrowind* مرة أخرى كأحد ألعاب Xbox الأصلية، مما يثير اهتمامًا جديدًا، رغم أن الأثر التجاري لا يزال بحاجة للتحقق. يمكن للقراء متابعة هذه التطورات مع البقاء حذرين من التأكيدات الرسمية.",
-            "verdict": "المعلومات مأخوذة من منشورات IGN France؛ لم تُنشر أي تأكيد رسمي. لا تزال الشائعات بحاجة للتأكيد.",
-            "tip": "تحقق من البيانات الرسمية لمايكروسوفت وبيثيسدا للحصول على التحديثات النهائية."
+            "title": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو: تفاصيل رقمية غير مؤكدة",
+            "summary": "المصادر التي تم استشارةها تشير إلى التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو، لكنها لا توفر ما يكفي من العناصر لتأكيد الخصائص الرقمية المقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الأوراق الرسمية.",
+            "verdict": "الأرقام والخصائص المفصلة غير مثبتة من قبل المصادر التي تم استشارةها.",
+            "tip": "راجع الإعلانات والأوراق التقنية الرسمية قبل اعتماد أرقام دقيقة."
           },
           {
-            "title": "Edge of Memories متاح بالفعل، VR في الوصول المسبق",
-            "summary": "Edge of Memories، لعبة RPG من Midgar Studio، قد صدرت بالفعل على PS5، Xbox Series X|S، وPC عبر Steam، كما يؤكد مقطع IGN France الرسمي. في الوقت نفسه، تم الإعلان عن ثلاثة ألعاب VR – Two Point Hospital: Mixed Reality Edition، The Rifted Skies، وDrifters: Blackout Crew – في الوصول المسبق، مع تواريخ متوقعة بين مارس 2027 ويناير 2027، لكن لم تتوفر تأكيدات رسمية بعد. يمكن للقراء الاستمتاع بـ Edge of Memories فورًا، بينما ستظل ألعاب VR تحت المراقبة لتحديد تواريخ الإصدار الأولى.",
-            "verdict": "المعلومات مأخوذة من مصادر إعلامية موثوقة، لكن لم تؤكد أي مصدر أساسي التواريخ الدقيقة للألعاب VR.",
-            "tip": "تحقق من مواقع الناشرين الرسمية للحصول على تحديثات تواريخ إصدار ألعاب VR."
+            "title": "الطلبات المسبقة لبطاقات بانيني X GTA 6 وتأثير المبيعات على أجهزة الألعاب",
+            "summary": "بطاقات بانيني X GTA 6 تفتح الطلبات المسبقة في 18 ديسمبر، لكن المخزون محدود، ما يترك عدم اليقين حول التوفر الفعلي. أرقام مبيعات GTA 6 في الولايات المتحدة تُظهر تأثيرًا إيجابيًا على مبيعات PS5 وXbox Series X وS، على الرغم من أن التفاصيل الدقيقة لا تزال بحاجة إلى تأكيد. القرّاء المهتمون بالقطع التذكارية واتجاهات السوق يجب أن يراقبوا تحديثات التوفر.",
+            "verdict": "المعلومات مأخوذة من IGN France، مصدر موثوق للإعلانات والطلبات المسبقة والمبيعات.",
+            "tip": "تحقق بانتظام من مواقع البيع والبيانات الرسمية لمعرفة التوفر الدقيق لبطاقات بانيني."
           },
           {
-            "title": "المراقبة التكنولوجية: المصادر التي يجب الاطلاع عليها",
-            "summary": "قدمت التدفقات التي تم الاطلاع عليها روابط إلى منشورات حول التكنولوجيا، والذكاء الاصطناعي، وألعاب الفيديو. لا يؤكد هذا الملخص أي إعلان، تاريخ، توفر، سعر أو ميزة محددة: يجب التحقق من العناصر المفصلة مباشرة في المقالات الأصلية. تُعد هذه المجموعة نقطة دخول وثائقية ولا تحل محل قراءة المصادر.",
-            "verdict": "الروابط متاحة، لكن لا يتم تأكيد أي إعلان محدد في هذا الملخص.",
-            "tip": "افتح المقالات الأصلية وتحقق من كل معلومة مهمة في المصدر الأساسي."
+            "title": "CD Projekt و GTA 6: توجهات جديدة وتداعيات تجارية",
+            "summary": "قامت CD Projekt بتشكيل فريق مخصص للمهام الجانبية في *The Witcher 4*، مستوحى من *Red Dead Redemption 2*، ما قد يثري سرد اللعبة. في الوقت نفسه، أرقام مبيعات *GTA 6* في الولايات المتحدة تُظهر تأثيرًا إيجابيًا على أجهزة PS5 وXbox Series X / S، على الرغم من أن المبالغ الدقيقة لا تزال غير معروفة. يمكن للقراء توقع تجربة سردية أعمق وديناميكية سوقية أقوى، لكن تاريخ إصدار *The Witcher 4* لا يزال غير مؤكد.",
+            "verdict": "المعلومات مأخوذة من مقالات IGN France؛ لم تؤكد أي مصدر رسمي تاريخ إصدار *The Witcher 4* أو أرقام مبيعات *GTA 6*.",
+            "tip": "تحقق من البيانات الرسمية لـ CD Projekt وRockstar للحصول على تحديثات دقيقة."
           },
           {
-            "title": "الابتكارات القادمة: Ancestors، Rewinding و سلسلة South of Midnight",
-            "summary": "أفصح مقاطع IGN France عن صدور قريب لـ Ancestors: The Humankind Odyssey على PS5، Xbox Series X|S، Nintendo Switch 2، وPC، وكذلك Rewinding Cadence، RPG مع حلقة زمنية مخصصة للـ PC فقط. في الوقت نفسه، يُعرض South of Midnight كمصدر إلهام لمسلسل تلفزيوني من قبل استوديو Higher Ground، لكن تفاصيل الإنتاج لا تزال غير محددة، ما يضيف عدم يقين حول تنفيذ هذا المشروع.",
-            "verdict": "المعلومات مأخوذة من مصادر إعلامية (IGN France) ولا تشكل إعلانات رسمية للناشر.",
-            "tip": "تواريخ الإصدار وتفاصيل السلسلة لا تزال غير معروفة؛ المصادر التي تم الاطلاع عليها هنا لا توثق هذه العناصر."
+            "title": "CD Projekt و GTA 6: فرق جديدة وأرقام المبيعات",
+            "summary": "يُقال إن CD Projekt قد أنشأت فريقًا مخصصًا بالكامل للمهام الجانبية في *The Witcher 4*، مستوحى من *Red Dead Redemption 2*، وفقًا لمقال IGN France، دون تأكيد رسمي. علاوة على ذلك، تبدو مبيعات *GTA 6* في الولايات المتحدة، المعلنة من نفس الوسيلة، أنها تؤثر إيجابًا على أجهزة PS5 وXbox Series X / S، على الرغم من أن الأرقام الدقيقة لا تزال غامضة. لا تزال المعلومات بحاجة إلى تأكيد من الناشرين.",
+            "verdict": "الادعاءات مأخوذة من مقالات IGN France؛ لم تُنشر أي تأكيد رسمي.",
+            "tip": "يجب على القرّاء البقاء يقظين بشأن التفاصيل التقنية والأرقام الدقيقة، التي لم تُنشر بعد من قبل الناشرين."
           }
         ]
       }
     },
     "zh": {
       "name": "中文",
-      "audio": "documentaire-zh-20261217T174259Z.mp3",
-      "video": "documentaire-zh-20261217T174259Z.mp4",
-      "subtitles": "documentaire-zh-20261217T174259Z.vtt",
+      "audio": "documentaire-zh-20261218T161406Z.mp3",
+      "video": "documentaire-zh-20261218T161406Z.mp4",
+      "subtitles": "documentaire-zh-20261218T161406Z.vtt",
       "text": {
-        "title": "科技与游戏新闻：四个待核实的专题",
-        "intro": "本纪录片汇编了四个最近已由观察站发布的专题。摘要、结论和建议均按原样引用，不添加新事实。链接可用于查看原始来源，未确定信息仍标注。",
+        "title": "技术与游戏新闻：四个待核实的专题",
+        "intro": "本纪录片汇编了四个已由观察站发布的近期专题。摘要、结论和建议均按原样呈现，不添加新事实。链接可供查阅原始来源，未确定信息仍标注。",
         "chapters": [
           {
-            "title": "星球大战重制版：旧共和国骑士与《魔兽世界》重启",
-            "summary": "微软在游戏大奖之前发布了《星球大战：旧共和国骑士》重制版的预告片和图片，但官方尚未确认这些内容的真实性。与此同时，《上古卷轴III：摩洛温》再次被提及为原版Xbox的经典游戏，激起了新的兴趣，商业影响仍待验证。读者可以关注这些进展，同时保持对官方确认的谨慎。",
-            "verdict": "信息来源于IGN France的发布；未有官方确认。传闻仍待证实。",
-            "tip": "请核查微软和Bethesda的官方公告以获取最终更新。"
+            "title": "技术、人工智能与电子游戏：未确认的数字细节",
+            "summary": "所查资料提及技术、人工智能与电子游戏，但未提供足够信息以确认所述数字特征。性能、兼容性及技术规格需在官方资料中核实。",
+            "verdict": "所列数字与详细特征未被所查资料确立。",
+            "tip": "在确定具体数字前，请先查阅官方公告与技术规格表。"
           },
           {
-            "title": "《记忆之境》已上市，VR游戏抢先体验",
-            "summary": "Midgar Studio的动作冒险RPG《记忆之境》已在PS5、Xbox Series X|S和Steam PC上发布，IGN France的官方预告片已证实。与此同时，三款VR游戏——《两点医院：混合现实版》、《裂空之雾》和《漂移者：黑暗编队》——已宣布抢先体验，预计发布日期在2027年3月至2027年1月之间，但尚无官方确认。读者可立即体验《记忆之境》，而VR游戏的正式发布日期仍需关注。",
-            "verdict": "信息来自可靠媒体来源，但未有原始编辑来源确认VR游戏的确切发布日期。",
-            "tip": "请查看发行商的官方网站以获取VR游戏发布日期的最新更新。"
+            "title": "Panini X GTA 6 预售与对主机销量的影响",
+            "summary": "Panini X GTA 6 卡片将于12月18日开启预售，但库存有限，实际可得性仍不确定。美国 GTA 6 销售数字显示对 PS5 与 Xbox Series X / S 销量产生正面影响，具体细节尚待确认。对收藏品与市场趋势感兴趣的读者应关注可得性更新。",
+            "verdict": "信息来源于 IGN France，可靠的预售与销量公告来源。",
+            "tip": "定期检查销售网站与官方公告，以获取 Panini 卡片的确切可得性。"
           },
           {
-            "title": "技术监测：可参考的来源",
-            "summary": "所查阅的流媒体提供了关于技术、人工智能和电子游戏的文章链接。本备份摘要不确认任何公告、日期、可用性、价格或具体特征：详细信息需直接在原始文章中核实。本选择作为文档入口点，不取代对来源的阅读。",
-            "verdict": "链接可用，但本摘要未验证任何具体公告。",
-            "tip": "打开原始文章并在其原始来源中核实每条重要信息。"
+            "title": "CD Projekt 与 GTA 6：新方向与商业影响",
+            "summary": "CD Projekt 已组建专门团队负责《巫师 4》副本任务，灵感来自《荒野大镖客 2》，可能丰富游戏叙事。与此同时，美国 GTA 6 销售数字显示对 PS5 与 Xbox Series X / S 产生正面影响，具体金额仍未知。读者可预期更深层叙事体验与更强市场动力，但《巫师 4》发布日期仍未确认。",
+            "verdict": "信息来自 IGN France 文章；未有官方确认《巫师 4》发布日期或 GTA 6 销售数字。",
+            "tip": "请核实 CD Projekt 与 Rockstar 的官方公告以获取精确信息。"
           },
           {
-            "title": "即将推出的内容：Ancestors、Rewinding与South of Midnight系列",
-            "summary": "IGN France发布的预告片宣布《Ancestors：人类的奥德赛》将在PS5、Xbox Series X|S、Nintendo Switch 2和PC上推出，以及仅限PC的时间循环RPG《Rewinding Cadence》。与此同时，South of Midnight被视为Higher Ground工作室电视系列的灵感来源，但制作细节仍待确认，导致项目实际实现存在不确定性。",
-            "verdict": "信息来自媒体来源（IGN France），并非官方发布。",
-            "tip": "发布日期和系列细节未知；此处引用的来源未记录这些信息。"
+            "title": "CD Projekt 与 GTA 6：新团队与销量数字",
+            "summary": "据 IGN France 文章，CD Projekt 可能已组建全职团队负责《巫师 4》副本任务，灵感来自《荒野大镖客 2》，但未获官方确认。另据同一媒体，美国 GTA 6 销售数字似乎对 PS5 与 Xbox Series X / S 产生正面影响，具体数字仍模糊。两条信息均需经发行商确认。",
+            "verdict": "声明来自 IGN France 文章；未有官方确认。",
+            "tip": "读者应保持警惕，关注技术细节与精确数字，尚未由发行商公布。"
           }
         ]
       }
