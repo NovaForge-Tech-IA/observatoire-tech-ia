@@ -1,5 +1,101 @@
 [
   {
+    "id": "20261218T213135-e616c248",
+    "date": "2026-12-18T21:31+00:00",
+    "theme": "AI-Driven Innovations in Gaming and Tech Events",
+    "title": "Merchandising, cross‑overs et prises de vues réelles : les tendances AI‑drivées du moment",
+    "summary": "Rockstar a lancé un partenariat avec Sideshow pour vendre du merchandising GTA 6, tandis que Nintendo a dévoilé un aperçu d’Hyrule en prises de vues réelles lors d’un Direct. IO Interactive évoque un éventuel crossover entre Lara Croft et James Bond, mais aucun détail concret n’est fourni. Ces annonces montrent une volonté d’intégrer des contenus de jeu dans d’autres formats, mais l’impact commercial et la faisabilité restent à confirmer.",
+    "verdict": "Les sources consultées ne confirment pas la disponibilité ou l’impact commercial des projets mentionnés, et aucune date de sortie n’est précisée.",
+    "tip": "Surveillez les communiqués officiels de Rockstar, Nintendo et IO Interactive pour des informations plus précises sur les lancements et les collaborations.",
+    "sources": [
+      {
+        "title": "Rockstar s’associe à Sideshow pour proposer du merchandising GTA 6 ; la liste d’inscription est désormais ouverte",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Fri, 18 Dec 2026 16:05:59 +0000",
+        "description": "Toi et moi, Lu.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/94967/rockstar-sassocie-a-sideshow-pour-proposer-du-merchandising-gta-6-la-liste-dinscription-est-desormai",
+        "source_type": "media"
+      },
+      {
+        "title": "Nintendo annonce un « Direct » consacré au film The Legend of Zelda, avec un premier aperçu d’Hyrule en prises de vues réelles",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Fri, 18 Dec 2026 15:19:07 +0000",
+        "description": "Un cadeau de Noël en avance !",
+        "url": "https://fr.ign.com/the-legend-of-zelda-movie-live-action/94966/nintendo-annonce-un-direct-consacre-au-film-the-legend-of-zelda-avec-un-premier-apercu-dhyrule-en-pr",
+        "source_type": "media"
+      },
+      {
+        "title": "« Ça pourrait être sympa » — Le PDG d’IO Interactive n’exclut pas un crossover entre Lara Croft et James Bond",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Fri, 18 Dec 2026 15:40:47 +0000",
+        "description": "Comment pensez-vous qu’elle aime ses martinis ?",
+        "url": "https://fr.ign.com/project-007/94963/ca-pourrait-etre-sympa--le-pdg-dio-interactive-nexclut-pas-un-crossover-entre-lara-croft-et-james-bo",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "AI-Driven Innovations in Gaming and Tech Events",
+        "title": "Merchandising, cross‑overs and real‑world shots: the current AI‑driven trends",
+        "summary": "Rockstar has launched a partnership with Sideshow to sell GTA 6 merchandise, while Nintendo revealed a real‑world look at Hyrule during a Direct. IO Interactive hints at a possible crossover between Lara Croft and James Bond, but no concrete details are provided. These announcements show a willingness to integrate game content into other formats, but commercial impact and feasibility remain to be confirmed.",
+        "verdict": "The consulted sources do not confirm the availability or commercial impact of the mentioned projects, and no release date is specified.",
+        "tip": "Keep an eye on official statements from Rockstar, Nintendo and IO Interactive for more precise information on launches and collaborations.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "audio_url": "audio/20261218T213135-e616c248-en.mp3"
+      },
+      "es": {
+        "theme": "Innovaciones impulsadas por IA en eventos de juegos y tecnología",
+        "title": "Merchandising, crossover y tomas en el mundo real: las tendencias impulsadas por IA del momento",
+        "summary": "Rockstar ha lanzado una asociación con Sideshow para vender merchandising de GTA 6, mientras que Nintendo reveló una vista real de Hyrule durante un Direct. IO Interactive menciona un posible crossover entre Lara Croft y James Bond, pero no se proporcionan detalles concretos. Estos anuncios muestran la voluntad de integrar contenido de juego en otros formatos, pero el impacto comercial y la viabilidad siguen por confirmar.",
+        "verdict": "Las fuentes consultadas no confirman la disponibilidad ni el impacto comercial de los proyectos mencionados, y no se indica una fecha de lanzamiento.",
+        "tip": "Supervisa los comunicados oficiales de Rockstar, Nintendo e IO Interactive para obtener información más precisa sobre lanzamientos y colaboraciones.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261218T213135-e616c248-es.mp3"
+      },
+      "de": {
+        "theme": "KI-gesteuerte Innovationen bei Gaming- und Technologietreffen",
+        "title": "Merchandising, Cross‑Overs und reale Aufnahmen: die aktuellen KI-gesteuerten Trends",
+        "summary": "Rockstar hat eine Partnerschaft mit Sideshow gestartet, um GTA 6-Merchandise zu verkaufen, während Nintendo bei einem Direct einen realen Blick auf Hyrule enthüllte. IO Interactive deutet auf einen möglichen Crossover zwischen Lara Croft und James Bond hin, liefert jedoch keine konkreten Details. Diese Ankündigungen zeigen die Bereitschaft, Spielinhalte in andere Formate zu integrieren, aber die kommerzielle Wirkung und Machbarkeit bleiben zu bestätigen.",
+        "verdict": "Die konsultierten Quellen bestätigen weder die Verfügbarkeit noch die kommerzielle Wirkung der genannten Projekte, und es wird kein Veröffentlichungsdatum angegeben.",
+        "tip": "Behalte die offiziellen Mitteilungen von Rockstar, Nintendo und IO Interactive im Auge, um genauere Informationen zu Veröffentlichungen und Kooperationen zu erhalten.",
+        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Prüfe die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261218T213135-e616c248-de.mp3"
+      },
+      "pt": {
+        "theme": "Inovações impulsionadas por IA em eventos de jogos e tecnologia",
+        "title": "Merchandising, cross‑overs e filmagens reais: as tendências impulsionadas por IA do momento",
+        "summary": "Rockstar lançou uma parceria com a Sideshow para vender merchandising de GTA 6, enquanto a Nintendo revelou uma visão real de Hyrule durante um Direct. A IO Interactive menciona um possível crossover entre Lara Croft e James Bond, mas não fornece detalhes concretos. Esses anúncios mostram a vontade de integrar conteúdo de jogo em outros formatos, mas o impacto comercial e a viabilidade ainda precisam ser confirmados.",
+        "verdict": "As fontes consultadas não confirmam a disponibilidade ou o impacto comercial dos projetos mencionados, e nenhuma data de lançamento é especificada.",
+        "tip": "Acompanhe os comunicados oficiais da Rockstar, Nintendo e IO Interactive para obter informações mais precisas sobre lançamentos e colaborações.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261218T213135-e616c248-pt.mp3"
+      },
+      "ar": {
+        "theme": "الابتكارات المدفوعة بالذكاء الاصطناعي في أحداث الألعاب والتكنولوجيا",
+        "title": "التسويق، والتقاطع، والتصوير الواقعي: الاتجاهات المدفوعة بالذكاء الاصطناعي الحالية",
+        "summary": "أطلقت شركة Rockstar شراكة مع Sideshow لبيع منتجات GTA 6، بينما كشفت Nintendo عن نظرة واقعية لهيرول خلال Direct. تشير IO Interactive إلى احتمال تقاطع بين لارا كروفت وجيمس بوند، لكن لا توجد تفاصيل ملموسة. تُظهر هذه الإعلانات رغبة في دمج محتوى الألعاب في صيغ أخرى، لكن التأثير التجاري والجدوى ما زالت بحاجة إلى تأكيد.",
+        "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد توافر أو التأثير التجاري للمشاريع المذكورة، ولا يُحدد تاريخ إصدار.",
+        "tip": "تابع البيانات الرسمية من Rockstar وNintendo وIO Interactive للحصول على معلومات أكثر تحديداً حول الإطلاقات والتعاونات.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq استناداً إلى المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261218T213135-e616c248-ar.mp3"
+      },
+      "zh": {
+        "theme": "AI驱动的游戏与技术活动创新",
+        "title": "商品化、跨界与实景拍摄：当前AI驱动趋势",
+        "summary": "Rockstar与Sideshow合作推出GTA 6商品化，Nintendo在Direct中展示了Hyrule的实景预览。IO Interactive暗示Lara Croft与James Bond可能跨界，但未提供具体细节。这些公告显示了将游戏内容融入其他格式的意愿，但商业影响和可行性仍待确认。",
+        "verdict": "所查阅的来源未确认所述项目的可用性或商业影响，也未给出发布日期。",
+        "tip": "请关注Rockstar、Nintendo和IO Interactive的官方公告，以获取更精准的发布与合作信息。",
+        "ai_notice": "文章使用groq根据所列来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261218T213135-e616c248-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261218T213135-e616c248.mp3"
+  },
+  {
     "id": "20261218T153430-af49e5e8",
     "date": "2026-12-18T15:34+00:00",
     "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
@@ -2620,101 +2716,5 @@
       }
     },
     "audio_url": "audio/20261130T153850-afb60eab.mp3"
-  },
-  {
-    "id": "20261130T115152-85182973",
-    "date": "2026-11-30T11:51+00:00",
-    "theme": "Innovation et IA dans le gaming et au-delà",
-    "title": "Mises à jour GTA 6 et images de Dune : incertitudes persistantes",
-    "summary": "La dernière mise à jour de GTA 6 (01.003.000) est disponible mais sans patch note, laissant les joueurs dans l’ombre quant aux corrections apportées. En parallèle, les nouvelles images de « Dune : Troisième partie » sont publiées, tandis que le réalisateur Denis Villeneuve exprime des réserves sur la fidélité de l’adaptation, soulignant une possible divergence avec le livre. Ces éléments montrent que, même avec des sorties officielles, les détails restent flous, ce qui intrigue les fans et les critiques.",
-    "verdict": "Les informations proviennent exclusivement de publications IGN France ; aucune source officielle de Rockstar ou de Denis Villeneuve ne précise les changements exacts ou la conformité du film au roman.",
-    "tip": "Vérifiez les futures patch notes de GTA 6 et les déclarations officielles de Villeneuve pour clarifier ces incertitudes.",
-    "sources": [
-      {
-        "title": "Dune : Troisième Partie - images du film",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 30 Nov 2026 11:27:19 +0000",
-        "description": "",
-        "url": "https://fr.ign.com/dune-part-three/94335/dune-part-3-official-images",
-        "source_type": "media"
-      },
-      {
-        "title": "Denis Villeneuve, réalisateur de « Dune : Troisième partie », répond aux critiques des puristes des livres : « Quand on adapte, on tue »",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 30 Nov 2026 11:27:19 +0000",
-        "description": "Il a déclaré : « Il aurait été malhonnête de donner au film le titre Le Messie de Dune. »",
-        "url": "https://fr.ign.com/dune-part-three/94334/denis-villeneuve-realisateur-de-dune-troisieme-partie-repond-aux-critiques-des-puristes-des-livres-q",
-        "source_type": "media"
-      },
-      {
-        "title": "La mise à jour 01.003.000 de GTA 6 est dispo — mais sans patch note",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 30 Nov 2026 11:00:40 +0000",
-        "description": "Vous reprendrez bien quelques petits réglages ?",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94339/la-mise-a-jour-01003000-de-gta-6-est-dispo-mais-sans-patch-note",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Innovation and AI in gaming and beyond",
-        "title": "GTA 6 updates and Dune images: persistent uncertainties",
-        "summary": "The latest GTA 6 update (01.003.000) is available but without patch notes, leaving players in the dark about the fixes made. Meanwhile, new images from \"Dune: Part Three\" are released, while director Denis Villeneuve expresses reservations about the adaptation’s fidelity, highlighting a possible divergence from the book. These elements show that even with official releases, details remain vague, intriguing fans and critics.",
-        "verdict": "The information comes exclusively from IGN France publications; no official source from Rockstar or Denis Villeneuve specifies the exact changes or the film’s conformity to the novel.",
-        "tip": "Check future GTA 6 patch notes and Villeneuve’s official statements to clarify these uncertainties.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
-        "audio_url": "audio/20261130T115152-85182973-en.mp3"
-      },
-      "es": {
-        "theme": "Innovación e IA en los videojuegos y más allá",
-        "title": "Actualizaciones de GTA 6 e imágenes de Dune: incertidumbres persistentes",
-        "summary": "La última actualización de GTA 6 (01.003.000) está disponible pero sin notas de parche, dejando a los jugadores en la oscuridad sobre las correcciones realizadas. Mientras tanto, se publican nuevas imágenes de \"Dune: Parte Tres\", y el director Denis Villeneuve expresa reservas sobre la fidelidad de la adaptación, destacando una posible divergencia con el libro. Estos elementos demuestran que, incluso con lanzamientos oficiales, los detalles siguen siendo vagos, lo que intriga a los fans y críticos.",
-        "verdict": "La información proviene exclusivamente de publicaciones de IGN France; ninguna fuente oficial de Rockstar o Denis Villeneuve especifica los cambios exactos o la conformidad de la película con la novela.",
-        "tip": "Verifica las futuras notas de parche de GTA 6 y las declaraciones oficiales de Villeneuve para aclarar estas incertidumbres.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261130T115152-85182973-es.mp3"
-      },
-      "de": {
-        "theme": "Innovation und KI im Gaming und darüber hinaus",
-        "title": "GTA 6 Updates und Dune Bilder: anhaltende Unsicherheiten",
-        "summary": "Das neueste GTA 6 Update (01.003.000) ist verfügbar, jedoch ohne Patchnotes, sodass Spieler im Unklaren über die vorgenommenen Korrekturen bleiben. Gleichzeitig werden neue Bilder von \"Dune: Teil Drei\" veröffentlicht, während Regisseur Denis Villeneuve Bedenken hinsichtlich der Treue der Adaption äußert und auf eine mögliche Abweichung vom Buch hinweist. Diese Elemente zeigen, dass selbst bei offiziellen Veröffentlichungen Details vage bleiben, was Fans und Kritiker fasziniert.",
-        "verdict": "Die Informationen stammen ausschließlich von IGN France Veröffentlichungen; keine offizielle Quelle von Rockstar oder Denis Villeneuve gibt die genauen Änderungen oder die Übereinstimmung des Films mit dem Roman an.",
-        "tip": "Überprüfen Sie zukünftige Patchnotes von GTA 6 und die offiziellen Erklärungen von Villeneuve, um diese Unsicherheiten zu klären.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261130T115152-85182973-de.mp3"
-      },
-      "pt": {
-        "theme": "Inovação e IA em jogos e além",
-        "title": "Atualizações do GTA 6 e imagens de Dune: incertezas persistentes",
-        "summary": "A última atualização do GTA 6 (01.003.000) está disponível, mas sem notas de patch, deixando os jogadores na escuridão quanto às correções feitas. Enquanto isso, novas imagens de \"Dune: Terceira Parte\" são lançadas, e o diretor Denis Villeneuve expressa reservas sobre a fidelidade da adaptação, destacando uma possível divergência com o livro. Esses elementos mostram que, mesmo com lançamentos oficiais, os detalhes permanecem vagos, intrigando fãs e críticos.",
-        "verdict": "As informações vêm exclusivamente de publicações da IGN France; nenhuma fonte oficial da Rockstar ou de Denis Villeneuve especifica as mudanças exatas ou a conformidade do filme com o romance.",
-        "tip": "Verifique as futuras notas de patch do GTA 6 e as declarações oficiais de Villeneuve para esclarecer essas incertezas.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261130T115152-85182973-pt.mp3"
-      },
-      "ar": {
-        "theme": "الابتكار والذكاء الاصطناعي في الألعاب وما بعدها",
-        "title": "تحديثات GTA 6 وصور Dune: عدم اليقين المستمر",
-        "summary": "تتوفر آخر تحديث لـ GTA 6 (01.003.000) ولكن بدون ملاحظات تصحيح، مما يترك اللاعبين في الظل حول الإصلاحات التي تم إجراؤها. في الوقت نفسه، تم نشر صور جديدة من \"دون: الجزء الثالث\"، بينما يعبر المخرج دينيس فيلنوف عن تحفظات بشأن وفاء التكييف، مسلطاً الضوء على احتمال انحراف عن الكتاب. تُظهر هذه العناصر أنه حتى مع الإصدارات الرسمية، لا تزال التفاصيل غامضة، ما يثير فضول المعجبين والنقاد.",
-        "verdict": "المعلومات تأتي حصراً من منشورات IGN France؛ لا توجد مصدر رسمي من Rockstar أو دينيس فيلنوف يحدد التغييرات الدقيقة أو مطابقة الفيلم للرواية.",
-        "tip": "تحقق من ملاحظات التصحيح المستقبلية لـ GTA 6 وبيانات فيلنوف الرسمية لتوضيح هذه عدم اليقين.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261130T115152-85182973-ar.mp3"
-      },
-      "zh": {
-        "theme": "游戏与更广阔领域的创新与人工智能",
-        "title": "GTA 6 更新与《沙丘》图片：持续的不确定性",
-        "summary": "最新的 GTA 6 更新（01.003.000）已发布，但没有补丁说明，玩家对所做的修复仍一无所知。与此同时，《沙丘：第三部分》的新图片被公布，导演丹尼斯·维伦纽瓦对改编的忠实度表示保留，强调可能与原著存在偏差。这些要素表明，即使有官方发布，细节仍然模糊，引发粉丝和评论家的兴趣。",
-        "verdict": "信息仅来自 IGN France 的发布；Rockstar 或丹尼斯·维伦纽瓦的官方来源未说明具体更改或电影与小说的一致性。",
-        "tip": "请关注未来 GTA 6 的补丁说明和维伦纽瓦的官方声明，以澄清这些不确定性。",
-        "ai_notice": "文章使用 groq 根据所列来源撰写。请查看链接获取完整背景。",
-        "audio_url": "audio/20261130T115152-85182973-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261130T115152-85182973.mp3"
   }
 ]
