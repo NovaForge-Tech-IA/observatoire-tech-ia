@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261219T145222-3c94e8cd",
+    "date": "2026-12-19T14:52+00:00",
+    "theme": "Technologies et innovations transformatrices du gaming",
+    "title": "Nouveaux trailers anime sans détails tech",
+    "summary": "IGN France a publié un trailer pour l’anime *Kagurabachi* et annoncé un film *My Hero Academia* 2027, mais aucune information sur l’usage d’IA ou d’autres innovations gaming n’est mentionnée. Les deux projets restent donc des sorties de divertissement sans indication d’intégration technologique. Les lecteurs intéressés par les avancées gaming ne disposent pas encore de données concrètes, et l’impact potentiel reste incertain.",
+    "verdict": "Les sources consultées ne documentent pas l’intégration d’innovations transformatrices dans ces projets.",
+    "tip": "Vérifier les communiqués officiels des studios pour confirmer toute utilisation d’IA ou de nouvelles technologies.",
+    "sources": [
+      {
+        "title": "Un premier trailer pour l'anime Kagurabachi",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 19 Dec 2026 10:47:36 +0000",
+        "description": "Aussi hypé que le manga ?",
+        "url": "https://fr.ign.com/tv/94976/un-premier-trailer-pour-lanime-kagurabachi",
+        "source_type": "media"
+      },
+      {
+        "title": "Un nouveau film My Hero Academia annoncé",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 19 Dec 2026 09:58:26 +0000",
+        "description": "La vie après la fin ?",
+        "url": "https://fr.ign.com/my-hero-academia-le-film/94973/un-nouveau-film-my-hero-academia-annonce",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Transformative gaming technologies and innovations",
+        "title": "New anime trailers without tech details",
+        "summary": "IGN France released a trailer for the anime *Kagurabachi* and announced a 2027 *My Hero Academia* film, but no information about AI usage or other gaming innovations is mentioned. Both projects remain entertainment releases without indications of technological integration. Readers interested in gaming advances still lack concrete data, and the potential impact remains uncertain.",
+        "verdict": "The consulted sources do not document the integration of transformative innovations in these projects.",
+        "tip": "Check official studio press releases to confirm any use of AI or new technologies.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for full context.",
+        "audio_url": "audio/20261219T145222-3c94e8cd-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnologías e innovaciones transformadoras del gaming",
+        "title": "Nuevos trailers de anime sin detalles tecnológicos",
+        "summary": "IGN France publicó un trailer para el anime *Kagurabachi* y anunció una película *My Hero Academia* 2027, pero no se menciona información sobre el uso de IA u otras innovaciones gaming. Ambos proyectos siguen siendo lanzamientos de entretenimiento sin indicaciones de integración tecnológica. Los lectores interesados en avances gaming aún no disponen de datos concretos, y el impacto potencial sigue siendo incierto.",
+        "verdict": "Las fuentes consultadas no documentan la integración de innovaciones transformadoras en estos proyectos.",
+        "tip": "Verifique los comunicados oficiales de los estudios para confirmar cualquier uso de IA o nuevas tecnologías.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261219T145222-3c94e8cd-es.mp3"
+      },
+      "de": {
+        "theme": "Transformative Gaming-Technologien und Innovationen",
+        "title": "Neue Anime-Trailer ohne technische Details",
+        "summary": "IGN France veröffentlichte einen Trailer für den Anime *Kagurabachi* und kündigte einen Film *My Hero Academia* 2027 an, jedoch gibt es keine Angaben zur Nutzung von KI oder anderen Gaming-Innovationen. Beide Projekte bleiben Unterhaltungserscheinungen ohne Hinweise auf technologische Integration. Leser, die an Gaming-Fortschritten interessiert sind, haben noch keine konkreten Daten, und die potenzielle Wirkung bleibt ungewiss.",
+        "verdict": "Die konsultierten Quellen dokumentieren keine Integration von transformierenden Innovationen in diese Projekte.",
+        "tip": "Überprüfen Sie die offiziellen Pressemitteilungen der Studios, um jegliche Nutzung von KI oder neuen Technologien zu bestätigen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Bitte prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261219T145222-3c94e8cd-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologias e inovações transformadoras no gaming",
+        "title": "Novos trailers de anime sem detalhes técnicos",
+        "summary": "IGN France publicou um trailer para o anime *Kagurabachi* e anunciou um filme *My Hero Academia* 2027, mas nenhuma informação sobre o uso de IA ou outras inovações gaming é mencionada. Ambos os projetos permanecem lançamentos de entretenimento sem indicações de integração tecnológica. Os leitores interessados em avanços gaming ainda não dispõem de dados concretos, e o impacto potencial permanece incerto.",
+        "verdict": "As fontes consultadas não documentam a integração de inovações transformadoras nesses projetos.",
+        "tip": "Verifique os comunicados oficiais dos estúdios para confirmar qualquer uso de IA ou novas tecnologias.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261219T145222-3c94e8cd-pt.mp3"
+      },
+      "ar": {
+        "theme": "التقنيات والابتكارات التحولية في الألعاب",
+        "title": "مقاطع دعائية جديدة للأنمي بدون تفاصيل تقنية",
+        "summary": "نشرت IGN فرنسا مقطعًا دعائيًا للأنمي *Kagurabachi* وأعلنت عن فيلم *My Hero Academia* 2027، لكن لا توجد معلومات حول استخدام الذكاء الاصطناعي أو أي ابتكارات ألعاب أخرى. كلا المشروعين يظلان إصدارات ترفيهية دون إشارات إلى التكامل التكنولوجي. لا يزال القراء المهتمون بتقدم الألعاب يفتقرون إلى بيانات ملموسة، ويظل التأثير المحتمل غير مؤكد.",
+        "verdict": "المصادر التي تم استشارةها لا توثق دمج الابتكارات التحولية في هذه المشاريع.",
+        "tip": "تحقق من البيانات الصحفية الرسمية للستوديوهات لتأكيد أي استخدام للذكاء الاصطناعي أو تقنيات جديدة.",
+        "ai_notice": "تم كتابة المقال بمساعدة groq استنادًا إلى المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261219T145222-3c94e8cd-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏的变革性技术与创新",
+        "title": "新动漫预告片无技术细节",
+        "summary": "IGN 法国发布了动漫 *Kagurabachi* 的预告片，并宣布 2027 年的电影 *My Hero Academia*，但未提及任何关于 AI 使用或其他游戏创新的信息。两项目仍为娱乐发布，未显示技术整合。对游戏进展感兴趣的读者尚无具体数据，潜在影响仍不确定。",
+        "verdict": "所查阅的来源未记录这些项目中变革性创新的整合。",
+        "tip": "请核查工作室的官方公告，以确认是否使用 AI 或新技术。",
+        "ai_notice": "文章在 groq 的帮助下根据所示来源撰写。请参阅链接获取完整背景。",
+        "audio_url": "audio/20261219T145222-3c94e8cd-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261219T145222-3c94e8cd.mp3"
+  },
+  {
     "id": "20261218T213135-e616c248",
     "date": "2026-12-18T21:31+00:00",
     "theme": "AI-Driven Innovations in Gaming and Tech Events",
@@ -2620,101 +2707,5 @@
       }
     },
     "audio_url": "audio/20261130T160729-85c8b4ff.mp3"
-  },
-  {
-    "id": "20261130T153850-afb60eab",
-    "date": "2026-11-30T15:38+00:00",
-    "theme": "AI-Driven Innovations in Gaming and Tech Events",
-    "title": "GTA 6 : mise à jour 01.003.000 sans patch note, fashion sous question",
-    "summary": "La dernière mise à jour de GTA 6, numéro 01.003.000, est disponible mais la note de patch n’a pas encore été publiée, ce qui rend difficile d’évaluer l’impact des ajustements. Par ailleurs, une critique de la scène « fashion » du jeu souligne des problèmes de représentation, sans toutefois préciser si ces éléments influenceront les futures tendances du titre. Les lecteurs peuvent donc suivre l’évolution de ces éléments tout en restant attentifs aux prochaines communiqués officiels.",
-    "verdict": "Les sources consultées ne confirment pas la présence d’une note de patch détaillée ni l’impact concret des critiques fashion, laissant place à l’incertitude.",
-    "tip": "Surveillez les prochaines publications de Rockstar pour obtenir la patch note complète et les réponses aux critiques de la scène fashion.",
-    "sources": [
-      {
-        "title": "GTA 6 vous permet de complètement foirer l'un des moments les plus stylés du jeu",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 30 Nov 2026 15:11:16 +0000",
-        "description": "Busted.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94346/gta-6-vous-permet-de-completement-foirer-lun-des-moments-les-plus-styles-du-jeu",
-        "source_type": "media"
-      },
-      {
-        "title": "La mise à jour 01.003.000 de GTA 6 est dispo — découvrez la patch note complète",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 30 Nov 2026 12:46:20 +0000",
-        "description": "Vous reprendrez bien quelques petits réglages ?",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94339/la-mise-a-jour-01003000-de-gta-6-est-dispo-mais-sans-patch-note",
-        "source_type": "media"
-      },
-      {
-        "title": "GTA 6 : Jason et Lucia, ces fashion victims !",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 30 Nov 2026 12:34:52 +0000",
-        "description": "",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94341/gta-6-fashion-gallery",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "AI-Driven Innovations in Gaming and Tech Events",
-        "title": "GTA 6: Update 01.003.000 without patch note, fashion under question",
-        "summary": "The latest GTA 6 update, number 01.003.000, is available but the patch note has not yet been released, making it difficult to assess the impact of the adjustments. Additionally, a critique of the game’s “fashion” scene highlights representation issues, without specifying whether these elements will influence future trends of the title. Readers can therefore follow the evolution of these elements while staying alert to upcoming official statements.",
-        "verdict": "The consulted sources do not confirm the presence of a detailed patch note nor the concrete impact of the fashion critiques, leaving room for uncertainty.",
-        "tip": "Watch for Rockstar’s next releases to obtain the full patch note and responses to the fashion scene critiques.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
-        "audio_url": "audio/20261130T153850-afb60eab-en.mp3"
-      },
-      "es": {
-        "theme": "Innovaciones impulsadas por IA en eventos de juegos y tecnología",
-        "title": "GTA 6: Actualización 01.003.000 sin nota de parche, moda bajo cuestionamiento",
-        "summary": "La última actualización de GTA 6, número 01.003.000, está disponible pero la nota de parche aún no se ha publicado, lo que dificulta evaluar el impacto de los ajustes. Además, una crítica a la escena de “moda” del juego destaca problemas de representación, sin especificar si estos elementos influirán en las tendencias futuras del título. Los lectores pueden seguir la evolución de estos elementos mientras permanecen atentos a los próximos comunicados oficiales.",
-        "verdict": "Las fuentes consultadas no confirman la presencia de una nota de parche detallada ni el impacto concreto de las críticas de moda, dejando espacio para la incertidumbre.",
-        "tip": "Vigila las próximas publicaciones de Rockstar para obtener la nota de parche completa y las respuestas a las críticas de la escena de moda.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261130T153850-afb60eab-es.mp3"
-      },
-      "de": {
-        "theme": "KI-gesteuerte Innovationen bei Gaming- und Technologietreffen",
-        "title": "GTA 6: Update 01.003.000 ohne Patchnote, Mode unter Frage",
-        "summary": "Das neueste GTA 6-Update, Nummer 01.003.000, ist verfügbar, aber die Patchnote wurde noch nicht veröffentlicht, was die Bewertung der Auswirkungen der Anpassungen erschwert. Darüber hinaus hebt eine Kritik an der „Mode“-Szene des Spiels Probleme der Repräsentation hervor, ohne anzugeben, ob diese Elemente zukünftige Trends des Titels beeinflussen werden. Leser können die Entwicklung dieser Elemente verfolgen und gleichzeitig auf kommende offizielle Mitteilungen achten.",
-        "verdict": "Die konsultierten Quellen bestätigen weder das Vorhandensein einer detaillierten Patchnote noch die konkreten Auswirkungen der Modekritiken, was Raum für Unsicherheit lässt.",
-        "tip": "Behalte die nächsten Veröffentlichungen von Rockstar im Auge, um die vollständige Patchnote und Antworten auf die Modekritiken zu erhalten.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261130T153850-afb60eab-de.mp3"
-      },
-      "pt": {
-        "theme": "Inovações impulsionadas por IA em eventos de jogos e tecnologia",
-        "title": "GTA 6: Atualização 01.003.000 sem nota de patch, moda em questão",
-        "summary": "A última atualização do GTA 6, número 01.003.000, está disponível, mas a nota de patch ainda não foi publicada, dificultando a avaliação do impacto dos ajustes. Além disso, uma crítica à cena de “moda” do jogo destaca problemas de representação, sem especificar se esses elementos influenciarão as tendências futuras do título. Os leitores podem acompanhar a evolução desses elementos enquanto permanecem atentos aos próximos comunicados oficiais.",
-        "verdict": "As fontes consultadas não confirmam a presença de uma nota de patch detalhada nem o impacto concreto das críticas de moda, deixando espaço para incerteza.",
-        "tip": "Acompanhe as próximas publicações da Rockstar para obter a nota de patch completa e respostas às críticas da cena de moda.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261130T153850-afb60eab-pt.mp3"
-      },
-      "ar": {
-        "theme": "الابتكارات المدفوعة بالذكاء الاصطناعي في أحداث الألعاب والتكنولوجيا",
-        "title": "GTA 6: التحديث 01.003.000 بدون مذكرة تصحيح، الموضة تحت التساؤل",
-        "summary": "التحديث الأخير لـ GTA 6، رقم 01.003.000، متاح لكن مذكرة التصحيح لم تُنشر بعد، مما يجعل من الصعب تقييم تأثير التعديلات. بالإضافة إلى ذلك، يسلط نقد مشهد \"الموضة\" في اللعبة الضوء على مشاكل التمثيل، دون تحديد ما إذا كان هذه العناصر ستؤثر على الاتجاهات المستقبلية للعنوان. يمكن للقراء متابعة تطور هذه العناصر مع البقاء على اطلاع على البيانات الرسمية القادمة.",
-        "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد وجود مذكرة تصحيح مفصلة ولا التأثير الفعلي للنقد الموضة، مما يترك مجالاً للغموض.",
-        "tip": "راقب منشورات Rockstar القادمة للحصول على مذكرة التصحيح الكاملة وردود الفعل على نقد مشهد الموضة.",
-        "ai_notice": "المقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261130T153850-afb60eab-ar.mp3"
-      },
-      "zh": {
-        "theme": "AI驱动的游戏与技术活动创新",
-        "title": "GTA 6：更新 01.003.000 无补丁说明，时尚受质疑",
-        "summary": "GTA 6 最新更新 01.003.000 已发布，但补丁说明尚未公布，导致难以评估调整的影响。此外，对游戏中“时尚”场景的批评指出了代表性问题，但未说明这些元素是否会影响该标题的未来趋势。读者可以关注这些元素的演变，同时留意即将发布的官方公告。",
-        "verdict": "所查阅的来源未确认存在详细补丁说明，也未确认时尚批评的具体影响，留下不确定性空间。",
-        "tip": "请关注 Rockstar 的后续发布，以获取完整补丁说明和对时尚场景批评的回应。",
-        "ai_notice": "文章使用 groq 根据所列来源撰写。请查看链接获取完整背景信息。",
-        "audio_url": "audio/20261130T153850-afb60eab-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261130T153850-afb60eab.mp3"
   }
 ]
