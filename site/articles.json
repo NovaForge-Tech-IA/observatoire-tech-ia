@@ -1,5 +1,110 @@
 [
   {
+    "id": "20261219T205015-bc668a8f",
+    "date": "2026-12-19T20:50+00:00",
+    "theme": "GamingTechFuture",
+    "title": "Nouveautés anime et manga sans lien IA",
+    "summary": "IGN France a publié un trailer pour l’anime *Kagurabachi* et a annoncé un film *My Hero Academia*, mais aucune mention d’intégration d’IA ou de cybersécurité apparaît. Le mangaka Kishimoto a adressé un message aux fans de *Naruto* concernant *Shadow Rising*, prévu en 2027, sans évoquer de technologies émergentes. Enfin, une reproduction de la scène post‑générique d’*Avengers: Doomsday* a été présentée, sans lien avec l’IA. Les sources consultées ne montrent aucune connexion technologique dans ces projets.",
+    "verdict": "Les articles IGN France ne traitent pas d’IA ou de cybersécurité dans les contenus annoncés.",
+    "tip": "Les lecteurs intéressés par l’IA dans le divertissement devront surveiller d’autres sources spécialisées.",
+    "sources": [
+      {
+        "title": "Un premier trailer pour l'anime Kagurabachi",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 19 Dec 2026 10:47:36 +0000",
+        "description": "Aussi hypé que le manga ?",
+        "url": "https://fr.ign.com/tv/94976/un-premier-trailer-pour-lanime-kagurabachi",
+        "source_type": "media"
+      },
+      {
+        "title": "Le mangaka Kishimoto livre un long message aux fans de Naruto qui attendent son nouveau titre, Shadow Rising, prévu pour 2027 dans le Jump",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 19 Dec 2026 10:29:28 +0000",
+        "description": "Les fans sont prêts.",
+        "url": "https://fr.ign.com/naruto/94975/le-mangaka-kishimoto-livre-un-long-message-aux-fans-de-naruto-qui-attendent-son-nouveau-titre-shadow",
+        "source_type": "media"
+      },
+      {
+        "title": "Un nouveau film My Hero Academia annoncé",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 19 Dec 2026 09:58:26 +0000",
+        "description": "La vie après la fin ?",
+        "url": "https://fr.ign.com/my-hero-academia-le-film/94973/un-nouveau-film-my-hero-academia-annonce",
+        "source_type": "media"
+      },
+      {
+        "title": "Si vous n'avez pas pu voir la scène post-générique d'Avengers: Doomsday, voici une amusante reproduction sans Infinity Vision",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 19 Dec 2026 09:38:13 +0000",
+        "description": "« Nous disposons d’une imprimante couleur et savons ce que cette scène contient. »",
+        "url": "https://fr.ign.com/avengers-doomsday/94970/si-vous-navez-pas-pu-voir-la-scene-post-generique-davengers-doomsday-voici-une-amusante-reproduction",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "GamingTechFuture",
+        "title": "New Anime and Manga Releases Unrelated to AI",
+        "summary": "IGN France released a trailer for the anime *Kagurabachi* and announced a film *My Hero Academia*, but no mention of AI integration or cybersecurity appears. Mangaka Kishimoto sent a message to *Naruto* fans about *Shadow Rising*, scheduled for 2027, without referencing emerging technologies. Finally, a recreation of the post‑credits scene from *Avengers: Doomsday* was presented, with no link to AI. The consulted sources show no technological connection in these projects.",
+        "verdict": "IGN France articles do not address AI or cybersecurity in the announced content.",
+        "tip": "Readers interested in AI in entertainment should monitor other specialized sources.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "audio_url": "audio/20261219T205015-bc668a8f-en.mp3"
+      },
+      "es": {
+        "theme": "GamingTechFuture",
+        "title": "Nuevas novedades de anime y manga sin relación con IA",
+        "summary": "IGN France publicó un tráiler del anime *Kagurabachi* y anunció una película *My Hero Academia*, pero no aparece ninguna mención de integración de IA o ciberseguridad. El mangaka Kishimoto envió un mensaje a los fans de *Naruto* sobre *Shadow Rising*, previsto para 2027, sin mencionar tecnologías emergentes. Finalmente, se presentó una reproducción de la escena post‑créditos de *Avengers: Doomsday*, sin vínculo con la IA. Las fuentes consultadas no muestran ninguna conexión tecnológica en estos proyectos.",
+        "verdict": "Los artículos de IGN France no tratan sobre IA o ciberseguridad en los contenidos anunciados.",
+        "tip": "Los lectores interesados en IA en el entretenimiento deben vigilar otras fuentes especializadas.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261219T205015-bc668a8f-es.mp3"
+      },
+      "de": {
+        "theme": "GamingTechFuture",
+        "title": "Neue Anime- und Manga-Veröffentlichungen ohne KI-Bezug",
+        "summary": "IGN France veröffentlichte einen Trailer für das Anime *Kagurabachi* und kündigte einen Film *My Hero Academia* an, jedoch gibt es keine Erwähnung von KI-Integration oder Cybersicherheit. Der Mangaka Kishimoto richtete eine Nachricht an die Fans von *Naruto* bezüglich *Shadow Rising*, geplant für 2027, ohne auf aufkommende Technologien einzugehen. Schließlich wurde eine Reproduktion der Post-Credits-Szene aus *Avengers: Doomsday* präsentiert, ohne Bezug zur KI. Die konsultierten Quellen zeigen keine technologische Verbindung in diesen Projekten.",
+        "verdict": "Die Artikel von IGN France behandeln keine KI oder Cybersicherheit in den angekündigten Inhalten.",
+        "tip": "Leser, die an KI im Unterhaltungsbereich interessiert sind, sollten andere spezialisierte Quellen verfolgen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261219T205015-bc668a8f-de.mp3"
+      },
+      "pt": {
+        "theme": "GamingTechFuture",
+        "title": "Novidades de anime e mangá sem relação com IA",
+        "summary": "IGN France publicou um trailer para o anime *Kagurabachi* e anunciou um filme *My Hero Academia*, mas nenhuma menção à integração de IA ou cibersegurança aparece. O mangaka Kishimoto enviou uma mensagem aos fãs de *Naruto* sobre *Shadow Rising*, previsto para 2027, sem mencionar tecnologias emergentes. Por fim, uma reprodução da cena pós-créditos de *Avengers: Doomsday* foi apresentada, sem ligação com IA. As fontes consultadas não mostram nenhuma conexão tecnológica nesses projetos.",
+        "verdict": "Os artigos da IGN France não tratam de IA ou cibersegurança nos conteúdos anunciados.",
+        "tip": "Os leitores interessados em IA no entretenimento devem monitorar outras fontes especializadas.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261219T205015-bc668a8f-pt.mp3"
+      },
+      "ar": {
+        "theme": "GamingTechFuture",
+        "title": "أخبار الأنمي والمانغا الجديدة غير مرتبطة بالذكاء الاصطناعي",
+        "summary": "نشرت IGN France مقطعًا دعائيًا للأنمي *Kagurabachi* وأعلنت عن فيلم *My Hero Academia*، لكن لا توجد أي إشارة إلى دمج الذكاء الاصطناعي أو الأمن السيبراني. أرسل المانغاكا كيشيموتو رسالة إلى معجبي *Naruto* حول *Shadow Rising* المقرر في 2027، دون الإشارة إلى التقنيات الناشئة. أخيرًا، تم عرض نسخة من مشهد ما بعد الختام في *Avengers: Doomsday*، دون أي علاقة بالذكاء الاصطناعي. المصادر التي تم الاطلاع عليها لا تُظهر أي ارتباط تقني في هذه المشاريع.",
+        "verdict": "مقالات IGN France لا تتناول الذكاء الاصطناعي أو الأمن السيبراني في المحتوى المعلن.",
+        "tip": "يجب على القراء المهتمين بالذكاء الاصطناعي في الترفيه متابعة مصادر متخصصة أخرى.",
+        "ai_notice": "تم كتابة المقال بمساعدة groq استنادًا إلى المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261219T205015-bc668a8f-ar.mp3"
+      },
+      "zh": {
+        "theme": "GamingTechFuture",
+        "title": "新动漫和漫画发布与人工智能无关",
+        "summary": "IGN France 发布了动漫 *Kagurabachi* 的预告片并宣布电影 *My Hero Academia*，但没有提及人工智能集成或网络安全。漫画家 Kishimoto 向 *Naruto* 粉丝发送了关于 *Shadow Rising*（计划于 2027 年上映）的消息，未提及新兴技术。最后，展示了 *Avengers: Doomsday* 的片尾场景重现，未与人工智能相关。所查阅的来源未显示这些项目中存在技术联系。",
+        "verdict": "IGN France 的文章未涉及人工智能或网络安全。",
+        "tip": "对娱乐领域人工智能感兴趣的读者应关注其他专业来源。",
+        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261219T205015-bc668a8f-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261219T205015-bc668a8f.mp3"
+  },
+  {
     "id": "20261219T145222-3c94e8cd",
     "date": "2026-12-19T14:52+00:00",
     "theme": "Technologies et innovations transformatrices du gaming",
@@ -2620,92 +2725,5 @@
       }
     },
     "audio_url": "audio/20261201T160136-6d54d273.mp3"
-  },
-  {
-    "id": "20261130T160729-85c8b4ff",
-    "date": "2026-11-30T16:07+00:00",
-    "theme": "Technologies et innovations transformatrices du gaming",
-    "title": "Rockstar supprime le bug FPS de GTA 6, mais l’impact reste incertain",
-    "summary": "Rockstar a récemment retiré un bug qui permettait aux joueurs de passer à une vue FPS dans GTA 6, une décision qui n’a pas été accueillie unanimement. Le même jour, IGN France a signalé que des conditions météorologiques imprévisibles compliquent le pilotage de véhicules aériens dans le jeu, bien que les détails restent flous. Les joueurs se demandent si ces changements affecteront réellement l’expérience globale, tandis que les développeurs n’ont pas encore précisé les raisons de la suppression.",
-    "verdict": "Les sources consultées ne confirment pas l’impact concret de ces modifications sur la communauté, mais indiquent une certaine controverse.",
-    "tip": "Vérifiez les mises à jour officielles de Rockstar pour plus de clarté sur les raisons de la suppression du bug et les effets des conditions météorologiques.",
-    "sources": [
-      {
-        "title": "Rockstar vient de supprimer le bug qui permettait de jouer à GTA 6 en vue FPS - une décision qui ne fait pas l'unanimité",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 30 Nov 2026 15:58:15 +0000",
-        "description": "Déso pas déso les gars.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94347/rockstar-vient-de-supprimer-le-bug-qui-permettait-de-jouer-a-gta-6-en-vue-fps-une-decision-qui-ne-fa",
-        "source_type": "media"
-      },
-      {
-        "title": "Yep, certains aléas météorologiques rendent le pilotage de véhicules aériens plus difficile dans GTA 6",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Mon, 30 Nov 2026 15:32:51 +0000",
-        "description": "Un ciel pas si dégagé, finalement.",
-        "url": "https://fr.ign.com/grand-theft-auto-6/94348/yep-certains-aleas-meteorologiques-rendent-le-pilotage-de-vehicules-aeriens-plus-difficile-dans-gta",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Transformative gaming technologies and innovations",
-        "title": "Rockstar removes GTA 6 FPS bug, but impact remains uncertain",
-        "summary": "Rockstar recently removed a bug that allowed players to switch to an FPS view in GTA 6, a decision that was not universally welcomed. On the same day, IGN France reported that unpredictable weather conditions complicate aerial vehicle handling in the game, though details remain vague. Players wonder whether these changes will truly affect the overall experience, while developers have yet to clarify the reasons for the bug removal.",
-        "verdict": "Sources consulted do not confirm the concrete impact of these changes on the community, but indicate some controversy.",
-        "tip": "Check Rockstar’s official updates for clearer reasons behind the bug removal and the effects of weather conditions.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
-        "audio_url": "audio/20261130T160729-85c8b4ff-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnologías e innovaciones transformadoras del gaming",
-        "title": "Rockstar elimina el bug FPS de GTA 6, pero el impacto sigue siendo incierto",
-        "summary": "Rockstar eliminó recientemente un bug que permitía a los jugadores cambiar a una vista FPS en GTA 6, una decisión que no fue recibida de manera unánime. Ese mismo día, IGN France informó que condiciones meteorológicas impredecibles complican la conducción de vehículos aéreos en el juego, aunque los detalles siguen siendo vagos. Los jugadores se preguntan si estos cambios afectarán realmente la experiencia global, mientras que los desarrolladores aún no han aclarado las razones de la eliminación del bug.",
-        "verdict": "Las fuentes consultadas no confirman el impacto concreto de estos cambios en la comunidad, pero indican cierta controversia.",
-        "tip": "Verifica las actualizaciones oficiales de Rockstar para mayor claridad sobre las razones de la eliminación del bug y los efectos de las condiciones meteorológicas.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261130T160729-85c8b4ff-es.mp3"
-      },
-      "de": {
-        "theme": "Transformative Gaming-Technologien und Innovationen",
-        "title": "Rockstar entfernt GTA 6 FPS-Fehler, aber die Auswirkungen bleiben ungewiss",
-        "summary": "Rockstar hat kürzlich einen Fehler entfernt, der es Spielern ermöglichte, in GTA 6 zur FPS-Ansicht zu wechseln, eine Entscheidung, die nicht einhellig begrüßt wurde. Am selben Tag meldete IGN France, dass unvorhersehbare Wetterbedingungen das Fliegen von Luftfahrzeugen im Spiel erschweren, obwohl die Details unklar bleiben. Spieler fragen sich, ob diese Änderungen wirklich die Gesamterfahrung beeinflussen werden, während die Entwickler noch nicht die Gründe für die Fehlerentfernung klargestellt haben.",
-        "verdict": "Die konsultierten Quellen bestätigen nicht die konkreten Auswirkungen dieser Änderungen auf die Community, weisen jedoch auf gewisse Kontroversen hin.",
-        "tip": "Überprüfen Sie die offiziellen Rockstar-Updates für klarere Gründe der Fehlerentfernung und die Auswirkungen der Wetterbedingungen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261130T160729-85c8b4ff-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologias e inovações transformadoras no gaming",
-        "title": "Rockstar remove bug FPS do GTA 6, mas o impacto permanece incerto",
-        "summary": "Rockstar removeu recentemente um bug que permitia aos jogadores mudar para uma visão FPS no GTA 6, decisão que não foi bem recebida de forma unânime. No mesmo dia, a IGN France relatou que condições meteorológicas imprevisíveis complicam o pilotar veículos aéreos no jogo, embora os detalhes permaneçam vagos. Os jogadores se perguntam se essas mudanças realmente afetarão a experiência global, enquanto os desenvolvedores ainda não esclareceram as razões da remoção do bug.",
-        "verdict": "As fontes consultadas não confirmam o impacto concreto dessas mudanças na comunidade, mas indicam certa controvérsia.",
-        "tip": "Verifique as atualizações oficiais da Rockstar para mais clareza sobre as razões da remoção do bug e os efeitos das condições meteorológicas.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261130T160729-85c8b4ff-pt.mp3"
-      },
-      "ar": {
-        "theme": "التقنيات والابتكارات التحولية في الألعاب",
-        "title": "روكستار يزيل عيب FPS في GTA 6، لكن الأثر ما زال غير مؤكد",
-        "summary": "أزال روكستار مؤخرًا عيبًا كان يتيح للاعبين التبديل إلى عرض FPS في GTA 6، وهو قرار لم يُستقبل بالإيجابية من الجميع. في نفس اليوم، أبلغ IGN France أن الظروف الجوية غير المتوقعة تعيق قيادة المركبات الجوية في اللعبة، رغم أن التفاصيل ما تزال غامضة. يتساءل اللاعبون عما إذا كانت هذه التغييرات ستؤثر فعليًا على التجربة العامة، بينما لم يوضح المطورون بعد أسباب إزالة العيب.",
-        "verdict": "المصادر التي تم استشارتها لا تؤكد الأثر الفعلي لهذه التغييرات على المجتمع، لكنها تشير إلى بعض الجدل.",
-        "tip": "تحقق من التحديثات الرسمية لروكستار للحصول على توضيح حول أسباب إزالة العيب وتأثيرات الظروف الجوية.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261130T160729-85c8b4ff-ar.mp3"
-      },
-      "zh": {
-        "theme": "游戏的变革性技术与创新",
-        "title": "Rockstar 删除 GTA 6 FPS 错误，但影响仍不确定",
-        "summary": "Rockstar 最近删除了一个允许玩家在 GTA 6 中切换到 FPS 视角的错误，这一决定并未得到普遍认可。同日，IGN France 报道，游戏中不可预测的天气条件使空中车辆驾驶变得复杂，尽管细节仍不清晰。玩家们在想这些变化是否真的会影响整体体验，而开发者尚未说明删除错误的原因。",
-        "verdict": "所咨询的来源未确认这些更改对社区的具体影响，但表明存在一定争议。",
-        "tip": "请查看 Rockstar 官方更新，以获取关于删除错误原因和天气条件影响的更清晰说明。",
-        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
-        "audio_url": "audio/20261130T160729-85c8b4ff-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261130T160729-85c8b4ff.mp3"
   }
 ]
