@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261220T210131-687b135d",
+    "date": "2026-12-20T21:01+00:00",
+    "theme": "Actualités intelligence artificielle",
+    "title": "GPT 6.3 Astra : une vidéo, un code ?",
+    "summary": "Une vidéo de Melvynx suggère que le modèle GPT 6.3 Astra pourrait déduire du code à partir d’une séquence vidéo, mais aucune preuve technique fiable n’est présentée. La même chaîne évoque la possibilité pour une IA de lire ce que l’on tape sans voir le clavier, sans démonstration concrète. Ces affirmations restent donc non vérifiées et dépendent de la qualité de l’échantillon vidéo.",
+    "verdict": "Les sources consultées ne confirment pas la capacité de GPT 6.3 Astra à deviner du code à partir d’une vidéo, ni la lecture du clavier sans visibilité. L’information reste spéculative.",
+    "tip": "Il est conseillé de suivre les publications officielles de Mistral AI ou de OpenAI pour toute mise à jour technique confirmée.",
+    "sources": [
+      {
+        "title": "GPT 6.3 Astra PEUT DEVINER ton Code avec UNE VIDÉO ?",
+        "publisher": "Melvynx",
+        "domain": "www.youtube.com",
+        "published": "2026-12-20T17:30:12+00:00",
+        "description": "",
+        "url": "https://www.youtube.com/watch?v=OfKr26goBus",
+        "source_type": "createur"
+      },
+      {
+        "title": "L'IA lit sur tes lèvres, même quand le son est coupé",
+        "publisher": "Melvynx",
+        "domain": "www.youtube.com",
+        "published": "2026-12-20T11:14:41+00:00",
+        "description": "",
+        "url": "https://www.youtube.com/shorts/aPUHYJLTARk",
+        "source_type": "createur"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Artificial Intelligence News",
+        "title": "GPT 6.3 Astra: A Video, Some Code?",
+        "summary": "A video from Melvynx suggests that the GPT 6.3 Astra model could deduce code from a video sequence, but no reliable technical evidence is presented. The same channel also mentions the possibility of an AI reading what is typed without seeing the keyboard, without concrete demonstration. These claims therefore remain unverified and depend on the quality of the video sample.",
+        "verdict": "The consulted sources do not confirm GPT 6.3 Astra’s ability to guess code from a video, nor the keyboard-reading capability without visibility. The information remains speculative.",
+        "tip": "It is advisable to follow official publications from Mistral AI or OpenAI for any confirmed technical updates.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261220T210131-687b135d-en.mp3"
+      },
+      "es": {
+        "theme": "Noticias de Inteligencia Artificial",
+        "title": "GPT 6.3 Astra: ¿Un video, algo de código?",
+        "summary": "Un video de Melvynx sugiere que el modelo GPT 6.3 Astra podría deducir código a partir de una secuencia de video, pero no se presenta evidencia técnica fiable. El mismo canal también menciona la posibilidad de que una IA lea lo que se escribe sin ver el teclado, sin demostración concreta. Estas afirmaciones, por tanto, siguen sin verificarse y dependen de la calidad de la muestra de video.",
+        "verdict": "Las fuentes consultadas no confirman la capacidad de GPT 6.3 Astra para adivinar código a partir de un video, ni la lectura del teclado sin visibilidad. La información permanece especulativa.",
+        "tip": "Se recomienda seguir las publicaciones oficiales de Mistral AI o OpenAI para cualquier actualización técnica confirmada.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261220T210131-687b135d-es.mp3"
+      },
+      "de": {
+        "theme": "Künstliche Intelligenz Nachrichten",
+        "title": "GPT 6.3 Astra: Ein Video, ein Code?",
+        "summary": "Ein Video von Melvynx legt nahe, dass das GPT 6.3 Astra-Modell Code aus einer Videosequenz ableiten könnte, jedoch werden keine verlässlichen technischen Beweise vorgelegt. Der gleiche Kanal erwähnt auch die Möglichkeit, dass eine KI liest, was getippt wird, ohne die Tastatur zu sehen, ohne konkrete Demonstration. Diese Behauptungen bleiben daher unverifiziert und hängen von der Qualität der Videobeispiele ab.",
+        "verdict": "Die konsultierten Quellen bestätigen nicht die Fähigkeit von GPT 6.3 Astra, Code aus einem Video zu erraten, noch die Tastaturlese-Fähigkeit ohne Sichtbarkeit. Die Information bleibt spekulativ.",
+        "tip": "Es wird empfohlen, die offiziellen Veröffentlichungen von Mistral AI oder OpenAI für bestätigte technische Updates zu verfolgen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261220T210131-687b135d-de.mp3"
+      },
+      "pt": {
+        "theme": "Notícias de Inteligência Artificial",
+        "title": "GPT 6.3 Astra: Um vídeo, algum código?",
+        "summary": "Um vídeo do Melvynx sugere que o modelo GPT 6.3 Astra poderia deduzir código a partir de uma sequência de vídeo, mas nenhuma evidência técnica confiável é apresentada. O mesmo canal também menciona a possibilidade de uma IA ler o que se digita sem ver o teclado, sem demonstração concreta. Essas afirmações, portanto, permanecem não verificadas e dependem da qualidade da amostra de vídeo.",
+        "verdict": "As fontes consultadas não confirmam a capacidade do GPT 6.3 Astra de adivinhar código a partir de um vídeo, nem a leitura do teclado sem visibilidade. A informação permanece especulativa.",
+        "tip": "É aconselhável seguir as publicações oficiais da Mistral AI ou da OpenAI para qualquer atualização técnica confirmada.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261220T210131-687b135d-pt.mp3"
+      },
+      "ar": {
+        "theme": "أخبار الذكاء الاصطناعي",
+        "title": "GPT 6.3 Astra: فيديو، بعض الكود؟",
+        "summary": "يُشير فيديو من Melvynx إلى أن نموذج GPT 6.3 Astra قد يستنتج كودًا من تسلسل فيديو، لكن لا يُقدَّم دليل تقني موثوق. كما يذكر القناة نفسها إمكانية قراءة ما يُكتب دون رؤية لوحة المفاتيح، دون عرض عملي. تبقى هذه الادعاءات غير مؤكدة وتعتمد على جودة عينة الفيديو.",
+        "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد قدرة GPT 6.3 Astra على تخمين الكود من فيديو، ولا قراءة لوحة المفاتيح دون رؤية. تبقى المعلومات تكهنية.",
+        "tip": "يُنصح بمتابعة المنشورات الرسمية من Mistral AI أو OpenAI لأي تحديث تقني موثَّق.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261220T210131-687b135d-ar.mp3"
+      },
+      "zh": {
+        "theme": "人工智能新闻",
+        "title": "GPT 6.3 Astra：视频，代码？",
+        "summary": "Melvynx 的一段视频暗示 GPT 6.3 Astra 模型可能能从视频序列中推断代码，但未提供可靠的技术证据。同一频道还提到 AI 能在不看到键盘的情况下读取输入，但没有具体演示。因此，这些说法仍未得到验证，取决于视频样本的质量。",
+        "verdict": "所查阅的来源并未确认 GPT 6.3 Astra 能从视频猜测代码，也未确认键盘读取功能。信息仍属推测。",
+        "tip": "建议关注 Mistral AI 或 OpenAI 的官方发布，以获取任何已确认的技术更新。",
+        "ai_notice": "文章使用 groq 根据所列来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261220T210131-687b135d-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261220T210131-687b135d.mp3"
+  },
+  {
     "id": "20261220T150131-5900e696",
     "date": "2026-12-20T15:01+00:00",
     "theme": "GamingTechInnovation",
@@ -2656,92 +2743,5 @@
       }
     },
     "audio_url": "audio/20261202T194705-e7d671b7.mp3"
-  },
-  {
-    "id": "20261202T110741-df88a7d2",
-    "date": "2026-12-02T11:07+00:00",
-    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
-    "title": "Marvel’s Blade et Skyblivion : deux projets en attente de confirmation",
-    "summary": "Les développeurs d’Arkane Lyon ont évoqué la possibilité d’une sortie prochaine de Marvel’s Blade sur Xbox, mais aucune annonce officielle n’a encore été faite. Parallèlement, le mod Skyblivion, après 14 ans de développement, devrait être prêt début 2027, selon une déclaration de l’équipe, bien que la date exacte dépende d’une prochaine présentation. Ces informations proviennent d’articles IGN France, sans confirmation directe de l’éditeur.",
-    "verdict": "Les deux projets restent en phase de spéculation ; aucune confirmation officielle n’a été publiée par les éditeurs.",
-    "tip": "Surveillez les communiqués officiels d’Arkane Lyon et de l’équipe Skyblivion pour des mises à jour précises.",
-    "sources": [
-      {
-        "title": "L'espoir renait pour le jeu Marvel's Blade d'Arkane Lyon - Xbox serait sur le point de conclure un accord",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Wed, 02 Dec 2026 10:48:45 +0000",
-        "description": "Le héros dont on avait besoin.",
-        "url": "https://fr.ign.com/blade/94421/lespoir-renait-pour-le-jeu-marvels-blade-darkane-lyon-xbox-serait-sur-le-point-de-conclure-un-accord",
-        "source_type": "media"
-      },
-      {
-        "title": "Après plusieurs reports et 14 ans de développement, l'équipe de Skyblivion déclare que le mod sera prêt début 2027",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Wed, 02 Dec 2026 09:51:54 +0000",
-        "description": "Une présentation dédiée aura lieu prochainement.",
-        "url": "https://fr.ign.com/the-elder-scrolls-iv-oblivion/94411/apres-plusieurs-reports-et-14-ans-de-developpement-lequipe-de-skyblivion-declare-que-le-mod-sera-pre",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Technology, AI and video games — general backup watch",
-        "title": "Marvel’s Blade and Skyblivion: Two Projects Awaiting Confirmation",
-        "summary": "Arkane Lyon developers mentioned the possibility of a near‑future release of Marvel’s Blade on Xbox, but no official announcement has yet been made. Meanwhile, the Skyblivion mod, after 14 years of development, is expected to be ready in early 2027, according to a team statement, though the exact date depends on a forthcoming presentation. This information comes from IGN France articles, with no direct confirmation from the publisher.",
-        "verdict": "Both projects remain speculative; no official confirmation has been published by the publishers.",
-        "tip": "Watch for official statements from Arkane Lyon and the Skyblivion team for precise updates.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
-        "audio_url": "audio/20261202T110741-df88a7d2-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
-        "title": "Marvel’s Blade y Skyblivion: dos proyectos a la espera de confirmación",
-        "summary": "Los desarrolladores de Arkane Lyon mencionaron la posibilidad de una próxima salida de Marvel’s Blade en Xbox, pero aún no se ha hecho un anuncio oficial. Paralelamente, el mod Skyblivion, tras 14 años de desarrollo, debería estar listo a principios de 2027, según una declaración del equipo, aunque la fecha exacta depende de una próxima presentación. Esta información proviene de artículos de IGN France, sin confirmación directa del editor.",
-        "verdict": "Los dos proyectos siguen en fase de especulación; no se ha publicado ninguna confirmación oficial por parte de los editores.",
-        "tip": "Supervisa los comunicados oficiales de Arkane Lyon y del equipo de Skyblivion para actualizaciones precisas.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261202T110741-df88a7d2-es.mp3"
-      },
-      "de": {
-        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
-        "title": "Marvel’s Blade und Skyblivion: Zwei Projekte warten auf Bestätigung",
-        "summary": "Die Entwickler von Arkane Lyon erwähnten die Möglichkeit einer bevorstehenden Veröffentlichung von Marvel’s Blade auf Xbox, aber noch keine offizielle Ankündigung wurde gemacht. Gleichzeitig soll das Skyblivion-Mod, nach 14 Jahren Entwicklung, Anfang 2027 fertig sein, laut einer Team-Erklärung, wobei das genaue Datum von einer bevorstehenden Präsentation abhängt. Diese Informationen stammen aus IGN France-Artikeln, ohne direkte Bestätigung des Herausgebers.",
-        "verdict": "Beide Projekte bleiben spekulativ; es wurde keine offizielle Bestätigung von den Publishern veröffentlicht.",
-        "tip": "Beobachten Sie die offiziellen Mitteilungen von Arkane Lyon und dem Skyblivion-Team für präzise Updates.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261202T110741-df88a7d2-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
-        "title": "Marvel’s Blade e Skyblivion: dois projetos aguardando confirmação",
-        "summary": "Os desenvolvedores da Arkane Lyon mencionaram a possibilidade de um lançamento próximo de Marvel’s Blade na Xbox, mas ainda não houve anúncio oficial. Paralelamente, o mod Skyblivion, após 14 anos de desenvolvimento, deve estar pronto no início de 2027, segundo uma declaração da equipe, embora a data exata dependa de uma próxima apresentação. Essas informações vêm de artigos da IGN France, sem confirmação direta do editor.",
-        "verdict": "Ambos os projetos permanecem em fase de especulação; nenhuma confirmação oficial foi publicada pelos editores.",
-        "tip": "Acompanhe os comunicados oficiais da Arkane Lyon e da equipe Skyblivion para atualizações precisas.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261202T110741-df88a7d2-pt.mp3"
-      },
-      "ar": {
-        "theme": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
-        "title": "Marvel’s Blade و Skyblivion: مشروعان في انتظار التأكيد",
-        "summary": "ذكر مطورو Arkane Lyon إمكانية إصدار قريب لـ Marvel’s Blade على Xbox، لكن لم يتم الإعلان الرسمي بعد. في الوقت نفسه، من المتوقع أن يكون تعديل Skyblivion جاهزًا في أوائل 2027، وفقًا لتصريح الفريق، رغم أن التاريخ الدقيق يعتمد على عرض قادم. تأتي هذه المعلومات من مقالات IGN France، دون تأكيد مباشر من الناشر.",
-        "verdict": "المشروعان لا يزالان في مرحلة التكهن؛ لم يتم نشر تأكيد رسمي من الناشرين.",
-        "tip": "راقب البيانات الرسمية من Arkane Lyon وفريق Skyblivion للحصول على تحديثات دقيقة.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261202T110741-df88a7d2-ar.mp3"
-      },
-      "zh": {
-        "theme": "技术、人工智能与电子游戏——一般备份监测",
-        "title": "Marvel’s Blade 与 Skyblivion：两个项目待确认",
-        "summary": "Arkane Lyon 的开发者提到 Marvel’s Blade 可能在 Xbox 上即将发布，但尚未有官方公告。与此同时，Skyblivion 模组在 14 年开发后，预计将在 2027 年初完成，团队声明称具体日期取决于即将举行的演示。此信息来自 IGN France 文章，未得到发行商的直接确认。",
-        "verdict": "这两个项目仍处于推测阶段；发行商尚未发布任何官方确认。",
-        "tip": "请关注 Arkane Lyon 与 Skyblivion 团队的官方公告，以获取准确更新。",
-        "ai_notice": "文章使用 groq 根据所列来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261202T110741-df88a7d2-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261202T110741-df88a7d2.mp3"
   }
 ]
