@@ -1,5 +1,110 @@
 [
   {
+    "id": "20261220T150131-5900e696",
+    "date": "2026-12-20T15:01+00:00",
+    "theme": "GamingTechInnovation",
+    "title": "GamingTechInnovation : détails insuffisants dans les sources",
+    "summary": "Les résultats récupérés signalent une actualité liée à GamingTechInnovation, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
+    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
+    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
+    "sources": [
+      {
+        "title": "Avengers: Doomsday éclate le record d'ouverture de Spider-Man: Brand New Days avec 180 millions de dollars",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sun, 20 Dec 2026 09:49:53 +0000",
+        "description": "A en péter le multiverse.",
+        "url": "https://fr.ign.com/avengers-doomsday/94978/avengers-doomsday-eclate-le-record-douverture-de-spider-man-brand-new-days-avec-180-millions-de-doll",
+        "source_type": "media"
+      },
+      {
+        "title": "Un premier trailer pour l'anime Kagurabachi",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 19 Dec 2026 10:47:36 +0000",
+        "description": "Aussi hypé que le manga ?",
+        "url": "https://fr.ign.com/tv/94976/un-premier-trailer-pour-lanime-kagurabachi",
+        "source_type": "media"
+      },
+      {
+        "title": "Le mangaka Kishimoto livre un long message aux fans de Naruto qui attendent son nouveau titre, Shadow Rising, prévu pour 2027 dans le Jump",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 19 Dec 2026 10:29:28 +0000",
+        "description": "Les fans sont prêts.",
+        "url": "https://fr.ign.com/naruto/94975/le-mangaka-kishimoto-livre-un-long-message-aux-fans-de-naruto-qui-attendent-son-nouveau-titre-shadow",
+        "source_type": "media"
+      },
+      {
+        "title": "Un nouveau film My Hero Academia annoncé",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 19 Dec 2026 09:58:26 +0000",
+        "description": "La vie après la fin ?",
+        "url": "https://fr.ign.com/my-hero-academia-le-film/94973/un-nouveau-film-my-hero-academia-annonce",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "GamingTechInnovation",
+        "title": "GamingTechInnovation: insufficient details in sources",
+        "summary": "The retrieved results indicate news related to GamingTechInnovation, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or modalities of the announcement. Refer to the original article and the organization’s press release before accepting details.",
+        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
+        "tip": "Read the original article and look for an official statement before sharing the information.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "audio_url": "audio/20261220T150131-5900e696-en.mp3"
+      },
+      "es": {
+        "theme": "GamingTechInnovation",
+        "title": "GamingTechInnovation: detalles insuficientes en las fuentes",
+        "summary": "Los resultados recuperados indican noticias relacionadas con GamingTechInnovation, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
+        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
+        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261220T150131-5900e696-es.mp3"
+      },
+      "de": {
+        "theme": "GamingTechInnovation",
+        "title": "GamingTechInnovation: unzureichende Details in den Quellen",
+        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu GamingTechInnovation hin, aber die verfügbaren Auszüge wiedergeben hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details akzeptieren.",
+        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
+        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Mitteilung, bevor Sie die Information teilen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261220T150131-5900e696-de.mp3"
+      },
+      "pt": {
+        "theme": "GamingTechInnovation",
+        "title": "GamingTechInnovation: detalhes insuficientes nas fontes",
+        "summary": "Os resultados recuperados indicam notícias relacionadas a GamingTechInnovation, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar detalhes.",
+        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
+        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para obter o contexto completo.",
+        "audio_url": "audio/20261220T150131-5900e696-pt.mp3"
+      },
+      "ar": {
+        "theme": "GamingTechInnovation",
+        "title": "GamingTechInnovation: تفاصيل غير كافية في المصادر",
+        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بـ GamingTechInnovation، لكن المقتطفات المتاحة تعيد بشكل أساسي العناوين ولا توفر عناصر كافية لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل قبول التفاصيل.",
+        "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
+        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
+        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261220T150131-5900e696-ar.mp3"
+      },
+      "zh": {
+        "theme": "GamingTechInnovation",
+        "title": "GamingTechInnovation：来源信息不足",
+        "summary": "检索结果显示与GamingTechInnovation相关的新闻，但可用摘录主要复现标题，未提供足够信息以确认公告的范围、影响或细节。在接受细节前请查阅原始文章和相关组织的官方通稿。",
+        "verdict": "检索摘录不足以确认细节。",
+        "tip": "阅读原始文章并寻找官方声明后再分享信息。",
+        "ai_notice": "文章由groq根据所示来源协助撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261220T150131-5900e696-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261220T150131-5900e696.mp3"
+  },
+  {
     "id": "20261219T205015-bc668a8f",
     "date": "2026-12-19T20:50+00:00",
     "theme": "GamingTechFuture",
@@ -2638,92 +2743,5 @@
       }
     },
     "audio_url": "audio/20261202T110741-df88a7d2.mp3"
-  },
-  {
-    "id": "20261201T160136-6d54d273",
-    "date": "2026-12-01T16:01+00:00",
-    "theme": "Moteurs et logiciels de création de jeux",
-    "title": "Unity montre les limites de ses outils VR et LiDAR",
-    "summary": "Unity illustre comment son moteur permet de créer des expériences VR immersives sans restreindre la liberté du joueur, comme dans le projet Eddie & I, tout en soulignant que l’adoption à grande échelle reste incertaine. Le même moteur sert à simuler la pose de capteurs LiDAR avant l’installation, offrant un gain de temps notable, mais son efficacité dans des environnements complexes n’est pas encore confirmée. Les développeurs peuvent donc profiter de ces fonctionnalités tout en restant vigilants quant à leur portée réelle.",
-    "verdict": "Les sources indiquent que Unity propose des outils VR et de simulation LiDAR, mais l’efficacité à grande échelle et dans des scénarios complexes reste à vérifier.",
-    "tip": "Pour approfondir, consultez les articles Unity sur Eddie & I et Outsight, puis testez les simulations dans votre propre pipeline.",
-    "sources": [
-      {
-        "title": "Building responsive VR storytelling in Eddie and I",
-        "publisher": "Unity",
-        "domain": "unity.com",
-        "published": "Tue, 01 Dec 2026 00:00:00 GMT",
-        "description": "Learn how the team behind Eddie and I used Unity, full-body embodiment, and gesture recognition to tell a VR story without limiting player freedom.",
-        "url": "https://unity.com/blog/eddie-and-i-unity-vr-storytelling",
-        "source_type": "source_editeur"
-      },
-      {
-        "title": "Simulating the invisible: How Outsight uses Unity to prove LiDAR sensor placement before installation",
-        "publisher": "Unity",
-        "domain": "unity.com",
-        "published": "Mon, 30 Nov 2026 00:00:00 GMT",
-        "description": "See how Outsight uses Unity to test LiDAR sensor placement in virtual airports before installation, and how SHIFT Simulator works.",
-        "url": "https://unity.com/blog/outsight-unity-lidar-simulation",
-        "source_type": "source_editeur"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Game engines and creation software",
-        "title": "Unity shows limits of its VR and LiDAR tools",
-        "summary": "Unity illustrates how its engine enables immersive VR experiences without restricting player freedom, as in the Eddie & I project, while noting that large‑scale adoption remains uncertain. The same engine is used to simulate LiDAR sensor placement before installation, providing a notable time saving, but its effectiveness in complex environments has not yet been confirmed. Developers can therefore enjoy these features while staying vigilant about their real reach.",
-        "verdict": "Sources indicate that Unity offers VR and LiDAR simulation tools, but large‑scale effectiveness and performance in complex scenarios remain to be verified.",
-        "tip": "To delve deeper, consult Unity articles on Eddie & I and Outsight, then test simulations in your own pipeline.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
-        "audio_url": "audio/20261201T160136-6d54d273-en.mp3"
-      },
-      "es": {
-        "theme": "Motores y software de creación de juegos",
-        "title": "Unity muestra los límites de sus herramientas VR y LiDAR",
-        "summary": "Unity ilustra cómo su motor permite crear experiencias VR inmersivas sin restringir la libertad del jugador, como en el proyecto Eddie & I, al tiempo que destaca que la adopción a gran escala sigue siendo incierta. El mismo motor se utiliza para simular la colocación de sensores LiDAR antes de la instalación, ofreciendo un ahorro de tiempo notable, pero su eficacia en entornos complejos aún no se ha confirmado. Los desarrolladores pueden aprovechar estas funciones manteniéndose alerta sobre su alcance real.",
-        "verdict": "Las fuentes indican que Unity ofrece herramientas VR y simulación LiDAR, pero la eficacia a gran escala y en escenarios complejos aún debe verificarse.",
-        "tip": "Para profundizar, consulte los artículos de Unity sobre Eddie & I y Outsight, luego pruebe las simulaciones en su propio flujo de trabajo.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261201T160136-6d54d273-es.mp3"
-      },
-      "de": {
-        "theme": "Spiele-Engines und Erstellungssoftware",
-        "title": "Unity zeigt die Grenzen seiner VR- und LiDAR-Tools",
-        "summary": "Unity veranschaulicht, wie sein Engine immersive VR-Erlebnisse ermöglicht, ohne die Freiheit des Spielers einzuschränken, wie im Projekt Eddie & I, und betont gleichzeitig, dass die großflächige Einführung noch unsicher ist. Die gleiche Engine wird verwendet, um die Platzierung von LiDAR-Sensoren vor der Installation zu simulieren, was eine bemerkenswerte Zeiteinsparung bietet, jedoch noch nicht in komplexen Umgebungen bestätigt ist. Entwickler können diese Funktionen nutzen, sollten aber die tatsächliche Reichweite im Auge behalten.",
-        "verdict": "Quellen deuten darauf hin, dass Unity VR- und LiDAR-Simulationswerkzeuge anbietet, aber die Wirksamkeit im großen Maßstab und in komplexen Szenarien muss noch überprüft werden.",
-        "tip": "Um tiefer einzutauchen, lesen Sie die Unity-Artikel zu Eddie & I und Outsight und testen Sie die Simulationen in Ihrem eigenen Pipeline.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261201T160136-6d54d273-de.mp3"
-      },
-      "pt": {
-        "theme": "Motores e softwares de criação de jogos",
-        "title": "Unity mostra os limites de suas ferramentas VR e LiDAR",
-        "summary": "Unity ilustra como seu motor permite criar experiências VR imersivas sem restringir a liberdade do jogador, como no projeto Eddie & I, ao mesmo tempo em que destaca que a adoção em larga escala permanece incerta. O mesmo motor é usado para simular a colocação de sensores LiDAR antes da instalação, oferecendo uma economia de tempo notável, mas sua eficácia em ambientes complexos ainda não foi confirmada. Os desenvolvedores podem, portanto, aproveitar esses recursos mantendo atenção ao seu alcance real.",
-        "verdict": "As fontes indicam que a Unity oferece ferramentas VR e simulação LiDAR, mas a eficácia em larga escala e em cenários complexos ainda precisa ser verificada.",
-        "tip": "Para aprofundar, consulte os artigos da Unity sobre Eddie & I e Outsight, e teste as simulações em seu próprio pipeline.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261201T160136-6d54d273-pt.mp3"
-      },
-      "ar": {
-        "theme": "محركات وبرامج إنشاء الألعاب",
-        "title": "يوضح Unity حدود أدواته للـ VR و LiDAR",
-        "summary": "يوضح Unity كيف يتيح محركه إنشاء تجارب VR غامرة دون تقييد حرية اللاعب، كما في مشروع Eddie & I، مع التأكيد على أن تبنيها على نطاق واسع لا يزال غير مؤكد. يُستخدم نفس المحرك لمحاكاة وضع حساسات LiDAR قبل التثبيت، ما يوفر توفيرًا ملحوظًا للوقت، لكن فعاليته في البيئات المعقدة لم يتم تأكيده بعد. يمكن للمطورين الاستفادة من هذه الميزات مع البقاء يقظين بشأن نطاقها الفعلي.",
-        "verdict": "تشير المصادر إلى أن Unity يقدم أدوات VR ومحاكاة LiDAR، لكن فعالية استخدامها على نطاق واسع وفي سيناريوهات معقدة لا تزال بحاجة للتحقق.",
-        "tip": "للتعمق، راجع مقالات Unity حول Eddie & I و Outsight، ثم اختبر المحاكيات في خط أنابيبك الخاص.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261201T160136-6d54d273-ar.mp3"
-      },
-      "zh": {
-        "theme": "游戏引擎与创作软件",
-        "title": "Unity展示其VR与LiDAR工具的局限性",
-        "summary": "Unity说明其引擎如何在不限制玩家自由的情况下创建沉浸式VR体验，例如在Eddie & I项目中，同时指出大规模采用仍不确定。相同的引擎用于在安装前模拟LiDAR传感器的放置，节省了显著时间，但其在复杂环境中的有效性尚未得到确认。开发者可以利用这些功能，同时保持对其实际范围的警惕。",
-        "verdict": "来源表明Unity提供VR和LiDAR仿真工具，但其大规模效果和在复杂场景中的表现仍需验证。",
-        "tip": "如需深入了解，请参阅Unity关于Eddie & I和Outsight的文章，然后在自己的管道中测试仿真。",
-        "ai_notice": "文章在所示来源的帮助下由groq撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261201T160136-6d54d273-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261201T160136-6d54d273.mp3"
   }
 ]
