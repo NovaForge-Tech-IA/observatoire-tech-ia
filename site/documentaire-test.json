@@ -1,188 +1,188 @@
 {
-  "created_at": "2026-12-19T15:28:36.219625+00:00",
-  "expires_at": "2027-01-18T15:28:36.219625+00:00",
-  "audio_file": "documentaire-test-20261219T152836Z.mp3",
-  "video_file": "documentaire-test-20261219T152836Z.mp4",
-  "archive_file": "documentaire-test-20261219T152836Z.md",
+  "created_at": "2026-12-20T15:41:46.552235+00:00",
+  "expires_at": "2027-01-19T15:41:46.552235+00:00",
+  "audio_file": "documentaire-test-20261220T154146Z.mp3",
+  "video_file": "documentaire-test-20261220T154146Z.mp4",
+  "archive_file": "documentaire-test-20261220T154146Z.md",
   "title": "Les actualités Tech & Gaming : quatre dossiers à vérifier",
   "retention_days": 30,
   "translations": {
     "en": {
       "name": "English",
-      "audio": "documentaire-en-20261219T152836Z.mp3",
-      "video": "documentaire-en-20261219T152836Z.mp4",
-      "subtitles": "documentaire-en-20261219T152836Z.vtt",
+      "audio": "documentaire-en-20261220T154146Z.mp3",
+      "video": "documentaire-en-20261220T154146Z.mp4",
+      "subtitles": "documentaire-en-20261220T154146Z.vtt",
       "text": {
         "title": "Tech & Gaming News: Four Files to Verify",
         "intro": "This documentary compiles four recent files already published by the Observatory. The summaries, verdicts and tips are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain indicated.",
         "chapters": [
           {
+            "title": "GamingTechInnovation: Insufficient Details in Sources",
+            "summary": "The retrieved results indicate news related to GamingTechInnovation, but the available excerpts mainly reproduce titles and do not provide enough elements to confirm the scope, effects or modalities of the announcement. Consult the original article and the concerned organization’s press release before retaining details.",
+            "verdict": "The retrieved excerpts are insufficient to confirm the details.",
+            "tip": "Read the original article and look for an official press release before sharing the information."
+          },
+          {
+            "title": "Anime and Manga New Releases Without AI Link",
+            "summary": "IGN France published a trailer for the anime *Kagurabachi* and announced a film *My Hero Academia*, but no mention of AI integration or cybersecurity appears. Mangaka Kishimoto addressed a message to *Naruto* fans regarding *Shadow Rising*, scheduled for 2027, without mentioning emerging technologies. Finally, a reproduction of the post‑credits scene of *Avengers: Doomsday* was presented, with no link to AI. The consulted sources show no technological connection in these projects.",
+            "verdict": "IGN France articles do not discuss AI or cybersecurity in the announced content.",
+            "tip": "Readers interested in AI in entertainment should monitor other specialized sources."
+          },
+          {
             "title": "New Anime Trailers Without Tech Details",
-            "summary": "IGN France released a trailer for the anime *Kagurabachi* and announced a film *My Hero Academia* 2027, but no information about AI usage or other gaming innovations is mentioned. Both projects remain entertainment releases without indications of technological integration. Readers interested in gaming advances do not yet have concrete data, and the potential impact remains uncertain.",
+            "summary": "IGN France published a trailer for the anime *Kagurabachi* and announced a film *My Hero Academia* 2027, but no information on the use of AI or other gaming innovations is mentioned. The two projects remain entertainment releases without indications of technological integration. Readers interested in gaming advances do not yet have concrete data, and the potential impact remains uncertain.",
             "verdict": "The consulted sources do not document the integration of transformative innovations in these projects.",
             "tip": "Check the studios’ official press releases to confirm any use of AI or new technologies."
           },
           {
             "title": "Merchandising, Cross‑overs and Real‑World Shoots: Current AI‑Driven Trends",
-            "summary": "Rockstar launched a partnership with Sideshow to sell GTA 6 merchandise, while Nintendo unveiled a real‑world look at Hyrule during a Direct. IO Interactive hints at a possible crossover between Lara Croft and James Bond, but no concrete details are provided. These announcements show a willingness to integrate game content into other formats, but commercial impact and feasibility remain to be confirmed.",
-            "verdict": "The consulted sources do not confirm the availability or commercial impact of the mentioned projects, and no release dates are specified.",
+            "summary": "Rockstar launched a partnership with Sideshow to sell GTA 6 merchandise, while Nintendo unveiled a real‑world footage preview of Hyrule during a Direct. IO Interactive mentions a possible crossover between Lara Croft and James Bond, but no concrete details are provided. These announcements show a willingness to integrate game content into other formats, but commercial impact and feasibility remain to be confirmed.",
+            "verdict": "The consulted sources do not confirm the availability or commercial impact of the mentioned projects, and no release date is specified.",
             "tip": "Monitor official press releases from Rockstar, Nintendo and IO Interactive for more precise information on launches and collaborations."
-          },
-          {
-            "title": "Technology, AI and Video Games: Unconfirmed Numerical Details",
-            "summary": "The consulted sources mention Technology, AI and video games, but they do not provide enough information to confirm the advanced numerical characteristics. Performance, compatibility and technical specifications should be verified in official datasheets.",
-            "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
-            "tip": "Consult official announcements and technical sheets before adopting precise figures."
-          },
-          {
-            "title": "Panini X GTA 6 Pre‑orders and Impact of Sales on Consoles",
-            "summary": "Panini X GTA 6 cards open pre‑orders on December 18, but stocks remain limited, leaving uncertainty about actual availability. GTA 6 sales figures in the United States show a positive effect on PS5 and Xbox Series X and S sales, though precise details remain to be confirmed. Readers interested in collectibles and market trends should monitor availability updates.",
-            "verdict": "The information comes from IGN France, a reliable source for pre‑order and sales announcements.",
-            "tip": "Regularly check sales sites and official press releases to know the exact availability of the Panini cards."
           }
         ]
       }
     },
     "es": {
       "name": "Español",
-      "audio": "documentaire-es-20261219T152836Z.mp3",
-      "video": "documentaire-es-20261219T152836Z.mp4",
-      "subtitles": "documentaire-es-20261219T152836Z.vtt",
+      "audio": "documentaire-es-20261220T154146Z.mp3",
+      "video": "documentaire-es-20261220T154146Z.mp4",
+      "subtitles": "documentaire-es-20261220T154146Z.vtt",
       "text": {
         "title": "Noticias de Tecnología y Juegos: cuatro archivos a verificar",
         "intro": "Este documental compila cuatro archivos recientes ya publicados por el Observatorio. Los resúmenes, veredictos y consejos se repiten sin añadir nuevos hechos. Los enlaces permiten consultar las fuentes originales y las incertidumbres siguen señaladas.",
         "chapters": [
           {
+            "title": "GamingTechInnovation: detalles insuficientes en las fuentes",
+            "summary": "Los resultados recuperados indican una noticia relacionada con GamingTechInnovation, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización correspondiente antes de retener detalles.",
+            "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
+            "tip": "Leer el artículo original y buscar un comunicado oficial antes de compartir la información."
+          },
+          {
+            "title": "Novedades de anime y manga sin vínculo IA",
+            "summary": "IGN France publicó un tráiler para el anime *Kagurabachi* y anunció una película *My Hero Academia*, pero no se menciona la integración de IA ni ciberseguridad. El mangaka Kishimoto envió un mensaje a los fans de *Naruto* sobre *Shadow Rising*, previsto en 2027, sin mencionar tecnologías emergentes. Finalmente, se mostró una reproducción de la escena post‑créditos de *Avengers: Doomsday*, sin relación con la IA. Las fuentes consultadas no muestran ninguna conexión tecnológica en estos proyectos.",
+            "verdict": "Los artículos de IGN France no tratan de IA o ciberseguridad en los contenidos anunciados.",
+            "tip": "Los lectores interesados en IA en el entretenimiento deberán vigilar otras fuentes especializadas."
+          },
+          {
             "title": "Nuevos trailers de anime sin detalles técnicos",
-            "summary": "IGN France publicó un tráiler para el anime *Kagurabachi* y anunció una película *My Hero Academia* 2027, pero no se menciona información sobre el uso de IA u otras innovaciones gaming. Los dos proyectos siguen siendo salidas de entretenimiento sin indicación de integración tecnológica. Los lectores interesados en avances gaming aún no disponen de datos concretos, y el impacto potencial permanece incierto.",
+            "summary": "IGN France publicó un tráiler para el anime *Kagurabachi* y anunció una película *My Hero Academia* 2027, pero no se menciona el uso de IA ni otras innovaciones gaming. Los dos proyectos siguen siendo lanzamientos de entretenimiento sin indicación de integración tecnológica. Los lectores interesados en avances gaming aún no disponen de datos concretos, y el impacto potencial es incierto.",
             "verdict": "Las fuentes consultadas no documentan la integración de innovaciones transformadoras en estos proyectos.",
             "tip": "Verificar los comunicados oficiales de los estudios para confirmar cualquier uso de IA o nuevas tecnologías."
           },
           {
             "title": "Merchandising, cross‑overs y tomas reales: las tendencias impulsadas por IA del momento",
-            "summary": "Rockstar lanzó una asociación con Sideshow para vender merchandising de GTA 6, mientras que Nintendo mostró un vistazo de Hyrule en tomas reales durante un Direct. IO Interactive menciona un posible crossover entre Lara Croft y James Bond, pero no se proporciona ningún detalle concreto. Estas anuncios muestran una voluntad de integrar contenidos de juego en otros formatos, pero el impacto comercial y la viabilidad siguen por confirmar.",
-            "verdict": "Las fuentes consultadas no confirman la disponibilidad o el impacto comercial de los proyectos mencionados, y no se especifica ninguna fecha de lanzamiento.",
-            "tip": "Monitorear los comunicados oficiales de Rockstar, Nintendo e IO Interactive para obtener información más precisa sobre lanzamientos y colaboraciones."
-          },
-          {
-            "title": "Tecnología, IA y videojuegos: datos numéricos no confirmados",
-            "summary": "Las fuentes consultadas mencionan Tecnología, IA y videojuegos, pero no proporcionan suficientes elementos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
-            "verdict": "Los números y características detalladas no están establecidos por las fuentes consultadas.",
-            "tip": "Consultar los anuncios y fichas técnicas oficiales antes de aceptar cifras precisas."
-          },
-          {
-            "title": "Preordenes Panini X GTA 6 e impacto de ventas en consolas",
-            "summary": "Las cartas Panini X GTA 6 abren las preordenes el 18 diciembre, pero los stocks siguen limitados, lo que deja la incertidumbre sobre la disponibilidad real. Los números de ventas de GTA 6 en EE. UU. muestran un efecto positivo en las ventas de PS5 y Xbox Series X y S, aunque los detalles precisos siguen por confirmar. Los lectores interesados en coleccionables y tendencias de mercado deberán vigilar las actualizaciones de disponibilidad.",
-            "verdict": "La información proviene de IGN France, fuente fiable para anuncios de preordenes y ventas.",
-            "tip": "Verifique regularmente los sitios de venta y los comunicados oficiales para conocer la disponibilidad exacta de las cartas Panini."
+            "summary": "Rockstar lanzó una asociación con Sideshow para vender merchandising de GTA 6, mientras que Nintendo reveló una vista previa de Hyrule en tomas reales durante un Direct. IO Interactive menciona un posible crossover entre Lara Croft y James Bond, pero no se proporciona ningún detalle concreto. Estas anuncios muestran una voluntad de integrar contenidos de juego en otros formatos, pero el impacto comercial y la viabilidad siguen por confirmar.",
+            "verdict": "Las fuentes consultadas no confirman la disponibilidad o el impacto comercial de los proyectos mencionados, y no se especifica una fecha de lanzamiento.",
+            "tip": "Vigile los comunicados oficiales de Rockstar, Nintendo e IO Interactive para obtener información más precisa sobre los lanzamientos y colaboraciones."
           }
         ]
       }
     },
     "de": {
       "name": "Deutsch",
-      "audio": "documentaire-de-20261219T152836Z.mp3",
-      "video": "documentaire-de-20261219T152836Z.mp4",
-      "subtitles": "documentaire-de-20261219T152836Z.vtt",
+      "audio": "documentaire-de-20261220T154146Z.mp3",
+      "video": "documentaire-de-20261220T154146Z.mp4",
+      "subtitles": "documentaire-de-20261220T154146Z.vtt",
       "text": {
-        "title": "Tech & Gaming Nachrichten: vier Fälle zu prüfen",
-        "intro": "Dieses Dokument sammelt vier aktuelle Fälle, die bereits vom Observatorium veröffentlicht wurden. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten übernommen. Die Links ermöglichen die Originalquellen zu prüfen und Unsicherheiten bleiben angegeben.",
+        "title": "Tech & Gaming Nachrichten: vier zu prüfende Fälle",
+        "intro": "Dieser Dokumentarfilm fasst vier aktuelle Fälle zusammen, die bereits vom Observatorium veröffentlicht wurden. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten wiedergegeben. Die Links ermöglichen die Konsultation der Originalquellen, und Unsicherheiten bleiben gekennzeichnet.",
         "chapters": [
           {
+            "title": "GamingTechInnovation: unzureichende Details in den Quellen",
+            "summary": "Die gesammelten Ergebnisse deuten auf eine Nachricht zu GamingTechInnovation hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um Umfang, Auswirkungen oder Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details festhalten.",
+            "verdict": "Die gesammelten Auszüge reichen nicht aus, um die Details zu bestätigen.",
+            "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen."
+          },
+          {
+            "title": "Anime- und Manga-Neuheiten ohne KI-Bezug",
+            "summary": "IGN France veröffentlichte einen Trailer für das Anime *Kagurabachi* und kündigte einen Film *My Hero Academia* an, jedoch gibt es keine Erwähnung von KI-Integration oder Cybersicherheit. Der Mangaka Kishimoto richtete eine Nachricht an die Fans von *Naruto* bezüglich *Shadow Rising*, geplant für 2027, ohne auf aufkommende Technologien einzugehen. Schließlich wurde eine Reproduktion der Post-Credits-Szene von *Avengers: Doomsday* präsentiert, ohne Bezug zu KI. Die konsultierten Quellen zeigen keine technologische Verbindung in diesen Projekten.",
+            "verdict": "Die IGN France Artikel behandeln keine KI oder Cybersicherheit in den angekündigten Inhalten.",
+            "tip": "Leser, die an KI im Entertainment interessiert sind, sollten andere spezialisierte Quellen beobachten."
+          },
+          {
             "title": "Neue Anime-Trailer ohne technische Details",
-            "summary": "IGN France veröffentlichte einen Trailer für den Anime *Kagurabachi* und kündigte einen Film *My Hero Academia* 2027 an, jedoch keine Angaben zur Nutzung von KI oder anderen Gaming-Innovationen. Beide Projekte bleiben daher reine Unterhaltungserscheinungen ohne technologische Integration. Interessierte Leser haben noch keine konkreten Daten zu Gaming-Fortschritten, und die potenzielle Wirkung bleibt ungewiss.",
+            "summary": "IGN France veröffentlichte einen Trailer für das Anime *Kagurabachi* und kündigte einen Film *My Hero Academia* 2027 an, jedoch gibt es keine Informationen über den Einsatz von KI oder anderen Gaming-Innovationen. Die beiden Projekte bleiben daher reine Unterhaltungserscheinungen ohne Hinweis auf technologische Integration. Interessierte an Gaming-Entwicklungen haben noch keine konkreten Daten, und die potenziellen Auswirkungen bleiben ungewiss.",
             "verdict": "Die konsultierten Quellen dokumentieren keine Integration von transformativen Innovationen in diese Projekte.",
-            "tip": "Überprüfen Sie die offiziellen Studio-Kommuniqués, um jegliche KI- oder neue Technologie-Nutzung zu bestätigen."
+            "tip": "Überprüfen Sie die offiziellen Mitteilungen der Studios, um die Nutzung von KI oder neuen Technologien zu bestätigen."
           },
           {
             "title": "Merchandising, Cross‑Overs und reale Aufnahmen: aktuelle AI‑getriebene Trends",
-            "summary": "Rockstar startete eine Partnerschaft mit Sideshow, um GTA 6-Merchandise zu verkaufen, während Nintendo einen Blick auf Hyrule in realen Aufnahmen bei einem Direct zeigte. IO Interactive erwähnt ein mögliches Crossover zwischen Lara Croft und James Bond, liefert jedoch keine konkreten Details. Diese Ankündigungen zeigen den Wunsch, Spielinhalte in andere Formate zu integrieren, aber der kommerzielle Einfluss und die Machbarkeit bleiben zu bestätigen.",
+            "summary": "Rockstar startete eine Partnerschaft mit Sideshow, um GTA 6 Merchandise zu verkaufen, während Nintendo einen Blick auf Hyrule in realen Aufnahmen während eines Directs enthüllte. IO Interactive erwähnt ein mögliches Crossover zwischen Lara Croft und James Bond, liefert jedoch keine konkreten Details. Diese Ankündigungen zeigen den Wunsch, Spielinhalte in andere Formate zu integrieren, jedoch bleiben kommerzieller Einfluss und Machbarkeit unbestätigt.",
             "verdict": "Die konsultierten Quellen bestätigen weder die Verfügbarkeit noch den kommerziellen Einfluss der genannten Projekte, und es wird kein Veröffentlichungsdatum angegeben.",
-            "tip": "Beobachten Sie die offiziellen Mitteilungen von Rockstar, Nintendo und IO Interactive für präzisere Informationen zu Launches und Kooperationen."
-          },
-          {
-            "title": "Technologie, KI und Videospiele: nicht bestätigte Zahlen",
-            "summary": "Die konsultierten Quellen erwähnen Technologie, KI und Videospiele, liefern jedoch nicht genügend Informationen, um die angegebenen quantitativen Merkmale zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
-            "verdict": "Die detaillierten Zahlen und Merkmale sind in den konsultierten Quellen nicht festgelegt.",
-            "tip": "Konsultieren Sie die offiziellen Ankündigungen und technischen Datenblätter, bevor Sie genaue Zahlen übernehmen."
-          },
-          {
-            "title": "Panini X GTA 6 Vorbestellungen und Verkaufswirkung auf Konsolen",
-            "summary": "Die Panini X GTA 6 Karten öffnen die Vorbestellungen am 18. Dezember, jedoch bleiben die Lager begrenzt, was die tatsächliche Verfügbarkeit unsicher macht. Die Verkaufszahlen von GTA 6 in den USA zeigen einen positiven Effekt auf die Verkäufe von PS5 und Xbox Series X und S, obwohl die genauen Details noch bestätigt werden müssen. Interessierte Leser, die sich für Sammlerstücke und Markttrends interessieren, sollten die Verfügbarkeitsupdates beobachten.",
-            "verdict": "Die Informationen stammen von IGN France, einer zuverlässigen Quelle für Vorbestellungs- und Verkaufsankündigungen.",
-            "tip": "Überprüfen Sie regelmäßig Verkaufsseiten und offizielle Mitteilungen, um die genaue Verfügbarkeit der Panini-Karten zu erfahren."
+            "tip": "Beobachten Sie die offiziellen Mitteilungen von Rockstar, Nintendo und IO Interactive für genauere Informationen zu Launches und Kooperationen."
           }
         ]
       }
     },
     "ar": {
       "name": "العربية",
-      "audio": "documentaire-ar-20261219T152836Z.mp3",
-      "video": "documentaire-ar-20261219T152836Z.mp4",
-      "subtitles": "documentaire-ar-20261219T152836Z.vtt",
+      "audio": "documentaire-ar-20261220T154146Z.mp3",
+      "video": "documentaire-ar-20261220T154146Z.mp4",
+      "subtitles": "documentaire-ar-20261220T154146Z.vtt",
       "text": {
         "title": "أخبار التقنية والألعاب: أربعة ملفات للتحقق",
-        "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقب. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل عدم اليقين معروفة.",
+        "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقبة. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل الشكوك معلقة.",
         "chapters": [
           {
+            "title": "GamingTechInnovation: تفاصيل غير كافية في المصادر",
+            "summary": "النتائج المسترجعة تشير إلى خبر متعلق بـ GamingTechInnovation، لكن المقتطفات المتاحة تستعرض في الغالب العناوين ولا توفر ما يكفي من العناصر لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي والبيان الرسمي للمنظمة المعنية قبل اعتماد التفاصيل.",
+            "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
+            "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات."
+          },
+          {
+            "title": "أخبار الأنمي والمانغا بدون رابط للذكاء الاصطناعي",
+            "summary": "IGN France نشر مقطع دعائي للأنمي *Kagurabachi* وأعلن عن فيلم *My Hero Academia*، لكن لا توجد أي إشارة إلى دمج الذكاء الاصطناعي أو الأمن السيبراني. المانغاكا Kishimoto أرسل رسالة إلى معجبي *Naruto* حول *Shadow Rising* المقرر في 2027، دون ذكر تقنيات ناشئة. أخيراً، تم عرض نسخة من مشهد ما بعد الختام لـ *Avengers: Doomsday*، دون أي علاقة بالذكاء الاصطناعي. المصادر التي تم استشارة لا تُظهر أي ارتباط تقني في هذه المشاريع.",
+            "verdict": "مقالات IGN France لا تتناول الذكاء الاصطناعي أو الأمن السيبراني في المحتويات المعلنة.",
+            "tip": "القراء المهتمون بالذكاء الاصطناعي في الترفيه يجب أن يراقبوا مصادر متخصصة أخرى."
+          },
+          {
             "title": "مقاطع دعائية جديدة للأنمي بدون تفاصيل تقنية",
-            "summary": "نشرت IGN فرنسا مقطعًا دعائيًا للأنمي *Kagurabachi* وأعلنت عن فيلم *My Hero Academia* 2027، لكن لا توجد معلومات حول استخدام الذكاء الاصطناعي أو أي ابتكارات ألعاب أخرى. تبقى المشروعان مخرجات ترفيهية دون إشارة إلى دمج تكنولوجي. القرّاء المهتمون بتقدم الألعاب لا يملكون بيانات ملموسة بعد، وتأثيرهما المحتمل غير مؤكد.",
-            "verdict": "المصادر التي تم الاطلاع عليها لا توثق دمج ابتكارات تحويلية في هذه المشاريع.",
+            "summary": "IGN France نشر مقطع دعائي للأنمي *Kagurabachi* وأعلن عن فيلم *My Hero Academia* 2027، لكن لا توجد معلومات حول استخدام الذكاء الاصطناعي أو أي ابتكارات ألعاب أخرى. تبقى المشاريع كإصدارات ترفيهية دون إشارة إلى دمج تقني. القرّاء المهتمون بالتقدم في الألعاب لا يملكون حتى الآن بيانات ملموسة، وتأثيرها المحتمل غير مؤكد.",
+            "verdict": "المصادر التي تم استشارة لا توثق دمج ابتكارات تحويلية في هذه المشاريع.",
             "tip": "تحقق من البيانات الرسمية للستوديوهات لتأكيد أي استخدام للذكاء الاصطناعي أو تقنيات جديدة."
           },
           {
-            "title": "التسويق، التداخلات واللقطات الواقعية: الاتجاهات المدفوعة بالذكاء الاصطناعي الحالية",
-            "summary": "أطلقت Rockstar شراكة مع Sideshow لبيع منتجات GTA 6، بينما كشفت Nintendo عن نظرة سريعة على هيرول في لقطات واقعية خلال عرض مباشر. يذكر IO Interactive احتمال تداخل بين لارا كروفت وجيمس بوند، لكن لا توجد تفاصيل ملموسة. تُظهر هذه الإعلانات رغبة في دمج محتوى الألعاب في صيغ أخرى، لكن التأثير التجاري والقدرة على التنفيذ ما زالت بحاجة إلى تأكيد.",
-            "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد توافر أو تأثير تجاري للمشاريع المذكورة، ولا توجد تاريخ إطلاق محدد.",
-            "tip": "تابع البيانات الرسمية لـ Rockstar وNintendo وIO Interactive للحصول على معلومات أكثر دقة حول الإطلاقات والتعاونات."
-          },
-          {
-            "title": "التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو: تفاصيل رقمية غير مؤكدة",
-            "summary": "تشير المصادر التي تم الاطلاع عليها إلى التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو، لكنها لا توفر عناصر كافية لتأكيد الخصائص الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الوثائق الرسمية.",
-            "verdict": "الأرقام والخصائص المفصلة غير مثبتة من قبل المصادر التي تم الاطلاع عليها.",
-            "tip": "راجع الإعلانات والوثائق التقنية الرسمية قبل اعتماد أرقام دقيقة."
-          },
-          {
-            "title": "الطلبات المسبقة لبطاقات Panini X GTA 6 وتأثير المبيعات على أجهزة التحكم",
-            "summary": "تفتح بطاقات Panini X GTA 6 الطلبات المسبقة في 18 ديسمبر، لكن المخزون محدود، ما يترك عدم اليقين حول التوفر الفعلي. تُظهر أرقام مبيعات GTA 6 في الولايات المتحدة تأثيرًا إيجابيًا على مبيعات PS5 وXbox Series X وS، رغم أن التفاصيل الدقيقة ما زالت بحاجة إلى تأكيد. يجب على القرّاء المهتمين بالقطع التذكارية واتجاهات السوق متابعة تحديثات التوفر.",
-            "verdict": "المعلومات مأخوذة من IGN France، مصدر موثوق للإعلانات حول الطلبات المسبقة والمبيعات.",
-            "tip": "تحقق بانتظام من مواقع البيع والبيانات الرسمية لمعرفة التوفر الدقيق لبطاقات Panini."
+            "title": "التسويق، التداخلات، والتصوير الواقعي: الاتجاهات المدفوعة بالذكاء الاصطناعي الحالية",
+            "summary": "Rockstar أطلقت شراكة مع Sideshow لبيع منتجات GTA 6، بينما كشفت Nintendo عن نظرة على Hyrule في تصوير واقعي خلال عرض مباشر. IO Interactive تشير إلى احتمال تداخل بين Lara Croft وJames Bond، لكن لا توجد تفاصيل ملموسة. تُظهر هذه الإعلانات رغبة في دمج محتوى الألعاب في صيغ أخرى، لكن التأثير التجاري والقدرة على التنفيذ ما زالت بحاجة إلى تأكيد.",
+            "verdict": "المصادر التي تم استشارة لا تؤكد توافر أو تأثير تجاري للمشاريع المذكورة، ولا توجد تواريخ إصدار محددة.",
+            "tip": "راقب البيانات الرسمية من Rockstar، Nintendo، وIO Interactive للحصول على معلومات أكثر دقة حول الإطلاقات والتعاونات."
           }
         ]
       }
     },
     "zh": {
       "name": "中文",
-      "audio": "documentaire-zh-20261219T152836Z.mp3",
-      "video": "documentaire-zh-20261219T152836Z.mp4",
-      "subtitles": "documentaire-zh-20261219T152836Z.vtt",
+      "audio": "documentaire-zh-20261220T154146Z.mp3",
+      "video": "documentaire-zh-20261220T154146Z.mp4",
+      "subtitles": "documentaire-zh-20261220T154146Z.vtt",
       "text": {
         "title": "科技与游戏新闻：四个待核实的专题",
-        "intro": "本纪录片汇编了观测站已发布的四个最新专题。摘要、结论和建议均按原样呈现，不添加新事实。链接可供查阅原始来源，未确定信息仍标注。",
+        "intro": "本纪录片汇编了四个已由观察站发布的最新专题。摘要、结论和建议均按原样呈现，不添加新事实。链接可供查阅原始来源，未确定信息仍标注。",
         "chapters": [
           {
-            "title": "无技术细节的动漫新预告",
-            "summary": "IGN法国发布了动漫《Kagurabachi》的预告，并宣布2027年的电影《My Hero Academia》，但未提及AI或其他游戏创新技术的使用。这两项目仍为纯娱乐发布，未显示技术整合。对游戏进展感兴趣的读者尚无具体数据，潜在影响仍不确定。",
-            "verdict": "所查资料未记录这些项目中有变革性创新的整合。",
-            "tip": "核查工作室官方公告以确认是否使用AI或新技术。"
+            "title": "GamingTechInnovation：来源信息不足",
+            "summary": "检索结果显示与GamingTechInnovation相关的新闻，但可用摘录主要为标题，未提供足够信息以确认公告的范围、影响或细节。请在采纳细节前先查阅原文及相关组织的官方通稿。",
+            "verdict": "摘录不足以确认细节。",
+            "tip": "阅读原始文章并寻找官方通稿后再分享信息。"
+          },
+          {
+            "title": "动漫与漫画新作无AI关联",
+            "summary": "IGN France发布了《Kagurabachi》动画预告，并宣布《My Hero Academia》电影，但未提及AI或网络安全。漫画家岸本向《Naruto》粉丝发布关于《Shadow Rising》2027年的消息，未涉及新兴技术。最后展示了《Avengers: Doomsday》片尾场景的复制品，亦无AI关联。所查资料未显示任何技术联系。",
+            "verdict": "IGN France的文章未涉及AI或网络安全。",
+            "tip": "对娱乐中AI感兴趣的读者请关注其他专业来源。"
+          },
+          {
+            "title": "新动漫预告无技术细节",
+            "summary": "IGN France发布了《Kagurabachi》动画预告并宣布2027年《My Hero Academia》电影，但未提及AI或其他游戏创新。两项目仍为纯娱乐发布，未显示技术整合。对游戏进展感兴趣的读者尚无具体数据，潜在影响仍不确定。",
+            "verdict": "所查资料未记录任何变革性技术整合。",
+            "tip": "核实工作室官方通稿以确认是否使用AI或新技术。"
           },
           {
             "title": "商品化、跨界与实景拍摄：当下AI驱动趋势",
-            "summary": "Rockstar与Sideshow合作推出GTA 6商品化，Nintendo在Direct中展示了Hyrule的实景拍摄。IO Interactive提及Lara Croft与James Bond可能的跨界，但未提供具体细节。这些公告显示将游戏内容融入其他形式的意图，但商业影响与可行性仍待确认。",
-            "verdict": "所查资料未确认所提项目的可用性或商业影响，亦未给出发布日期。",
-            "tip": "关注Rockstar、Nintendo和IO Interactive的官方公告，以获取更精准的发布与合作信息。"
-          },
-          {
-            "title": "技术、AI与电子游戏：未确认的数值细节",
-            "summary": "所查资料提及技术、AI与电子游戏，但未提供足够信息以确认所述数值特性。性能、兼容性与技术规格需在官方资料中核实。",
-            "verdict": "所述数值与详细特性未被所查资料确立。",
-            "tip": "在采纳具体数字前，请先查阅官方公告与技术规格表。"
-          },
-          {
-            "title": "Panini X GTA 6预售与对主机销量的影响",
-            "summary": "Panini X GTA 6卡片将于12月18日开启预售，但库存有限，实际可得性仍不确定。GTA 6在美国的销量数据显示对PS5与Xbox Series X & S销量产生正面影响，具体细节仍待确认。对收藏品与市场趋势感兴趣的读者需关注可得性更新。",
-            "verdict": "信息来源为IGN法国，可靠的预售与销量公告来源。",
-            "tip": "定期检查销售网站与官方公告，以了解Panini卡片的确切可得性。"
+            "summary": "Rockstar与Sideshow合作推出GTA 6周边，Nintendo在Direct上展示了Hyrule实景拍摄预览，IO Interactive提及Lara Croft与James Bond可能跨界，但未提供具体细节。这些公告显示将游戏内容引入其他媒介的意图，但商业影响与可行性仍待确认。",
+            "verdict": "所查资料未确认项目可用性或商业影响，亦未给出发布日期。",
+            "tip": "关注Rockstar、Nintendo和IO Interactive的官方通稿，以获取更准确信息。"
           }
         ]
       }
