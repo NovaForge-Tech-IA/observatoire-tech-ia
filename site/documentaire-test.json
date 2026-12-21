@@ -1,188 +1,188 @@
 {
-  "created_at": "2026-12-20T15:41:46.552235+00:00",
-  "expires_at": "2027-01-19T15:41:46.552235+00:00",
-  "audio_file": "documentaire-test-20261220T154146Z.mp3",
-  "video_file": "documentaire-test-20261220T154146Z.mp4",
-  "archive_file": "documentaire-test-20261220T154146Z.md",
+  "created_at": "2026-12-21T19:49:18.801740+00:00",
+  "expires_at": "2027-01-20T19:49:18.801740+00:00",
+  "audio_file": "documentaire-test-20261221T194918Z.mp3",
+  "video_file": "documentaire-test-20261221T194918Z.mp4",
+  "archive_file": "documentaire-test-20261221T194918Z.md",
   "title": "Les actualités Tech & Gaming : quatre dossiers à vérifier",
   "retention_days": 30,
   "translations": {
     "en": {
       "name": "English",
-      "audio": "documentaire-en-20261220T154146Z.mp3",
-      "video": "documentaire-en-20261220T154146Z.mp4",
-      "subtitles": "documentaire-en-20261220T154146Z.vtt",
+      "audio": "documentaire-en-20261221T194918Z.mp3",
+      "video": "documentaire-en-20261221T194918Z.mp4",
+      "subtitles": "documentaire-en-20261221T194918Z.vtt",
       "text": {
-        "title": "Tech & Gaming News: Four Files to Verify",
-        "intro": "This documentary compiles four recent files already published by the Observatory. The summaries, verdicts and tips are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain indicated.",
+        "title": "Tech & Gaming News: Four Stories to Verify",
+        "intro": "This documentary compiles four recent stories already published by the Observatory. The summaries, verdicts, and tips are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain noted.",
         "chapters": [
           {
-            "title": "GamingTechInnovation: Insufficient Details in Sources",
-            "summary": "The retrieved results indicate news related to GamingTechInnovation, but the available excerpts mainly reproduce titles and do not provide enough elements to confirm the scope, effects or modalities of the announcement. Consult the original article and the concerned organization’s press release before retaining details.",
-            "verdict": "The retrieved excerpts are insufficient to confirm the details.",
-            "tip": "Read the original article and look for an official press release before sharing the information."
+            "title": "Gaming and Video Games: Unconfirmed Numerical Details",
+            "summary": "The consulted sources mention Gaming and video games, but they do not provide enough information to confirm the advanced numerical characteristics. Performance, compatibility, and technical specifications must be verified in the official datasheets.",
+            "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
+            "tip": "Consult official announcements and technical sheets before adopting precise figures."
           },
           {
-            "title": "Anime and Manga New Releases Without AI Link",
-            "summary": "IGN France published a trailer for the anime *Kagurabachi* and announced a film *My Hero Academia*, but no mention of AI integration or cybersecurity appears. Mangaka Kishimoto addressed a message to *Naruto* fans regarding *Shadow Rising*, scheduled for 2027, without mentioning emerging technologies. Finally, a reproduction of the post‑credits scene of *Avengers: Doomsday* was presented, with no link to AI. The consulted sources show no technological connection in these projects.",
+            "title": "GPT 6.3 Astra: A Video, a Code?",
+            "summary": "A video by Melvynx suggests that the GPT 6.3 Astra model could deduce code from a video sequence, but no reliable technical evidence is presented. The same channel mentions the possibility of an AI reading what is typed without seeing the keyboard, without concrete demonstration. These claims remain unverified and depend on the quality of the video sample.",
+            "verdict": "The consulted sources do not confirm GPT 6.3 Astra’s ability to guess code from a video, nor keyboard reading without visibility. The information remains speculative.",
+            "tip": "It is advisable to follow official publications from Mistral AI or OpenAI for any confirmed technical updates."
+          },
+          {
+            "title": "GamingTechInnovation: Insufficient Details in Sources",
+            "summary": "The retrieved results indicate news related to GamingTechInnovation, but the available excerpts mainly repeat titles and do not provide enough elements to confirm the scope, effects, or modalities of the announcement. Consult the original article and the organization’s press release before adopting details.",
+            "verdict": "The retrieved excerpts are insufficient to confirm the details.",
+            "tip": "Read the original article and look for an official statement before sharing the information."
+          },
+          {
+            "title": "Anime and Manga Updates Without AI Link",
+            "summary": "IGN France published a trailer for the anime *Kagurabachi* and announced a film *My Hero Academia*, but no mention of AI integration or cybersecurity appears. Mangaka Kishimoto addressed a message to *Naruto* fans about *Shadow Rising*, scheduled for 2027, without referencing emerging technologies. Finally, a recreation of the post‑credits scene of *Avengers: Doomsday* was presented, with no AI link. The consulted sources show no technological connection in these projects.",
             "verdict": "IGN France articles do not discuss AI or cybersecurity in the announced content.",
             "tip": "Readers interested in AI in entertainment should monitor other specialized sources."
-          },
-          {
-            "title": "New Anime Trailers Without Tech Details",
-            "summary": "IGN France published a trailer for the anime *Kagurabachi* and announced a film *My Hero Academia* 2027, but no information on the use of AI or other gaming innovations is mentioned. The two projects remain entertainment releases without indications of technological integration. Readers interested in gaming advances do not yet have concrete data, and the potential impact remains uncertain.",
-            "verdict": "The consulted sources do not document the integration of transformative innovations in these projects.",
-            "tip": "Check the studios’ official press releases to confirm any use of AI or new technologies."
-          },
-          {
-            "title": "Merchandising, Cross‑overs and Real‑World Shoots: Current AI‑Driven Trends",
-            "summary": "Rockstar launched a partnership with Sideshow to sell GTA 6 merchandise, while Nintendo unveiled a real‑world footage preview of Hyrule during a Direct. IO Interactive mentions a possible crossover between Lara Croft and James Bond, but no concrete details are provided. These announcements show a willingness to integrate game content into other formats, but commercial impact and feasibility remain to be confirmed.",
-            "verdict": "The consulted sources do not confirm the availability or commercial impact of the mentioned projects, and no release date is specified.",
-            "tip": "Monitor official press releases from Rockstar, Nintendo and IO Interactive for more precise information on launches and collaborations."
           }
         ]
       }
     },
     "es": {
       "name": "Español",
-      "audio": "documentaire-es-20261220T154146Z.mp3",
-      "video": "documentaire-es-20261220T154146Z.mp4",
-      "subtitles": "documentaire-es-20261220T154146Z.vtt",
+      "audio": "documentaire-es-20261221T194918Z.mp3",
+      "video": "documentaire-es-20261221T194918Z.mp4",
+      "subtitles": "documentaire-es-20261221T194918Z.vtt",
       "text": {
-        "title": "Noticias de Tecnología y Juegos: cuatro archivos a verificar",
-        "intro": "Este documental compila cuatro archivos recientes ya publicados por el Observatorio. Los resúmenes, veredictos y consejos se repiten sin añadir nuevos hechos. Los enlaces permiten consultar las fuentes originales y las incertidumbres siguen señaladas.",
+        "title": "Noticias de Tecnología y Juegos: cuatro dossiers a verificar",
+        "intro": "Este documental compila cuatro dossiers recientes ya publicados por el Observatorio. Los resúmenes, veredictos y consejos se repiten sin añadir nuevos hechos. Los enlaces permiten consultar las fuentes originales y las incertidumbres siguen señaladas.",
         "chapters": [
           {
-            "title": "GamingTechInnovation: detalles insuficientes en las fuentes",
-            "summary": "Los resultados recuperados indican una noticia relacionada con GamingTechInnovation, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización correspondiente antes de retener detalles.",
+            "title": "Gaming y videojuegos: datos numéricos no confirmados",
+            "summary": "Las fuentes consultadas mencionan Gaming y videojuegos, pero no proporcionan suficientes elementos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
+            "verdict": "Los números y características detalladas no están establecidos por las fuentes consultadas.",
+            "tip": "Consultar los anuncios y fichas técnicas oficiales antes de retener cifras precisas."
+          },
+          {
+            "title": "GPT 6.3 Astra: ¿un video, un código?",
+            "summary": "Un video de Melvynx sugiere que el modelo GPT 6.3 Astra podría deducir código a partir de una secuencia de video, pero no se presenta evidencia técnica fiable. El mismo canal menciona la posibilidad de que una IA lea lo que se escribe sin ver el teclado, sin demostración concreta. Estas afirmaciones siguen sin verificarse y dependen de la calidad de la muestra de video.",
+            "verdict": "Las fuentes consultadas no confirman la capacidad de GPT 6.3 Astra para adivinar código a partir de un video, ni la lectura del teclado sin visibilidad. La información sigue siendo especulativa.",
+            "tip": "Se recomienda seguir las publicaciones oficiales de Mistral AI o OpenAI para cualquier actualización técnica confirmada."
+          },
+          {
+            "title": "GamingTechInnovation: datos insuficientes en las fuentes",
+            "summary": "Los resultados recuperados indican una noticia relacionada con GamingTechInnovation, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización antes de retener detalles.",
             "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
             "tip": "Leer el artículo original y buscar un comunicado oficial antes de compartir la información."
           },
           {
             "title": "Novedades de anime y manga sin vínculo IA",
-            "summary": "IGN France publicó un tráiler para el anime *Kagurabachi* y anunció una película *My Hero Academia*, pero no se menciona la integración de IA ni ciberseguridad. El mangaka Kishimoto envió un mensaje a los fans de *Naruto* sobre *Shadow Rising*, previsto en 2027, sin mencionar tecnologías emergentes. Finalmente, se mostró una reproducción de la escena post‑créditos de *Avengers: Doomsday*, sin relación con la IA. Las fuentes consultadas no muestran ninguna conexión tecnológica en estos proyectos.",
+            "summary": "IGN France publicó un tráiler para el anime *Kagurabachi* y anunció una película *My Hero Academia*, pero no aparece ninguna mención de integración de IA o ciberseguridad. El mangaka Kishimoto envió un mensaje a los fans de *Naruto* sobre *Shadow Rising*, previsto para 2027, sin mencionar tecnologías emergentes. Finalmente, se presentó una reproducción de la escena post‑génesis de *Avengers: Doomsday*, sin vínculo con la IA. Las fuentes consultadas no muestran ninguna conexión tecnológica en estos proyectos.",
             "verdict": "Los artículos de IGN France no tratan de IA o ciberseguridad en los contenidos anunciados.",
             "tip": "Los lectores interesados en IA en el entretenimiento deberán vigilar otras fuentes especializadas."
-          },
-          {
-            "title": "Nuevos trailers de anime sin detalles técnicos",
-            "summary": "IGN France publicó un tráiler para el anime *Kagurabachi* y anunció una película *My Hero Academia* 2027, pero no se menciona el uso de IA ni otras innovaciones gaming. Los dos proyectos siguen siendo lanzamientos de entretenimiento sin indicación de integración tecnológica. Los lectores interesados en avances gaming aún no disponen de datos concretos, y el impacto potencial es incierto.",
-            "verdict": "Las fuentes consultadas no documentan la integración de innovaciones transformadoras en estos proyectos.",
-            "tip": "Verificar los comunicados oficiales de los estudios para confirmar cualquier uso de IA o nuevas tecnologías."
-          },
-          {
-            "title": "Merchandising, cross‑overs y tomas reales: las tendencias impulsadas por IA del momento",
-            "summary": "Rockstar lanzó una asociación con Sideshow para vender merchandising de GTA 6, mientras que Nintendo reveló una vista previa de Hyrule en tomas reales durante un Direct. IO Interactive menciona un posible crossover entre Lara Croft y James Bond, pero no se proporciona ningún detalle concreto. Estas anuncios muestran una voluntad de integrar contenidos de juego en otros formatos, pero el impacto comercial y la viabilidad siguen por confirmar.",
-            "verdict": "Las fuentes consultadas no confirman la disponibilidad o el impacto comercial de los proyectos mencionados, y no se especifica una fecha de lanzamiento.",
-            "tip": "Vigile los comunicados oficiales de Rockstar, Nintendo e IO Interactive para obtener información más precisa sobre los lanzamientos y colaboraciones."
           }
         ]
       }
     },
     "de": {
       "name": "Deutsch",
-      "audio": "documentaire-de-20261220T154146Z.mp3",
-      "video": "documentaire-de-20261220T154146Z.mp4",
-      "subtitles": "documentaire-de-20261220T154146Z.vtt",
+      "audio": "documentaire-de-20261221T194918Z.mp3",
+      "video": "documentaire-de-20261221T194918Z.mp4",
+      "subtitles": "documentaire-de-20261221T194918Z.vtt",
       "text": {
         "title": "Tech & Gaming Nachrichten: vier zu prüfende Fälle",
-        "intro": "Dieser Dokumentarfilm fasst vier aktuelle Fälle zusammen, die bereits vom Observatorium veröffentlicht wurden. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten wiedergegeben. Die Links ermöglichen die Konsultation der Originalquellen, und Unsicherheiten bleiben gekennzeichnet.",
+        "intro": "Dieses Dokument sammelt vier aktuelle Fälle, die bereits vom Observatorium veröffentlicht wurden. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten wiedergegeben. Die Links ermöglichen die Konsultation der Originalquellen, und Unsicherheiten bleiben gekennzeichnet.",
         "chapters": [
           {
+            "title": "Gaming und Videospiele: nicht bestätigte Zahlen",
+            "summary": "Die konsultierten Quellen erwähnen Gaming und Videospiele, liefern jedoch nicht genügend Informationen, um die angegebenen Zahlen zu bestätigen. Die Leistung, Kompatibilität und technischen Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
+            "verdict": "Die detaillierten Zahlen und Merkmale sind in den konsultierten Quellen nicht belegt.",
+            "tip": "Konsultieren Sie die offiziellen Ankündigungen und technischen Datenblätter, bevor Sie genaue Zahlen festhalten."
+          },
+          {
+            "title": "GPT 6.3 Astra: ein Video, ein Code?",
+            "summary": "Ein Video von Melvynx legt nahe, dass das Modell GPT 6.3 Astra Code aus einer Videosequenz ableiten könnte, jedoch werden keine verlässlichen technischen Beweise vorgelegt. Der gleiche Kanal erwähnt die Möglichkeit, dass eine KI das, was getippt wird, ohne das Tastatur zu sehen, lesen kann, ohne konkrete Demonstration. Diese Behauptungen bleiben daher unverifiziert und hängen von der Qualität des Videoexemplars ab.",
+            "verdict": "Die konsultierten Quellen bestätigen nicht die Fähigkeit von GPT 6.3 Astra, Code aus einem Video zu erraten, noch das Tastaturlesen ohne Sichtbarkeit. Die Information bleibt spekulativ.",
+            "tip": "Es wird empfohlen, die offiziellen Veröffentlichungen von Mistral AI oder OpenAI für bestätigte technische Updates zu verfolgen."
+          },
+          {
             "title": "GamingTechInnovation: unzureichende Details in den Quellen",
-            "summary": "Die gesammelten Ergebnisse deuten auf eine Nachricht zu GamingTechInnovation hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um Umfang, Auswirkungen oder Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details festhalten.",
-            "verdict": "Die gesammelten Auszüge reichen nicht aus, um die Details zu bestätigen.",
+            "summary": "Die gesammelten Ergebnisse deuten auf eine Meldung zu GamingTechInnovation hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um Umfang, Auswirkungen oder Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details festhalten.",
+            "verdict": "Die erhaltenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
             "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen."
           },
           {
-            "title": "Anime- und Manga-Neuheiten ohne KI-Bezug",
-            "summary": "IGN France veröffentlichte einen Trailer für das Anime *Kagurabachi* und kündigte einen Film *My Hero Academia* an, jedoch gibt es keine Erwähnung von KI-Integration oder Cybersicherheit. Der Mangaka Kishimoto richtete eine Nachricht an die Fans von *Naruto* bezüglich *Shadow Rising*, geplant für 2027, ohne auf aufkommende Technologien einzugehen. Schließlich wurde eine Reproduktion der Post-Credits-Szene von *Avengers: Doomsday* präsentiert, ohne Bezug zu KI. Die konsultierten Quellen zeigen keine technologische Verbindung in diesen Projekten.",
-            "verdict": "Die IGN France Artikel behandeln keine KI oder Cybersicherheit in den angekündigten Inhalten.",
+            "title": "Neuerungen in Anime und Manga ohne KI-Bezug",
+            "summary": "IGN France veröffentlichte einen Trailer für das Anime *Kagurabachi* und kündigte einen Film *My Hero Academia* an, jedoch gibt es keine Erwähnung von KI-Integration oder Cybersicherheit. Der Mangaka Kishimoto richtete eine Nachricht an die Fans von *Naruto* bezüglich *Shadow Rising*, geplant für 2027, ohne auf aufkommende Technologien einzugehen. Schließlich wurde eine Reproduktion der Post-Credits-Szene von *Avengers: Doomsday* gezeigt, ohne Bezug zu KI. Die konsultierten Quellen zeigen keine technologische Verbindung in diesen Projekten.",
+            "verdict": "Die Artikel von IGN France behandeln keine KI oder Cybersicherheit in den angekündigten Inhalten.",
             "tip": "Leser, die an KI im Entertainment interessiert sind, sollten andere spezialisierte Quellen beobachten."
-          },
-          {
-            "title": "Neue Anime-Trailer ohne technische Details",
-            "summary": "IGN France veröffentlichte einen Trailer für das Anime *Kagurabachi* und kündigte einen Film *My Hero Academia* 2027 an, jedoch gibt es keine Informationen über den Einsatz von KI oder anderen Gaming-Innovationen. Die beiden Projekte bleiben daher reine Unterhaltungserscheinungen ohne Hinweis auf technologische Integration. Interessierte an Gaming-Entwicklungen haben noch keine konkreten Daten, und die potenziellen Auswirkungen bleiben ungewiss.",
-            "verdict": "Die konsultierten Quellen dokumentieren keine Integration von transformativen Innovationen in diese Projekte.",
-            "tip": "Überprüfen Sie die offiziellen Mitteilungen der Studios, um die Nutzung von KI oder neuen Technologien zu bestätigen."
-          },
-          {
-            "title": "Merchandising, Cross‑Overs und reale Aufnahmen: aktuelle AI‑getriebene Trends",
-            "summary": "Rockstar startete eine Partnerschaft mit Sideshow, um GTA 6 Merchandise zu verkaufen, während Nintendo einen Blick auf Hyrule in realen Aufnahmen während eines Directs enthüllte. IO Interactive erwähnt ein mögliches Crossover zwischen Lara Croft und James Bond, liefert jedoch keine konkreten Details. Diese Ankündigungen zeigen den Wunsch, Spielinhalte in andere Formate zu integrieren, jedoch bleiben kommerzieller Einfluss und Machbarkeit unbestätigt.",
-            "verdict": "Die konsultierten Quellen bestätigen weder die Verfügbarkeit noch den kommerziellen Einfluss der genannten Projekte, und es wird kein Veröffentlichungsdatum angegeben.",
-            "tip": "Beobachten Sie die offiziellen Mitteilungen von Rockstar, Nintendo und IO Interactive für genauere Informationen zu Launches und Kooperationen."
           }
         ]
       }
     },
     "ar": {
       "name": "العربية",
-      "audio": "documentaire-ar-20261220T154146Z.mp3",
-      "video": "documentaire-ar-20261220T154146Z.mp4",
-      "subtitles": "documentaire-ar-20261220T154146Z.vtt",
+      "audio": "documentaire-ar-20261221T194918Z.mp3",
+      "video": "documentaire-ar-20261221T194918Z.mp4",
+      "subtitles": "documentaire-ar-20261221T194918Z.vtt",
       "text": {
         "title": "أخبار التقنية والألعاب: أربعة ملفات للتحقق",
-        "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقبة. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل الشكوك معلقة.",
+        "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقب. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل الشكوك معلقة.",
         "chapters": [
           {
+            "title": "الألعاب والفيزياء الرقمية: تفاصيل غير مؤكدة",
+            "summary": "المصادر التي تم الاطلاع عليها تشير إلى الألعاب والفيزياء الرقمية، لكنها لا توفر ما يكفي من العناصر لتأكيد الأرقام المقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الوثائق الرسمية.",
+            "verdict": "الأرقام والخصائص المفصلة غير مثبتة من قبل المصادر التي تم الاطلاع عليها.",
+            "tip": "راجع الإعلانات والوثائق التقنية الرسمية قبل اعتماد أرقام دقيقة."
+          },
+          {
+            "title": "GPT 6.3 Astra: فيديو، أم كود؟",
+            "summary": "فيديو من Melvynx يشير إلى أن نموذج GPT 6.3 Astra قد يستنتج كودًا من تسلسل فيديو، لكن لا توجد أدلة تقنية موثوقة. نفس القناة تتحدث عن إمكانية قراءة ما يكتبه المستخدم دون رؤية لوحة المفاتيح، دون إثبات ملموس. هذه الادعاءات لا تزال غير مؤكدة وتعتمد على جودة عينة الفيديو.",
+            "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد قدرة GPT 6.3 Astra على تخمين كود من فيديو، ولا قراءة لوحة المفاتيح دون رؤية. المعلومات تبقى تكهنات.",
+            "tip": "من المستحسن متابعة المنشورات الرسمية من Mistral AI أو OpenAI لأي تحديث تقني مؤكد."
+          },
+          {
             "title": "GamingTechInnovation: تفاصيل غير كافية في المصادر",
-            "summary": "النتائج المسترجعة تشير إلى خبر متعلق بـ GamingTechInnovation، لكن المقتطفات المتاحة تستعرض في الغالب العناوين ولا توفر ما يكفي من العناصر لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي والبيان الرسمي للمنظمة المعنية قبل اعتماد التفاصيل.",
+            "summary": "النتائج التي تم استرجاعها تشير إلى خبر متعلق بـ GamingTechInnovation، لكن المقتطفات المتاحة تتضمن عناوين فقط ولا توفر ما يكفي من العناصر لتأكيد النطاق أو التأثير أو تفاصيل الإعلان. راجع المقال الأصلي والبيان الرسمي للمنظمة المعنية قبل اعتماد التفاصيل.",
             "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
             "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات."
           },
           {
-            "title": "أخبار الأنمي والمانغا بدون رابط للذكاء الاصطناعي",
-            "summary": "IGN France نشر مقطع دعائي للأنمي *Kagurabachi* وأعلن عن فيلم *My Hero Academia*، لكن لا توجد أي إشارة إلى دمج الذكاء الاصطناعي أو الأمن السيبراني. المانغاكا Kishimoto أرسل رسالة إلى معجبي *Naruto* حول *Shadow Rising* المقرر في 2027، دون ذكر تقنيات ناشئة. أخيراً، تم عرض نسخة من مشهد ما بعد الختام لـ *Avengers: Doomsday*، دون أي علاقة بالذكاء الاصطناعي. المصادر التي تم استشارة لا تُظهر أي ارتباط تقني في هذه المشاريع.",
+            "title": "أخبار الأنمي والمانغا بدون علاقة بالذكاء الاصطناعي",
+            "summary": "IGN France نشر مقطعًا دعائيًا للأنمي *Kagurabachi* وأعلن عن فيلم *My Hero Academia*، لكن لا توجد أي إشارة إلى دمج الذكاء الاصطناعي أو الأمن السيبراني. المانغاكا Kishimoto أرسل رسالة إلى معجبي *Naruto* حول *Shadow Rising* المقرر في 2027، دون ذكر تقنيات ناشئة. أخيرًا، تم عرض نسخة من مشهد ما بعد النهاية لـ *Avengers: Doomsday*، دون علاقة بالذكاء الاصطناعي. المصادر التي تم الاطلاع عليها لا تظهر أي ارتباط تقني في هذه المشاريع.",
             "verdict": "مقالات IGN France لا تتناول الذكاء الاصطناعي أو الأمن السيبراني في المحتويات المعلنة.",
             "tip": "القراء المهتمون بالذكاء الاصطناعي في الترفيه يجب أن يراقبوا مصادر متخصصة أخرى."
-          },
-          {
-            "title": "مقاطع دعائية جديدة للأنمي بدون تفاصيل تقنية",
-            "summary": "IGN France نشر مقطع دعائي للأنمي *Kagurabachi* وأعلن عن فيلم *My Hero Academia* 2027، لكن لا توجد معلومات حول استخدام الذكاء الاصطناعي أو أي ابتكارات ألعاب أخرى. تبقى المشاريع كإصدارات ترفيهية دون إشارة إلى دمج تقني. القرّاء المهتمون بالتقدم في الألعاب لا يملكون حتى الآن بيانات ملموسة، وتأثيرها المحتمل غير مؤكد.",
-            "verdict": "المصادر التي تم استشارة لا توثق دمج ابتكارات تحويلية في هذه المشاريع.",
-            "tip": "تحقق من البيانات الرسمية للستوديوهات لتأكيد أي استخدام للذكاء الاصطناعي أو تقنيات جديدة."
-          },
-          {
-            "title": "التسويق، التداخلات، والتصوير الواقعي: الاتجاهات المدفوعة بالذكاء الاصطناعي الحالية",
-            "summary": "Rockstar أطلقت شراكة مع Sideshow لبيع منتجات GTA 6، بينما كشفت Nintendo عن نظرة على Hyrule في تصوير واقعي خلال عرض مباشر. IO Interactive تشير إلى احتمال تداخل بين Lara Croft وJames Bond، لكن لا توجد تفاصيل ملموسة. تُظهر هذه الإعلانات رغبة في دمج محتوى الألعاب في صيغ أخرى، لكن التأثير التجاري والقدرة على التنفيذ ما زالت بحاجة إلى تأكيد.",
-            "verdict": "المصادر التي تم استشارة لا تؤكد توافر أو تأثير تجاري للمشاريع المذكورة، ولا توجد تواريخ إصدار محددة.",
-            "tip": "راقب البيانات الرسمية من Rockstar، Nintendo، وIO Interactive للحصول على معلومات أكثر دقة حول الإطلاقات والتعاونات."
           }
         ]
       }
     },
     "zh": {
       "name": "中文",
-      "audio": "documentaire-zh-20261220T154146Z.mp3",
-      "video": "documentaire-zh-20261220T154146Z.mp4",
-      "subtitles": "documentaire-zh-20261220T154146Z.vtt",
+      "audio": "documentaire-zh-20261221T194918Z.mp3",
+      "video": "documentaire-zh-20261221T194918Z.mp4",
+      "subtitles": "documentaire-zh-20261221T194918Z.vtt",
       "text": {
-        "title": "科技与游戏新闻：四个待核实的专题",
-        "intro": "本纪录片汇编了四个已由观察站发布的最新专题。摘要、结论和建议均按原样呈现，不添加新事实。链接可供查阅原始来源，未确定信息仍标注。",
+        "title": "技术与游戏新闻：四个待核实的专题",
+        "intro": "本纪录片汇编了四个已由观察站发布的近期专题。摘要、结论和建议均按原样引用，不添加新事实。链接可供查阅原始来源，未确定信息仍标注。",
         "chapters": [
           {
+            "title": "游戏与视频游戏：未确认的数字细节",
+            "summary": "所查阅的来源提及游戏与视频游戏，但未提供足够信息以确认所述数字特征。性能、兼容性和技术规格需在官方资料中核实。",
+            "verdict": "所述数字和详细特征未被所查阅来源确立。",
+            "tip": "在确定具体数字前，请查阅官方公告和技术规格表。"
+          },
+          {
+            "title": "GPT 6.3 Astra：视频还是代码？",
+            "summary": "Melvynx 的一段视频暗示 GPT 6.3 Astra 可能能从视频序列推断代码，但未提供可靠技术证据。同一频道提及 AI 能在不看到键盘的情况下读取输入，亦无具体演示。这些说法仍未得到验证，取决于视频样本质量。",
+            "verdict": "所查阅来源未确认 GPT 6.3 Astra 能从视频猜测代码，也未确认其能在无视键盘的情况下读取键盘输入。信息仍属推测。",
+            "tip": "建议关注 Mistral AI 或 OpenAI 的官方发布，以获取已确认的技术更新。"
+          },
+          {
             "title": "GamingTechInnovation：来源信息不足",
-            "summary": "检索结果显示与GamingTechInnovation相关的新闻，但可用摘录主要为标题，未提供足够信息以确认公告的范围、影响或细节。请在采纳细节前先查阅原文及相关组织的官方通稿。",
-            "verdict": "摘录不足以确认细节。",
-            "tip": "阅读原始文章并寻找官方通稿后再分享信息。"
+            "summary": "检索结果显示与 GamingTechInnovation 相关的新闻，但可用摘录主要是标题，未提供足够信息以确认公告的范围、影响或细节。请在引用细节前查阅原始文章和相关组织的公告。",
+            "verdict": "检索到的摘录不足以确认细节。",
+            "tip": "阅读原始文章并寻找官方公告后再分享信息。"
           },
           {
-            "title": "动漫与漫画新作无AI关联",
-            "summary": "IGN France发布了《Kagurabachi》动画预告，并宣布《My Hero Academia》电影，但未提及AI或网络安全。漫画家岸本向《Naruto》粉丝发布关于《Shadow Rising》2027年的消息，未涉及新兴技术。最后展示了《Avengers: Doomsday》片尾场景的复制品，亦无AI关联。所查资料未显示任何技术联系。",
-            "verdict": "IGN France的文章未涉及AI或网络安全。",
-            "tip": "对娱乐中AI感兴趣的读者请关注其他专业来源。"
-          },
-          {
-            "title": "新动漫预告无技术细节",
-            "summary": "IGN France发布了《Kagurabachi》动画预告并宣布2027年《My Hero Academia》电影，但未提及AI或其他游戏创新。两项目仍为纯娱乐发布，未显示技术整合。对游戏进展感兴趣的读者尚无具体数据，潜在影响仍不确定。",
-            "verdict": "所查资料未记录任何变革性技术整合。",
-            "tip": "核实工作室官方通稿以确认是否使用AI或新技术。"
-          },
-          {
-            "title": "商品化、跨界与实景拍摄：当下AI驱动趋势",
-            "summary": "Rockstar与Sideshow合作推出GTA 6周边，Nintendo在Direct上展示了Hyrule实景拍摄预览，IO Interactive提及Lara Croft与James Bond可能跨界，但未提供具体细节。这些公告显示将游戏内容引入其他媒介的意图，但商业影响与可行性仍待确认。",
-            "verdict": "所查资料未确认项目可用性或商业影响，亦未给出发布日期。",
-            "tip": "关注Rockstar、Nintendo和IO Interactive的官方通稿，以获取更准确信息。"
+            "title": "动漫与漫画新作无 AI 关联",
+            "summary": "IGN 法国发布了《Kagurabachi》动画预告并宣布《My Hero Academia》电影，但未提及 AI 或网络安全。漫画家岸本向《火影忍者》粉丝发布关于 2027 年上映的《Shadow Rising》信息，也未提及新兴技术。最后，展示了《复仇者联盟：末日之战》片尾场景的复制品，亦无 AI 关联。所查阅来源未显示这些项目有技术联系。",
+            "verdict": "IGN 法国的文章未涉及 AI 或网络安全。",
+            "tip": "对娱乐行业 AI 感兴趣的读者应关注其他专业来源。"
           }
         ]
       }
