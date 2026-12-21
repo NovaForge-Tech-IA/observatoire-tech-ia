@@ -1,6 +1,7 @@
 import asyncio
 import html
 import json
+import os
 import re
 import sys
 from datetime import UTC, datetime, timedelta
@@ -478,7 +479,7 @@ Sources :
         {"role": "system", "content": "Tu produis des synthèses factuelles, prudentes et lisibles."},
         {"role": "user", "content": prompt}
     ]
-    raw, ai_provider = generate_text(messages, max_tokens=1200, temperature=0.25, json_mode=True)
+    raw, ai_provider, ai_model = generate_text(messages, max_tokens=1200, temperature=0.25, json_mode=True, include_metadata=True)
     # Certains modèles renvoient le JSON dans un bloc Markdown : on extrait l'objet.
     raw = re.sub(r"^\s*```(?:json)?\s*", "", raw, flags=re.IGNORECASE)
     raw = re.sub(r"\s*```\s*$", "", raw)
@@ -580,7 +581,11 @@ Sources :
         "verdict": verdict,
         "tip": tip,
         "sources": used_sources[:5],
-        "ai_notice": f"Article rédigé avec l’aide de {ai_provider} à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet."
+        "ai_provider": ai_provider,
+        "ai_model": ai_model,
+        "ai_generated_at": datetime.now(UTC).isoformat(timespec="seconds"),
+        "ai_code_commit": os.getenv("GITHUB_SHA") or None,
+        "ai_notice": f"Article rédigé avec l’aide de {ai_provider} ({ai_model}) à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet."
     }
 
 

@@ -80,3 +80,9 @@ Le tableau de bord privé fonctionne sur l'ordinateur qui exécute Python ; il n
 7. Pour arrêter le serveur, revenez au terminal et faites `Ctrl+C`.
 
 Le serveur écoute exclusivement sur `127.0.0.1`. Ne changez pas cette adresse en `0.0.0.0` et ne transférez pas le port de votre routeur. Les données de missions, la feuille de route et les prototypes sont conservés localement dans `.laboratoire_prive/`, dossier ignoré par Git. Le tableau de bord n'est pas un service cloud : il fonctionne seulement lorsque l'ordinateur est allumé et que le processus Python tourne. Les missions IA nécessitent également une clé fournisseur configurée dans l'environnement local ; ne collez jamais cette clé dans un fichier public ou dans une conversation.
+
+
+## Transparence et reproductibilité
+
+- [Guide simple : comprendre comment Zyveriq produit ses résultats et refaire les vérifications](docs/GUIDE-TECHNIQUE-ET-REPRODUCTIBILITE.md)
+- [Conditions de consultation et de tests](CONDITIONS-ACCES-ET-TESTS.md)

@@ -7,7 +7,7 @@ import math
 import os
 
 
-def generate_text(messages, max_tokens=1200, temperature=0.25, json_mode=False, timeout=60):
+def generate_text(messages, max_tokens=1200, temperature=0.25, json_mode=False, timeout=60, include_metadata=False):
     """Essaie les fournisseurs configurés, sans rendre un fournisseur unique obligatoire."""
     if isinstance(timeout, bool) or not isinstance(timeout, (int, float)) or not math.isfinite(timeout) or timeout <= 0:
         raise ValueError("Le délai timeout doit être un nombre fini strictement positif.")
@@ -33,8 +33,9 @@ def generate_text(messages, max_tokens=1200, temperature=0.25, json_mode=False, 
                 if json_mode:
                     kwargs["response_format"] = {"type": "json_object"}
                 client = Groq(api_key=groq_key, timeout=provider_timeout, max_retries=0)
+                requested_model = os.getenv("GROQ_MODEL") or "openai/gpt-oss-20b"
                 result = client.chat.completions.create(
-                    model=os.getenv("GROQ_MODEL") or "openai/gpt-oss-20b",
+                    model=requested_model,
                     messages=messages,
                     temperature=temperature,
                     max_completion_tokens=max_tokens,
@@ -44,7 +45,8 @@ def generate_text(messages, max_tokens=1200, temperature=0.25, json_mode=False, 
                 content = result.choices[0].message.content or ""
                 if content.strip():
                     print("INFO : génération IA via Groq.")
-                    return content, "groq"
+                    actual_model = getattr(result, "model", None) or requested_model
+                    return (content, "groq", actual_model) if include_metadata else (content, "groq")
                 raise RuntimeError("réponse vide")
 
             if provider == "freellmapi" and freellmapi_key:
@@ -54,11 +56,12 @@ def generate_text(messages, max_tokens=1200, temperature=0.25, json_mode=False, 
                 if not base_url.startswith(("http://127.0.0.1", "http://localhost", "https://")):
                     raise ValueError("FREELLMAPI_BASE_URL doit utiliser HTTPS ou une adresse locale.")
                 import requests
+                requested_model = os.getenv("FREELLMAPI_MODEL") or "auto"
                 response = requests.post(
                     base_url + "/chat/completions",
                     headers={"Authorization": f"Bearer {freellmapi_key}", "Content-Type": "application/json"},
                     json={
-                        "model": os.getenv("FREELLMAPI_MODEL") or "auto",
+                        "model": requested_model,
                         "messages": messages,
                         "temperature": temperature,
                         "max_tokens": max_tokens,
@@ -73,13 +76,15 @@ def generate_text(messages, max_tokens=1200, temperature=0.25, json_mode=False, 
                     content = "".join(part.get("text", "") for part in content if isinstance(part, dict))
                 if isinstance(content, str) and content.strip():
                     print("INFO : génération IA via FreeLLMAPI.")
-                    return content, "freellmapi"
+                    actual_model = payload.get("model") or requested_model
+                    return (content, "freellmapi", actual_model) if include_metadata else (content, "freellmapi")
                 raise RuntimeError("réponse vide")
 
             if provider in ("huggingface", "hf") and hf_key:
                 from huggingface_hub import InferenceClient
+                requested_model = os.getenv("HF_MODEL") or "Qwen/Qwen2.5-72B-Instruct"
                 client = InferenceClient(
-                    model=os.getenv("HF_MODEL") or "Qwen/Qwen2.5-72B-Instruct",
+                    model=requested_model,
                     api_key=hf_key,
                     timeout=provider_timeout,
                 )
@@ -91,7 +96,8 @@ def generate_text(messages, max_tokens=1200, temperature=0.25, json_mode=False, 
                 content = result.choices[0].message.content or ""
                 if content.strip():
                     print("INFO : génération IA via Hugging Face.")
-                    return content, "huggingface"
+                    actual_model = getattr(result, "model", None) or requested_model
+                    return (content, "huggingface", actual_model) if include_metadata else (content, "huggingface")
                 raise RuntimeError("réponse vide")
         except Exception as exc:  # noqa: BLE001 — exceptions variables selon le fournisseur IA.
             # Le journal ne contient ni clé, ni contenu de requête.
