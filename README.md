@@ -1,82 +1,97 @@
-# ZYVERIQ — Tech, IA & Gaming
+# Zyveriq — Technologie, intelligence artificielle et gaming
 
-Média indépendant consacré à l'actualité de la technologie, de l'intelligence artificielle et du gaming.
+Zyveriq est un projet public de veille éditoriale et d'expérimentation autour de la technologie, de l'intelligence artificielle et des jeux vidéo. Il rassemble un site web, un catalogue d'articles sourcés, des documentaires audio/vidéo, des outils de création dans le navigateur et un laboratoire de développement local.
 
-## Site public
+> **État du projet :** certaines fonctions sont opérationnelles, d'autres restent expérimentales ou locales. Ce dépôt ne doit pas être présenté comme un service cloud entièrement terminé ni comme un système disponible en continu.
 
-https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/index.html
+## Accéder au site
 
-Le site présente des articles et des documentaires issus de sources publiques. Les contenus générés avec l'aide de l'IA peuvent comporter des erreurs : consultez les sources originales avant de prendre une décision.
+- **Accueil public :** https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/index.html
+- **Centre de pilotage :** https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/espace.html
+- **Code source :** https://github.com/NovaForge-Tech-IA/observatoire-tech-ia
 
-## Centre de pilotage public
+Le site publie des articles, des sources et des documentaires. Les contenus assistés par IA peuvent contenir des erreurs : consultez toujours les sources originales et vérifiez les informations importantes.
 
-La page [Centre de pilotage](https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/espace.html) regroupe les accès aux outils publics et propose un contrôle depuis le navigateur des pages, articles, audios et médias documentaires réellement publiés. Ce contrôle est ponctuel : il ne remplace pas la surveillance GitHub Actions.
+## Ce que le projet contient
 
-## Fonctionnalités actuellement présentes
+### Média et publications
+- Collecte planifiée de sources publiques et préparation d'articles avec assistance IA.
+- Catalogue d'articles avec recherche et filtres thématiques.
+- Narration audio lorsque le fournisseur vocal et les ressources nécessaires sont disponibles.
+- Documentaires avec médias, sous-titres et variantes linguistiques lorsqu'ils ont été générés.
+- Archivage et nettoyage programmé de certaines anciennes publications.
 
-- Collecte planifiée de sources publiques et génération d'articles assistée par IA.
-- Narration audio lorsque le fournisseur vocal est disponible.
-- Génération de documentaires vidéo à partir de contenus éditoriaux.
-- Application web installable (PWA) : pages essentielles et catalogue d'articles mis en cache pour consultation hors ligne après une première visite. Les gros fichiers audio/vidéo ne sont volontairement pas mis en cache afin de préserver le stockage des téléphones et tablettes.
-- Éditeur visuel local : création d'une page HTML avec aperçu immédiat, blocs texte/images, sauvegarde dans le navigateur et export. Aucun compte ni service de publication en ligne n'est inclus.
-- Recherche textuelle et filtres par thème sur les articles ; six défis éducatifs avec progression et rang personnel enregistrés localement. La progression peut être exportée/importée en JSON versionné pour la sauvegarder ou la transférer ; il n'existe pas encore de classement mondial.
-- Tableau de bord privé local avec file de missions, portefeuille R&D et feuille de route persistante de sept chantiers avec priorités, statuts et échéances modifiables, conservée hors du dépôt public.
-- Atelier public dans le navigateur : génère et télécharge localement un ZIP de neuf types de projets (site, application, jeu web, Godot 2D/3D, Unity 3D, Python, audio, vidéo) en sept langues, sans téléversement ni exécution de code.
-- Atelier complémentaire dans le tableau de bord privé local : mêmes familles de squelettes, dont Unity 3D, écrites dans un espace privé avec permissions restreintes ; aucun code n'est exécuté et aucun projet n'est publié automatiquement.
-- Équipe de six rôles d'agents (chercheur, critique, architecte, rédacteur, auditeur, planificateur) ; une mission peut en mobiliser au maximum trois, avec durée et tentatives bornées.
-- Archivage des publications récentes et nettoyage programmé des anciennes archives.
-- File locale de missions IA avec trois rôles spécialisés maximum, durée limitée, annulation coopérative, relance manuelle plafonnée à trois tentatives et exécution manuelle de lots de trois missions maximum.
-- Tests automatisés, contrôles de qualité/sécurité et surveillance du site réellement publié dans GitHub Actions.
+### Site et outils publics
+- Site web responsive et application web installable (PWA).
+- Mise en cache hors ligne des pages essentielles et du catalogue après une première visite ; les gros médias ne sont pas mis en cache par défaut.
+- Interface disponible en français, anglais, espagnol, allemand, portugais, arabe et chinois. Le choix de langue est mémorisé et l'arabe utilise une mise en page de droite à gauche.
+- Éditeur visuel local : création et aperçu de pages HTML, sauvegarde dans le navigateur et export.
+- Atelier public : génération et téléchargement local de modèles de projets sous forme de ZIP (sites, applications, jeux et projets techniques).
+- Défis éducatifs avec progression personnelle enregistrée sur l'appareil et fonctions d'export/import. Aucun classement mondial n'est actuellement fourni.
 
-Les tâches GitHub Actions sont ponctuelles et planifiées : elles ne constituent pas un serveur permanent 24 h/24.
+### Laboratoire local et expérimentation IA
+- Tableau de bord privé exécuté sur l'ordinateur de l'utilisateur avec Python.
+- File locale de missions, feuille de route, portefeuille R&D et prototypes.
+- Plusieurs rôles d'agents spécialisés peuvent être coordonnés pour une mission bornée.
+- Les prototypes et modèles exportés sont des bases de départ : ils ne constituent pas un éditeur universel de jeux, de logiciels ou de vidéos.
+- Les missions locales ne sont pas des agents autonomes hébergés en permanence.
 
-## Langues
+### Fournisseurs IA
+- Groq est utilisé par certains workflows de publication ; son utilisation réelle est vérifiable dans les journaux des exécutions concernées.
+- Hugging Face est intégré comme option de fournisseur/repli, mais son fonctionnement réel dépend de l'accès, des quotas et d'éventuels crédits. Il ne faut pas le considérer comme un service toujours gratuit ou toujours disponible.
+- Les clés des fournisseurs doivent rester dans les secrets ou variables d'environnement appropriés, jamais dans le code public.
 
-Le sélecteur de la page d'accueil propose sept langues pour l'interface : français, anglais, espagnol, allemand, portugais, arabe et chinois. La langue du navigateur est détectée au premier accès, puis le choix est mémorisé ; l'arabe active l'affichage de droite à gauche. Les articles conservent leur langue de publication. La page documentaire propose des variantes traduites (texte, narration, vidéo et sous-titres) en six langues supplémentaires lorsque leur génération a réussi. Les noms et liens des sources restent dans leur langue d'origine. Cette fonction ne traduit pas automatiquement chaque article ni toutes les pages. Lors du dernier audit du catalogue (22 novembre 2026), 5 articles sur 30 disposaient de toutes les traductions textuelles et audio attendues dans les six langues secondaires ; les autres traductions restent en rattrapage progressif.
+## Ce qui n'est pas encore fourni
 
-## Ce qui n'est pas encore disponible
+- Pas de service privé cloud complet avec stockage et authentification gérés par Zyveriq pour toutes les fonctions.
+- Pas d'agents IA indépendants travaillant en continu 24 h/24.
+- Pas de classement mondial synchronisé pour les défis.
+- L'éditeur et plusieurs outils de création fonctionnent localement dans le navigateur ; ils ne publient pas automatiquement les projets dans un espace cloud.
+- Les traductions de l'interface ne signifient pas que chaque article et chaque documentaire disposent de toutes les traductions, narrations et vidéos.
+- Les textes de conditions et de confidentialité du dépôt sont des documents de préparation et ne constituent pas une certification juridique.
+- Les fonctions nécessitant Cloudflare, ses paramètres, ses secrets ou son tableau de bord doivent être vérifiées séparément avec un accès autorisé.
 
-- Un service privé hébergé avec authentification et stockage persistant.
-- Des agents indépendants fonctionnant en continu ou des missions autonomes de plusieurs jours.
-- Une plateforme complète de création logicielle/vidéo utilisable depuis mobile et PC ; les modèles Godot sont des squelettes de départ, pas un éditeur de jeu intégré.
-- Une supervision permanente garantissant la disponibilité des fournisseurs IA.
+GitHub Actions exécute des tâches déclenchées ou planifiées. Cela ne transforme pas le dépôt en serveur permanent et ne garantit pas un fonctionnement 24 h/24.
 
-Les prototypes et outils du dépôt ne doivent pas être présentés comme des services finalisés.
+## Architecture et vérification
+
+Le dépôt contient notamment :
+- `.github/workflows/` : automatisations, tests, contrôles qualité/sécurité et surveillance.
+- `site/` : pages publiques, styles, scripts, catalogue et médias.
+- `worker/` : code du Worker et migrations de base de données lorsqu'ils sont présents.
+- `tests/` : tests automatisés.
+- `docs/` : documentation, audits et état d'avancement.
+
+Les résultats doivent être interprétés en fonction du commit et de l'exécution concernés. Un workflow réussi ne prouve pas à lui seul que toutes les fonctions sont terminées ou que les services externes sont disponibles.
+
+Consultez [l'état d'avancement détaillé](docs/ETAT_AVANCEMENT_GLOBAL.md), les workflows dans l'onglet Actions et les Pull Requests pour connaître l'état vérifiable du projet.
+
+## Développement local
+
+Prérequis : Git et Python 3. Clonez le dépôt :
+
+```bash
+git clone https://github.com/NovaForge-Tech-IA/observatoire-tech-ia.git
+cd observatoire-tech-ia
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+python laboratoire_dashboard.py
+```
+
+Le tableau de bord local écoute normalement sur `http://127.0.0.1:8765/`. Il fonctionne uniquement tant que l'ordinateur et le processus Python restent actifs. Ne l'exposez pas sur Internet et ne remplacez pas l'adresse locale par `0.0.0.0`.
 
 ## Sécurité et confidentialité
 
-**Ce dépôt GitHub est public.** Tout fichier suivi par Git, y compris le code et la documentation, peut être consulté et copié par le public. Ne placez ici aucune clé API, donnée personnelle, découverte confidentielle, note privée ou prototype qui doit rester secret.
+**Ce dépôt et le site GitHub Pages sont publics.** Tout fichier suivi par Git ainsi que son historique peuvent être consultés et copiés. N'ajoutez aucune clé API, donnée personnelle, note privée ou recherche confidentielle.
 
-Les secrets de fournisseurs doivent être configurés dans les paramètres GitHub Actions, jamais dans le code. Le dossier local `.laboratoire_prive/` est ignoré par Git, mais cette règle ne rend pas confidentiels les fichiers déjà suivis ni leur historique.
+Le dossier local `.laboratoire_prive/` est ignoré par Git, mais cette règle ne rend pas confidentiels les fichiers déjà suivis ou présents dans l'historique. Une suppression dans le dernier commit ne retire pas automatiquement les anciennes versions.
 
-Le site GitHub Pages est public et ne convient pas au stockage de données privées. Une suppression dans le dernier commit ne retire pas automatiquement les anciennes versions de l'historique Git.
+Aucune intégration Discord n'est utilisée. Les services externes, comptes, DNS, secrets et déploiements doivent être vérifiés uniquement avec les autorisations appropriées.
 
-Aucune intégration Discord n'est utilisée.
+## Transparence
 
-## Développement et vérification
+Le projet est développé avec l'aide d'outils d'IA et de workflows automatisés. Les métadonnées de génération ne sont disponibles que pour les publications et exécutions qui les enregistrent effectivement. Les informations inconnues ne doivent pas être inventées.
 
-Les workflows de contrôle sont définis dans `.github/workflows/`. Les résultats récents sont consultables dans l'onglet Actions du dépôt.
-
-Consultez [l'état d'avancement détaillé](docs/ETAT_AVANCEMENT_GLOBAL.md) pour les limites connues et les tâches restantes. Le pourcentage d'avancement est une estimation, pas une certification de mise en production.
-
-
-## Lancer le laboratoire privé sur Linux
-
-Le tableau de bord privé fonctionne sur l'ordinateur qui exécute Python ; il n'est pas hébergé par GitHub Pages et ne doit pas être exposé sur Internet.
-
-1. Installez Python 3 et Git, puis ouvrez un terminal.
-2. Clonez le dépôt et entrez dans son dossier :
-   `git clone https://github.com/NovaForge-Tech-IA/observatoire-tech-ia.git`
-   puis `cd observatoire-tech-ia`.
-3. Créez un environnement Python isolé :
-   `python3 -m venv .venv`
-   puis activez-le avec `source .venv/bin/activate`.
-4. Installez les dépendances :
-   `python -m pip install --upgrade pip`
-   puis `pip install -r requirements.txt`.
-5. Démarrez le tableau de bord :
-   `python laboratoire_dashboard.py`.
-6. Ouvrez uniquement sur cet ordinateur l'adresse affichée, normalement `http://127.0.0.1:8765/`.
-7. Pour arrêter le serveur, revenez au terminal et faites `Ctrl+C`.
-
-Le serveur écoute exclusivement sur `127.0.0.1`. Ne changez pas cette adresse en `0.0.0.0` et ne transférez pas le port de votre routeur. Les données de missions, la feuille de route et les prototypes sont conservés localement dans `.laboratoire_prive/`, dossier ignoré par Git. Le tableau de bord n'est pas un service cloud : il fonctionne seulement lorsque l'ordinateur est allumé et que le processus Python tourne. Les missions IA nécessitent également une clé fournisseur configurée dans l'environnement local ; ne collez jamais cette clé dans un fichier public ou dans une conversation.
+Les contributions, corrections et améliorations doivent être testées avant fusion dans `main`. Les rapports doivent distinguer clairement ce qui a été codé, testé, déployé et ce qui reste bloqué.
