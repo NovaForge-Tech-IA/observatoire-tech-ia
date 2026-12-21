@@ -45,9 +45,9 @@ Le code et la documentation sont fournis à des fins d'étude. Aucune garantie n
 
 ## 6. Dépôt public et limites techniques
 
-Le dépôt est public : les visiteurs peuvent techniquement consulter les fichiers et GitHub peut proposer des fonctions de fork ou de téléchargement conformément à ses propres conditions. Le présent avis exprime les droits et limites revendiqués par le projet ; il ne constitue pas un verrou technique et ne modifie pas les conditions de GitHub.
+Le dépôt est public : les visiteurs peuvent techniquement consulter les fichiers et GitHub permet le fork des dépôts publics. Surtout, les Conditions d'utilisation de GitHub prévoient une licence accordée aux autres utilisateurs pour utiliser, afficher, exécuter et reproduire le contenu public au moyen des fonctions du service, notamment le fork. Cette autorisation de plateforme existe indépendamment du présent avis. Le propriétaire du dépôt ne peut donc pas promettre que le simple ajout de ce document empêchera les forks ou toutes les utilisations permises par les conditions de GitHub. Le présent avis exprime les droits et limites revendiqués par le projet pour les usages qui ne sont pas déjà autorisés par GitHub ou par la loi ; il ne constitue pas un verrou technique et ne modifie pas les conditions de GitHub.
 
-L'absence de fichier de licence ne rend pas le programme « open source » et ne vaut pas autorisation générale de réutilisation. Les droits légaux qui ne peuvent pas être exclus par contrat restent applicables.
+L'absence de fichier de licence ne rend pas le programme « open source ». Toutefois, elle n'annule pas les autorisations que GitHub accorde lui-même aux utilisateurs du service pour le contenu public. Les droits légaux qui ne peuvent pas être exclus par contrat restent applicables.
 
 ## 7. Demande d'autorisation
 
