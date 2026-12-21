@@ -479,7 +479,15 @@ Sources :
         {"role": "system", "content": "Tu produis des synthèses factuelles, prudentes et lisibles."},
         {"role": "user", "content": prompt}
     ]
-    raw, ai_provider, ai_model = generate_text(messages, max_tokens=1200, temperature=0.25, json_mode=True, include_metadata=True)
+    generation = generate_text(messages, max_tokens=1200, temperature=0.25, json_mode=True, include_metadata=True)
+    # Compatibilité avec les tests et adaptateurs historiques qui renvoient encore deux éléments.
+    if isinstance(generation, (tuple, list)) and len(generation) == 3:
+        raw, ai_provider, ai_model = generation
+    elif isinstance(generation, (tuple, list)) and len(generation) == 2:
+        raw, ai_provider = generation
+        ai_model = "non communiqué"
+    else:
+        raise ValueError("Réponse du fournisseur IA invalide : format inattendu.")
     # Certains modèles renvoient le JSON dans un bloc Markdown : on extrait l'objet.
     raw = re.sub(r"^\s*```(?:json)?\s*", "", raw, flags=re.IGNORECASE)
     raw = re.sub(r"\s*```\s*$", "", raw)
