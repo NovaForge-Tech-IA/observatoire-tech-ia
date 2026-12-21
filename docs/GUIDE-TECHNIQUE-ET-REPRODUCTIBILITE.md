@@ -147,3 +147,65 @@ Une expérience doit mentionner laquelle de ces trois propriétés elle démontr
 ---
 
 Dernière révision documentaire : 21 décembre 2026. Vérifier les fichiers et les workflows du commit courant avant de considérer cette description comme à jour.
+
+## 10. Guide très simple : comprendre un article en 2 minutes
+
+Aucune installation n'est nécessaire pour lire et vérifier un article.
+
+1. Ouvrir le [site Zyveriq](https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/index.html).
+2. Choisir un article et lire son titre, son résumé, son verdict et le conseil.
+3. Repérer la mention « rédigé avec l'aide de… » : elle indique le fournisseur IA utilisé pour la rédaction de cet article, lorsqu'il est enregistré dans la fiche.
+4. Ouvrir les liens de la rubrique « Sources ». Lire les pages originales, comparer les dates et vérifier que la source dit réellement ce que l'article lui attribue.
+5. Distinguer une source officielle (éditeur ou fabricant), un média et une source de recherche. Un article de presse n'est pas une annonce officielle.
+6. Si une information est incertaine ou absente des sources, ne pas la considérer comme confirmée.
+
+**À retenir :** l'IA aide à rédiger et à traduire ; les liens des sources servent à vérifier les faits. L'IA n'est pas elle-même une preuve.
+
+## 11. Qu'est-ce qui est créé par l'IA ?
+
+| Élément | Méthode réellement utilisée dans le code examiné |
+|---|---|
+| Sélection de thèmes hebdomadaires | Un modèle IA propose un thème à partir de titres récupérés dans un flux Google Actualités RSS. |
+| Texte des articles | Un modèle IA rédige le titre, le résumé, le verdict et le conseil à partir des sources collectées. Le code contrôle ensuite les champs et les sources sélectionnées. |
+| Analyses d'agents spécialisés | Un modèle IA peut produire de courtes pistes d'analyse à partir des sources. Le code précise qu'elles ne sont pas des preuves indépendantes. |
+| Traductions d'articles | Un modèle IA traduit les champs éditoriaux en anglais, espagnol, allemand, portugais, arabe et chinois simplifié lorsque la génération et les contrôles réussissent. |
+| Narration audio | Synthèse vocale Microsoft Edge TTS avec des voix Neural. Ce n'est pas la voix du modèle qui a rédigé l'article. |
+| Documentaire hebdomadaire | Assemblage automatique d'articles déjà publiés et de chapitres méthodologiques ; le script indique qu'il compile les contenus et n'ajoute pas de nouveaux faits. |
+| Documentaire multilingue de test | Traduction assistée par IA, synthèse vocale et génération vidéo à partir des articles existants, selon la réussite des étapes. |
+| Contrôles de sécurité et de cohérence | Principalement des règles programmées et des tests Python, pas une IA qui certifie le contenu. |
+
+### Quel fournisseur et quel modèle IA ?
+
+Le module `ai_providers.py` peut utiliser les fournisseurs suivants :
+
+- **Groq** : modèle par défaut configuré dans le code, `openai/gpt-oss-20b`.
+- **Hugging Face Inference** : modèle par défaut du module, `Qwen/Qwen2.5-72B-Instruct`.
+- **FreeLLMAPI** : option facultative si elle est configurée par l'administrateur.
+
+L'ordre par défaut est `groq,huggingface`. Si le premier fournisseur échoue et que le second est configuré, le module peut basculer vers lui. Les workflows peuvent remplacer les modèles par défaut au moyen des variables GitHub ; par exemple, le workflow hebdomadaire configure actuellement par défaut `Qwen/Qwen2.5-7B-Instruct` pour Hugging Face. Le modèle réellement appelé dépend donc des variables configurées au moment de l'exécution.
+
+**Limite de traçabilité constatée :** le code des articles enregistre actuellement le nom du fournisseur dans la mention IA (par exemple Groq ou Hugging Face), mais ne conserve pas systématiquement l'identifiant exact du modèle utilisé pour chaque article. Il serait donc incorrect d'affirmer, pour un ancien article, que GPT-OSS-20B ou Qwen 72B l'a précisément rédigé sans journal d'exécution correspondant. Pour une traçabilité complète, chaque nouvelle fiche devrait enregistrer le fournisseur, l'identifiant exact du modèle, la date d'exécution et le commit du code.
+
+Les noms de modèles sont des valeurs de configuration, pas une garantie que le fournisseur les rend disponibles à chaque instant. Vérifier les paramètres et journaux de l'exécution correspondante avant de publier une attribution précise.
+
+## 12. Reproduire un résultat : trois niveaux
+
+### Niveau A — Vérification par tout le monde, sans installer quoi que ce soit
+
+- Ouvrir l'article sur le site.
+- Ouvrir chacune de ses sources.
+- Comparer les affirmations importantes avec les pages originales.
+- Noter les différences, les informations manquantes et la date de consultation.
+- Partager un compte rendu avec le lien de l'article et les références, sans recopier le programme.
+
+C'est la méthode recommandée au grand public.
+
+### Niveau B — Refaire les tests automatiques sur un ordinateur
+
+Suivre la procédure « Reproduire un contrôle technique autorisé » plus haut : Python 3.11, environnement virtuel, dépendances, puis compilation, tests unitaires et healthcheck. Noter le commit exact et les versions utilisées. Ne pas lancer le workflow de publication.
+
+### Niveau C — Reproduire une génération IA
+
+Cette étape est réservée à une personne autorisée disposant de son propre accès fournisseur. Elle nécessite des identifiants privés configurés localement, jamais partagés publiquement. Les quotas, modèles disponibles, versions d'API et contenus des sources peuvent changer : le texte généré peut donc différer. Le protocole peut être reproduit, mais le texte exact n'est pas garanti.
+
+Ne jamais demander à un visiteur de fournir sa clé API à Zyveriq, de la publier dans une issue ou de la transmettre à un autre participant.
