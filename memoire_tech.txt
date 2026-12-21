@@ -758,3 +758,7 @@ Sources : https://fr.ign.com/avengers-doomsday/94978/avengers-doomsday-eclate-le
 [2026-12-20T21:01+00:00] Actualités intelligence artificielle — GPT 6.3 Astra : une vidéo, un code ?
 Une vidéo de Melvynx suggère que le modèle GPT 6.3 Astra pourrait déduire du code à partir d’une séquence vidéo, mais aucune preuve technique fiable n’est présentée. La même chaîne évoque la possibilité pour une IA de lire ce que l’on tape sans voir le clavier, sans démonstration concrète. Ces affirmations restent donc non vérifiées et dépendent de la qualité de l’échantillon vidéo.
 Sources : https://www.youtube.com/watch?v=OfKr26goBus ; https://www.youtube.com/shorts/aPUHYJLTARk
+
+[2026-12-21T18:34+00:00] Gaming et jeux vidéo — Gaming et jeux vidéo : détails chiffrés non confirmés
+Les sources consultées mentionnent Gaming et jeux vidéo, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.
+Sources : https://fr.ign.com/epomaker-th108-pro/95012/test-epomaker-th108-pro-le-clavier-mecanique-qui-frole-lexcellence ; https://fr.ign.com/grand-theft-auto-6/95007/exploring-gta-6-on-foot ; https://fr.ign.com/grand-theft-auto-6/95006/plongez-avec-nous-dans-les-coulisses-de-la-communaute-speedrun-de-gta-6 ; https://fr.ign.com/ray-gunn/95011/critique-ray-gunn-ou-quand-le-papa-des-indestructibles-se-la-joue-polar-noir
