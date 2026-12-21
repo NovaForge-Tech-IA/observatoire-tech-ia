@@ -88,3 +88,13 @@ Le serveur écoute exclusivement sur `127.0.0.1`. Ne changez pas cette adresse e
 - [Conditions d'accès, d'étude et de test](CONDITIONS-ACCES-ET-TESTS.md) : consultation publique et tests de vérification strictement limités ; aucune autorisation générale d'exploitation, d'intégration ou de redistribution.
 
 Le dépôt est public pour rendre les méthodes et les résultats examinables. Cette visibilité ne signifie pas que Zyveriq est un logiciel open source. Le projet entend limiter les autorisations supplémentaires à la vérification et aux tests documentés, pas à l'exploitation en production. Attention : les Conditions d'utilisation de GitHub accordent aussi aux utilisateurs des droits de consultation et de fork du contenu public ; un avis dans le dépôt ne peut pas supprimer ces droits de plateforme. Voir les conditions ci-dessus. Les droits des composants tiers restent applicables.
+
+## Comprendre et vérifier Zyveriq facilement
+
+**Vous voulez simplement savoir comment un article a été obtenu ?** Aucune installation n'est nécessaire : ouvrez l'article sur le [site public](https://novaforge-tech-ia.github.io/observatoire-tech-ia/site/index.html), lisez la mention d'aide IA, puis ouvrez les liens de ses sources pour vérifier les informations originales.
+
+- [Guide simple : comment utiliser, comprendre et vérifier les résultats](docs/GUIDE-TECHNIQUE-ET-REPRODUCTIBILITE.md#10-guide-très-simple-comprendre-un-article-en-2-minutes)
+- [Ce qui est produit avec l'IA et quels modèles sont configurés](docs/GUIDE-TECHNIQUE-ET-REPRODUCTIBILITE.md#11-quest-ce-qui-est-créé-par-lia)
+- [Reproduire les vérifications, étape par étape](docs/GUIDE-TECHNIQUE-ET-REPRODUCTIBILITE.md#12-reproduire-un-résultat-trois-niveaux)
+
+**Transparence IA :** l'IA assiste la rédaction, les traductions et certaines propositions d'analyse. Les sources originales restent les références à vérifier. Les narrations audio utilisent une synthèse vocale distincte du modèle de rédaction. Le fournisseur IA est actuellement indiqué dans les articles ; le modèle exact n'est pas encore enregistré de façon systématique pour chaque article.
