@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261222T162913-fbd08b05",
+    "date": "2026-12-22T16:29+00:00",
+    "theme": "Moteurs et logiciels de création de jeux",
+    "title": "Unity Spark et IA VR : de la création ludique à la formation immersive",
+    "summary": "Unity Spark permet à des créateurs sans expérience de transformer des souvenirs d’enfance en jeux, comme l’exemple de Boyoung. Le même éditeur intègre l’IA dans ses outils d’édition VR pour accélérer la création de formations, mais l’impact réel sur la qualité pédagogique et la sécurité des données reste incertain. Ces initiatives montrent une volonté d’ouvrir la création de jeux et de contenus VR à un public plus large, tout en soulevant des questions de performance et de protection des utilisateurs.",
+    "verdict": "Les informations proviennent de communiqués officiels de Unity. Les aspects commerciaux, la pérennité de la démarche et l’impact pédagogique ne sont pas détaillés.",
+    "tip": "Les lecteurs intéressés par la création de jeux sans compétences techniques ou par l’utilisation de l’IA dans la formation VR devraient suivre les mises à jour de Unity pour évaluer les performances et la sécurité des outils.",
+    "sources": [
+      {
+        "title": "How Boyoung turned a childhood memory into a game with Unity Spark",
+        "publisher": "Unity",
+        "domain": "unity.com",
+        "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+        "description": "Boyoung, Unity's head of APAC marketing, had never made a game. He used Unity Spark to turn his favorite childhood movie into one. Here's how.",
+        "url": "https://unity.com/blog/boyoung-movie-tribute-game-unity-spark",
+        "source_type": "source_editeur"
+      },
+      {
+        "title": "How Elm Park Labs used AI to put experts in charge of VR training",
+        "publisher": "Unity",
+        "domain": "unity.com",
+        "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "description": "Elm Park Labs built Unity editor tools with AI so experts can edit VR training directly, then used the same workflow to speed up AptiveXR on Meta Quest 3.",
+        "url": "https://unity.com/blog/elm-park-labs-vr-training",
+        "source_type": "source_editeur"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Game Engines and Creation Software",
+        "title": "Unity Spark and AI VR: From Playful Creation to Immersive Training",
+        "summary": "Unity Spark lets creators with no experience turn childhood memories into games, as in the Boyoung example. The same publisher incorporates AI into its VR editing tools to speed up training creation, but the real impact on pedagogical quality and data security remains uncertain. These initiatives show a willingness to open game and VR content creation to a wider audience, while raising performance and user protection questions.",
+        "verdict": "The information comes from Unity’s official statements. Commercial aspects, the sustainability of the approach, and pedagogical impact are not detailed.",
+        "tip": "Readers interested in creating games without technical skills or using AI in VR training should follow Unity’s updates to assess tool performance and security.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
+        "audio_url": "audio/20261222T162913-fbd08b05-en.mp3"
+      },
+      "es": {
+        "theme": "Motores y software de creación de juegos",
+        "title": "Unity Spark e IA VR: de la creación lúdica a la formación inmersiva",
+        "summary": "Unity Spark permite a creadores sin experiencia transformar recuerdos de la infancia en juegos, como el ejemplo de Boyoung. El mismo editor integra la IA en sus herramientas de edición VR para acelerar la creación de formaciones, pero el impacto real en la calidad pedagógica y la seguridad de los datos sigue siendo incierto. Estas iniciativas muestran una voluntad de abrir la creación de juegos y contenidos VR a un público más amplio, al tiempo que plantean preguntas sobre rendimiento y protección de usuarios.",
+        "verdict": "La información proviene de comunicados oficiales de Unity. Los aspectos comerciales, la sostenibilidad del enfoque y el impacto pedagógico no se detallan.",
+        "tip": "Los lectores interesados en crear juegos sin habilidades técnicas o en usar IA en la formación VR deberían seguir las actualizaciones de Unity para evaluar el rendimiento y la seguridad de las herramientas.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261222T162913-fbd08b05-es.mp3"
+      },
+      "de": {
+        "theme": "Spiel-Engines und Erstellungssoftware",
+        "title": "Unity Spark und KI VR: Von spielerischer Erstellung zur immersiven Schulung",
+        "summary": "Unity Spark ermöglicht es Anfängern, Kindheitserinnerungen in Spiele zu verwandeln, wie im Beispiel von Boyoung. Der gleiche Herausgeber integriert KI in seine VR-Editor-Tools, um die Erstellung von Schulungen zu beschleunigen, jedoch bleibt die tatsächliche Auswirkung auf die pädagogische Qualität und die Datensicherheit ungewiss. Diese Initiativen zeigen den Wunsch, die Spiele- und VR-Inhaltsentwicklung einem breiteren Publikum zugänglich zu machen, werfen jedoch Fragen zu Leistung und Benutzerschutz auf.",
+        "verdict": "Die Informationen stammen aus offiziellen Mitteilungen von Unity. Die kommerziellen Aspekte, die Nachhaltigkeit des Ansatzes und die pädagogische Wirkung werden nicht detailliert.",
+        "tip": "Leser, die an der Erstellung von Spielen ohne technische Kenntnisse oder an der Nutzung von KI in VR-Schulungen interessiert sind, sollten die Updates von Unity verfolgen, um die Leistung und Sicherheit der Tools zu bewerten.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261222T162913-fbd08b05-de.mp3"
+      },
+      "pt": {
+        "theme": "Motores e softwares de criação de jogos",
+        "title": "Unity Spark e IA VR: da criação lúdica ao treinamento imersivo",
+        "summary": "Unity Spark permite que criadores sem experiência transformem memórias de infância em jogos, como no exemplo de Boyoung. O mesmo editor integra IA em suas ferramentas de edição VR para acelerar a criação de treinamentos, mas o impacto real na qualidade pedagógica e na segurança dos dados permanece incerto. Essas iniciativas mostram a vontade de abrir a criação de jogos e conteúdos VR para um público mais amplo, ao mesmo tempo que levantam questões de desempenho e proteção dos usuários.",
+        "verdict": "As informações vêm de comunicados oficiais da Unity. Os aspectos comerciais, a sustentabilidade da abordagem e o impacto pedagógico não são detalhados.",
+        "tip": "Os leitores interessados em criar jogos sem habilidades técnicas ou em usar IA em treinamento VR devem acompanhar as atualizações da Unity para avaliar o desempenho e a segurança das ferramentas.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261222T162913-fbd08b05-pt.mp3"
+      },
+      "ar": {
+        "theme": "محركات وبرامج إنشاء الألعاب",
+        "title": "Unity Spark والذكاء الاصطناعي في الواقع الافتراضي: من الإبداع المرح إلى التدريب الغامر",
+        "summary": "يتيح Unity Spark للمنشئين الذين ليس لديهم خبرة تحويل ذكريات الطفولة إلى ألعاب، كما في مثال Boyoung. يدمج نفس الناشر الذكاء الاصطناعي في أدواته لتحرير الواقع الافتراضي لتسريع إنشاء التدريب، لكن الأثر الحقيقي على الجودة التعليمية وأمان البيانات لا يزال غير مؤكد. تُظهر هذه المبادرات رغبة في فتح إنشاء الألعاب ومحتويات الواقع الافتراضي لجمهور أوسع، مع إثارة أسئلة حول الأداء وحماية المستخدمين.",
+        "verdict": "المعلومات تأتي من بيانات رسمية من Unity. الجوانب التجارية واستدامة النهج والتأثير التعليمي غير مفصّلة.",
+        "tip": "يجب على القرّاء المهتمين بإنشاء ألعاب بدون مهارات تقنية أو باستخدام الذكاء الاصطناعي في التدريب بالواقع الافتراضي متابعة تحديثات Unity لتقييم أداء وأمان الأدوات.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261222T162913-fbd08b05-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏引擎与创作软件",
+        "title": "Unity Spark 与 AI VR：从游戏创作到沉浸式培训",
+        "summary": "Unity Spark 让没有经验的创作者将童年记忆转化为游戏，例如 Boyoung 的例子。该发行商还将 AI 集成到其 VR 编辑工具中，以加速培训内容的创建，但对教学质量和数据安全的实际影响仍不确定。这些举措显示了将游戏和 VR 内容创作开放给更广泛受众的意愿，同时提出了性能和用户保护的问题。",
+        "verdict": "信息来自 Unity 官方声明。商业方面、方案的可持续性和教学影响未作详细说明。",
+        "tip": "对无技术背景的游戏创作者或想在 VR 培训中使用 AI 的读者，应关注 Unity 的更新，以评估工具的性能和安全性。",
+        "ai_notice": "文章在 groq 的帮助下根据所列来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261222T162913-fbd08b05-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261222T162913-fbd08b05.mp3"
+  },
+  {
     "id": "20261221T183459-b6bdc37b",
     "date": "2026-12-21T18:34+00:00",
     "theme": "Gaming et jeux vidéo",
@@ -2674,83 +2761,5 @@
       }
     },
     "audio_url": "audio/20261203T111636-8f0423de.mp3"
-  },
-  {
-    "id": "20261202T194705-e7d671b7",
-    "date": "2026-12-02T19:47+00:00",
-    "theme": "Call of Duty: Modern Warfare 4 — suivi après lancement (23 octobre 2026)",
-    "title": "Call of Duty: Modern Warfare 4 : détails chiffrés non confirmés",
-    "summary": "Les sources consultées mentionnent Call of Duty: Modern Warfare 4, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
-    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
-    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
-    "sources": [
-      {
-        "title": "La saison 1 Reloaded de Call of Duty: Modern Warfare 4 arrive le 2 décembre",
-        "publisher": "nofrag.com",
-        "domain": "nofrag.com",
-        "published": "Tue, 01 Dec 2026 11:45:00 GMT",
-        "description": "La mise à jour de mi-saison du dernier Call of Duty en date, Modern Warfare 4, arrivera demain, le 2 décembre, vers 18 h, heure française. Elle apportera deux ...",
-        "url": "https://nofrag.com/la-saison-1-reloaded-de-call-of-duty-modern-warfare-4-arrive-le-2-decembre/",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Call of Duty: Modern Warfare 4 — post-launch follow-up (October 23, 2026)",
-        "title": "Call of Duty: Modern Warfare 4: Unconfirmed Numerical Details",
-        "summary": "Sources consulted mention Call of Duty: Modern Warfare 4, but they do not provide sufficient information to confirm the advanced numerical specifications. Performance, compatibility, and technical specifications should be verified in official documentation.",
-        "verdict": "The detailed figures and specifications are not established by the consulted sources.",
-        "tip": "Consult official announcements and technical sheets before relying on precise figures.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
-        "audio_url": "audio/20261202T194705-e7d671b7-en.mp3"
-      },
-      "es": {
-        "theme": "Call of Duty: Modern Warfare 4 — seguimiento post-lanzamiento (23 de octubre de 2026)",
-        "title": "Call of Duty: Modern Warfare 4: Detalles numéricos no confirmados",
-        "summary": "Las fuentes consultadas mencionan Call of Duty: Modern Warfare 4, pero no proporcionan suficientes elementos para confirmar las especificaciones numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en los documentos oficiales.",
-        "verdict": "Los números y especificaciones detalladas no están establecidos por las fuentes consultadas.",
-        "tip": "Consulte los anuncios y fichas técnicas oficiales antes de confiar en cifras precisas.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261202T194705-e7d671b7-es.mp3"
-      },
-      "de": {
-        "theme": "Call of Duty: Modern Warfare 4 — Nachverfolgung nach dem Launch (23. Oktober 2026)",
-        "title": "Call of Duty: Modern Warfare 4: Nicht bestätigte numerische Details",
-        "summary": "Die konsultierten Quellen erwähnen Call of Duty: Modern Warfare 4, liefern jedoch nicht genügend Informationen, um die fortgeschrittenen numerischen Spezifikationen zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in den offiziellen Unterlagen überprüft werden.",
-        "verdict": "Die detaillierten Zahlen und Spezifikationen sind von den konsultierten Quellen nicht festgelegt.",
-        "tip": "Konsultieren Sie offizielle Ankündigungen und technische Datenblätter, bevor Sie sich auf genaue Zahlen verlassen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261202T194705-e7d671b7-de.mp3"
-      },
-      "pt": {
-        "theme": "Call of Duty: Modern Warfare 4 — acompanhamento pós-lançamento (23 de outubro de 2026)",
-        "title": "Call of Duty: Modern Warfare 4: Detalhes numéricos não confirmados",
-        "summary": "As fontes consultadas mencionam Call of Duty: Modern Warfare 4, mas não fornecem elementos suficientes para confirmar as especificações numéricas avançadas. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nos documentos oficiais.",
-        "verdict": "Os números e especificações detalhadas não são estabelecidos pelas fontes consultadas.",
-        "tip": "Consulte os anúncios e fichas técnicas oficiais antes de confiar em números precisos.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261202T194705-e7d671b7-pt.mp3"
-      },
-      "ar": {
-        "theme": "Call of Duty: Modern Warfare 4 — المتابعة بعد الإطلاق (23 أكتوبر 2026)",
-        "title": "Call of Duty: Modern Warfare 4: تفاصيل رقمية غير مؤكدة",
-        "summary": "المصادر التي تم استشارتها تشير إلى Call of Duty: Modern Warfare 4، لكنها لا توفر عناصر كافية لتأكيد المواصفات الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الوثائق الرسمية.",
-        "verdict": "الأرقام والمواصفات المفصلة غير معتمدة من قبل المصادر التي تم استشارتها.",
-        "tip": "راجع الإعلانات والملفات التقنية الرسمية قبل الاعتماد على أرقام دقيقة.",
-        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261202T194705-e7d671b7-ar.mp3"
-      },
-      "zh": {
-        "theme": "Call of Duty: Modern Warfare 4 — 上线后跟进（2026年10月23日）",
-        "title": "Call of Duty: Modern Warfare 4：未确认的数值细节",
-        "summary": "所咨询的来源提及 Call of Duty: Modern Warfare 4，但未提供足够信息来确认高级数值规格。性能、兼容性和技术规格应在官方文件中核实。",
-        "verdict": "详细数字和规格未被所咨询的来源确立。",
-        "tip": "在依赖精确数字前，请查阅官方公告和技术规格表。",
-        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
-        "audio_url": "audio/20261202T194705-e7d671b7-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261202T194705-e7d671b7.mp3"
   }
 ]
