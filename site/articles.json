@@ -1,5 +1,36 @@
 [
   {
+    "id": "20261222T224325-582660a8",
+    "date": "2026-12-22T22:43+00:00",
+    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
+    "title": "Cartes numériques et film Zelda : deux tendances à surveiller",
+    "summary": "Les cartes numériques gagnent du terrain comme moyen d’achat de jeux, notamment pour éviter les risques liés aux licences physiques, selon IGN France. Parallèlement, le film live‑action « The Legend of Zelda » a suscité des discussions sur l’intégration de personnages et de lieux emblématiques, mais son impact commercial reste à confirmer. Les deux sujets montrent que les modes de distribution et les adaptations cinématographiques continuent d’évoluer, sans que les chiffres définitifs ne soient encore disponibles.",
+    "verdict": "Les cartes numériques sont de plus en plus populaires, mais la sécurité des plateformes reste incertaine. L’impact commercial du film Zelda n’est pas encore établi.",
+    "tip": "Les lecteurs intéressés par les nouvelles méthodes d’achat de jeux ou par les adaptations cinématographiques de franchises vidéo devraient suivre les développements de la sécurité des cartes numériques et les retours du film.",
+    "sources": [
+      {
+        "title": "Idées cadeaux : pourquoi les cartes numériques pourraient être le meilleur choix pour les gamers",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 22 Dec 2026 18:39:44 +0000",
+        "description": "Acheter un jeu à quelqu'un d'autre est un gros risque.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/95040/idees-cadeaux-pourquoi-les-cartes-numeriques-pourraient-etre-le-meilleur-choix-pour-les-gamers",
+        "source_type": "media"
+      },
+      {
+        "title": "On vous a listé tous les personnages, ennemis et lieux des jeux qu'on a repérés dans la bande-annonce du film The Legend of Zelda",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 22 Dec 2026 18:14:17 +0000",
+        "description": "Zelda Breath of Ocarina of Time.",
+        "url": "https://fr.ign.com/the-legend-of-zelda-movie-live-action/95039/on-vous-a-liste-tous-les-personnages-ennemis-et-lieux-des-jeux-quon-a-reperes-dans-la-bande-annonce",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "audio_url": "audio/20261222T224325-582660a8.mp3"
+  },
+  {
     "id": "20261222T201023-f79dae28",
     "date": "2026-12-22T20:10+00:00",
     "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
@@ -2663,111 +2694,6 @@
         "tip": "阅读原始文章并寻找官方声明后再分享信息。",
         "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
         "audio_url": "audio/20261204T185539-b1fd05cf-zh.mp3"
-      }
-    }
-  },
-  {
-    "id": "20261203T194211-5334af89",
-    "date": "2026-12-03T19:42+00:00",
-    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
-    "title": "Activision, EA Motive et The Witcher 4 : annonces et incertitudes",
-    "summary": "Activision a révélé un nouveau studio chargé de développer la prochaine entrée de la série Halo, tandis qu’Ea Motive a confirmé un jeu Iron Man prévu pour 2027, avec un premier trailer et une date de sortie annoncées. La possible annonce de The Witcher 4 aux Game Awards 2026 reste spéculative, aucune confirmation officielle n’étant encore publiée. Ces développements suscitent l’intérêt des fans, mais les détails de production restent flous.",
-    "verdict": "Les informations proviennent de communiqués de presse et de reportages d’IGN France, confirmant les annonces de Activision et d’Ea Motive, mais la situation de The Witcher 4 demeure incertaine.",
-    "tip": "Surveillez les communiqués officiels d’Activision et d’Ea Motive pour des précisions supplémentaires, et attendez les Game Awards 2026 pour la confirmation de The Witcher 4.",
-    "sources": [
-      {
-        "title": "Marvel's Iron Man First Trailer Screenshots",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Thu, 03 Dec 2026 17:36:04 +0000",
-        "description": "",
-        "url": "https://fr.ign.com/ea-motive-project/94475/marvels-iron-man-first-trailer-screenshots",
-        "source_type": "media"
-      },
-      {
-        "title": "Le jeu Iron Man de Marvel dévoile sa date de sortie en 2027, et son premier trailer, avec la Guêpe, Crimson Dynamo et d’autres personnages",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Thu, 03 Dec 2026 17:36:04 +0000",
-        "description": "« C’est moi qui fais la une. »",
-        "url": "https://fr.ign.com/ea-motive-project/94474/le-jeu-iron-man-de-marvel-devoile-sa-date-de-sortie-en-2027-et-son-premier-trailer-avec-la-guepe-cri",
-        "source_type": "media"
-      },
-      {
-        "title": "Le nouveau studio qui développera Halo a été dévoilé par Activision",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Thu, 03 Dec 2026 17:17:31 +0000",
-        "description": "Master Chief quitte Seattle pour s’installer en Caroline du Nord.",
-        "url": "https://fr.ign.com/halo-campaign-evolved/94472/le-nouveau-studio-qui-developpera-halo-a-ete-devoile-par-activision",
-        "source_type": "media"
-      },
-      {
-        "title": "Une annonce relative à The Witcher 4 se profile pour les Game Awards 2026",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Thu, 03 Dec 2026 17:12:20 +0000",
-        "description": "Cirieusement.",
-        "url": "https://fr.ign.com/the-witcher-4-1/94471/une-annonce-relative-a-the-witcher-4-se-profile-pour-les-game-awards-2026",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261203T194211-5334af89.mp3",
-    "translations": {
-      "en": {
-        "theme": "Technology, AI and video games — general backup watch",
-        "title": "Activision, EA Motive and The Witcher 4: announcements and uncertainties",
-        "summary": "Activision revealed a new studio tasked with developing the next Halo entry, while EA Motive confirmed an Iron Man game slated for 2027, with a first trailer and release date announced. The possible announcement of The Witcher 4 at the 2026 Game Awards remains speculative, with no official confirmation yet published. These developments spark fan interest, but production details remain vague.",
-        "verdict": "The information comes from press releases and IGN France reports, confirming Activision and EA Motive announcements, but the status of The Witcher 4 remains uncertain.",
-        "tip": "Watch official statements from Activision and EA Motive for further details, and wait for the 2026 Game Awards for confirmation of The Witcher 4.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
-        "audio_url": "audio/20261203T194211-5334af89-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
-        "title": "Activision, EA Motive y The Witcher 4: anuncios e incertidumbres",
-        "summary": "Activision reveló un nuevo estudio encargado de desarrollar la próxima entrega de Halo, mientras que EA Motive confirmó un juego Iron Man previsto para 2027, con un primer tráiler y fecha de lanzamiento anunciados. La posible anuncio de The Witcher 4 en los Game Awards 2026 sigue siendo especulativa, sin confirmación oficial publicada aún. Estos desarrollos despiertan el interés de los fans, pero los detalles de producción siguen siendo vagos.",
-        "verdict": "La información proviene de comunicados de prensa y reportajes de IGN France, confirmando los anuncios de Activision y EA Motive, pero la situación de The Witcher 4 permanece incierta.",
-        "tip": "Supervisa los comunicados oficiales de Activision y EA Motive para más detalles, y espera los Game Awards 2026 para la confirmación de The Witcher 4.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para el contexto completo.",
-        "audio_url": "audio/20261203T194211-5334af89-es.mp3"
-      },
-      "de": {
-        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
-        "title": "Activision, EA Motive und The Witcher 4: Ankündigungen und Unsicherheiten",
-        "summary": "Activision enthüllte ein neues Studio, das die nächste Halo-Einheit entwickeln soll, während EA Motive ein Iron Man-Spiel für 2027 bestätigte, mit einem ersten Trailer und einem angekündigten Release-Datum. Die mögliche Ankündigung von The Witcher 4 bei den Game Awards 2026 bleibt spekulativ, ohne offizielle Bestätigung veröffentlicht zu haben. Diese Entwicklungen wecken das Interesse der Fans, aber Produktionsdetails bleiben vage.",
-        "verdict": "Die Informationen stammen aus Pressemitteilungen und IGN France-Berichten, die die Ankündigungen von Activision und EA Motive bestätigen, aber der Status von The Witcher 4 bleibt unsicher.",
-        "tip": "Behalte die offiziellen Mitteilungen von Activision und EA Motive für weitere Details im Auge und warte auf die Game Awards 2026 für die Bestätigung von The Witcher 4.",
-        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Prüfe die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261203T194211-5334af89-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
-        "title": "Activision, EA Motive e The Witcher 4: anúncios e incertezas",
-        "summary": "A Activision revelou um novo estúdio encarregado de desenvolver a próxima entrada da série Halo, enquanto a EA Motive confirmou um jogo Iron Man previsto para 2027, com um primeiro trailer e data de lançamento anunciados. A possível anúncio de The Witcher 4 nos Game Awards 2026 permanece especulativa, sem confirmação oficial publicada ainda. Esses desenvolvimentos despertam o interesse dos fãs, mas os detalhes de produção permanecem vagos.",
-        "verdict": "As informações vêm de comunicados de imprensa e reportagens da IGN France, confirmando os anúncios da Activision e da EA Motive, mas a situação de The Witcher 4 permanece incerta.",
-        "tip": "Acompanhe os comunicados oficiais da Activision e da EA Motive para mais detalhes, e espere pelos Game Awards 2026 para a confirmação de The Witcher 4.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para o contexto completo.",
-        "audio_url": "audio/20261203T194211-5334af89-pt.mp3"
-      },
-      "ar": {
-        "theme": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
-        "title": "أكتيفيسيون، إي إيه موفيت وذا ويشر 4: الإعلانات والشكوك",
-        "summary": "أعلنت أكتيفيسيون عن استوديو جديد مسؤول عن تطوير الإدخال التالي لسلسلة هالو، بينما أكدت إي إيه موفيت لعبة آيرون مان المقررة لعام 2027، مع إعلان أول مقطع دعائي وتاريخ إصدار. يبقى الإعلان المحتمل عن ذا ويشر 4 في جوائز الألعاب 2026 تكهنات، دون تأكيد رسمي منشور بعد. هذه التطورات تثير اهتمام المعجبين، لكن تفاصيل الإنتاج لا تزال غامضة.",
-        "verdict": "المعلومات تأتي من بيانات صحفية وتقارير IGN فرنسا، تؤكد إعلانات أكتيفيسيون وإي إيه موفيت، لكن وضع ذا ويشر 4 لا يزال غير مؤكد.",
-        "tip": "راقب البيانات الرسمية لأكتيفيسيون وإي إيه موفيت لمزيد من التفاصيل، وانتظر جوائز الألعاب 2026 لتأكيد ذا ويشر 4.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261203T194211-5334af89-ar.mp3"
-      },
-      "zh": {
-        "theme": "技术、人工智能与电子游戏——一般备份监控",
-        "title": "Activision、EA Motive 与《猎魔人4》：公告与不确定性",
-        "summary": "Activision公布了一个新工作室，负责开发下一部《光环》系列作品；EA Motive确认了一款计划于2027年推出的《钢铁侠》游戏，并公布了首个预告片和发行日期。关于《猎魔人4》可能在2026年游戏大奖上公布的消息仍属猜测，尚未有官方确认。 这些进展引发粉丝兴趣，但制作细节仍不清晰。",
-        "verdict": "信息来自新闻稿和IGN法国的报道，确认了Activision和EA Motive的公告，但《猎魔人4》的情况仍不确定。",
-        "tip": "关注Activision和EA Motive的官方公告以获取更多细节，并等待2026年游戏大奖以确认《猎魔人4》。",
-        "ai_notice": "文章在 groq 的帮助下根据所列来源撰写。请查看链接获取完整背景。",
-        "audio_url": "audio/20261203T194211-5334af89-zh.mp3"
       }
     }
   }
