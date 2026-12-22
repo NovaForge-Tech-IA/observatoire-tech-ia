@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261222T201023-f79dae28",
+    "date": "2026-12-22T20:10+00:00",
+    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
+    "title": "Les cartes numériques gagnent du terrain comme cadeaux gamers",
+    "summary": "Les cartes numériques se présentent comme un choix de cadeau de plus en plus prisé par les gamers, car elles éliminent les risques liés aux jeux physiques. IGN France note que cette tendance est encore à confirmer quant à son impact réel sur les habitudes d’achat. Le bilan 2026 du jeu vidéo souligne trois changements majeurs dans les achats, mais les détails restent à vérifier. Les lecteurs intéressés par l’évolution des modes de consommation vidéo‑ludique devraient suivre ces indicateurs.",
+    "verdict": "Les cartes numériques sont en hausse comme cadeaux, mais l’effet sur les achats reste à confirmer.",
+    "tip": "Surveillez les rapports de vente trimestriels pour voir si la tendance se consolide.",
+    "sources": [
+      {
+        "title": "Idées cadeaux : pourquoi les cartes numériques pourraient être le meilleur choix pour les gamers",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 22 Dec 2026 18:39:44 +0000",
+        "description": "Acheter un jeu à quelqu'un d'autre est un gros risque.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/95040/idees-cadeaux-pourquoi-les-cartes-numeriques-pourraient-etre-le-meilleur-choix-pour-les-gamers",
+        "source_type": "media"
+      },
+      {
+        "title": "Bilan 2026 du jeu vidéo, trois changements dans vos achats",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 22 Dec 2026 17:00:21 +0000",
+        "description": "Trois choses qui ont changé la donne.",
+        "url": "https://fr.ign.com/tech/94369/bilan-2026-du-jeu-video-trois-changements-dans-vos-achats",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Technology, AI and video games — general backup watch",
+        "title": "Digital cards are gaining ground as gamer gifts",
+        "summary": "Digital cards are becoming an increasingly popular gift choice for gamers, as they eliminate the risks associated with physical games. IGN France notes that this trend is still to be confirmed in terms of its real impact on purchasing habits. The 2026 video game review highlights three major changes in purchases, but details remain to be verified. Readers interested in the evolution of video‑gaming consumption modes should follow these indicators.",
+        "verdict": "Digital cards are on the rise as gifts, but the effect on purchases remains to be confirmed.",
+        "tip": "Keep an eye on quarterly sales reports to see if the trend consolidates.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261222T201023-f79dae28-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
+        "title": "Las tarjetas digitales ganan terreno como regalos para gamers",
+        "summary": "Las tarjetas digitales se presentan como una opción de regalo cada vez más popular entre los gamers, ya que eliminan los riesgos asociados a los juegos físicos. IGN France señala que esta tendencia aún está por confirmarse en cuanto a su impacto real en los hábitos de compra. El informe 2026 de videojuegos destaca tres cambios importantes en las compras, pero los detalles aún deben verificarse. Los lectores interesados en la evolución de los modos de consumo de videojuegos deberían seguir estos indicadores.",
+        "verdict": "Las tarjetas digitales están en aumento como regalos, pero el efecto en las compras sigue por confirmar.",
+        "tip": "Supervisa los informes de ventas trimestrales para ver si la tendencia se consolida.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261222T201023-f79dae28-es.mp3"
+      },
+      "de": {
+        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
+        "title": "Digitale Karten gewinnen als Gamer-Geschenke an Boden",
+        "summary": "Digitale Karten stellen sich als immer beliebter werdende Geschenkoption für Gamer dar, da sie die Risiken von physischen Spielen eliminieren. IGN France weist darauf hin, dass dieser Trend noch hinsichtlich seiner realen Auswirkungen auf das Kaufverhalten bestätigt werden muss. Der 2026-Video‑Game‑Review hebt drei wesentliche Änderungen beim Kauf hervor, aber die Details müssen noch überprüft werden. Leser, die an der Entwicklung der Konsumgewohnheiten im Videospielbereich interessiert sind, sollten diese Indikatoren verfolgen.",
+        "verdict": "Digitale Karten steigen als Geschenke, aber die Wirkung auf den Kauf bleibt zu bestätigen.",
+        "tip": "Behalte die Quartalsverkaufsberichte im Auge, um zu sehen, ob der Trend sich konsolidiert.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261222T201023-f79dae28-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
+        "title": "Cartões digitais ganham terreno como presentes para gamers",
+        "summary": "Os cartões digitais estão se apresentando como uma opção de presente cada vez mais popular entre os gamers, pois eliminam os riscos associados aos jogos físicos. IGN France observa que essa tendência ainda precisa ser confirmada quanto ao seu impacto real nos hábitos de compra. O relatório 2026 de videogames destaca três mudanças significativas nas compras, mas os detalhes ainda precisam ser verificados. Os leitores interessados na evolução dos modos de consumo de vídeo‑jogos devem acompanhar esses indicadores.",
+        "verdict": "Os cartões digitais estão em alta como presentes, mas o efeito nas compras ainda precisa ser confirmado.",
+        "tip": "Acompanhe os relatórios de vendas trimestrais para ver se a tendência se consolida.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261222T201023-f79dae28-pt.mp3"
+      },
+      "ar": {
+        "theme": "التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
+        "title": "البطاقات الرقمية تكسب أرضية كعروض هدايا لللاعبين",
+        "summary": "تُقدّم البطاقات الرقمية كخيار هدايا يزداد شعبية بين اللاعبين، لأنها تُزيل المخاطر المرتبطة بالألعاب المادية. يشير IGN France إلى أن هذا الاتجاه لا يزال بحاجة إلى تأكيد فيما يتعلق بتأثيره الحقيقي على عادات الشراء. يسلط تقرير ألعاب الفيديو لعام 2026 الضوء على ثلاثة تغييرات رئيسية في المشتريات، لكن التفاصيل لا تزال بحاجة للتحقق. يجب على القرّاء المهتمين بتطور أساليب استهلاك ألعاب الفيديو متابعة هذه المؤشرات.",
+        "verdict": "البطاقات الرقمية في ارتفاع كعروض هدايا، لكن تأثيرها على المشتريات لا يزال بحاجة إلى تأكيد.",
+        "tip": "راقب تقارير المبيعات الفصلية لمعرفة ما إذا كان الاتجاه يتماسك.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261222T201023-f79dae28-ar.mp3"
+      },
+      "zh": {
+        "theme": "技术、人工智能与电子游戏——一般备份监测",
+        "title": "数字卡片正成为游戏玩家礼物的热门选择",
+        "summary": "数字卡片正成为游戏玩家越来越受欢迎的礼物选择，因为它们消除了与实体游戏相关的风险。IGN France指出，这一趋势在其对购买习惯的真实影响方面仍需确认。2026年电子游戏评估强调了购买中的三个主要变化，但细节仍需核实。对视频游戏消费模式演变感兴趣的读者应关注这些指标。",
+        "verdict": "数字卡片作为礼物正在上升，但其对购买的影响仍需确认。",
+        "tip": "关注季度销售报告，看看趋势是否巩固。",
+        "ai_notice": "文章在所列来源的帮助下由groq撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261222T201023-f79dae28-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261222T201023-f79dae28.mp3"
+  },
+  {
     "id": "20261222T162913-fbd08b05",
     "date": "2026-12-22T16:29+00:00",
     "theme": "Moteurs et logiciels de création de jeux",
@@ -2683,83 +2770,5 @@
         "audio_url": "audio/20261203T194211-5334af89-zh.mp3"
       }
     }
-  },
-  {
-    "id": "20261203T111636-8f0423de",
-    "date": "2026-12-03T11:16+00:00",
-    "theme": "A.O.T. 3 / Attack on Titan — sortie le 10 décembre 2026",
-    "title": "A.O.T. 3 / Attack on Titan : détails chiffrés non confirmés",
-    "summary": "Les sources consultées mentionnent A.O.T. 3 / Attack on Titan, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
-    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
-    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
-    "sources": [
-      {
-        "title": "A.O.T. 3 [2026]",
-        "publisher": "scifi-universe.com",
-        "domain": "scifi-universe.com",
-        "published": "Sat, 28 Nov 2026 12:50:00 GMT",
-        "description": "Ce jeu représente une compilation de la série de jeux Attack on Titan, ce qui vous permet de découvrir son histoire du début à la fin. Il propose de toutes nouvelles histoires, mais aussi des combats ...",
-        "url": "https://www.scifi-universe.com/jeuxvideo/54010/a-o-t-3",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "A.O.T. 3 / Attack on Titan — release on December 10, 2026",
-        "title": "A.O.T. 3 / Attack on Titan: Unconfirmed Numerical Details",
-        "summary": "Sources consulted mention A.O.T. 3 / Attack on Titan, but they do not provide sufficient information to confirm the advanced numerical characteristics. Performance, compatibility, and technical specifications should be verified in official datasheets.",
-        "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
-        "tip": "Consult official announcements and technical sheets before relying on precise figures.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
-        "audio_url": "audio/20261203T111636-8f0423de-en.mp3"
-      },
-      "es": {
-        "theme": "A.O.T. 3 / Attack on Titan — lanzamiento el 10 de diciembre de 2026",
-        "title": "A.O.T. 3 / Attack on Titan: Detalles numéricos no confirmados",
-        "summary": "Las fuentes consultadas mencionan A.O.T. 3 / Attack on Titan, pero no proporcionan suficientes elementos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
-        "verdict": "Los números y características detallados no están establecidos por las fuentes consultadas.",
-        "tip": "Consulte los anuncios y fichas técnicas oficiales antes de confiar en cifras precisas.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261203T111636-8f0423de-es.mp3"
-      },
-      "de": {
-        "theme": "A.O.T. 3 / Attack on Titan — Veröffentlichung am 10. Dezember 2026",
-        "title": "A.O.T. 3 / Attack on Titan: Nicht bestätigte Zahlenangaben",
-        "summary": "Die konsultierten Quellen erwähnen A.O.T. 3 / Attack on Titan, liefern jedoch nicht genügend Informationen, um die fortgeschrittenen numerischen Merkmale zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
-        "verdict": "Die detaillierten Zahlen und Merkmale sind von den konsultierten Quellen nicht festgelegt.",
-        "tip": "Konsultieren Sie offizielle Ankündigungen und technische Blätter, bevor Sie sich auf genaue Zahlen verlassen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261203T111636-8f0423de-de.mp3"
-      },
-      "pt": {
-        "theme": "A.O.T. 3 / Attack on Titan — lançamento em 10 de dezembro de 2026",
-        "title": "A.O.T. 3 / Attack on Titan: Detalhes numéricos não confirmados",
-        "summary": "As fontes consultadas mencionam A.O.T. 3 / Attack on Titan, mas não fornecem elementos suficientes para confirmar as características numéricas avançadas. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nas fichas oficiais.",
-        "verdict": "Os números e características detalhadas não são estabelecidos pelas fontes consultadas.",
-        "tip": "Consulte os anúncios e fichas técnicas oficiais antes de confiar em números precisos.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261203T111636-8f0423de-pt.mp3"
-      },
-      "ar": {
-        "theme": "A.O.T. 3 / Attack on Titan — الإصدار في 10 ديسمبر 2026",
-        "title": "A.O.T. 3 / Attack on Titan: تفاصيل رقمية غير مؤكدة",
-        "summary": "المصادر التي تم استشارتها تشير إلى A.O.T. 3 / Attack on Titan، لكنها لا توفر عناصر كافية لتأكيد الخصائص الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الجداول الرسمية.",
-        "verdict": "الأرقام والخصائص المفصلة غير معتمدة من قبل المصادر التي تم استشارتها.",
-        "tip": "راجع الإعلانات والجداول التقنية الرسمية قبل الاعتماد على أرقام دقيقة.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261203T111636-8f0423de-ar.mp3"
-      },
-      "zh": {
-        "theme": "A.O.T. 3 / Attack on Titan — 2026年12月10日发行",
-        "title": "A.O.T. 3 / Attack on Titan：未确认的数字细节",
-        "summary": "所咨询的来源提及A.O.T. 3 / Attack on Titan，但未提供足够信息来确认所提出的高级数字特征。性能、兼容性和技术规格应在官方数据表中核实。",
-        "verdict": "详细数字和特征未被所咨询的来源确立。",
-        "tip": "在依赖精确数字之前，请查阅官方公告和技术规格表。",
-        "ai_notice": "文章使用groq根据所列来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261203T111636-8f0423de-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261203T111636-8f0423de.mp3"
   }
 ]
