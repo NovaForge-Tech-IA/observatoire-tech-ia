@@ -1,188 +1,188 @@
 {
-  "created_at": "2026-12-21T19:49:18.801740+00:00",
-  "expires_at": "2027-01-20T19:49:18.801740+00:00",
-  "audio_file": "documentaire-test-20261221T194918Z.mp3",
-  "video_file": "documentaire-test-20261221T194918Z.mp4",
-  "archive_file": "documentaire-test-20261221T194918Z.md",
+  "created_at": "2026-12-22T17:33:46.601498+00:00",
+  "expires_at": "2027-01-21T17:33:46.601498+00:00",
+  "audio_file": "documentaire-test-20261222T173346Z.mp3",
+  "video_file": "documentaire-test-20261222T173346Z.mp4",
+  "archive_file": "documentaire-test-20261222T173346Z.md",
   "title": "Les actualités Tech & Gaming : quatre dossiers à vérifier",
   "retention_days": 30,
   "translations": {
     "en": {
       "name": "English",
-      "audio": "documentaire-en-20261221T194918Z.mp3",
-      "video": "documentaire-en-20261221T194918Z.mp4",
-      "subtitles": "documentaire-en-20261221T194918Z.vtt",
+      "audio": "documentaire-en-20261222T173346Z.mp3",
+      "video": "documentaire-en-20261222T173346Z.mp4",
+      "subtitles": "documentaire-en-20261222T173346Z.vtt",
       "text": {
-        "title": "Tech & Gaming News: Four Stories to Verify",
-        "intro": "This documentary compiles four recent stories already published by the Observatory. The summaries, verdicts, and tips are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain noted.",
+        "title": "Tech & Gaming News: Four Files to Verify",
+        "intro": "This documentary compiles four recent files already published by the Observatory. The summaries, verdicts and tips are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain indicated.",
         "chapters": [
           {
+            "title": "Unity Spark and VR AI: From Playful Creation to Immersive Training",
+            "summary": "Unity Spark allows creators with no experience to transform childhood memories into games, as in the example of Boyoung. The same publisher integrates AI into its VR editing tools to accelerate training creation, but the real impact on pedagogical quality and data security remains uncertain. These initiatives show a willingness to open game and VR content creation to a broader audience, while raising questions about performance and user protection.",
+            "verdict": "The information comes from official Unity press releases. Commercial aspects, the sustainability of the approach and pedagogical impact are not detailed.",
+            "tip": "Readers interested in creating games without technical skills or using AI in VR training should follow Unity updates to assess tool performance and security."
+          },
+          {
             "title": "Gaming and Video Games: Unconfirmed Numerical Details",
-            "summary": "The consulted sources mention Gaming and video games, but they do not provide enough information to confirm the advanced numerical characteristics. Performance, compatibility, and technical specifications must be verified in the official datasheets.",
+            "summary": "The consulted sources mention Gaming and video games, but they do not provide enough information to confirm the advanced numerical characteristics. Performance, compatibility and technical specifications should be verified in official datasheets.",
             "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
             "tip": "Consult official announcements and technical sheets before adopting precise figures."
           },
           {
-            "title": "GPT 6.3 Astra: A Video, a Code?",
-            "summary": "A video by Melvynx suggests that the GPT 6.3 Astra model could deduce code from a video sequence, but no reliable technical evidence is presented. The same channel mentions the possibility of an AI reading what is typed without seeing the keyboard, without concrete demonstration. These claims remain unverified and depend on the quality of the video sample.",
+            "title": "GPT 6.3 Astra: A Video, Code?",
+            "summary": "A video by Melvynx suggests that the GPT 6.3 Astra model could deduce code from a video sequence, but no reliable technical evidence is presented. The same channel mentions the possibility of an AI reading what one types without seeing the keyboard, without concrete demonstration. These claims therefore remain unverified and depend on the quality of the video sample.",
             "verdict": "The consulted sources do not confirm GPT 6.3 Astra’s ability to guess code from a video, nor keyboard reading without visibility. The information remains speculative.",
             "tip": "It is advisable to follow official publications from Mistral AI or OpenAI for any confirmed technical updates."
           },
           {
             "title": "GamingTechInnovation: Insufficient Details in Sources",
-            "summary": "The retrieved results indicate news related to GamingTechInnovation, but the available excerpts mainly repeat titles and do not provide enough elements to confirm the scope, effects, or modalities of the announcement. Consult the original article and the organization’s press release before adopting details.",
+            "summary": "The retrieved results indicate news related to GamingTechInnovation, but the available excerpts mainly reproduce titles and do not provide enough elements to confirm the scope, effects or modalities of the announcement. Consult the original article and the concerned organization’s press release before adopting details.",
             "verdict": "The retrieved excerpts are insufficient to confirm the details.",
-            "tip": "Read the original article and look for an official statement before sharing the information."
-          },
-          {
-            "title": "Anime and Manga Updates Without AI Link",
-            "summary": "IGN France published a trailer for the anime *Kagurabachi* and announced a film *My Hero Academia*, but no mention of AI integration or cybersecurity appears. Mangaka Kishimoto addressed a message to *Naruto* fans about *Shadow Rising*, scheduled for 2027, without referencing emerging technologies. Finally, a recreation of the post‑credits scene of *Avengers: Doomsday* was presented, with no AI link. The consulted sources show no technological connection in these projects.",
-            "verdict": "IGN France articles do not discuss AI or cybersecurity in the announced content.",
-            "tip": "Readers interested in AI in entertainment should monitor other specialized sources."
+            "tip": "Read the original article and look for an official press release before sharing the information."
           }
         ]
       }
     },
     "es": {
       "name": "Español",
-      "audio": "documentaire-es-20261221T194918Z.mp3",
-      "video": "documentaire-es-20261221T194918Z.mp4",
-      "subtitles": "documentaire-es-20261221T194918Z.vtt",
+      "audio": "documentaire-es-20261222T173346Z.mp3",
+      "video": "documentaire-es-20261222T173346Z.mp4",
+      "subtitles": "documentaire-es-20261222T173346Z.vtt",
       "text": {
-        "title": "Noticias de Tecnología y Juegos: cuatro dossiers a verificar",
-        "intro": "Este documental compila cuatro dossiers recientes ya publicados por el Observatorio. Los resúmenes, veredictos y consejos se repiten sin añadir nuevos hechos. Los enlaces permiten consultar las fuentes originales y las incertidumbres siguen señaladas.",
+        "title": "Noticias de Tecnología y Juegos: cuatro archivos a verificar",
+        "intro": "Este documental compila cuatro archivos recientes ya publicados por el Observatorio. Los resúmenes, veredictos y consejos se repiten sin añadir nuevos hechos. Los enlaces permiten consultar las fuentes originales y las incertidumbres permanecen señaladas.",
         "chapters": [
+          {
+            "title": "Unity Spark e IA VR: de la creación lúdica a la formación inmersiva",
+            "summary": "Unity Spark permite a creadores sin experiencia transformar recuerdos de infancia en juegos, como el ejemplo de Boyoung. El mismo editor integra la IA en sus herramientas de edición VR para acelerar la creación de formaciones, pero el impacto real sobre la calidad pedagógica y la seguridad de los datos sigue siendo incierto. Estas iniciativas muestran una voluntad de abrir la creación de juegos y contenidos VR a un público más amplio, al tiempo que plantean preguntas de rendimiento y protección de usuarios.",
+            "verdict": "La información proviene de comunicados oficiales de Unity. Los aspectos comerciales, la sostenibilidad de la iniciativa y el impacto pedagógico no están detallados.",
+            "tip": "Los lectores interesados en crear juegos sin habilidades técnicas o en usar IA en la formación VR deberían seguir las actualizaciones de Unity para evaluar el rendimiento y la seguridad de las herramientas."
+          },
           {
             "title": "Gaming y videojuegos: datos numéricos no confirmados",
             "summary": "Las fuentes consultadas mencionan Gaming y videojuegos, pero no proporcionan suficientes elementos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
             "verdict": "Los números y características detalladas no están establecidos por las fuentes consultadas.",
-            "tip": "Consultar los anuncios y fichas técnicas oficiales antes de retener cifras precisas."
+            "tip": "Consultar los anuncios y fichas técnicas oficiales antes de aceptar cifras precisas."
           },
           {
             "title": "GPT 6.3 Astra: ¿un video, un código?",
-            "summary": "Un video de Melvynx sugiere que el modelo GPT 6.3 Astra podría deducir código a partir de una secuencia de video, pero no se presenta evidencia técnica fiable. El mismo canal menciona la posibilidad de que una IA lea lo que se escribe sin ver el teclado, sin demostración concreta. Estas afirmaciones siguen sin verificarse y dependen de la calidad de la muestra de video.",
+            "summary": "Un video de Melvynx sugiere que el modelo GPT 6.3 Astra podría deducir código a partir de una secuencia de video, pero no se presenta evidencia técnica fiable. El mismo canal menciona la posibilidad de que una IA lea lo que se escribe sin ver el teclado, sin demostración concreta. Estas afirmaciones siguen siendo no verificadas y dependen de la calidad de la muestra de video.",
             "verdict": "Las fuentes consultadas no confirman la capacidad de GPT 6.3 Astra para adivinar código a partir de un video, ni la lectura del teclado sin visibilidad. La información sigue siendo especulativa.",
             "tip": "Se recomienda seguir las publicaciones oficiales de Mistral AI o OpenAI para cualquier actualización técnica confirmada."
           },
           {
-            "title": "GamingTechInnovation: datos insuficientes en las fuentes",
-            "summary": "Los resultados recuperados indican una noticia relacionada con GamingTechInnovation, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización antes de retener detalles.",
+            "title": "GamingTechInnovation: detalles insuficientes en las fuentes",
+            "summary": "Los resultados recuperados indican una noticia relacionada con GamingTechInnovation, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
             "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
             "tip": "Leer el artículo original y buscar un comunicado oficial antes de compartir la información."
-          },
-          {
-            "title": "Novedades de anime y manga sin vínculo IA",
-            "summary": "IGN France publicó un tráiler para el anime *Kagurabachi* y anunció una película *My Hero Academia*, pero no aparece ninguna mención de integración de IA o ciberseguridad. El mangaka Kishimoto envió un mensaje a los fans de *Naruto* sobre *Shadow Rising*, previsto para 2027, sin mencionar tecnologías emergentes. Finalmente, se presentó una reproducción de la escena post‑génesis de *Avengers: Doomsday*, sin vínculo con la IA. Las fuentes consultadas no muestran ninguna conexión tecnológica en estos proyectos.",
-            "verdict": "Los artículos de IGN France no tratan de IA o ciberseguridad en los contenidos anunciados.",
-            "tip": "Los lectores interesados en IA en el entretenimiento deberán vigilar otras fuentes especializadas."
           }
         ]
       }
     },
     "de": {
       "name": "Deutsch",
-      "audio": "documentaire-de-20261221T194918Z.mp3",
-      "video": "documentaire-de-20261221T194918Z.mp4",
-      "subtitles": "documentaire-de-20261221T194918Z.vtt",
+      "audio": "documentaire-de-20261222T173346Z.mp3",
+      "video": "documentaire-de-20261222T173346Z.mp4",
+      "subtitles": "documentaire-de-20261222T173346Z.vtt",
       "text": {
         "title": "Tech & Gaming Nachrichten: vier zu prüfende Fälle",
-        "intro": "Dieses Dokument sammelt vier aktuelle Fälle, die bereits vom Observatorium veröffentlicht wurden. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten wiedergegeben. Die Links ermöglichen die Konsultation der Originalquellen, und Unsicherheiten bleiben gekennzeichnet.",
+        "intro": "Dieses Dokument sammelt vier aktuelle Fälle, die bereits vom Observatorium veröffentlicht wurden. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten wiedergegeben. Die Links ermöglichen die Konsultation der Originalquellen, und Unsicherheiten bleiben angegeben.",
         "chapters": [
           {
+            "title": "Unity Spark und KI VR: von spielerischer Kreation zur immersiven Schulung",
+            "summary": "Unity Spark ermöglicht es Anfängern, Kindheitserinnerungen in Spiele zu verwandeln, wie im Beispiel von Boyoung. Der gleiche Herausgeber integriert KI in seine VR-Editor-Tools, um die Erstellung von Schulungen zu beschleunigen, jedoch bleibt die tatsächliche Auswirkung auf die pädagogische Qualität und den Datenschutz ungewiss. Diese Initiativen zeigen den Wunsch, die Spiele- und VR-Inhaltskreation für ein breiteres Publikum zu öffnen, werfen jedoch Fragen zu Leistung und Nutzerschutz auf.",
+            "verdict": "Die Informationen stammen aus offiziellen Unity-Kommuniqués. Die kommerziellen Aspekte, die Nachhaltigkeit der Initiative und die pädagogische Wirkung sind nicht detailliert.",
+            "tip": "Leser, die an der Spieleerstellung ohne technische Kenntnisse oder an der Nutzung von KI in VR-Schulungen interessiert sind, sollten die Updates von Unity verfolgen, um die Leistung und Sicherheit der Tools zu bewerten."
+          },
+          {
             "title": "Gaming und Videospiele: nicht bestätigte Zahlen",
-            "summary": "Die konsultierten Quellen erwähnen Gaming und Videospiele, liefern jedoch nicht genügend Informationen, um die angegebenen Zahlen zu bestätigen. Die Leistung, Kompatibilität und technischen Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
-            "verdict": "Die detaillierten Zahlen und Merkmale sind in den konsultierten Quellen nicht belegt.",
+            "summary": "Die konsultierten Quellen erwähnen Gaming und Videospiele, liefern jedoch nicht genügend Informationen, um die angegebenen Zahlen zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
+            "verdict": "Die detaillierten Zahlen und Spezifikationen sind in den konsultierten Quellen nicht belegt.",
             "tip": "Konsultieren Sie die offiziellen Ankündigungen und technischen Datenblätter, bevor Sie genaue Zahlen festhalten."
           },
           {
             "title": "GPT 6.3 Astra: ein Video, ein Code?",
-            "summary": "Ein Video von Melvynx legt nahe, dass das Modell GPT 6.3 Astra Code aus einer Videosequenz ableiten könnte, jedoch werden keine verlässlichen technischen Beweise vorgelegt. Der gleiche Kanal erwähnt die Möglichkeit, dass eine KI das, was getippt wird, ohne das Tastatur zu sehen, lesen kann, ohne konkrete Demonstration. Diese Behauptungen bleiben daher unverifiziert und hängen von der Qualität des Videoexemplars ab.",
-            "verdict": "Die konsultierten Quellen bestätigen nicht die Fähigkeit von GPT 6.3 Astra, Code aus einem Video zu erraten, noch das Tastaturlesen ohne Sichtbarkeit. Die Information bleibt spekulativ.",
-            "tip": "Es wird empfohlen, die offiziellen Veröffentlichungen von Mistral AI oder OpenAI für bestätigte technische Updates zu verfolgen."
+            "summary": "Ein Video von Melvynx legt nahe, dass das Modell GPT 6.3 Astra Code aus einer Videosequenz ableiten könnte, jedoch gibt es keine verlässlichen technischen Beweise. Der gleiche Kanal erwähnt die Möglichkeit, dass eine KI das, was getippt wird, liest, ohne die Tastatur zu sehen, ohne konkrete Demonstration. Diese Behauptungen bleiben daher nicht verifiziert und hängen von der Qualität der Videoprobe ab.",
+            "verdict": "Die konsultierten Quellen bestätigen nicht die Fähigkeit von GPT 6.3 Astra, Code aus einem Video zu erraten, noch das Lesen der Tastatur ohne Sichtbarkeit. Die Information bleibt spekulativ.",
+            "tip": "Es wird empfohlen, die offiziellen Veröffentlichungen von Mistral AI oder OpenAI zu verfolgen, um bestätigte technische Updates zu erhalten."
           },
           {
             "title": "GamingTechInnovation: unzureichende Details in den Quellen",
-            "summary": "Die gesammelten Ergebnisse deuten auf eine Meldung zu GamingTechInnovation hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um Umfang, Auswirkungen oder Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details festhalten.",
-            "verdict": "Die erhaltenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
+            "summary": "Die gesammelten Ergebnisse deuten auf eine Meldung zu GamingTechInnovation hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um Umfang, Auswirkungen oder Modalitäten der Ankündigung zu bestätigen. Lesen Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details festhalten.",
+            "verdict": "Die gesammelten Auszüge reichen nicht aus, um die Details zu bestätigen.",
             "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen."
-          },
-          {
-            "title": "Neuerungen in Anime und Manga ohne KI-Bezug",
-            "summary": "IGN France veröffentlichte einen Trailer für das Anime *Kagurabachi* und kündigte einen Film *My Hero Academia* an, jedoch gibt es keine Erwähnung von KI-Integration oder Cybersicherheit. Der Mangaka Kishimoto richtete eine Nachricht an die Fans von *Naruto* bezüglich *Shadow Rising*, geplant für 2027, ohne auf aufkommende Technologien einzugehen. Schließlich wurde eine Reproduktion der Post-Credits-Szene von *Avengers: Doomsday* gezeigt, ohne Bezug zu KI. Die konsultierten Quellen zeigen keine technologische Verbindung in diesen Projekten.",
-            "verdict": "Die Artikel von IGN France behandeln keine KI oder Cybersicherheit in den angekündigten Inhalten.",
-            "tip": "Leser, die an KI im Entertainment interessiert sind, sollten andere spezialisierte Quellen beobachten."
           }
         ]
       }
     },
     "ar": {
       "name": "العربية",
-      "audio": "documentaire-ar-20261221T194918Z.mp3",
-      "video": "documentaire-ar-20261221T194918Z.mp4",
-      "subtitles": "documentaire-ar-20261221T194918Z.vtt",
+      "audio": "documentaire-ar-20261222T173346Z.mp3",
+      "video": "documentaire-ar-20261222T173346Z.mp4",
+      "subtitles": "documentaire-ar-20261222T173346Z.vtt",
       "text": {
         "title": "أخبار التقنية والألعاب: أربعة ملفات للتحقق",
-        "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقب. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل الشكوك معلقة.",
+        "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقب. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل الشكوك معلنة.",
         "chapters": [
           {
-            "title": "الألعاب والفيزياء الرقمية: تفاصيل غير مؤكدة",
-            "summary": "المصادر التي تم الاطلاع عليها تشير إلى الألعاب والفيزياء الرقمية، لكنها لا توفر ما يكفي من العناصر لتأكيد الأرقام المقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الوثائق الرسمية.",
-            "verdict": "الأرقام والخصائص المفصلة غير مثبتة من قبل المصادر التي تم الاطلاع عليها.",
-            "tip": "راجع الإعلانات والوثائق التقنية الرسمية قبل اعتماد أرقام دقيقة."
+            "title": "Unity Spark والذكاء الاصطناعي VR: من الإبداع الترفيهي إلى التدريب الغامض",
+            "summary": "يتيح Unity Spark للمبدعين الذين لا يملكون خبرة تحويل ذكريات الطفولة إلى ألعاب، مثل مثال Boyoung. نفس الناشر يدمج الذكاء الاصطناعي في أدواته لتحرير VR لتسريع إنشاء التدريب، لكن الأثر الحقيقي على الجودة التعليمية وأمان البيانات لا يزال غير مؤكد. تُظهر هذه المبادرات رغبة في فتح إنشاء الألعاب ومحتوى VR لجمهور أوسع، مع إثارة أسئلة حول الأداء وحماية المستخدمين.",
+            "verdict": "المعلومات مأخوذة من بيانات Unity الرسمية. الجوانب التجارية، واستدامة المبادرة، وتأثيرها التعليمي غير مفصل.",
+            "tip": "يجب على القراء المهتمين بإنشاء ألعاب بدون مهارات تقنية أو باستخدام الذكاء الاصطناعي في التدريب VR متابعة تحديثات Unity لتقييم الأداء والأمان."
           },
           {
-            "title": "GPT 6.3 Astra: فيديو، أم كود؟",
-            "summary": "فيديو من Melvynx يشير إلى أن نموذج GPT 6.3 Astra قد يستنتج كودًا من تسلسل فيديو، لكن لا توجد أدلة تقنية موثوقة. نفس القناة تتحدث عن إمكانية قراءة ما يكتبه المستخدم دون رؤية لوحة المفاتيح، دون إثبات ملموس. هذه الادعاءات لا تزال غير مؤكدة وتعتمد على جودة عينة الفيديو.",
-            "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد قدرة GPT 6.3 Astra على تخمين كود من فيديو، ولا قراءة لوحة المفاتيح دون رؤية. المعلومات تبقى تكهنات.",
+            "title": "الألعاب والبرامج: تفاصيل رقمية غير مؤكدة",
+            "summary": "المصادر التي تم الاطلاع عليها تشير إلى الألعاب والبرامج، لكنها لا توفر عناصر كافية لتأكيد الخصائص الرقمية المقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الأوراق الرسمية.",
+            "verdict": "الأرقام والخصائص المفصلة غير مثبتة من قبل المصادر التي تم الاطلاع عليها.",
+            "tip": "استشر الإعلانات والأوراق التقنية الرسمية قبل اعتماد أرقام دقيقة."
+          },
+          {
+            "title": "GPT 6.3 Astra: فيديو، كود؟",
+            "summary": "فيديو من Melvynx يشير إلى أن نموذج GPT 6.3 Astra قد يستنتج كودًا من تسلسل فيديو، لكن لا توجد أدلة تقنية موثوقة. نفس القناة تتحدث عن إمكانية قراءة ما يكتبه المستخدم دون رؤية لوحة المفاتيح، دون عرض عملي. تبقى هذه الادعاءات غير مؤكدة وتعتمد على جودة عينة الفيديو.",
+            "verdict": "المصادر التي تم الاطلاع عليها لا تؤكد قدرة GPT 6.3 Astra على تخمين كود من فيديو، ولا قراءة لوحة المفاتيح دون رؤية. المعلومات تبقى تكهنية.",
             "tip": "من المستحسن متابعة المنشورات الرسمية من Mistral AI أو OpenAI لأي تحديث تقني مؤكد."
           },
           {
             "title": "GamingTechInnovation: تفاصيل غير كافية في المصادر",
-            "summary": "النتائج التي تم استرجاعها تشير إلى خبر متعلق بـ GamingTechInnovation، لكن المقتطفات المتاحة تتضمن عناوين فقط ولا توفر ما يكفي من العناصر لتأكيد النطاق أو التأثير أو تفاصيل الإعلان. راجع المقال الأصلي والبيان الرسمي للمنظمة المعنية قبل اعتماد التفاصيل.",
+            "summary": "النتائج التي تم استرجاعها تشير إلى خبر متعلق بـ GamingTechInnovation، لكن المقتطفات المتاحة تتضمن عناوين فقط ولا توفر عناصر كافية لتأكيد النطاق أو الآثار أو تفاصيل الإعلان. اقرأ المقال الأصلي والبيان الرسمي للمنظمة المعنية قبل اعتماد التفاصيل.",
             "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
             "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات."
-          },
-          {
-            "title": "أخبار الأنمي والمانغا بدون علاقة بالذكاء الاصطناعي",
-            "summary": "IGN France نشر مقطعًا دعائيًا للأنمي *Kagurabachi* وأعلن عن فيلم *My Hero Academia*، لكن لا توجد أي إشارة إلى دمج الذكاء الاصطناعي أو الأمن السيبراني. المانغاكا Kishimoto أرسل رسالة إلى معجبي *Naruto* حول *Shadow Rising* المقرر في 2027، دون ذكر تقنيات ناشئة. أخيرًا، تم عرض نسخة من مشهد ما بعد النهاية لـ *Avengers: Doomsday*، دون علاقة بالذكاء الاصطناعي. المصادر التي تم الاطلاع عليها لا تظهر أي ارتباط تقني في هذه المشاريع.",
-            "verdict": "مقالات IGN France لا تتناول الذكاء الاصطناعي أو الأمن السيبراني في المحتويات المعلنة.",
-            "tip": "القراء المهتمون بالذكاء الاصطناعي في الترفيه يجب أن يراقبوا مصادر متخصصة أخرى."
           }
         ]
       }
     },
     "zh": {
       "name": "中文",
-      "audio": "documentaire-zh-20261221T194918Z.mp3",
-      "video": "documentaire-zh-20261221T194918Z.mp4",
-      "subtitles": "documentaire-zh-20261221T194918Z.vtt",
+      "audio": "documentaire-zh-20261222T173346Z.mp3",
+      "video": "documentaire-zh-20261222T173346Z.mp4",
+      "subtitles": "documentaire-zh-20261222T173346Z.vtt",
       "text": {
         "title": "技术与游戏新闻：四个待核实的专题",
-        "intro": "本纪录片汇编了四个已由观察站发布的近期专题。摘要、结论和建议均按原样引用，不添加新事实。链接可供查阅原始来源，未确定信息仍标注。",
+        "intro": "本纪录片汇编了四个已由观察站发布的近期专题。摘要、结论和建议均按原样引用，不添加新事实。链接可供查阅原始来源，未确定的内容仍被标注。",
         "chapters": [
           {
-            "title": "游戏与视频游戏：未确认的数字细节",
-            "summary": "所查阅的来源提及游戏与视频游戏，但未提供足够信息以确认所述数字特征。性能、兼容性和技术规格需在官方资料中核实。",
-            "verdict": "所述数字和详细特征未被所查阅来源确立。",
-            "tip": "在确定具体数字前，请查阅官方公告和技术规格表。"
+            "title": "Unity Spark 与 VR AI：从趣味创作到沉浸式培训",
+            "summary": "Unity Spark 让没有经验的创作者将童年记忆转化为游戏，例如 Boyoung 的案例。同一发行商将 AI 集成到其 VR 编辑工具中，以加速培训内容的创建，但对教学质量和数据安全的实际影响仍不确定。这些举措展示了将游戏和 VR 内容创作向更广泛受众开放的意愿，同时提出了性能和用户保护的问题。",
+            "verdict": "信息来源于 Unity 官方公告。商业方面、举措的可持续性以及教学影响未作详细说明。",
+            "tip": "对无技术背景的游戏创作者或对 AI 在 VR 培训中的应用感兴趣的读者，应关注 Unity 的更新，以评估工具的性能和安全性。"
           },
           {
-            "title": "GPT 6.3 Astra：视频还是代码？",
-            "summary": "Melvynx 的一段视频暗示 GPT 6.3 Astra 可能能从视频序列推断代码，但未提供可靠技术证据。同一频道提及 AI 能在不看到键盘的情况下读取输入，亦无具体演示。这些说法仍未得到验证，取决于视频样本质量。",
-            "verdict": "所查阅来源未确认 GPT 6.3 Astra 能从视频猜测代码，也未确认其能在无视键盘的情况下读取键盘输入。信息仍属推测。",
-            "tip": "建议关注 Mistral AI 或 OpenAI 的官方发布，以获取已确认的技术更新。"
+            "title": "游戏与电子游戏：未确认的数值细节",
+            "summary": "所查阅的来源提及游戏与电子游戏，但未提供足够信息来确认所述数值特征。性能、兼容性和技术规格需在官方资料中核实。",
+            "verdict": "所列数字和详细特征未被所查阅来源确立。",
+            "tip": "在采纳具体数字前，请先查阅官方公告和技术规格表。"
+          },
+          {
+            "title": "GPT 6.3 Astra：一段视频，一段代码？",
+            "summary": "Melvynx 的一段视频暗示 GPT 6.3 Astra 可能能从视频序列中推断代码，但未提供可靠技术证据。同一频道提到 AI 能在不看到键盘的情况下读取输入，亦无具体演示。这些说法仍未得到验证，取决于视频样本的质量。",
+            "verdict": "所查阅来源未确认 GPT 6.3 Astra 能从视频推断代码，也未确认无视键盘读取输入的能力。信息仍属推测。",
+            "tip": "建议关注 Mistral AI 或 OpenAI 的官方发布，以获取任何已确认的技术更新。"
           },
           {
             "title": "GamingTechInnovation：来源信息不足",
-            "summary": "检索结果显示与 GamingTechInnovation 相关的新闻，但可用摘录主要是标题，未提供足够信息以确认公告的范围、影响或细节。请在引用细节前查阅原始文章和相关组织的公告。",
-            "verdict": "检索到的摘录不足以确认细节。",
+            "summary": "检索结果显示与 GamingTechInnovation 相关的新闻，但可用摘录主要是标题，未提供足够信息来确认公告的范围、影响或细节。请先查阅原始文章和相关组织的公告，再作判断。",
+            "verdict": "所检索摘录不足以确认细节。",
             "tip": "阅读原始文章并寻找官方公告后再分享信息。"
-          },
-          {
-            "title": "动漫与漫画新作无 AI 关联",
-            "summary": "IGN 法国发布了《Kagurabachi》动画预告并宣布《My Hero Academia》电影，但未提及 AI 或网络安全。漫画家岸本向《火影忍者》粉丝发布关于 2027 年上映的《Shadow Rising》信息，也未提及新兴技术。最后，展示了《复仇者联盟：末日之战》片尾场景的复制品，亦无 AI 关联。所查阅来源未显示这些项目有技术联系。",
-            "verdict": "IGN 法国的文章未涉及 AI 或网络安全。",
-            "tip": "对娱乐行业 AI 感兴趣的读者应关注其他专业来源。"
           }
         ]
       }
