@@ -85,6 +85,19 @@ async function inspectPage(browser, route, viewport) {
   }
 
   if (route === "/site/index.html") {
+    // Le thème de l'accueil doit suivre la préférence système sans changer le rendu clair.
+    await page.emulateMedia({ colorScheme: "light" });
+    const lightBackground = await page.locator("body").evaluate(el => getComputedStyle(el).backgroundColor);
+    await page.emulateMedia({ colorScheme: "dark" });
+    const darkBackground = await page.locator("body").evaluate(el => getComputedStyle(el).backgroundColor);
+    if (lightBackground !== "rgb(247, 247, 248)") {
+      fail("Accueil : le thème clair système n'est pas appliqué (" + lightBackground + ").");
+    }
+    if (darkBackground !== "rgb(25, 28, 27)") {
+      fail("Accueil : le thème sombre système n'est pas appliqué (" + darkBackground + ").");
+    }
+    await page.emulateMedia({ colorScheme: "light" });
+
     const navLinks = page.locator("nav a[href]");
     if (await navLinks.count() < 3) fail("Accueil : navigation principale incomplète.");
     if (await page.locator('nav a[href="./methode.html"]').count() !== 1) {
