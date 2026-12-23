@@ -90,7 +90,7 @@ async function inspectPage(browser, route, viewport) {
     const lightBackground = await page.locator("body").evaluate(el => getComputedStyle(el).backgroundColor);
     await page.emulateMedia({ colorScheme: "dark" });
     const darkBackground = await page.locator("body").evaluate(el => getComputedStyle(el).backgroundColor);
-    if (lightBackground !== "rgb(247, 247, 248)") {
+    if (lightBackground !== "rgb(247, 248, 252)") {
       fail("Accueil : le thème clair système n'est pas appliqué (" + lightBackground + ").");
     }
     if (darkBackground !== "rgb(25, 28, 27)") {
