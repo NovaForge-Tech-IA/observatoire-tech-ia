@@ -1,5 +1,110 @@
 [
   {
+    "id": "20261223T223132-795202d0",
+    "date": "2026-12-23T22:31+00:00",
+    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
+    "title": "Technologie, IA et jeux vidéo : détails chiffrés non confirmés",
+    "summary": "Les sources consultées mentionnent Technologie, IA et jeux vidéo, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
+    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
+    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
+    "sources": [
+      {
+        "title": "Le Spider-Man de Tom Holland devrait faire son retour dans Avengers: Secret Wars",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 23 Dec 2026 17:20:32 +0000",
+        "description": "L’échangiste masqué.",
+        "url": "https://fr.ign.com/avengers-secret-wars/95069/le-spider-man-de-tom-holland-devrait-faire-son-retour-dans-avengers-secret-wars",
+        "source_type": "media"
+      },
+      {
+        "title": "Metro 2039 : découvrez le Führer Hunter, le grand méchant du prochain FPS - IGN First",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 23 Dec 2026 16:25:40 +0000",
+        "description": "Ce sera amusant de faire du Chasseur le chassé.",
+        "url": "https://fr.ign.com/metro-2039/95065/metro-2039-decouvrez-le-fuhrer-hunter-le-grand-mechant-du-prochain-fps-ign-first",
+        "source_type": "media"
+      },
+      {
+        "title": "Critique Jumanji : Bienvenue dans notre monde, assurément le film de trop",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 23 Dec 2026 16:17:24 +0000",
+        "description": "Assurément le film de trop. Le 3e film Jumanji n'est pas du tout le bienvenu. Game over.",
+        "url": "https://fr.ign.com/jumanji-3/95064/critique-jumanji-bienvenue-dans-notre-monde-assurement-le-film-de-trop",
+        "source_type": "media"
+      },
+      {
+        "title": "Avengers Doomsday : qui est vraiment mort à l’issue du film ?",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 23 Dec 2026 15:51:27 +0000",
+        "description": "On fait les comptes et ils ne sont peut-être pas bons. Kevin",
+        "url": "https://fr.ign.com/avengers-doomsday/95061/avengers-doomsday-qui-est-vraiment-mort-a-lissue-du-film",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Technology, AI and video games — general backup monitoring",
+        "title": "Technology, AI and video games: unconfirmed numerical details",
+        "summary": "The consulted sources mention Technology, AI and video games, but they do not provide enough information to confirm the advanced numerical characteristics. Performance, compatibility and technical specifications should be verified in the official datasheets.",
+        "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
+        "tip": "Consult official announcements and technical sheets before relying on precise figures.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261223T223132-795202d0-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
+        "title": "Tecnología, IA y videojuegos: detalles numéricos no confirmados",
+        "summary": "Las fuentes consultadas mencionan Tecnología, IA y videojuegos, pero no proporcionan suficientes datos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
+        "verdict": "Los números y características detallados no están establecidos por las fuentes consultadas.",
+        "tip": "Consulte los anuncios y fichas técnicas oficiales antes de confiar en cifras precisas.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261223T223132-795202d0-es.mp3"
+      },
+      "de": {
+        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
+        "title": "Technologie, KI und Videospiele: nicht bestätigte Zahlen",
+        "summary": "Die konsultierten Quellen erwähnen Technologie, KI und Videospiele, liefern jedoch nicht genügend Informationen, um die fortgeschrittenen numerischen Merkmale zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
+        "verdict": "Die detaillierten Zahlen und Merkmale sind von den konsultierten Quellen nicht festgelegt.",
+        "tip": "Konsultieren Sie offizielle Ankündigungen und technische Blätter, bevor Sie sich auf genaue Zahlen verlassen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261223T223132-795202d0-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
+        "title": "Tecnologia, IA e videogames: detalhes numéricos não confirmados",
+        "summary": "As fontes consultadas mencionam Tecnologia, IA e videogames, mas não fornecem informações suficientes para confirmar as características numéricas avançadas. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nas fichas oficiais.",
+        "verdict": "Os números e características detalhadas não são estabelecidos pelas fontes consultadas.",
+        "tip": "Consulte anúncios e fichas técnicas oficiais antes de confiar em números precisos.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261223T223132-795202d0-pt.mp3"
+      },
+      "ar": {
+        "theme": "التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
+        "title": "التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو: تفاصيل رقمية غير مؤكدة",
+        "summary": "تشير المصادر التي تم الاطلاع عليها إلى التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو، لكنها لا توفر معلومات كافية لتأكيد الخصائص الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات الفنية في الجداول الرسمية.",
+        "verdict": "الأرقام والخصائص المفصلة غير مثبتة من قبل المصادر التي تم الاطلاع عليها.",
+        "tip": "راجع الإعلانات والجداول الفنية الرسمية قبل الاعتماد على أرقام دقيقة.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261223T223132-795202d0-ar.mp3"
+      },
+      "zh": {
+        "theme": "技术、人工智能与电子游戏——一般备份监控",
+        "title": "技术、人工智能与电子游戏：未确认的数字细节",
+        "summary": "所参考的来源提及技术、人工智能与电子游戏，但未提供足够信息以确认所述的高级数字特征。性能、兼容性和技术规格应在官方数据表中核实。",
+        "verdict": "所提供的详细数字和特征未被所参考的来源确认。",
+        "tip": "在依赖精确数字前，请查阅官方公告和技术规格表。",
+        "ai_notice": "本文使用 groq 根据所列来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261223T223132-795202d0-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261223T223132-795202d0.mp3"
+  },
+  {
     "id": "20261223T161617-5a93cd2f",
     "date": "2026-12-23T16:16+00:00",
     "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
@@ -931,84 +1036,6 @@
       }
     },
     "audio_url": "audio/20261218T213135-e616c248.mp3"
-  },
-  {
-    "id": "20261218T153430-af49e5e8",
-    "date": "2026-12-18T15:34+00:00",
-    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
-    "title": "Technologie, IA et jeux vidéo : détails chiffrés non confirmés",
-    "summary": "Les sources consultées mentionnent Technologie, IA et jeux vidéo, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
-    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
-    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
-    "sources": [
-      {
-        "title": "Nintendo annonce un « Direct » consacré au film The Legend of Zelda, avec un premier aperçu d’Hyrule en prises de vues réelles",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Fri, 18 Dec 2026 15:19:07 +0000",
-        "description": "Un cadeau de Noël en avance !",
-        "url": "https://fr.ign.com/the-legend-of-zelda-movie-live-action/94966/nintendo-annonce-un-direct-consacre-au-film-the-legend-of-zelda-avec-un-premier-apercu-dhyrule-en-pr",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Technology, AI and video games — general backup watch",
-        "title": "Technology, AI and video games: unconfirmed numerical details",
-        "summary": "The consulted sources mention Technology, AI and video games, but they do not provide enough information to confirm the advanced numerical characteristics. Performance, compatibility and technical specifications should be verified in official datasheets.",
-        "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
-        "tip": "Consult official announcements and technical sheets before retaining precise figures.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261218T153430-af49e5e8-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
-        "title": "Tecnología, IA y videojuegos: detalles numéricos no confirmados",
-        "summary": "Las fuentes consultadas mencionan Tecnología, IA y videojuegos, pero no proporcionan suficientes datos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
-        "verdict": "Los números y características detallados no están establecidos por las fuentes consultadas.",
-        "tip": "Consulte los anuncios y fichas técnicas oficiales antes de retener cifras precisas.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261218T153430-af49e5e8-es.mp3"
-      },
-      "de": {
-        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
-        "title": "Technologie, KI und Videospiele: nicht bestätigte Zahlen",
-        "summary": "Die konsultierten Quellen erwähnen Technologie, KI und Videospiele, liefern jedoch nicht genügend Informationen, um die fortgeschrittenen numerischen Merkmale zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
-        "verdict": "Die detaillierten Zahlen und Merkmale sind von den konsultierten Quellen nicht festgelegt.",
-        "tip": "Konsultieren Sie offizielle Ankündigungen und technische Blätter, bevor Sie genaue Zahlen festhalten.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261218T153430-af49e5e8-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
-        "title": "Tecnologia, IA e videogames: detalhes numéricos não confirmados",
-        "summary": "As fontes consultadas mencionam Tecnologia, IA e videogames, mas não fornecem informações suficientes para confirmar as características numéricas avançadas. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nas fichas oficiais.",
-        "verdict": "Os números e características detalhadas não são estabelecidos pelas fontes consultadas.",
-        "tip": "Consulte anúncios e fichas técnicas oficiais antes de reter números precisos.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261218T153430-af49e5e8-pt.mp3"
-      },
-      "ar": {
-        "theme": "التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
-        "title": "التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو: تفاصيل رقمية غير مؤكدة",
-        "summary": "تشير المصادر التي تم استشارتها إلى التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو، لكنها لا توفر معلومات كافية لتأكيد الخصائص الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات الفنية في الجداول الرسمية.",
-        "verdict": "الأرقام والخصائص المفصلة غير مثبتة من قبل المصادر التي تم استشارتها.",
-        "tip": "استشر الإعلانات والجداول الفنية الرسمية قبل الاحتفاظ بأرقام دقيقة.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261218T153430-af49e5e8-ar.mp3"
-      },
-      "zh": {
-        "theme": "技术、人工智能与电子游戏——一般备份监控",
-        "title": "技术、人工智能与电子游戏：未确认的数字细节",
-        "summary": "所咨询的来源提及技术、人工智能与电子游戏，但未提供足够信息以确认先进的数字特征。性能、兼容性和技术规格应在官方数据表中核实。",
-        "verdict": "详细数字和特征未被所咨询的来源确立。",
-        "tip": "在保留精确数字前，请查阅官方公告和技术规格表。",
-        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261218T153430-af49e5e8-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261218T153430-af49e5e8.mp3"
   },
   {
     "id": "20261217T214526-4861a2e2",
