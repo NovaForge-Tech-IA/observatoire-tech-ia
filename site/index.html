@@ -221,7 +221,7 @@ html{scroll-behavior:smooth;scroll-padding-top:18px}
 @media(prefers-reduced-motion:reduce){.zy-home-card,.zy-cube,.zy-media-core,.zy-prism,.zy-card-visual .zy-orbit{animation:none!important;transition:none!important}.zy-home-card:hover{transform:none!important}}
 
 /* Interface grand public Zyveriq : priorité à la lecture et aux actions simples. */
-:root{color-scheme:light;--bg:#f7f7f8;--panel:#fff;--line:#e7e7e9;--text:#202124;--muted:#6b6d72;--cyan:#242629;--violet:#777;--green:#26734d}
+:root{color-scheme:light dark;--bg:#f7f7f8;--panel:#fff;--line:#e7e7e9;--text:#202124;--muted:#6b6d72;--cyan:#242629;--violet:#777;--green:#26734d}
 html,body{background:#f7f7f8;color:#202124}
 .shell{grid-template-columns:220px minmax(0,1fr);background:#f7f7f8}
 aside{background:#fff;border-right:1px solid #e8e8ea;padding:20px 14px}
@@ -309,6 +309,32 @@ footer{color:#92949a}
  #quick-search-wrap{max-width:none}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+
+/* Le thème clair reste le défaut ; le thème sombre suit les préférences de l'appareil. */
+@media (prefers-color-scheme:dark) {
+ :root{color-scheme:dark;--bg:#191c1b;--panel:#232827;--line:#3a423e;--text:#f0f3f1;--muted:#aab4ae;--cyan:#d7dfd9;--violet:#b8aaa0;--green:#9ac4a2}
+ html,body,.shell{background:#191c1b!important;color:#f0f3f1!important}
+ aside{background:#202523!important;border-color:#3a423e!important}
+ .brand-word,.hero h1,.sectionhead h2,.zy-home-card h3,.article h3{color:#f0f3f1!important}
+ .nav a{color:#c6cec9!important}
+ .nav a:hover,.nav a.active{background:#303936!important;color:#fff!important}
+ .hero p,.zy-home-card p,.article p,.sectionhead p,.crumb,.language-label{color:#b5beb8!important}
+ .zy-home-card,.article,.feature,.challenge-card,.challenge-rank,.sidebottom{background:#242a27!important;border-color:#3b4540!important;color:#edf1ee!important}
+ .zy-home-card .zy-card-visual{background:#2d3531!important}
+ .zy-card-link,.article a{color:#c8dccf!important}
+ .btn{background:#2d3431!important;color:#f0f3f1!important;border-color:#4a5650!important}
+ .btn.primary{background:#e7ece8!important;color:#202622!important;border-color:#e7ece8!important}
+ #quick-search-wrap,.article-tools{background:#252c29!important;border-color:#3b4540!important}
+ #quick-search{background:transparent!important;color:#f0f3f1!important}
+ #quick-search::placeholder{color:#aab4ae!important}
+ #quick-search-wrap button{background:#e7ece8!important;color:#202622!important}
+ .article-tools input,.article-tools select{background:#2c3430!important;color:#f0f3f1!important;border-color:#4a5650!important}
+ .challenge-card button,.challenge-footer button,.challenge-footer .challenge-import-label{background:#303a35!important;color:#f0f3f1!important;border-color:#4a5650!important}
+ .challenge-rank{background:#252d29!important}
+ .notice{background:#393326!important;color:#f0dfb8!important;border-color:#66583b!important}
+ footer{color:#9aa49e!important}
+}
 
 </style>
 <link rel="stylesheet" href="./unslop.css">
