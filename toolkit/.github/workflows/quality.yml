@@ -1,0 +1,26 @@
+name: ForgeKit quality
+on:
+  push:
+    paths:
+      - "toolkit/**"
+  pull_request:
+    paths:
+      - "toolkit/**"
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: toolkit
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: toolkit/pyproject.toml
+      - run: python -m pip install -e ".[dev]"
+      - run: pytest
+      - run: ruff check .
+      - run: bandit -q -r src
