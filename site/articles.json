@@ -28,7 +28,63 @@
       }
     ],
     "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261222T224325-582660a8.mp3"
+    "audio_url": "audio/20261222T224325-582660a8.mp3",
+    "translations": {
+      "en": {
+        "theme": "Technology, AI and video games — general backup watch",
+        "title": "Digital cards and the Zelda film: two trends to watch",
+        "summary": "Digital cards are gaining ground as a way to purchase games, especially to avoid the risks associated with physical licenses, according to IGN France. At the same time, the live‑action film \"The Legend of Zelda\" has sparked discussions about the integration of iconic characters and locations, but its commercial impact remains to be confirmed. Both topics show that distribution methods and cinematic adaptations continue to evolve, without definitive figures yet available.",
+        "verdict": "Digital cards are becoming increasingly popular, but platform security remains uncertain. The commercial impact of the Zelda film has not yet been established.",
+        "tip": "Readers interested in new ways to buy games or in cinematic adaptations of video game franchises should follow developments in digital card security and the film’s reception.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261222T224325-582660a8-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
+        "title": "Tarjetas digitales y la película de Zelda: dos tendencias a observar",
+        "summary": "Las tarjetas digitales están ganando terreno como medio de compra de juegos, especialmente para evitar los riesgos asociados a las licencias físicas, según IGN France. Al mismo tiempo, la película de acción en vivo \"The Legend of Zelda\" ha generado discusiones sobre la integración de personajes y lugares icónicos, pero su impacto comercial aún no se ha confirmado. Ambos temas demuestran que los métodos de distribución y las adaptaciones cinematográficas continúan evolucionando, sin que aún estén disponibles cifras definitivas.",
+        "verdict": "Las tarjetas digitales son cada vez más populares, pero la seguridad de las plataformas sigue siendo incierta. El impacto comercial de la película de Zelda aún no se ha establecido.",
+        "tip": "Los lectores interesados en nuevas formas de comprar juegos o en adaptaciones cinematográficas de franquicias de videojuegos deberían seguir los desarrollos en la seguridad de las tarjetas digitales y la recepción de la película.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261222T224325-582660a8-es.mp3"
+      },
+      "de": {
+        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
+        "title": "Digitale Karten und der Zelda-Film: Zwei Trends, die man im Auge behalten sollte",
+        "summary": "Digitale Karten gewinnen als Kaufmöglichkeit für Spiele an Boden, insbesondere um die Risiken im Zusammenhang mit physischen Lizenzen zu vermeiden, so IGN France. Gleichzeitig hat der Live‑Action-Film \"The Legend of Zelda\" Diskussionen über die Integration ikonischer Charaktere und Orte ausgelöst, aber seine kommerzielle Wirkung ist noch nicht bestätigt. Beide Themen zeigen, dass sich Vertriebswege und filmische Adaptionen weiterentwickeln, ohne dass definitive Zahlen noch verfügbar sind.",
+        "verdict": "Digitale Karten werden immer beliebter, aber die Sicherheit der Plattformen bleibt unsicher. Die kommerzielle Wirkung des Zelda-Films ist noch nicht festgelegt.",
+        "tip": "Leser, die an neuen Kaufmethoden für Spiele oder an filmischen Adaptionen von Videospiel-Franchises interessiert sind, sollten die Entwicklungen in der Sicherheit digitaler Karten und die Rückmeldungen zum Film verfolgen.",
+        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261222T224325-582660a8-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
+        "title": "Cartões digitais e o filme Zelda: duas tendências para observar",
+        "summary": "Os cartões digitais estão ganhando terreno como meio de compra de jogos, especialmente para evitar os riscos associados às licenças físicas, de acordo com a IGN France. Ao mesmo tempo, o filme live‑action \"The Legend of Zelda\" gerou discussões sobre a integração de personagens e locais icônicos, mas seu impacto comercial ainda não foi confirmado. Ambos os tópicos mostram que os métodos de distribuição e as adaptações cinematográficas continuam a evoluir, sem que os números definitivos estejam disponíveis ainda.",
+        "verdict": "Os cartões digitais estão se tornando cada vez mais populares, mas a segurança das plataformas permanece incerta. O impacto comercial do filme Zelda ainda não foi estabelecido.",
+        "tip": "Os leitores interessados em novas formas de comprar jogos ou em adaptações cinematográficas de franquias de videogames devem acompanhar os desenvolvimentos na segurança dos cartões digitais e os retornos do filme.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261222T224325-582660a8-pt.mp3"
+      },
+      "ar": {
+        "theme": "التكنولوجيا، الذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
+        "title": "البطاقات الرقمية وفيلم زيلدا: اتجاهان يجب مراقبتهما",
+        "summary": "البطاقات الرقمية تكسب أرضية كوسيلة لشراء الألعاب، خاصة لتجنب المخاطر المرتبطة بالترخيص المادي، وفقًا لـ IGN France. في الوقت نفسه، أثار فيلم \"The Legend of Zelda\" الفعلي النقاش حول دمج الشخصيات والمواقع الأيقونية، لكن تأثيره التجاري لا يزال غير مؤكد. تُظهر الموضوعان أن طرق التوزيع والتكييفات السينمائية لا تزال تتطور، دون توفر أرقام نهائية بعد.",
+        "verdict": "البطاقات الرقمية أصبحت أكثر شعبية، لكن أمان المنصات ما زال غير مؤكد. لم يتم تحديد التأثير التجاري لفيلم زيلدا بعد.",
+        "tip": "يجب على القراء المهتمين بطرق شراء الألعاب الجديدة أو بتكييفات السينما لعلامات الفيديو متابعة تطورات أمان البطاقات الرقمية وردود فعل الفيلم.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261222T224325-582660a8-ar.mp3"
+      },
+      "zh": {
+        "theme": "技术、人工智能与电子游戏——一般备份监控",
+        "title": "数字卡片与塞尔达电影：两大趋势值得关注",
+        "summary": "根据IGN France的说法，数字卡片正成为购买游戏的手段，尤其是为了避免与实体许可证相关的风险。同时，真人版电影《塞尔达传说》引发了关于将标志性角色和地点融入的讨论，但其商业影响尚未得到确认。两者都表明，发行方式和电影改编仍在演变，尚无最终数据可供参考。",
+        "verdict": "数字卡片越来越受欢迎，但平台安全仍不确定。塞尔达电影的商业影响尚未确定。",
+        "tip": "对新游戏购买方式或视频游戏系列电影改编感兴趣的读者应关注数字卡片安全的进展和电影的反馈。",
+        "ai_notice": "文章使用groq根据所列来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261222T224325-582660a8-zh.mp3"
+      }
+    }
   },
   {
     "id": "20261222T201023-f79dae28",
