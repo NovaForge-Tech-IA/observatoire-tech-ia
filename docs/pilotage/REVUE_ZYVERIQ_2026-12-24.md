@@ -59,3 +59,8 @@ Diff consulté : formulaire d'authentification local, jeton conservé en mémoir
 
 ## Validations obligatoires avant étapes sensibles
 Avant changement juridique, traitement de données de mineur, publication publique, ou activation de messages/vidéos : validation explicite d'un parent/tuteur et d'un professionnel compétent. Aucun de ces travaux n'est autorisé par cette revue.
+
+
+### Complément de recherche sur CVE-2026-137940 (24 décembre, après création initiale du rapport)
+Recherche web additionnelle: plusieurs bases CVE secondaires décrivent la version 13.1.0 comme seuil corrigé, tandis que GitHub Advisory Database duplicate/relay records et certains scanners/aggregators indiquent « no patched version » ou aucun fix enregistré. Les logs pip-audit du dépôt, au run 51334570215 (23 décembre), affichent la ligne Pillow 13.0.0 / CVE-2026-137940 sans fix versions. Je n'ai pas trouvé une source mainteneur primaire suffisamment concluante dans cette recherche pour déclarer une version publiée/corrigée disponible aujourd'hui. Conclusion prudente : conserver l'échec visible et vérifier directement le mainteneur Pillow + l'index PyPI avant toute bump ou exception. Des pages CVE secondaires ne suffisent pas à conclure que le paquet corrigé est disponible dans l'environnement du projet.
+Sources de cette vérification additionnelle : https://security-tracker.debian.org/tracker/CVE-2026-137940 ; https://www.tenable.com/cve/CVE-2026-137940 ; https://www.greywatch.ai/early-warnings/advisories/pillow/ghsa-rr9w-vmjp-9cg9/ ; https://github.com/advisories/GHSA-fmhg-jj2c-g77v
