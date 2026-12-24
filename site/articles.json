@@ -1,7 +1,7 @@
 [
   {
-    "id": "20261224T160616-37979f20",
-    "date": "2026-12-24T16:06+00:00",
+    "id": "20261224T222742-b6c607dd",
+    "date": "2026-12-24T22:27+00:00",
     "theme": "Veille générale — résumé documentaire de secours",
     "title": "Veille technologique : sources à consulter",
     "summary": "Les flux consultés ont fourni des liens vers des publications sur la technologie, l’intelligence artificielle et les jeux vidéo. Ce résumé de secours ne confirme aucune annonce, date, disponibilité, prix ou caractéristique précise : les éléments détaillés doivent être vérifiés directement dans les articles d’origine. Cette sélection sert de point d’entrée documentaire et ne remplace pas la lecture des sources.",
@@ -9,7 +9,34 @@
     "tip": "Ouvrir les articles d’origine et vérifier chaque information importante dans sa source primaire.",
     "sources": [
       {
-        "title": "Avengers: Doomsday tel qu'il est est ' la Director's Cut,' précisent les frères Russo",
+        "title": "OpenAI's Video Game Wedding",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Thu, 24 Dec 2026 18:38:37 +0000",
+        "description": "",
+        "url": "https://fr.ign.com/gallery/95086/openais-video-game-wedding",
+        "source_type": "media"
+      },
+      {
+        "title": "Messages Shared Between OpenAI's Rogue AI Agents",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Thu, 24 Dec 2026 18:38:37 +0000",
+        "description": "",
+        "url": "https://fr.ign.com/gallery/95085/messages-shared-between-openais-rogue-ai-agents",
+        "source_type": "media"
+      },
+      {
+        "title": "OpenAI publie l’article complet sur ses agents IA rebelles, avec notamment des images de leur « mariage » dans un jeu vidéo",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Thu, 24 Dec 2026 18:38:37 +0000",
+        "description": "C'est encore plus bizarre que vous ne pouvez l'imaginer.",
+        "url": "https://fr.ign.com/ign-misc/95084/openai-publie-larticle-complet-sur-ses-agents-ia-rebelles-avec-notamment-des-images-de-leur-mariage",
+        "source_type": "media"
+      },
+      {
+        "title": "Avengers: Doomsday tel qu'il est est 'la Director's Cut,' précisent les frères Russo",
         "publisher": "IGN France",
         "domain": "fr.ign.com",
         "published": "Thu, 24 Dec 2026 13:14:12 +0000",
@@ -18,100 +45,17 @@
         "source_type": "media"
       },
       {
-        "title": "Retroid Pocket Flip 3 : le constructeur révèle le design complet de sa console",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Thu, 24 Dec 2026 13:02:19 +0000",
-        "description": "Un clapet simple avec un écran.",
-        "url": "https://fr.ign.com/retroid-pocket-flip-3/95082/retroid-pocket-flip-3-le-constructeur-revele-le-design-complet-de-sa-console",
-        "source_type": "media"
-      },
-      {
-        "title": "Après les critiques cinglantes, le réalisateur de Doomsday déclare que « les gens oublient parfois » que les films Avengers s’adressent aux enfants",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Thu, 24 Dec 2026 12:24:17 +0000",
-        "description": "C'est pas sérieux.",
-        "url": "https://fr.ign.com/avengers-doomsday/95081/apres-les-critiques-cinglantes-le-realisateur-de-doomsday-declare-que-les-gens-oublient-parfois-que",
-        "source_type": "media"
-      },
-      {
-        "title": "« J’essaie de me mettre dans la peau de ces gens» — Jonathan Majors réagit au sort réservé à Kang le Conquérant dans Avengers: Doomsday",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Thu, 24 Dec 2026 12:03:00 +0000",
-        "description": "« Je suis sûr que tout le monde est génial. »",
-        "url": "https://fr.ign.com/avengers-doomsday/95079/jessaie-de-me-mettre-dans-la-peau-de-ces-gens-jonathan-majors-reagit-au-sort-reserve-a-kang-le-conqu",
-        "source_type": "media"
-      },
-      {
-        "title": "OpenAI propose à certains partenaires une IA plus avancée que ses modèles grand public",
-        "publisher": "Le Figaro",
+        "title": "\"Je n'ai pas fait d'effort. Vraiment aucun effort\": un zélateur de l'IA clone en 30 minutes un jeu indépendant en développement depuis cinq ans pour prouver à son développeur que s'opposer à l'IA \"n'est pas une bonne stratégie\"",
+        "publisher": "BFM",
         "domain": "news.google.com",
-        "published": "Mon, 21 Dec 2026 21:35:12 GMT",
-        "description": "OpenAI propose à certains partenaires une IA plus avancée que ses modèles grand public    Le Figaro",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa0dXN0J5OEFkRG5OMlNId0tRWFdmdXJORFVkc2dxU09reEEyNnVLeUVmSVpObmFTYWR0c1JUSnAwNGZTeUdqeTRWQUdiX3I0a0ZsVFhUMVJQYkVyZ3NIT3NEZXIzdHRQM1RBOWVSRUpQLVU2NFBYUGFVa2l1Q2thS1RlZkRHdFNNU245TE14REpuNm1wSDJBbTZ5S005aUZSaDQwWkMzWUZ0dG9DLTBjQ1I2TjdDTldJNnhhVEkwNW02RU5FV1FWeEd3OWpUclFNRU5B?oc=5",
+        "published": "Tue, 22 Dec 2026 17:05:57 GMT",
+        "description": "\"Je n'ai pas fait d'effort. Vraiment aucun effort\": un zélateur de l'IA clone en 30 minutes un jeu indépendant en développement depuis cinq ans pour prouver à son développeur que s'opposer à l'IA \"n'est pas une bonne stratégie\"    BFM",
+        "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxOZGl3RGRfZmVodGtURUJKWFdQa050alBFOUZuRzVKblFhRW5uUWJHYUg3QXZMMm5tYnlyNkl6bk4xLVNaUW1CMUpvYkVtcXlyUGU3OTlmUFVXSlp3aFpNUFRaTE1CWW9KanhqLXNXQmxBckJWbDU4RGNBc3lRRXg4b3hoaXdLWnY0VXZzZ3VZclh4SjY0T3FzaGREUXpqQlp6RHhnNFBQRlptN1A1NU5pVU4yS25zSEc1Q2RWRTE0TGdTNmtfU2NBYjBMTUZmQ2FZNkFET05NOE5pVWFhWDVHQmxuVGYzbWZaUDVJaE1XWEpNOFFSYTd3VklPZDQwcDNjVExZSnJ6eUtOWENFcUlOZ1hLUDJyeEhkNkU5d2phT21zY21XN2pXWGJVMm0wdkFPLS1WREw1TW9kRHFKd2ZtLTQ1RG1nSmhmN2N5RzJ2QmVjRWdPdVEtSHlhLWU5MnVBZ0FJQVhrMGpmOUFDOTQwTzVVZjdmaXBvUWFianBjWU81bFZVWkVCcDlRWVk?oc=5",
         "source_type": "media"
       }
     ],
     "ai_notice": "Résumé documentaire de secours assemblé automatiquement à partir des liens collectés ; aucune annonce spécifique n’est confirmée.",
-    "translations": {
-      "en": {
-        "theme": "General monitoring — backup documentary summary",
-        "title": "Technology watch: sources to consult",
-        "summary": "The consulted feeds provided links to publications on technology, artificial intelligence, and video games. This backup summary does not confirm any announcement, date, availability, price, or specific feature: the detailed items must be verified directly in the original articles. This selection serves as a documentary entry point and does not replace reading the sources.",
-        "verdict": "The links are available, but no specific announcement is validated by this summary.",
-        "tip": "Open the original articles and verify each important piece of information in its primary source.",
-        "ai_notice": "Backup documentary summary automatically assembled from collected links; no specific announcement is confirmed.",
-        "audio_url": "audio/20261224T160616-37979f20-en.mp3"
-      },
-      "es": {
-        "theme": "Vigilancia general — resumen documental de respaldo",
-        "title": "Vigilancia tecnológica: fuentes a consultar",
-        "summary": "Los flujos consultados proporcionaron enlaces a publicaciones sobre tecnología, inteligencia artificial y videojuegos. Este resumen de respaldo no confirma ningún anuncio, fecha, disponibilidad, precio o característica específica: los elementos detallados deben verificarse directamente en los artículos originales. Esta selección sirve como punto de entrada documental y no reemplaza la lectura de las fuentes.",
-        "verdict": "Los enlaces están disponibles, pero ningún anuncio específico está validado por este resumen.",
-        "tip": "Abra los artículos originales y verifique cada información importante en su fuente primaria.",
-        "ai_notice": "Resumen documental de respaldo ensamblado automáticamente a partir de los enlaces recopilados; no se confirma ningún anuncio específico.",
-        "audio_url": "audio/20261224T160616-37979f20-es.mp3"
-      },
-      "de": {
-        "theme": "Allgemeine Überwachung — Backup-Dokumentationszusammenfassung",
-        "title": "Technologieüberwachung: zu konsultierende Quellen",
-        "summary": "Die konsultierten Feeds lieferten Links zu Publikationen über Technologie, künstliche Intelligenz und Videospiele. Diese Backup-Zusammenfassung bestätigt keine Ankündigung, Datum, Verfügbarkeit, Preis oder spezifische Eigenschaft: die detaillierten Elemente müssen direkt in den Originalartikeln überprüft werden. Diese Auswahl dient als dokumentarischer Einstiegspunkt und ersetzt nicht das Lesen der Quellen.",
-        "verdict": "Die Links sind verfügbar, aber keine spezifische Ankündigung wird durch diese Zusammenfassung bestätigt.",
-        "tip": "Öffnen Sie die Originalartikel und überprüfen Sie jede wichtige Information in ihrer Primärquelle.",
-        "ai_notice": "Backup-Dokumentationszusammenfassung automatisch aus gesammelten Links zusammengestellt; keine spezifische Ankündigung wird bestätigt.",
-        "audio_url": "audio/20261224T160616-37979f20-de.mp3"
-      },
-      "pt": {
-        "theme": "Monitoramento geral — resumo documental de backup",
-        "title": "Monitoramento tecnológico: fontes a consultar",
-        "summary": "Os fluxos consultados forneceram links para publicações sobre tecnologia, inteligência artificial e videogames. Este resumo de backup não confirma nenhuma anúncio, data, disponibilidade, preço ou característica específica: os itens detalhados devem ser verificados diretamente nos artigos originais. Esta seleção serve como ponto de entrada documental e não substitui a leitura das fontes.",
-        "verdict": "Os links estão disponíveis, mas nenhuma anúncio específico é validado por este resumo.",
-        "tip": "Abra os artigos originais e verifique cada informação importante em sua fonte primária.",
-        "ai_notice": "Resumo documental de backup montado automaticamente a partir dos links coletados; nenhuma anúncio específico é confirmado.",
-        "audio_url": "audio/20261224T160616-37979f20-pt.mp3"
-      },
-      "ar": {
-        "theme": "المراقبة العامة — ملخص وثائقي احتياطي",
-        "title": "مراقبة التكنولوجيا: المصادر التي يجب الاطلاع عليها",
-        "summary": "قدمت التدفقات التي تم استشارتها روابط إلى منشورات حول التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو. لا يؤكد هذا الملخص الاحتياطي أي إعلان، تاريخ، توافر، سعر أو ميزة محددة: يجب التحقق من العناصر المفصلة مباشرةً في المقالات الأصلية. تُعد هذه الاختيار نقطة دخول وثائقية ولا تحل محل قراءة المصادر.",
-        "verdict": "الروابط متاحة، لكن لا يتم تأكيد أي إعلان محدد من خلال هذا الملخص.",
-        "tip": "افتح المقالات الأصلية وتحقق من كل معلومة مهمة في المصدر الأساسي.",
-        "ai_notice": "ملخص وثائقي احتياطي تم تجميعه تلقائيًا من الروابط المجمعة؛ لا يتم تأكيد أي إعلان محدد.",
-        "audio_url": "audio/20261224T160616-37979f20-ar.mp3"
-      },
-      "zh": {
-        "theme": "一般监测 — 后备文件摘要",
-        "title": "技术监测：待查阅来源",
-        "summary": "所查询的流提供了关于技术、人工智能和视频游戏的出版物链接。此后备摘要未确认任何公告、日期、可用性、价格或具体特征：详细项目必须直接在原始文章中核实。此选择作为文件入口点，并不替代阅读来源。",
-        "verdict": "链接可用，但此摘要未验证任何具体公告。",
-        "tip": "打开原始文章并在其原始来源中核实每条重要信息。",
-        "ai_notice": "后备文件摘要自动从收集的链接组装；未确认任何具体公告。",
-        "audio_url": "audio/20261224T160616-37979f20-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261224T160616-37979f20.mp3"
+    "audio_url": "audio/20261224T222742-b6c607dd.mp3"
   },
   {
     "id": "20261223T223132-795202d0",
