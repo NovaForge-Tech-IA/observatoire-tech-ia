@@ -1,5 +1,101 @@
 [
   {
+    "id": "20261225T161414-3e84f69c",
+    "date": "2026-12-25T16:14+00:00",
+    "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
+    "title": "Gaming et jeux vidéo : détails insuffisants dans les sources",
+    "summary": "Les résultats récupérés signalent une actualité liée à Gaming et jeux vidéo, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
+    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
+    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
+    "sources": [
+      {
+        "title": "Si vous voulez faire un cadeau à IGN France pour Noel, rajoutez le site dans vos sources privilégiées Google",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Fri, 25 Dec 2026 11:15:17 +0000",
+        "description": "En route pour 2027.",
+        "url": "https://fr.ign.com/ign-france/95090/si-vous-voulez-faire-un-cadeau-a-ign-france-pour-noel-rajoutez-le-site-dans-vos-sources-privilegiees",
+        "source_type": "media"
+      },
+      {
+        "title": "Fable rend le divorce si cher que vous n'allez probablement pas tenter de vous marier à tous les PNJ que vous croiserez",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Fri, 25 Dec 2026 10:07:14 +0000",
+        "description": "C'est ça aussi le cynisme.",
+        "url": "https://fr.ign.com/fable-next-gen/95088/fable-rend-le-divorce-si-cher-que-vous-nallez-probablement-pas-tenter-de-vous-marier-a-tous-les-pnj",
+        "source_type": "media"
+      },
+      {
+        "title": "Les réalisateurs d'Avengers: Doomsday ont une explication hors-champ pour l'expérience ratée de Doctor Doom",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Fri, 25 Dec 2026 09:36:52 +0000",
+        "description": "La moitié du film est hors-champ.",
+        "url": "https://fr.ign.com/avengers-doomsday/95087/les-realisateurs-davengers-doomsday-ont-une-explication-hors-champ-pour-lexperience-ratee-de-doctor",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Gaming and video games — general monitoring (backup research)",
+        "title": "Gaming and video games: insufficient details in sources",
+        "summary": "The retrieved results indicate news related to Gaming and video games, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or modalities of the announcement. Refer to the original article and the concerned organization’s statement before accepting details.",
+        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
+        "tip": "Read the original article and look for an official statement before sharing the information.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261225T161414-3e84f69c-en.mp3"
+      },
+      "es": {
+        "theme": "Gaming y videojuegos — vigilancia general (búsqueda de respaldo)",
+        "title": "Gaming y videojuegos: detalles insuficientes en las fuentes",
+        "summary": "Los resultados recuperados indican noticias relacionadas con Gaming y videojuegos, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización concerniente antes de aceptar detalles.",
+        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
+        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261225T161414-3e84f69c-es.mp3"
+      },
+      "de": {
+        "theme": "Gaming und Videospiele — allgemeine Überwachung (Backup-Forschung)",
+        "title": "Gaming und Videospiele: unzureichende Details in den Quellen",
+        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten im Zusammenhang mit Gaming und Videospielen hin, aber die verfügbaren Auszüge wiedergeben hauptsächlich die Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Stellungnahme der betreffenden Organisation, bevor Sie Details übernehmen.",
+        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
+        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Stellungnahme, bevor Sie die Information teilen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261225T161414-3e84f69c-de.mp3"
+      },
+      "pt": {
+        "theme": "Gaming e videogames — monitoramento geral (pesquisa de backup)",
+        "title": "Gaming e videogames: detalhes insuficientes nas fontes",
+        "summary": "Os resultados recuperados indicam notícias relacionadas a Gaming e videogames, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização envolvida antes de aceitar detalhes.",
+        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
+        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261225T161414-3e84f69c-pt.mp3"
+      },
+      "ar": {
+        "theme": "العاب الفيديو والـGaming — المراقبة العامة (البحث الاحتياطي)",
+        "title": "العاب الفيديو والـGaming: تفاصيل غير كافية في المصادر",
+        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بالعاب الفيديو والـGaming، لكن المقتطفات المتاحة تعيد في الغالب العناوين ولا توفر عناصر كافية لتأكيد نطاق أو تأثير أو تفاصيل الإعلان. راجع المقال الأصلي وبيان المنظمة المعنية قبل اعتماد التفاصيل.",
+        "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
+        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
+        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261225T161414-3e84f69c-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏与电子游戏 — 一般监测（备份研究）",
+        "title": "游戏与电子游戏：来源信息不足",
+        "summary": "检索结果显示与游戏与电子游戏相关的新闻，但可用摘录主要复制标题，未提供足够信息来确认公告的范围、影响或方式。在接受细节前，请参阅原始文章和相关组织的声明。",
+        "verdict": "检索摘录不足以确认细节。",
+        "tip": "阅读原始文章并寻找官方声明后再分享信息。",
+        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261225T161414-3e84f69c-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261225T161414-3e84f69c.mp3"
+  },
+  {
     "id": "20261224T222742-b6c607dd",
     "date": "2026-12-24T22:27+00:00",
     "theme": "Veille générale — résumé documentaire de secours",
@@ -2674,110 +2770,5 @@
       }
     },
     "audio_url": "audio/20261206T183752-515d7ac5.mp3"
-  },
-  {
-    "id": "20261206T094445-41b55b65",
-    "date": "2026-12-06T09:44+00:00",
-    "theme": "Technologies d'IA et d'accessibilité dans le gaming moderne",
-    "title": "Fortnite Infinite et Silver Palace : nouvelles mécaniques et incertitudes d’IA",
-    "summary": "Fortnite Infinite, dévoilé aujourd’hui, introduit un mode « Run » et l’outil Stormbreaker, comme le montre le trailer officiel. Le jeu promet une expérience de Battle Royale renouvelée, mais les détails précis de ces mécanismes restent à confirmer. Silver Palace, quant à lui, est présenté comme un action‑RPG victorien axé sur les enquêtes, après une prise en main positive à la Gamescom ; aucune information fiable n’évoque l’intégration de technologies d’IA pour l’accessibilité.",
-    "verdict": "Les sources indiquent les nouveautés de Fortnite Infinite et les ambitions de Silver Palace, mais aucune confirmation détaillée sur les mécanismes ou l’IA n’est disponible.",
-    "tip": "Vérifiez les mises à jour officielles des éditeurs pour les spécifications techniques et les options d’accessibilité.",
-    "sources": [
-      {
-        "title": "Fortnite Infinite lance un nouvelle ère avec des changements majeurs au gameplay présentés dans le trailer",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 05 Dec 2026 21:32:27 +0000",
-        "description": "On passe à autre chose.",
-        "url": "https://fr.ign.com/fortnite/94511/fortnite-infinite-lance-un-nouvelle-ere-avec-des-changements-majeurs-au-gameplay-presentes-dans-le-t",
-        "source_type": "media"
-      },
-      {
-        "title": "Fortnite - Official Infinite Launch Trailer",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 05 Dec 2026 15:13:52 +0000",
-        "description": "Victory is only the beginning! Check out the new Fortnite Infinite trailer and explore a new world, become an Infinite, and bring the thunder with Stormbreaker. Win a Battle Royale match and start a Run: drop into the middle of a live match with your winning loadout and unlock the most powerful gear in the game for anyone to find on an all-new map. Fortnite Infinite launches today.",
-        "url": "https://fr.ign.com/fortnite/94512/fortnite-official-infinite-launch-trailer",
-        "source_type": "media"
-      },
-      {
-        "title": "Preview Silver Palace : l'action-RPG spectaculaire qui mise tout sur les enquêtes",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 05 Dec 2026 13:00:21 +0000",
-        "description": "Silver Palace dévoile les ambitions de son action-RPG mêlant combats spectaculaires, exploration d'une cité victorienne et enquêtes approfondies. À quelques jours de son lancement, Silver Palace dévoile les ambitions de son action-RPG mêlant combats spectaculaires, exploration d'une cité victorienne et enquêtes approfondies, après une première prise en main convaincante à la Gamescom.",
-        "url": "https://fr.ign.com/silver-palace/94343/preview-silver-palace-laction-rpg-spectaculaire-qui-mise-tout-sur-les-enquetes",
-        "source_type": "media"
-      },
-      {
-        "title": "Silver Palace - screen éditeur",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sat, 05 Dec 2026 13:00:21 +0000",
-        "description": "",
-        "url": "https://fr.ign.com/silver-palace/94344/silver-palace-screen-editeur",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "AI and Accessibility Technologies in Modern Gaming",
-        "title": "Fortnite Infinite and Silver Palace: New Mechanics and AI Uncertainties",
-        "summary": "Fortnite Infinite, unveiled today, introduces a \"Run\" mode and the Stormbreaker tool, as shown in the official trailer. The game promises a renewed Battle Royale experience, but the precise details of these mechanisms remain to be confirmed. Silver Palace, on the other hand, is presented as a Victorian action‑RPG focused on investigations, after a positive hands‑on at Gamescom; no reliable information mentions the integration of AI technologies for accessibility.",
-        "verdict": "Sources indicate the new features of Fortnite Infinite and the ambitions of Silver Palace, but no detailed confirmation on the mechanisms or AI is available.",
-        "tip": "Check the official publishers’ updates for technical specifications and accessibility options.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for the full context.",
-        "audio_url": "audio/20261206T094445-41b55b65-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnologías de IA y accesibilidad en los videojuegos modernos",
-        "title": "Fortnite Infinite y Silver Palace: nuevas mecánicas e incertidumbres de IA",
-        "summary": "Fortnite Infinite, revelado hoy, introduce un modo \"Run\" y la herramienta Stormbreaker, como se muestra en el tráiler oficial. El juego promete una experiencia renovada de Battle Royale, pero los detalles precisos de estos mecanismos aún deben confirmarse. Silver Palace, por su parte, se presenta como un action‑RPG victoriano centrado en investigaciones, tras una prueba positiva en Gamescom; no hay información fiable que mencione la integración de tecnologías de IA para la accesibilidad.",
-        "verdict": "Las fuentes indican las novedades de Fortnite Infinite y las ambiciones de Silver Palace, pero no hay confirmación detallada sobre los mecanismos o la IA.",
-        "tip": "Verifique las actualizaciones oficiales de los editores para las especificaciones técnicas y las opciones de accesibilidad.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261206T094445-41b55b65-es.mp3"
-      },
-      "de": {
-        "theme": "KI- und Barrierefreiheitstechnologien im modernen Gaming",
-        "title": "Fortnite Infinite und Silver Palace: Neue Mechaniken und KI-Unsicherheiten",
-        "summary": "Fortnite Infinite, heute vorgestellt, führt einen \"Run\"-Modus und das Tool Stormbreaker ein, wie im offiziellen Trailer gezeigt. Das Spiel verspricht ein erneuertes Battle‑Royale-Erlebnis, aber die genauen Details dieser Mechaniken müssen noch bestätigt werden. Silver Palace wird hingegen als viktorianisches Action‑RPG mit Fokus auf Ermittlungen präsentiert, nach einer positiven Hands‑On-Erfahrung bei der Gamescom; keine zuverlässigen Informationen erwähnen die Integration von KI-Technologien für Barrierefreiheit.",
-        "verdict": "Quellen deuten auf die Neuerungen von Fortnite Infinite und die Ambitionen von Silver Palace hin, aber es gibt keine detaillierte Bestätigung zu Mechaniken oder KI.",
-        "tip": "Überprüfen Sie die offiziellen Updates der Publisher für technische Spezifikationen und Barrierefreiheitsoptionen.",
-        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Bitte prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261206T094445-41b55b65-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologias de IA e acessibilidade em jogos modernos",
-        "title": "Fortnite Infinite e Silver Palace: novas mecânicas e incertezas de IA",
-        "summary": "Fortnite Infinite, revelado hoje, introduz um modo \"Run\" e a ferramenta Stormbreaker, como mostrado no trailer oficial. O jogo promete uma experiência renovada de Battle Royale, mas os detalhes precisos desses mecanismos ainda precisam ser confirmados. Silver Palace, por outro lado, é apresentado como um action‑RPG vitoriano focado em investigações, após uma experiência positiva na Gamescom; nenhuma informação confiável menciona a integração de tecnologias de IA para acessibilidade.",
-        "verdict": "Fontes indicam as novidades do Fortnite Infinite e as ambições do Silver Palace, mas nenhuma confirmação detalhada sobre os mecanismos ou IA está disponível.",
-        "tip": "Verifique as atualizações oficiais dos editores para especificações técnicas e opções de acessibilidade.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261206T094445-41b55b65-pt.mp3"
-      },
-      "ar": {
-        "theme": "تكنولوجيات الذكاء الاصطناعي وإمكانية الوصول في ألعاب الفيديو الحديثة",
-        "title": "فورتنايت إنفينيت وسيلفر بالاس: آليات جديدة وعدم اليقين في الذكاء الاصطناعي",
-        "summary": "فورتنايت إنفينيت، الذي تم الكشف عنه اليوم، يقدم وضع \"ركض\" وأداة Stormbreaker، كما يظهر في الفيديو الرسمي. اللعبة تعد بتجربة جديدة للعبة باتل رويال، لكن تفاصيل هذه الآليات الدقيقة لا تزال بحاجة إلى تأكيد. سيلفر بالاس، من ناحية أخرى، يُقدَّم كـ action‑RPG في العصر الفيكتوري يركز على التحقيقات، بعد تجربة إيجابية في Gamescom؛ لا توجد معلومات موثوقة تشير إلى دمج تقنيات الذكاء الاصطناعي في إمكانية الوصول.",
-        "verdict": "المصادر تشير إلى الميزات الجديدة في فورتنايت إنفينيت وطموحات سيلفر بالاس، لكن لا توجد تأكيدات مفصلة حول الآليات أو الذكاء الاصطناعي.",
-        "tip": "تحقق من التحديثات الرسمية للناشرين للمواصفات التقنية وخيارات إمكانية الوصول.",
-        "ai_notice": "المقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261206T094445-41b55b65-ar.mp3"
-      },
-      "zh": {
-        "theme": "现代游戏中的AI与无障碍技术",
-        "title": "Fortnite Infinite 与 Silver Palace：新机制与AI不确定性",
-        "summary": "Fortnite Infinite 今日公布，推出“Run”模式和 Stormbreaker 工具，正如官方预告片所示。游戏承诺提供全新的 Battle Royale 体验，但这些机制的具体细节仍待确认。Silver Palace 则被定位为以调查为核心的维多利亚式动作RPG，在 Gamescom 上获得积极体验；没有可靠信息提及将AI技术用于无障碍功能。",
-        "verdict": "来源显示 Fortnite Infinite 的新功能和 Silver Palace 的野心，但尚无关于机制或AI的详细确认。",
-        "tip": "请查看发行商的官方更新，以获取技术规格和无障碍选项。",
-        "ai_notice": "文章在所列来源的帮助下使用 groq 撰写。请参阅链接获取完整背景。",
-        "audio_url": "audio/20261206T094445-41b55b65-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261206T094445-41b55b65.mp3"
   }
 ]
