@@ -1,5 +1,83 @@
 [
   {
+    "id": "20261226T153104-d11f2a2a",
+    "date": "2026-12-26T15:31+00:00",
+    "theme": "Jeux vidéo annoncés pour 2027 et dates à confirmer",
+    "title": "Jeux vidéo 2027 : aucune annonce précise à ce jour",
+    "summary": "Les articles publiés par IGN France évoquent seulement une vague perspective d’« en route pour 2027 » sans détailler de titres ou de dates. Cette absence de précisions laisse les lecteurs sans information concrète sur les futurs jeux. Le manque de sources officielles ou de communiqués d’éditeurs rend difficile de confirmer quoi que ce soit. Les fans devront attendre des annonces plus détaillées avant de planifier leurs achats.",
+    "verdict": "Les sources consultées ne documentent pas de titres ou de dates de sortie pour 2027 ; cela ne signifie pas qu’ils n’ont pas encore été annoncés.",
+    "tip": "Surveillez les communiqués d’éditeurs et les conférences majeures pour obtenir des informations fiables.",
+    "sources": [
+      {
+        "title": "Si vous voulez faire un cadeau à IGN France pour Noel, rajoutez le site dans vos sources privilégiées Google",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Fri, 25 Dec 2026 11:15:17 +0000",
+        "description": "En route pour 2027.",
+        "url": "https://fr.ign.com/ign-france/95090/si-vous-voulez-faire-un-cadeau-a-ign-france-pour-noel-rajoutez-le-site-dans-vos-sources-privilegiees",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Video games announced for 2027 and dates to confirm",
+        "title": "Video games 2027: no precise announcement to date",
+        "summary": "The articles published by IGN France only mention a vague prospect of \"on the way to 2027\" without detailing titles or dates. This lack of specifics leaves readers without concrete information on future games. The absence of official sources or publisher statements makes it difficult to confirm anything. Fans will have to wait for more detailed announcements before planning their purchases.",
+        "verdict": "The consulted sources do not document any titles or release dates for 2027; this does not mean they have not yet been announced.",
+        "tip": "Keep an eye on publisher press releases and major conferences for reliable information.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261226T153104-d11f2a2a-en.mp3"
+      },
+      "es": {
+        "theme": "Videojuegos anunciados para 2027 y fechas por confirmar",
+        "title": "Videojuegos 2027: no hay anuncio preciso hasta la fecha",
+        "summary": "Los artículos publicados por IGN France solo mencionan una perspectiva vaga de \"en camino a 2027\" sin detallar títulos ni fechas. Esta falta de especificaciones deja a los lectores sin información concreta sobre los futuros juegos. La ausencia de fuentes oficiales o comunicados de los editores dificulta confirmar cualquier cosa. Los fans tendrán que esperar anuncios más detallados antes de planificar sus compras.",
+        "verdict": "Las fuentes consultadas no documentan títulos ni fechas de lanzamiento para 2027; esto no significa que no hayan sido anunciados aún.",
+        "tip": "Mantente atento a los comunicados de los editores y a las conferencias importantes para obtener información fiable.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261226T153104-d11f2a2a-es.mp3"
+      },
+      "de": {
+        "theme": "Für 2027 angekündigte Videospiele und zu bestätigende Termine",
+        "title": "Videospiele 2027: bis jetzt keine präzise Ankündigung",
+        "summary": "Die von IGN France veröffentlichten Artikel erwähnen lediglich eine vage Perspektive von \"auf dem Weg zu 2027\" ohne Titel oder Termine zu nennen. Das Fehlen von Details lässt die Leser ohne konkrete Informationen zu zukünftigen Spielen zurück. Das Fehlen offizieller Quellen oder Publisher‑Pressemitteilungen erschwert die Bestätigung von irgendetwas. Fans müssen auf detailliertere Ankündigungen warten, bevor sie ihre Käufe planen.",
+        "verdict": "Die konsultierten Quellen dokumentieren keine Titel oder Veröffentlichungsdaten für 2027; das bedeutet nicht, dass sie noch nicht angekündigt wurden.",
+        "tip": "Behalte Publisher‑Pressemitteilungen und große Konferenzen im Auge, um zuverlässige Informationen zu erhalten.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261226T153104-d11f2a2a-de.mp3"
+      },
+      "pt": {
+        "theme": "Jogos anunciados para 2027 e datas a confirmar",
+        "title": "Jogos 2027: nenhuma anúncio preciso até o momento",
+        "summary": "Os artigos publicados pela IGN France mencionam apenas uma perspectiva vaga de \"em caminho para 2027\" sem detalhar títulos ou datas. Essa falta de especificações deixa os leitores sem informações concretas sobre os futuros jogos. A ausência de fontes oficiais ou comunicados de editores dificulta a confirmação de qualquer coisa. Os fãs terão que esperar por anúncios mais detalhados antes de planejar suas compras.",
+        "verdict": "As fontes consultadas não documentam títulos ou datas de lançamento para 2027; isso não significa que ainda não tenham sido anunciados.",
+        "tip": "Fique atento aos comunicados de editores e às conferências importantes para obter informações confiáveis.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261226T153104-d11f2a2a-pt.mp3"
+      },
+      "ar": {
+        "theme": "ألعاب فيديو معلنة لعام 2027 وتواريخ لتأكيدها",
+        "title": "ألعاب فيديو 2027: لا توجد إعلان محدد حتى الآن",
+        "summary": "المقالات المنشورة من قبل IGN France تشير فقط إلى منظور ضبابي لـ \"في طريقه إلى 2027\" دون تفصيل العناوين أو التواريخ. هذا النقص في التفاصيل يترك القراء دون معلومات ملموسة حول الألعاب المستقبلية. عدم وجود مصادر رسمية أو بيانات صحفية من الناشرين يجعل من الصعب تأكيد أي شيء. سيضطر المعجبون إلى انتظار إعلانات أكثر تفصيلاً قبل تخطيط مشترياتهم.",
+        "verdict": "المصادر التي تم استشارةها لا توثق أي عناوين أو تواريخ إصدار لعام 2027؛ هذا لا يعني أنها لم تُعلن بعد.",
+        "tip": "تابع بيانات الصحافة للناشرين والمؤتمرات الكبرى للحصول على معلومات موثوقة.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261226T153104-d11f2a2a-ar.mp3"
+      },
+      "zh": {
+        "theme": "2027年公布的电子游戏及待确认的日期",
+        "title": "2027年电子游戏：目前没有具体公告",
+        "summary": "IGN France发布的文章仅提到“前往2027”的模糊前景，未详细说明标题或日期。这种缺乏细节使读者无法获得关于未来游戏的具体信息。缺乏官方来源或发行商公告，使得确认任何信息变得困难。粉丝们需要等待更详细的公告，才能计划购买。",
+        "verdict": "所查阅的来源未记录2027年的任何标题或发布日期；这并不意味着它们尚未公布。",
+        "tip": "关注发行商的新闻稿和大型会议，以获取可靠信息。",
+        "ai_notice": "文章在所列来源的帮助下使用groq撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261226T153104-d11f2a2a-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261226T153104-d11f2a2a.mp3"
+  },
+  {
     "id": "20261225T222652-492b1e38",
     "date": "2026-12-25T22:26+00:00",
     "theme": "Veille générale — résumé documentaire de secours",
@@ -2683,92 +2761,5 @@
       }
     },
     "audio_url": "audio/20261207T185842-0b0b24f2.mp3"
-  },
-  {
-    "id": "20261206T183752-515d7ac5",
-    "date": "2026-12-06T18:37+00:00",
-    "theme": "Technologies d’IA et innovations disruptives dans le gaming",
-    "title": "Technologies d’IA et innovations disruptives dans le gaming : détails insuffisants dans les sources",
-    "summary": "Les résultats récupérés signalent une actualité liée à Technologies d’IA et innovations disruptives dans le gaming, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
-    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
-    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
-    "sources": [
-      {
-        "title": "Fortnite bat un nouveau record du monde : plus de 19 millions de joueurs ont assisté au concert « Out of Time » de Drake",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sun, 06 Dec 2026 16:56:28 +0000",
-        "description": "Headlines.",
-        "url": "https://fr.ign.com/fortnite/94513/fortnite-bat-un-nouveau-record-du-monde-plus-de-19-millions-de-joueurs-ont-assiste-au-concert-out-of",
-        "source_type": "media"
-      },
-      {
-        "title": "Ed Boon dément les rumeurs d'un reboot de Mortal Kombat",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Sun, 06 Dec 2026 16:48:18 +0000",
-        "description": "Rayon X.",
-        "url": "https://fr.ign.com/mortal-kombat-1/94515/ed-boon-dement-les-rumeurs-dun-reboot-de-mortal-kombat",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "AI Technologies and Disruptive Innovations in Gaming",
-        "title": "AI Technologies and Disruptive Innovations in Gaming: Insufficient Details in Sources",
-        "summary": "The retrieved results indicate news related to AI Technologies and Disruptive Innovations in Gaming, but the available excerpts mainly contain titles and do not provide enough information to confirm the scope, effects, or modalities of the announcement. Refer to the original article and the concerned organization’s press release before accepting details.",
-        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
-        "tip": "Read the original article and look for an official press release before sharing the information.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261206T183752-515d7ac5-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnologías de IA e innovaciones disruptivas en el gaming",
-        "title": "Tecnologías de IA e innovaciones disruptivas en el gaming: detalles insuficientes en las fuentes",
-        "summary": "Los resultados recuperados indican una noticia relacionada con Tecnologías de IA e innovaciones disruptivas en el gaming, pero los fragmentos disponibles se limitan principalmente a los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización correspondiente antes de aceptar detalles.",
-        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
-        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261206T183752-515d7ac5-es.mp3"
-      },
-      "de": {
-        "theme": "KI-Technologien und disruptive Innovationen im Gaming",
-        "title": "KI-Technologien und disruptive Innovationen im Gaming: Unzureichende Details in den Quellen",
-        "summary": "Die abgerufenen Ergebnisse deuten auf Nachrichten zu KI-Technologien und disruptiven Innovationen im Gaming hin, jedoch enthalten die verfügbaren Auszüge hauptsächlich Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details annehmen.",
-        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
-        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Pressemitteilung, bevor Sie die Information teilen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261206T183752-515d7ac5-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologias de IA e inovações disruptivas no gaming",
-        "title": "Tecnologias de IA e inovações disruptivas no gaming: detalhes insuficientes nas fontes",
-        "summary": "Os resultados recuperados indicam uma notícia relacionada a Tecnologias de IA e inovações disruptivas no gaming, mas os trechos disponíveis contêm principalmente títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização em questão antes de aceitar detalhes.",
-        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
-        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261206T183752-515d7ac5-pt.mp3"
-      },
-      "ar": {
-        "theme": "تكنولوجيا الذكاء الاصطناعي والابتكارات المدمرة في الألعاب",
-        "title": "تكنولوجيا الذكاء الاصطناعي والابتكارات المدمرة في الألعاب: تفاصيل غير كافية في المصادر",
-        "summary": "تشير النتائج المسترجعة إلى أخبار متعلقة بتكنولوجيا الذكاء الاصطناعي والابتكارات المدمرة في الألعاب، لكن المقتطفات المتاحة تتضمن في الغالب العناوين ولا توفر ما يكفي من العناصر لتأكيد النطاق أو الآثار أو أساليب الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل اعتماد التفاصيل.",
-        "verdict": "المقتطفات المسترجعة لا تكفي لتأكيد التفاصيل.",
-        "tip": "اقرأ المقال الأصلي وابحث عن بيان صحفي رسمي قبل مشاركة المعلومات.",
-        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261206T183752-515d7ac5-ar.mp3"
-      },
-      "zh": {
-        "theme": "AI技术与游戏中的颠覆性创新",
-        "title": "AI技术与游戏中的颠覆性创新：来源信息不足",
-        "summary": "检索结果显示与AI技术与游戏中的颠覆性创新相关的新闻，但可用摘录主要包含标题，未能提供足够信息以确认公告的范围、影响或方式。在接受细节前，请参阅原始文章和相关组织的新闻稿。",
-        "verdict": "检索摘录不足以确认细节。",
-        "tip": "在分享信息前阅读原始文章并寻找官方新闻稿。",
-        "ai_notice": "文章由groq根据所示来源协助撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261206T183752-515d7ac5-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261206T183752-515d7ac5.mp3"
   }
 ]
