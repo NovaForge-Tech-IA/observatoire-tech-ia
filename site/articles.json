@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261227T215148-6e676bcd",
+    "date": "2026-12-27T21:51+00:00",
+    "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
+    "title": "Nintendo Switch 2 et la série Harry Potter : un aperçu des titres et du ton",
+    "summary": "IGN France annonce que la Switch 2 accueillera des jeux emblématiques comme Metroid Ravenous, Kirby et Mario Party, soulignant une stratégie de retour sur des franchises reconnues, sans préciser de date de sortie. La même source note que les deux premiers épisodes de la nouvelle série Harry Potter surpassent les films, ce qui laisse présager un bon départ mais ne garantit pas la pérennité de la série. Les lecteurs peuvent ainsi anticiper les grands titres à venir tout en restant conscients de l’incertitude sur la longévité de la franchise.",
+    "verdict": "Les informations proviennent d’IGN France, une source journalistique fiable, mais aucune date officielle n’est mentionnée.",
+    "tip": "Surveillez les communiqués officiels de Nintendo pour confirmer les dates de sortie de la Switch 2.",
+    "sources": [
+      {
+        "title": "Que faut-il attendre de Nintendo en 2027 ?",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sun, 27 Dec 2026 12:50:37 +0000",
+        "description": "De Metroid Ravenous et Kirby à Mario Party, voici tous les grands titres de la Switch 2 qui sortiront au cours de la nouvelle année.",
+        "url": "https://fr.ign.com/metroid-ravenous/95093/que-faut-il-attendre-de-nintendo-en-2027",
+        "source_type": "media"
+      },
+      {
+        "title": "Critique Harry Potter : les deux premiers épisodes sont meilleurs que les films",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 26 Dec 2026 12:58:43 +0000",
+        "description": "Les deux premiers épisodes sont meilleurs que les films. Un démarrage en grande forme pour la nouvelle série Harry Potter. Ca rassure pour le reste de la saison.",
+        "url": "https://fr.ign.com/harry-potter-the-series/95092/critique-harry-potter-les-deux-premiers-episodes-sont-meilleurs-que-les-films",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Gaming and video games — general watch (backup research)",
+        "title": "Nintendo Switch 2 and the Harry Potter series: an overview of titles and tone",
+        "summary": "IGN France announces that the Switch 2 will host iconic games such as Metroid Ravenous, Kirby and Mario Party, highlighting a strategy of returning to recognised franchises, without specifying a release date. The same source notes that the first two episodes of the new Harry Potter series surpass the films, suggesting a good start but not guaranteeing the series’ longevity. Readers can thus anticipate upcoming major titles while remaining aware of uncertainty about the franchise’s durability.",
+        "verdict": "The information comes from IGN France, a reliable journalistic source, but no official date is mentioned.",
+        "tip": "Watch official Nintendo announcements to confirm Switch 2 release dates.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
+        "audio_url": "audio/20261227T215148-6e676bcd-en.mp3"
+      },
+      "es": {
+        "theme": "Gaming y videojuegos — vigilancia general (búsqueda de respaldo)",
+        "title": "Nintendo Switch 2 y la serie Harry Potter: una visión general de los títulos y el tono",
+        "summary": "IGN France anuncia que la Switch 2 albergará juegos emblemáticos como Metroid Ravenous, Kirby y Mario Party, destacando una estrategia de retorno a franquicias reconocidas, sin especificar una fecha de lanzamiento. La misma fuente señala que los dos primeros episodios de la nueva serie Harry Potter superan a las películas, lo que sugiere un buen comienzo pero no garantiza la longevidad de la serie. Los lectores pueden anticipar así los grandes títulos futuros mientras permanecen conscientes de la incertidumbre sobre la durabilidad de la franquicia.",
+        "verdict": "La información proviene de IGN France, una fuente periodística fiable, pero no se menciona ninguna fecha oficial.",
+        "tip": "Supervisa los comunicados oficiales de Nintendo para confirmar las fechas de lanzamiento de la Switch 2.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261227T215148-6e676bcd-es.mp3"
+      },
+      "de": {
+        "theme": "Gaming und Videospiele — allgemeine Beobachtung (Backup-Forschung)",
+        "title": "Nintendo Switch 2 und die Harry Potter-Serie: Überblick über Titel und Ton",
+        "summary": "IGN France kündigt an, dass die Switch 2 ikonische Spiele wie Metroid Ravenous, Kirby und Mario Party aufnehmen wird, wobei eine Strategie zurück zu anerkannten Franchises betont wird, ohne ein Veröffentlichungsdatum anzugeben. Die gleiche Quelle bemerkt, dass die ersten beiden Episoden der neuen Harry Potter-Serie die Filme übertreffen, was einen guten Start verspricht, aber die Langlebigkeit der Serie nicht garantiert. Leser können somit kommende Haupttitel erwarten und gleichzeitig die Unsicherheit über die Dauerhaftigkeit der Franchise berücksichtigen.",
+        "verdict": "Die Informationen stammen von IGN France, einer zuverlässigen journalistischen Quelle, jedoch wird kein offizielles Datum genannt.",
+        "tip": "Behalte die offiziellen Nintendo‑Mitteilungen im Auge, um die Release‑Termine der Switch 2 zu bestätigen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261227T215148-6e676bcd-de.mp3"
+      },
+      "pt": {
+        "theme": "Jogos e videogames — monitoramento geral (pesquisa de backup)",
+        "title": "Nintendo Switch 2 e a série Harry Potter: uma visão geral dos títulos e do tom",
+        "summary": "IGN France anuncia que a Switch 2 receberá jogos emblemáticos como Metroid Ravenous, Kirby e Mario Party, destacando uma estratégia de retorno a franquias reconhecidas, sem especificar data de lançamento. A mesma fonte observa que os dois primeiros episódios da nova série Harry Potter superam os filmes, sugerindo um bom começo, mas não garantindo a longevidade da série. Os leitores podem, assim, antecipar os grandes títulos futuros enquanto permanecem conscientes da incerteza sobre a durabilidade da franquia.",
+        "verdict": "As informações vêm da IGN France, uma fonte jornalística confiável, mas nenhuma data oficial é mencionada.",
+        "tip": "Acompanhe os comunicados oficiais da Nintendo para confirmar as datas de lançamento da Switch 2.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261227T215148-6e676bcd-pt.mp3"
+      },
+      "ar": {
+        "theme": "الألعاب وألعاب الفيديو — مراقبة عامة (بحث احتياطي)",
+        "title": "نintendo Switch 2 وسلسلة هاري بوتر: نظرة عامة على العناوين والنبرة",
+        "summary": "أعلنت IGN France أن Switch 2 ستستضيف ألعابًا أيقونية مثل Metroid Ravenous و Kirby و Mario Party، مع إبراز استراتيجية العودة إلى الأطر المعروفة، دون تحديد تاريخ إصدار. تشير نفس المصدر إلى أن الحلقات الأولى من سلسلة هاري بوتر الجديدة تتفوق على الأفلام، ما يشير إلى بداية جيدة ولكن لا يضمن استمرارية السلسلة. يمكن للقراء بالتالي توقع العناوين الكبرى القادمة مع البقاء واعين لعدم اليقين حول مدى دوام السلسلة.",
+        "verdict": "المعلومات تأتي من IGN France، وهي مصدر صحفي موثوق، لكن لا توجد تواريخ رسمية مذكورة.",
+        "tip": "راقب البيانات الرسمية من Nintendo لتأكيد تواريخ إصدار Switch 2.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261227T215148-6e676bcd-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏与视频游戏 — 一般监测（备份研究）",
+        "title": "Nintendo Switch 2 与哈利·波特系列：标题与语调概览",
+        "summary": "IGN France 宣布 Switch 2 将推出 Metroid Ravenous、Kirby 和 Mario Party 等标志性游戏，强调回归知名系列的策略，但未说明发布日期。 同一来源指出，新哈利·波特系列的前两集超过了电影，暗示良好开端，但并不保证系列的长期性。 读者可以预见即将推出的主要标题，同时保持对系列寿命不确定性的认识。",
+        "verdict": "信息来自 IGN France，这是一个可靠的新闻来源，但未提及官方日期。",
+        "tip": "关注 Nintendo 官方公告以确认 Switch 2 的发布日期。",
+        "ai_notice": "文章在 groq 的帮助下根据所述来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261227T215148-6e676bcd-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261227T215148-6e676bcd.mp3"
+  },
+  {
     "id": "20261227T155130-303da693",
     "date": "2026-12-27T15:51+00:00",
     "theme": "Technologies d’IA et innovations disruptives dans le gaming",
@@ -2665,92 +2752,5 @@
       }
     },
     "audio_url": "audio/20261208T180915-911cad56.mp3"
-  },
-  {
-    "id": "20261208T145539-28826bb9",
-    "date": "2026-12-08T14:55+00:00",
-    "theme": "Technologies et innovations transformatrices du gaming",
-    "title": "Arkheron et le G27Q26MT : promesses et incertitudes",
-    "summary": "Le jeu Arkheron, en early access sur PS5 Pro, promet une expérience riche mais son avenir dépendra de la fidélisation de sa communauté, selon IGN France. Le nouveau moniteur G27Q26MT de GIGABYTE annonce un mode triple jusqu’à 400 Hz, mais son impact réel sur les performances de jeu reste à confirmer. Les deux lancements soulignent que les attentes sont élevées, tandis que les preuves concrètes de long terme sont encore à venir.",
-    "verdict": "Les sources consultées ne confirment pas la durabilité de l’engagement communautaire d’Arkheron ni l’efficacité du mode triple du G27Q26MT.",
-    "tip": "Surveillez les retours des joueurs et les benchmarks comparatifs pour évaluer l’impact réel de ces innovations.",
-    "sources": [
-      {
-        "title": "Arkheron - early access PS5 Pro",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 08 Dec 2026 13:00:22 +0000",
-        "description": "",
-        "url": "https://fr.ign.com/arkheron/94540/arkheron-early-access-ps5-pro",
-        "source_type": "media"
-      },
-      {
-        "title": "GIGABYTE G27Q26MT : un moniteur gaming de 27 pouces à triple mode jusqu'à 400 Hz annoncé",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 08 Dec 2026 12:36:36 +0000",
-        "description": "Un écran, trois fréquences.",
-        "url": "https://fr.ign.com/gigabyte-g27q26mt/94567/gigabyte-g27q26mt-un-moniteur-gaming-de-27-pouces-a-triple-mode-jusqua-400-hz-annonce",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Transformative gaming technologies and innovations",
-        "title": "Arkheron and the G27Q26MT: promises and uncertainties",
-        "summary": "Arkheron, in early access on PS5 Pro, promises a rich experience but its future will depend on community retention, according to IGN France. GIGABYTE’s new G27Q26MT monitor announces a triple mode up to 400 Hz, yet its real impact on gaming performance remains to be confirmed. Both launches highlight high expectations, while concrete long‑term evidence is still pending.",
-        "verdict": "Sources consulted do not confirm the durability of Arkheron's community engagement or the effectiveness of the G27Q26MT’s triple mode.",
-        "tip": "Monitor player feedback and comparative benchmarks to assess the real impact of these innovations.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
-        "audio_url": "audio/20261208T145539-28826bb9-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnologías e innovaciones transformadoras del gaming",
-        "title": "Arkheron y el G27Q26MT: promesas e incertidumbres",
-        "summary": "El juego Arkheron, en early access en PS5 Pro, promete una experiencia rica pero su futuro dependerá de la retención de su comunidad, según IGN France. El nuevo monitor G27Q26MT de GIGABYTE anuncia un modo triple hasta 400 Hz, pero su impacto real en el rendimiento del juego sigue por confirmar. Ambos lanzamientos subrayan altas expectativas, mientras que las pruebas concretas a largo plazo aún están por venir.",
-        "verdict": "Las fuentes consultadas no confirman la durabilidad del compromiso comunitario de Arkheron ni la eficacia del modo triple del G27Q26MT.",
-        "tip": "Supervisa los comentarios de los jugadores y las comparativas de benchmarks para evaluar el impacto real de estas innovaciones.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261208T145539-28826bb9-es.mp3"
-      },
-      "de": {
-        "theme": "Transformative Gaming-Technologien und Innovationen",
-        "title": "Arkheron und der G27Q26MT: Versprechen und Unsicherheiten",
-        "summary": "Das Spiel Arkheron, in Early Access auf PS5 Pro, verspricht ein reichhaltiges Erlebnis, aber seine Zukunft hängt von der Bindung der Community ab, laut IGN France. Der neue G27Q26MT-Monitor von GIGABYTE kündigt einen Dreifachmodus bis 400 Hz an, dessen tatsächlicher Einfluss auf die Spielleistung bleibt jedoch zu bestätigen. Beide Produkte betonen hohe Erwartungen, während konkrete langfristige Beweise noch ausstehen.",
-        "verdict": "Die konsultierten Quellen bestätigen nicht die Nachhaltigkeit des Community‑Engagements von Arkheron oder die Wirksamkeit des Dreifachmodus des G27Q26MT.",
-        "tip": "Beobachten Sie das Feedback der Spieler und vergleichende Benchmarks, um die tatsächliche Wirkung dieser Innovationen zu bewerten.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261208T145539-28826bb9-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologias e inovações transformadoras do gaming",
-        "title": "Arkheron e o G27Q26MT: promessas e incertezas",
-        "summary": "O jogo Arkheron, em early access no PS5 Pro, promete uma experiência rica, mas seu futuro dependerá da retenção da comunidade, segundo IGN France. O novo monitor G27Q26MT da GIGABYTE anuncia um modo triplo até 400 Hz, mas seu impacto real no desempenho do jogo ainda precisa ser confirmado. Ambos os lançamentos destacam expectativas altas, enquanto evidências concretas a longo prazo ainda estão por vir.",
-        "verdict": "As fontes consultadas não confirmam a durabilidade do engajamento comunitário do Arkheron nem a eficácia do modo triplo do G27Q26MT.",
-        "tip": "Acompanhe os comentários dos jogadores e benchmarks comparativos para avaliar o impacto real dessas inovações.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261208T145539-28826bb9-pt.mp3"
-      },
-      "ar": {
-        "theme": "التقنيات والابتكارات التحولية في الألعاب",
-        "title": "أركهورن و G27Q26MT: الوعد والشكوك",
-        "summary": "اللعبة أركهورن، في مرحلة الوصول المبكر على PS5 Pro، تعد بتجربة غنية لكن مستقبلها سيعتمد على احتفاظ المجتمع، وفقًا لـ IGN France. يعلن مانيتور G27Q26MT الجديد من GIGABYTE عن وضع ثلاثي حتى 400 Hz، لكن تأثيره الحقيقي على أداء الألعاب لا يزال بحاجة إلى تأكيد. كلا الإطلاقين يسلطان الضوء على توقعات عالية، بينما الأدلة الملموسة على المدى الطويل لا تزال قيد الانتظار.",
-        "verdict": "المصادر التي تم استشارتها لا تؤكد استدامة التزام المجتمع لأركهورن ولا فعالية الوضع الثلاثي لـ G27Q26MT.",
-        "tip": "راقب تعليقات اللاعبين والمقارنات التجريبية لتقييم التأثير الحقيقي لهذه الابتكارات.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261208T145539-28826bb9-ar.mp3"
-      },
-      "zh": {
-        "theme": "游戏的变革性技术与创新",
-        "title": "Arkheron 与 G27Q26MT：承诺与不确定性",
-        "summary": "Arkheron 在 PS5 Pro 上的早期访问版承诺提供丰富体验，但其未来将取决于社区留存，IGN France 表示。GIGABYTE 的新 G27Q26MT 显示器宣布可达 400 Hz 的三重模式，但其对游戏性能的实际影响仍待确认。两项发布都强调了高期望，而长期具体证据仍在等待中。",
-        "verdict": "所咨询的来源未能确认 Arkheron 社区参与的可持续性或 G27Q26MT 三重模式的有效性。",
-        "tip": "关注玩家反馈和对比基准，以评估这些创新的真实影响。",
-        "ai_notice": "文章在 groq 的帮助下根据所示来源撰写。请查看链接获取完整背景。",
-        "audio_url": "audio/20261208T145539-28826bb9-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261208T145539-28826bb9.mp3"
   }
 ]
