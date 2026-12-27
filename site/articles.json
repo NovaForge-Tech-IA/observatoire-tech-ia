@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261227T155130-303da693",
+    "date": "2026-12-27T15:51+00:00",
+    "theme": "Technologies d’IA et innovations disruptives dans le gaming",
+    "title": "Nintendo Switch 2 : titres annoncés et perspectives",
+    "summary": "IGN France a listé plusieurs jeux majeurs pour la Switch 2, dont Metroid Ravenous, Kirby et Mario Party, indiquant une diversification des franchises. La série Harry Potter reçoit un accueil positif pour ses deux premiers épisodes, ce qui laisse présager une saison solide. Les dates de sortie restent toutefois floues, et aucune information officielle n’a précisé les délais de lancement.",
+    "verdict": "Les informations proviennent uniquement de rapports IGN France ; aucune source éditoriale officielle n’a confirmé les dates de sortie.",
+    "tip": "Les dates de sortie ne sont pas documentées ici ; cela ne signifie pas qu’elles n’ont pas déjà été annoncées ailleurs.",
+    "sources": [
+      {
+        "title": "Que faut-il attendre de Nintendo en 2027 ?",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sun, 27 Dec 2026 12:50:37 +0000",
+        "description": "De Metroid Ravenous et Kirby à Mario Party, voici tous les grands titres de la Switch 2 qui sortiront au cours de la nouvelle année.",
+        "url": "https://fr.ign.com/metroid-ravenous/95093/que-faut-il-attendre-de-nintendo-en-2027",
+        "source_type": "media"
+      },
+      {
+        "title": "Critique Harry Potter : les deux premiers épisodes sont meilleurs que les films",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Sat, 26 Dec 2026 12:58:43 +0000",
+        "description": "Les deux premiers épisodes sont meilleurs que les films. Un démarrage en grande forme pour la nouvelle série Harry Potter. Ca rassure pour le reste de la saison.",
+        "url": "https://fr.ign.com/harry-potter-the-series/95092/critique-harry-potter-les-deux-premiers-episodes-sont-meilleurs-que-les-films",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "AI Technologies and Disruptive Innovations in Gaming",
+        "title": "Nintendo Switch 2: Announced Titles and Outlook",
+        "summary": "IGN France listed several major games for the Switch 2, including Metroid Ravenous, Kirby, and Mario Party, indicating a diversification of franchises. The Harry Potter series receives a positive reception for its first two episodes, suggesting a solid season ahead. Release dates remain unclear, and no official information has specified launch timelines.",
+        "verdict": "The information comes solely from IGN France reports; no official editorial source has confirmed release dates.",
+        "tip": "Release dates are not documented here; this does not mean they have not already been announced elsewhere.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
+        "audio_url": "audio/20261227T155130-303da693-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnologías de IA e innovaciones disruptivas en el gaming",
+        "title": "Nintendo Switch 2: títulos anunciados y perspectivas",
+        "summary": "IGN France enumeró varios juegos importantes para la Switch 2, entre ellos Metroid Ravenous, Kirby y Mario Party, indicando una diversificación de franquicias. La serie Harry Potter recibe una recepción positiva por sus dos primeros episodios, lo que sugiere una temporada sólida. Las fechas de lanzamiento siguen siendo inciertas y no se ha especificado oficialmente los plazos de lanzamiento.",
+        "verdict": "La información proviene únicamente de los informes de IGN France; ninguna fuente editorial oficial ha confirmado las fechas de lanzamiento.",
+        "tip": "Las fechas de lanzamiento no están documentadas aquí; esto no significa que no hayan sido anunciadas en otro lugar.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261227T155130-303da693-es.mp3"
+      },
+      "de": {
+        "theme": "KI-Technologien und disruptive Innovationen im Gaming",
+        "title": "Nintendo Switch 2: Angekündigte Titel und Aussichten",
+        "summary": "IGN France hat mehrere große Spiele für die Switch 2 aufgelistet, darunter Metroid Ravenous, Kirby und Mario Party, was auf eine Diversifizierung der Franchises hinweist. Die Harry Potter-Serie erhält für ihre ersten beiden Episoden eine positive Resonanz, was auf eine solide Saison hindeutet. Die Veröffentlichungsdaten bleiben jedoch unklar, und es wurden keine offiziellen Informationen zu den Launch-Zeiten angegeben.",
+        "verdict": "Die Informationen stammen ausschließlich aus IGN France-Berichten; keine offizielle redaktionelle Quelle hat die Veröffentlichungsdaten bestätigt.",
+        "tip": "Die Veröffentlichungsdaten sind hier nicht dokumentiert; das bedeutet nicht, dass sie nicht bereits anderswo angekündigt wurden.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
+        "audio_url": "audio/20261227T155130-303da693-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologias de IA e inovações disruptivas no gaming",
+        "title": "Nintendo Switch 2: títulos anunciados e perspectivas",
+        "summary": "IGN France listou vários jogos importantes para a Switch 2, incluindo Metroid Ravenous, Kirby e Mario Party, indicando uma diversificação de franquias. A série Harry Potter recebe uma recepção positiva pelos dois primeiros episódios, o que sugere uma temporada sólida. As datas de lançamento permanecem incertas, e nenhuma informação oficial especificou os prazos de lançamento.",
+        "verdict": "As informações vêm apenas de relatórios da IGN France; nenhuma fonte editorial oficial confirmou as datas de lançamento.",
+        "tip": "As datas de lançamento não estão documentadas aqui; isso não significa que não tenham sido anunciadas em outro lugar.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
+        "audio_url": "audio/20261227T155130-303da693-pt.mp3"
+      },
+      "ar": {
+        "theme": "تكنولوجيا الذكاء الاصطناعي والابتكارات المدمرة في الألعاب",
+        "title": "نintendo Switch 2: العناوين المعلنة وآفاقها",
+        "summary": "قائمة IGN France بعدة ألعاب رئيسية للـ Switch 2، بما في ذلك Metroid Ravenous و Kirby و Mario Party، مما يشير إلى تنويع السلاسل. تتلقى سلسلة Harry Potter استجابة إيجابية في أول حلقتين، ما يشير إلى موسم قوي. لا تزال تواريخ الإصدار غير واضحة، ولم تُحدد أي معلومات رسمية أوقات الإطلاق.",
+        "verdict": "المعلومات تأتي فقط من تقارير IGN France؛ لم تؤكد أي مصدر تحرير رسمي تواريخ الإصدار.",
+        "tip": "تاريخ الإصدار غير موثق هنا؛ هذا لا يعني أنه لم يُعلن عنه في مكان آخر.",
+        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
+        "audio_url": "audio/20261227T155130-303da693-ar.mp3"
+      },
+      "zh": {
+        "theme": "人工智能技术与颠覆性创新在游戏中的应用",
+        "title": "Nintendo Switch 2：已公布的游戏与前景",
+        "summary": "IGN France 列出了多款 Switch 2 的主要游戏，包括 Metroid Ravenous、Kirby 和 Mario Party，表明系列多元化。Harry Potter 系列在前两集获得积极评价，暗示将有一个稳固的赛季。发布日期仍不明确，官方也未公布发售时间表。",
+        "verdict": "信息仅来自 IGN France 的报告；没有官方编辑来源确认发布日期。",
+        "tip": "此处未记录发布日期；并不意味着它们未在其他地方公布。",
+        "ai_notice": "文章在 groq 的帮助下根据所示来源撰写。请查看链接以获取完整背景。",
+        "audio_url": "audio/20261227T155130-303da693-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261227T155130-303da693.mp3"
+  },
+  {
     "id": "20261226T212019-2c5dafa6",
     "date": "2026-12-26T21:20+00:00",
     "theme": "Technologies d'IA et d'accessibilité dans le gaming moderne",
@@ -2665,92 +2752,5 @@
       }
     },
     "audio_url": "audio/20261208T145539-28826bb9.mp3"
-  },
-  {
-    "id": "20261208T095952-26be26b3",
-    "date": "2026-12-08T09:59+00:00",
-    "theme": "AI-Driven Innovations in Gaming and Tech Events",
-    "title": "Avengers, Valorant et l’IA : quelques clarifications",
-    "summary": "Kevin Feige a confirmé que l’IA n’a pas participé à la création d’*Avengers : Doomsday*, tout en laissant la porte ouverte à une utilisation future. Parallèlement, le studio d’animation français à l’origine d’*Arcane* a annoncé un court‑métrage dans l’univers de *Valorant*, mais les détails restent flous, notamment la date de sortie. Les lecteurs peuvent donc suivre ces projets tout en gardant à l’esprit que les informations restent provisoires.",
-    "verdict": "Les affirmations proviennent d’articles IGN France ; aucune preuve indépendante n’a été publiée pour confirmer l’absence d’IA dans *Avengers : Doomsday* ou les spécificités du court‑métrage *Valorant*.",
-    "tip": "Les sources consultées ne précisent pas de date de sortie pour le court‑métrage, ce qui ne signifie pas qu’elle n’a pas déjà été annoncée ailleurs.",
-    "sources": [
-      {
-        "title": "Le boss de Marvel, Kevin Feige, assure qu'aucune IA n'a été utilisée dans Avengers: Doomsday, mais n'exclut pas de le faire à l'avenir",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 08 Dec 2026 09:47:25 +0000",
-        "description": "« Les scénarios, les récits ou les interprétations générés par IA ne nous intéressent pas. »",
-        "url": "https://fr.ign.com/avengers-doomsday/94561/le-boss-de-marvel-kevin-feige-assure-quaucune-ia-na-ete-utilisee-dans-avengers-doomsday-mais-nexclut",
-        "source_type": "media"
-      },
-      {
-        "title": "Le studio d'animation français à l’origine d’Arcane tease un court-métrage dans l'univers de Valorant",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 08 Dec 2026 09:25:20 +0000",
-        "description": "Affrontez vos ténèbres.",
-        "url": "https://fr.ign.com/league-of-legends-arcane/94559/le-studio-danimation-francais-a-lorigine-darcane-tease-un-court-metrage-dans-lunivers-de-valorant",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "AI-Driven Innovations in Gaming and Tech Events",
-        "title": "Avengers, Valorant and AI: Some Clarifications",
-        "summary": "Kevin Feige confirmed that AI did not participate in the creation of Avengers: Doomsday, while leaving the door open for future use. Meanwhile, the French animation studio behind Arcane announced a short film in the Valorant universe, but details remain vague, including the release date. Readers can therefore follow these projects while keeping in mind that the information remains provisional.",
-        "verdict": "The statements come from IGN France articles; no independent evidence has been published to confirm the absence of AI in Avengers: Doomsday or the specifics of the Valorant short film.",
-        "tip": "The consulted sources do not specify a release date for the short film, which does not mean it has not already been announced elsewhere.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261208T095952-26be26b3-en.mp3"
-      },
-      "es": {
-        "theme": "Innovaciones impulsadas por IA en eventos de juegos y tecnología",
-        "title": "Avengers, Valorant y la IA: Algunas aclaraciones",
-        "summary": "Kevin Feige confirmó que la IA no participó en la creación de Avengers: Doomsday, dejando abierta la posibilidad de su uso futuro. Mientras tanto, el estudio de animación francés detrás de Arcane anunció un cortometraje en el universo de Valorant, pero los detalles siguen siendo vagos, incluida la fecha de lanzamiento. Los lectores pueden seguir estos proyectos manteniendo en mente que la información sigue siendo provisional.",
-        "verdict": "Las afirmaciones provienen de artículos de IGN France; no se ha publicado evidencia independiente que confirme la ausencia de IA en Avengers: Doomsday o los detalles del cortometraje de Valorant.",
-        "tip": "Las fuentes consultadas no especifican una fecha de lanzamiento para el cortometraje, lo que no significa que no haya sido anunciado en otro lugar.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261208T095952-26be26b3-es.mp3"
-      },
-      "de": {
-        "theme": "KI-gesteuerte Innovationen bei Gaming- und Technologietreffen",
-        "title": "Avengers, Valorant und KI: Einige Klarstellungen",
-        "summary": "Kevin Feige bestätigte, dass KI nicht an der Erstellung von Avengers: Doomsday beteiligt war, ließ jedoch die Möglichkeit einer zukünftigen Nutzung offen. Gleichzeitig kündigte das französische Animationsstudio hinter Arcane einen Kurzfilm im Valorant-Universum an, wobei Details, einschließlich des Veröffentlichungsdatums, noch unklar sind. Leser können diese Projekte verfolgen, wobei sie im Hinterkopf behalten sollten, dass die Informationen vorläufig bleiben.",
-        "verdict": "Die Aussagen stammen aus IGN France-Artikeln; es wurden keine unabhängigen Beweise veröffentlicht, die das Fehlen von KI in Avengers: Doomsday oder die Details des Valorant-Kurzfilms bestätigen.",
-        "tip": "Die konsultierten Quellen geben kein Veröffentlichungsdatum für den Kurzfilm an, was nicht bedeutet, dass er nicht bereits anderswo angekündigt wurde.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261208T095952-26be26b3-de.mp3"
-      },
-      "pt": {
-        "theme": "Inovações impulsionadas por IA em eventos de jogos e tecnologia",
-        "title": "Avengers, Valorant e IA: Algumas Esclarecimentos",
-        "summary": "Kevin Feige confirmou que a IA não participou da criação de Avengers: Doomsday, deixando a porta aberta para uso futuro. Enquanto isso, o estúdio de animação francês por trás do Arcane anunciou um curta-metragem no universo de Valorant, mas os detalhes permanecem vagos, incluindo a data de lançamento. Os leitores podem acompanhar esses projetos mantendo em mente que as informações permanecem provisórias.",
-        "verdict": "As afirmações vêm de artigos da IGN France; não há evidências independentes publicadas para confirmar a ausência de IA em Avengers: Doomsday ou as especificidades do curta-metragem Valorant.",
-        "tip": "As fontes consultadas não especificam uma data de lançamento para o curta-metragem, o que não significa que não tenha sido anunciado em outro lugar.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261208T095952-26be26b3-pt.mp3"
-      },
-      "ar": {
-        "theme": "الابتكارات المدفوعة بالذكاء الاصطناعي في أحداث الألعاب والتكنولوجيا",
-        "title": "أفنجرز، فوالورانت والذكاء الاصطناعي: بعض التوضيحات",
-        "summary": "أكد كيفن فيغي أن الذكاء الاصطناعي لم يشارك في إنشاء أفنجرز: دومسداي، مع ترك الباب مفتوحًا لاستخدامه مستقبلاً. في الوقت نفسه، أعلن استوديو الرسوم المتحركة الفرنسي وراء أركان عن فيلم قصير في عالم فوالورانت، لكن التفاصيل ما تزال غامضة، بما في ذلك تاريخ الإصدار. يمكن للقراء متابعة هذه المشاريع مع مراعاة أن المعلومات لا تزال مؤقتة.",
-        "verdict": "البيانات تأتي من مقالات IGN فرنسا؛ لم يتم نشر أدلة مستقلة تؤكد عدم وجود ذكاء اصطناعي في أفنجرز: دومسداي أو تفاصيل الفيلم القصير فوالورانت.",
-        "tip": "المصادر التي تم الاطلاع عليها لا تحدد تاريخ إصدار للفيلم القصير، مما لا يعني أنه لم يُعلن عنه في مكان آخر.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261208T095952-26be26b3-ar.mp3"
-      },
-      "zh": {
-        "theme": "AI驱动的游戏与技术活动创新",
-        "title": "《复仇者联盟》、Valorant 与 AI：一些澄清",
-        "summary": "Kevin Feige 确认 AI 并未参与《复仇者联盟：末日》的创作，但为未来使用留有空间。与此同时，法国动画工作室 Arcane 的母公司宣布将在 Valorant 世界观中推出一部短片，但细节仍不清晰，包括发布日期。读者可以关注这些项目，同时记住信息仍属临时性。",
-        "verdict": "这些声明来自 IGN 法国的文章；尚未发布任何独立证据来确认《复仇者联盟：末日》中不存在 AI 或 Valorant 短片的具体细节。",
-        "tip": "所查阅的来源未说明短片的发布日期，这并不意味着它尚未在其他地方公布。",
-        "ai_notice": "文章在 groq 的帮助下根据所列来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261208T095952-26be26b3-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261208T095952-26be26b3.mp3"
   }
 ]
