@@ -1,188 +1,188 @@
 {
-  "created_at": "2026-12-27T16:58:39.402826+00:00",
-  "expires_at": "2027-01-26T16:58:39.402826+00:00",
-  "audio_file": "documentaire-test-20261227T165839Z.mp3",
-  "video_file": "documentaire-test-20261227T165839Z.mp4",
-  "archive_file": "documentaire-test-20261227T165839Z.md",
+  "created_at": "2026-12-28T20:49:34.155540+00:00",
+  "expires_at": "2027-01-27T20:49:34.155540+00:00",
+  "audio_file": "documentaire-test-20261228T204934Z.mp3",
+  "video_file": "documentaire-test-20261228T204934Z.mp4",
+  "archive_file": "documentaire-test-20261228T204934Z.md",
   "title": "Les actualités Tech & Gaming : quatre dossiers à vérifier",
   "retention_days": 30,
   "translations": {
     "en": {
       "name": "English",
-      "audio": "documentaire-en-20261227T165839Z.mp3",
-      "video": "documentaire-en-20261227T165839Z.mp4",
-      "subtitles": "documentaire-en-20261227T165839Z.vtt",
+      "audio": "documentaire-en-20261228T204934Z.mp3",
+      "video": "documentaire-en-20261228T204934Z.mp4",
+      "subtitles": "documentaire-en-20261228T204934Z.vtt",
       "text": {
         "title": "Tech & Gaming News: Four Files to Verify",
-        "intro": "This documentary compiles four recent files already published by the Observatory. The summaries, verdicts, and advice are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain indicated.",
+        "intro": "This documentary compiles four recent files already published by the Observatory. The summaries, verdicts and tips are reproduced without adding new facts. The links allow consulting the original sources and uncertainties remain indicated.",
         "chapters": [
           {
-            "title": "Nintendo Switch 2: Announced Titles and Perspectives",
-            "summary": "IGN France listed several major games for the Switch 2, including Metroid Ravenous, Kirby, and Mario Party, indicating a diversification of franchises. The Harry Potter series receives a positive reception for its first two episodes, suggesting a solid season. Release dates remain unclear, and no official information has specified launch timelines.",
-            "verdict": "The information comes solely from IGN France reports; no official editorial source has confirmed release dates.",
-            "tip": "Release dates are not documented here; this does not mean they have not already been announced elsewhere."
+            "title": "Innovation and AI in Gaming and Beyond: Unconfirmed Figures",
+            "summary": "The consulted sources mention Innovation and AI in gaming and beyond, but they do not provide enough information to confirm the advanced numerical characteristics. Performance, compatibility and technical specifications must be verified in the official datasheets.",
+            "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
+            "tip": "Consult official announcements and technical sheets before adopting precise figures."
+          },
+          {
+            "title": "Nintendo Switch 2 and the Harry Potter Series: A Preview of Titles and Tone",
+            "summary": "IGN France announces that the Switch 2 will host flagship games such as Metroid Ravenous, Kirby and Mario Party, highlighting a strategy of returning to recognized franchises, without specifying a release date. The same source notes that the first two episodes of the new Harry Potter series surpass the films, suggesting a good start but not guaranteeing the series' longevity. Readers can thus anticipate upcoming major titles while remaining aware of uncertainty about the franchise's longevity.",
+            "verdict": "The information comes from IGN France, a reliable journalistic source, but no official date is mentioned.",
+            "tip": "Watch official Nintendo press releases to confirm Switch 2 release dates."
+          },
+          {
+            "title": "Nintendo Switch 2: Announced Titles and Outlook",
+            "summary": "IGN France listed several major games for the Switch 2, including Metroid Ravenous, Kirby and Mario Party, indicating diversification of franchises. The Harry Potter series receives a positive reception for its first two episodes, suggesting a solid season. Release dates remain unclear, and no official information has specified launch timelines.",
+            "verdict": "The information comes solely from IGN France reports; no editorial source has confirmed release dates.",
+            "tip": "Release dates are not documented here; this does not mean they have not been announced elsewhere."
           },
           {
             "title": "No Evidence of AI Innovations or Accessibility in Gaming According to IGN France Articles",
-            "summary": "The articles consulted by IGN France mainly cover reviews of series and games, without mentioning new artificial intelligence technologies or accessibility measures in the video game sector. This lack of coverage leaves readers without clear indication of the current state of these areas. It remains uncertain whether recent advances exist or are simply unpublished in these sources.",
+            "summary": "The articles consulted by IGN France mainly cover series and game reviews, without mentioning new artificial intelligence technologies or accessibility measures in the video game sector. This lack of coverage leaves readers without a clear indication of the current state of these areas. It remains uncertain whether recent advances exist or are simply unpublished in these sources.",
             "verdict": "Inconclusive",
             "tip": "To follow AI and accessibility developments, consult official publisher releases or specialized technology publications."
-          },
-          {
-            "title": "Video Games 2027: No Precise Announcements to Date",
-            "summary": "Articles published by IGN France mention only a vague perspective of \"on the way to 2027\" without detailing titles or dates. This lack of specifics leaves readers without concrete information on future games. The lack of official sources or publisher statements makes it difficult to confirm anything. Fans will need to wait for more detailed announcements before planning purchases.",
-            "verdict": "The consulted sources do not document titles or release dates for 2027; this does not mean they have not yet been announced.",
-            "tip": "Monitor publisher releases and major conferences for reliable information."
-          },
-          {
-            "title": "Technology Watch: Sources to Consult",
-            "summary": "The consulted feeds provided links to publications on technology, artificial intelligence, and video games. This backup summary does not confirm any announcement, date, availability, price, or specific feature: the detailed items must be verified directly in the original articles. This selection serves as a documentary entry point and does not replace reading the sources.",
-            "verdict": "Links are available, but no precise announcement is validated by this summary.",
-            "tip": "Open the original articles and verify each important piece of information in its primary source."
           }
         ]
       }
     },
     "es": {
       "name": "Español",
-      "audio": "documentaire-es-20261227T165839Z.mp3",
-      "video": "documentaire-es-20261227T165839Z.mp4",
-      "subtitles": "documentaire-es-20261227T165839Z.vtt",
+      "audio": "documentaire-es-20261228T204934Z.mp3",
+      "video": "documentaire-es-20261228T204934Z.mp4",
+      "subtitles": "documentaire-es-20261228T204934Z.vtt",
       "text": {
         "title": "Noticias de Tecnología y Juegos: cuatro dossiers a verificar",
         "intro": "Este documental compila cuatro dossiers recientes ya publicados por el Observatorio. Los resúmenes, veredictos y consejos se repiten sin añadir nuevos hechos. Los enlaces permiten consultar las fuentes originales y las incertidumbres siguen señaladas.",
         "chapters": [
           {
+            "title": "Innovación e IA en los juegos y más allá: datos numéricos no confirmados",
+            "summary": "Las fuentes consultadas mencionan Innovación e IA en los juegos y más allá, pero no proporcionan suficientes elementos para confirmar las características numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
+            "verdict": "Los números y características detalladas no están establecidos por las fuentes consultadas.",
+            "tip": "Consultar los anuncios y fichas técnicas oficiales antes de fijar cifras precisas."
+          },
+          {
+            "title": "Nintendo Switch 2 y la serie Harry Potter: una visión de los títulos y el tono",
+            "summary": "IGN France anuncia que la Switch 2 acogerá juegos emblemáticos como Metroid Ravenous, Kirby y Mario Party, destacando una estrategia de retorno a franquicias reconocidas, sin especificar fecha de lanzamiento. La misma fuente señala que los dos primeros episodios de la nueva serie Harry Potter superan a las películas, lo que sugiere un buen comienzo pero no garantiza la longevidad de la serie. Los lectores pueden anticipar los grandes títulos futuros mientras permanecen conscientes de la incertidumbre sobre la duración de la franquicia.",
+            "verdict": "La información proviene de IGN France, una fuente periodística fiable, pero no se menciona ninguna fecha oficial.",
+            "tip": "Vigila los comunicados oficiales de Nintendo para confirmar las fechas de lanzamiento de la Switch 2."
+          },
+          {
             "title": "Nintendo Switch 2: títulos anunciados y perspectivas",
-            "summary": "IGN France ha listado varios juegos principales para la Switch 2, entre ellos Metroid Ravenous, Kirby y Mario Party, indicando una diversificación de franquicias. La serie Harry Potter recibe una acogida positiva para sus dos primeros episodios, lo que sugiere una temporada sólida. Las fechas de lanzamiento siguen siendo vagas, y ninguna información oficial ha especificado los plazos de lanzamiento.",
+            "summary": "IGN France ha listado varios juegos importantes para la Switch 2, entre ellos Metroid Ravenous, Kirby y Mario Party, indicando una diversificación de franquicias. La serie Harry Potter recibe una acogida positiva por sus dos primeros episodios, lo que sugiere una temporada sólida. Las fechas de lanzamiento siguen siendo vagas, y ninguna información oficial ha especificado los plazos de lanzamiento.",
             "verdict": "La información proviene únicamente de reportes de IGN France; ninguna fuente editorial oficial ha confirmado las fechas de lanzamiento.",
             "tip": "Las fechas de lanzamiento no están documentadas aquí; esto no significa que no hayan sido anunciadas en otro lugar."
           },
           {
-            "title": "No hay evidencia de innovaciones de IA o accesibilidad en el gaming según los artículos de IGN France",
+            "title": "No hay evidencia de innovaciones IA o accesibilidad en los juegos según los artículos de IGN France",
             "summary": "Los artículos consultados por IGN France cubren principalmente críticas de series y juegos, sin mencionar nuevas tecnologías de inteligencia artificial o medidas de accesibilidad en el sector de videojuegos. Esta ausencia de cobertura deja a los lectores sin una indicación clara sobre el estado actual de estos campos. Por lo tanto, sigue siendo incierto si existen avances recientes o si simplemente no se han publicado en estas fuentes.",
             "verdict": "Inconcluso",
-            "tip": "Para seguir los desarrollos de IA y accesibilidad, consulte comunicados oficiales de editores o publicaciones especializadas dedicadas a la tecnología."
-          },
-          {
-            "title": "Juegos de 2027: no hay anuncio preciso hasta la fecha",
-            "summary": "Los artículos publicados por IGN France solo mencionan una perspectiva vaga de \"en camino a 2027\" sin detallar títulos o fechas. Esta falta de precisión deja a los lectores sin información concreta sobre los futuros juegos. La falta de fuentes oficiales o comunicados de editores dificulta confirmar cualquier cosa. Los fans deberán esperar anuncios más detallados antes de planificar sus compras.",
-            "verdict": "Las fuentes consultadas no documentan títulos o fechas de lanzamiento para 2027; esto no significa que no hayan sido anunciados.",
-            "tip": "Supervise los comunicados de editores y las conferencias principales para obtener información fiable."
-          },
-          {
-            "title": "Vigilancia tecnológica: fuentes a consultar",
-            "summary": "Los flujos consultados proporcionaron enlaces a publicaciones sobre tecnología, inteligencia artificial y videojuegos. Este resumen de respaldo no confirma ninguna anuncio, fecha, disponibilidad, precio o característica precisa: los elementos detallados deben verificarse directamente en los artículos originales. Esta selección sirve como punto de entrada documental y no reemplaza la lectura de las fuentes.",
-            "verdict": "Los enlaces están disponibles, pero no se valida ninguna anuncio preciso por este resumen.",
-            "tip": "Abra los artículos originales y verifique cada información importante en su fuente primaria."
+            "tip": "Para seguir los desarrollos de IA y accesibilidad, consulta comunicados oficiales de editores o publicaciones especializadas dedicadas a la tecnología."
           }
         ]
       }
     },
     "de": {
       "name": "Deutsch",
-      "audio": "documentaire-de-20261227T165839Z.mp3",
-      "video": "documentaire-de-20261227T165839Z.mp4",
-      "subtitles": "documentaire-de-20261227T165839Z.vtt",
+      "audio": "documentaire-de-20261228T204934Z.mp3",
+      "video": "documentaire-de-20261228T204934Z.mp4",
+      "subtitles": "documentaire-de-20261228T204934Z.vtt",
       "text": {
-        "title": "Tech & Gaming Nachrichten: vier zu prüfende Fälle",
-        "intro": "Dieser Dokumentarfilm fasst vier aktuelle Fälle zusammen, die bereits vom Observatorium veröffentlicht wurden. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten wiedergegeben. Die Links ermöglichen die Konsultation der Originalquellen, und Unsicherheiten bleiben gekennzeichnet.",
+        "title": "Technologie- & Gaming-News: vier zu prüfende Fälle",
+        "intro": "Dieser Dokumentarfilm fasst vier kürzlich veröffentlichte Fälle des Observatoriums zusammen. Die Zusammenfassungen, Urteile und Ratschläge werden ohne neue Fakten wiedergegeben. Die Links ermöglichen die Originalquellen zu prüfen und Unsicherheiten bleiben angegeben.",
         "chapters": [
           {
+            "title": "Innovation und KI im Gaming und darüber hinaus: nicht bestätigte Zahlen",
+            "summary": "Die konsultierten Quellen erwähnen Innovation und KI im Gaming und darüber hinaus, liefern jedoch nicht genügend Informationen, um die angegebenen quantitativen Merkmale zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
+            "verdict": "Die detaillierten Zahlen und Merkmale sind in den konsultierten Quellen nicht belegt.",
+            "tip": "Konsultieren Sie die offiziellen Ankündigungen und technischen Datenblätter, bevor Sie genaue Zahlen festhalten."
+          },
+          {
+            "title": "Nintendo Switch 2 und die Harry Potter-Serie: Überblick über Titel und Ton",
+            "summary": "IGN France kündigt an, dass die Switch 2 ikonische Spiele wie Metroid Ravenous, Kirby und Mario Party aufnehmen wird, wobei eine Rückkehr zu bekannten Franchises betont wird, ohne ein Veröffentlichungsdatum anzugeben. Die gleiche Quelle bemerkt, dass die ersten beiden Episoden der neuen Harry Potter-Serie die Filme übertreffen, was einen vielversprechenden Start andeutet, jedoch die Langlebigkeit der Serie nicht garantiert.",
+            "verdict": "Die Informationen stammen von IGN France, einer zuverlässigen journalistischen Quelle, jedoch gibt es kein offizielles Datum.",
+            "tip": "Beobachten Sie die offiziellen Nintendo-Kommunikationen, um die Veröffentlichungsdaten der Switch 2 zu bestätigen."
+          },
+          {
             "title": "Nintendo Switch 2: angekündigte Titel und Perspektiven",
-            "summary": "IGN France hat mehrere Hauptspiele für die Switch 2 aufgelistet, darunter Metroid Ravenous, Kirby und Mario Party, was auf eine Diversifizierung der Franchises hinweist. Die Harry Potter-Serie erhält ein positives Echo für ihre ersten beiden Episoden, was auf eine solide Staffel hindeutet. Die Veröffentlichungsdaten bleiben jedoch unklar, und keine offizielle Information hat die Zeitpläne bestätigt.",
-            "verdict": "Die Informationen stammen ausschließlich aus IGN France-Berichten; keine offizielle redaktionelle Quelle hat die Veröffentlichungsdaten bestätigt.",
-            "tip": "Die Veröffentlichungsdaten sind hier nicht dokumentiert; das bedeutet nicht, dass sie nicht bereits anderswo angekündigt wurden."
+            "summary": "IGN France hat mehrere Hauptspiele für die Switch 2 aufgelistet, darunter Metroid Ravenous, Kirby und Mario Party, was eine Diversifizierung der Franchises signalisiert. Die Harry Potter-Serie erhält positives Feedback für ihre ersten beiden Episoden, was auf eine solide Staffel hindeutet. Die Veröffentlichungsdaten bleiben jedoch unklar, und keine offizielle Information hat die Launch-Zeiten spezifiziert.",
+            "verdict": "Die Informationen stammen ausschließlich von IGN France-Berichten; keine offizielle Quelle hat die Veröffentlichungsdaten bestätigt.",
+            "tip": "Die hier aufgeführten Veröffentlichungsdaten sind nicht dokumentiert; das bedeutet nicht, dass sie nicht anderswo angekündigt wurden."
           },
           {
             "title": "Keine Beweise für KI-Innovationen oder Barrierefreiheit im Gaming laut IGN France-Artikel",
-            "summary": "Die von IGN France konsultierten Artikel behandeln hauptsächlich Kritiken von Serien und Spielen, ohne neue KI-Technologien oder Barrierefreiheitsmaßnahmen im Videospielbereich zu erwähnen. Das Fehlen von Berichterstattung lässt die Leser ohne klare Hinweise auf den aktuellen Stand dieser Bereiche zurück. Es bleibt daher ungewiss, ob es aktuelle Fortschritte gibt oder ob sie einfach nicht in diesen Quellen veröffentlicht wurden.",
+            "summary": "Die von IGN France konsultierten Artikel behandeln hauptsächlich Kritiken von Serien und Spielen, erwähnen jedoch keine neuen KI-Technologien oder Barrierefreiheitsmaßnahmen im Videospielbereich. Diese fehlende Berichterstattung lässt die Leser ohne klare Hinweise auf den aktuellen Stand dieser Bereiche zurück. Es bleibt daher unklar, ob es aktuelle Fortschritte gibt oder ob sie einfach nicht in diesen Quellen veröffentlicht wurden.",
             "verdict": "Unschlüssig",
-            "tip": "Um Entwicklungen in KI und Barrierefreiheit zu verfolgen, konsultieren Sie offizielle Pressemitteilungen von Publishern oder spezialisierte Technologiepublikationen."
-          },
-          {
-            "title": "Videospiele 2027: keine genauen Ankündigungen zum Zeitpunkt",
-            "summary": "Die von IGN France veröffentlichten Artikel erwähnen lediglich eine vage Perspektive von \"auf dem Weg nach 2027\", ohne Titel oder Daten zu spezifizieren. Das Fehlen von Details lässt die Leser ohne konkrete Informationen über zukünftige Spiele zurück. Das Fehlen offizieller Quellen oder Publisher-Pressemitteilungen erschwert die Bestätigung von irgendetwas. Fans müssen auf detailliertere Ankündigungen warten, bevor sie ihre Käufe planen.",
-            "verdict": "Die konsultierten Quellen dokumentieren keine Titel oder Veröffentlichungsdaten für 2027; das bedeutet nicht, dass sie noch nicht angekündigt wurden.",
-            "tip": "Beobachten Sie Publisher-Pressemitteilungen und große Konferenzen, um zuverlässige Informationen zu erhalten."
-          },
-          {
-            "title": "Technologielage: zu konsultierende Quellen",
-            "summary": "Die konsultierten Feeds lieferten Links zu Publikationen über Technologie, künstliche Intelligenz und Videospiele. Diese Zusammenfassung bestätigt keine Ankündigung, Datum, Verfügbarkeit, Preis oder spezifische Eigenschaft: die detaillierten Elemente müssen direkt in den Originalartikeln überprüft werden. Diese Auswahl dient als Einstiegspunkt für die Dokumentation und ersetzt nicht das Lesen der Quellen.",
-            "verdict": "Die Links sind verfügbar, aber keine genaue Ankündigung wird durch diese Zusammenfassung bestätigt.",
-            "tip": "Öffnen Sie die Originalartikel und überprüfen Sie jede wichtige Information in ihrer Primärquelle."
+            "tip": "Um KI- und Barrierefreiheitsentwicklungen zu verfolgen, konsultieren Sie offizielle Pressemitteilungen von Publishern oder spezialisierte Technologiepublikationen."
           }
         ]
       }
     },
     "ar": {
       "name": "العربية",
-      "audio": "documentaire-ar-20261227T165839Z.mp3",
-      "video": "documentaire-ar-20261227T165839Z.mp4",
-      "subtitles": "documentaire-ar-20261227T165839Z.vtt",
+      "audio": "documentaire-ar-20261228T204934Z.mp3",
+      "video": "documentaire-ar-20261228T204934Z.mp4",
+      "subtitles": "documentaire-ar-20261228T204934Z.vtt",
       "text": {
         "title": "أخبار التقنية والألعاب: أربعة ملفات للتحقق",
-        "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقبة. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل عدم اليقين موضحة.",
+        "intro": "هذا الوثائقي يجمع أربعة ملفات حديثة منشورة بالفعل من قبل المراقب. الملخصات والحكم والنصائح معاد تدوينها دون إضافة حقائق جديدة. الروابط تسمح بالاطلاع على المصادر الأصلية وتظل عدم اليقين موضحة.",
         "chapters": [
           {
-            "title": "Nintendo Switch 2: العناوين المعلنة والآفاق",
-            "summary": "قائمة IGN France عدة ألعاب رئيسية لـ Switch 2، بما في ذلك Metroid Ravenous، Kirby و Mario Party، مما يشير إلى تنويع السلاسل. تتلقى سلسلة Harry Potter استجابة إيجابية لجزأيه الأولين، ما يلمح إلى موسم قوي. لا تزال تواريخ الإطلاق غامضة، ولم تُحدد أي معلومات رسمية أوقات الإطلاق.",
-            "verdict": "المعلومات تأتي فقط من تقارير IGN France؛ لم تؤكد أي مصدر تحرير رسمي تواريخ الإطلاق.",
-            "tip": "تواريخ الإطلاق غير موثقة هنا؛ هذا لا يعني أنها لم تُعلن في مكان آخر."
+            "title": "الابتكار والذكاء الاصطناعي في الألعاب وما بعدها: تفاصيل رقمية غير مؤكدة",
+            "summary": "المصادر التي تم الاطلاع عليها تشير إلى الابتكار والذكاء الاصطناعي في الألعاب وما بعدها، لكنها لا توفر عناصر كافية لتأكيد الخصائص الرقمية المقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الأوراق الرسمية.",
+            "verdict": "الأرقام والخصائص المفصلة غير مثبتة من قبل المصادر التي تم الاطلاع عليها.",
+            "tip": "راجع الإعلانات والأوراق التقنية الرسمية قبل اعتماد أرقام دقيقة."
           },
           {
-            "title": "لا دليل على ابتكارات الذكاء الاصطناعي أو إمكانية الوصول في الألعاب وفقًا لمقالات IGN France",
-            "summary": "المقالات التي استعرضها IGN France تغطي في الأساس مراجعات السلاسل والألعاب، دون ذكر تقنيات ذكاء اصطناعي جديدة أو تدابير إمكانية الوصول في قطاع ألعاب الفيديو. يترك هذا النقص في التغطية القراء دون إشارة واضحة على الحالة الحالية لهذه المجالات. لا يزال غير مؤكد ما إذا كانت هناك تقدمات حديثة أو إذا كانت ببساطة غير منشورة في هذه المصادر.",
+            "title": "Nintendo Switch 2 وسلسلة Harry Potter: نظرة عامة على العناوين والنبرة",
+            "summary": "IGN France يعلن أن Switch 2 ستستضيف ألعاباً رمزية مثل Metroid Ravenous، Kirby، وMario Party، مع التأكيد على استراتيجية العودة إلى فروع معروفة، دون تحديد تاريخ إصدار. نفس المصدر يشير إلى أن الحلقات الأولى من سلسلة Harry Potter الجديدة تتفوق على الأفلام، ما يلمح إلى بداية جيدة لكنه لا يضمن استمرارية السلسلة. يمكن للقراء توقع العناوين الكبرى القادمة مع الوعي بعدم اليقين حول طول عمر العلامة التجارية.",
+            "verdict": "المعلومات تأتي من IGN France، مصدر صحفي موثوق، لكن لا توجد تواريخ رسمية مذكورة.",
+            "tip": "راقب البيانات الرسمية من Nintendo لتأكيد تواريخ إصدار Switch 2."
+          },
+          {
+            "title": "Nintendo Switch 2: العناوين المعلنة وآفاق المستقبل",
+            "summary": "IGN France أدرج عدة ألعاب رئيسية لـ Switch 2، بما في ذلك Metroid Ravenous، Kirby، وMario Party، مما يشير إلى تنويع الفروع. تتلقى سلسلة Harry Potter استجابة إيجابية لحلقاتها الأولى، ما يلمح إلى موسم قوي. ما زالت تواريخ الإصدار غامضة، ولم تُحدد أي معلومات رسمية أوقات الإطلاق.",
+            "verdict": "المعلومات تأتي فقط من تقارير IGN France؛ لم تؤكد أي مصدر تحرير رسمي تواريخ الإصدار.",
+            "tip": "تواريخ الإصدار غير موثقة هنا؛ هذا لا يعني أنها لم تُعلن في مكان آخر."
+          },
+          {
+            "title": "لا دليل على ابتكارات الذكاء الاصطناعي أو إمكانية الوصول في الألعاب وفقاً لمقالات IGN France",
+            "summary": "المقالات التي استعرضها IGN France تغطي أساساً مراجعات السلسلة والألعاب، دون ذكر تقنيات ذكاء اصطناعي جديدة أو تدابير إمكانية وصول في قطاع ألعاب الفيديو. يترك هذا عدم التغطية القراء دون إشارة واضحة على الحالة الحالية لهذه المجالات. لا يزال غير مؤكد ما إذا كانت هناك تقدمات حديثة أو إذا كانت غير منشورة في هذه المصادر.",
             "verdict": "غير حاسم",
             "tip": "لمتابعة تطورات الذكاء الاصطناعي وإمكانية الوصول، راجع البيانات الرسمية للناشرين أو المنشورات المتخصصة في التكنولوجيا."
-          },
-          {
-            "title": "ألعاب الفيديو 2027: لا إعلان محدد حتى الآن",
-            "summary": "المقالات المنشورة من IGN France تشير فقط إلى منظور عام لـ «في الطريق إلى 2027» دون تفصيل العناوين أو التواريخ. يترك هذا النقص في التفاصيل القراء دون معلومات ملموسة حول الألعاب المستقبلية. عدم وجود مصادر رسمية أو بيانات ناشرين يجعل من الصعب تأكيد أي شيء. سيضطر المعجبون إلى انتظار إعلانات أكثر تفصيلًا قبل تخطيط مشترياتهم.",
-            "verdict": "المصادر التي تم استعراضها لا توثق عناوين أو تواريخ إصدار لعام 2027؛ هذا لا يعني أنها لم تُعلن بعد.",
-            "tip": "راقب بيانات الناشرين والمؤتمرات الكبرى للحصول على معلومات موثوقة."
-          },
-          {
-            "title": "المراقبة التقنية: المصادر التي يجب الاطلاع عليها",
-            "summary": "المسارات التي تم استعراضها قدمت روابط إلى منشورات حول التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو. لا يؤكد هذا الملخص أي إعلان، تاريخ، توفر، سعر أو ميزة محددة: يجب التحقق من العناصر المفصلة مباشرة في المقالات الأصلية. تُعد هذه الاختيار نقطة دخول وثائقية ولا تحل محل قراءة المصادر.",
-            "verdict": "الروابط متاحة، لكن لا يتم تأكيد أي إعلان محدد من خلال هذا الملخص.",
-            "tip": "افتح المقالات الأصلية وتحقق من كل معلومة مهمة في المصدر الأساسي."
           }
         ]
       }
     },
     "zh": {
       "name": "中文",
-      "audio": "documentaire-zh-20261227T165839Z.mp3",
-      "video": "documentaire-zh-20261227T165839Z.mp4",
-      "subtitles": "documentaire-zh-20261227T165839Z.vtt",
+      "audio": "documentaire-zh-20261228T204934Z.mp3",
+      "video": "documentaire-zh-20261228T204934Z.mp4",
+      "subtitles": "documentaire-zh-20261228T204934Z.vtt",
       "text": {
-        "title": "科技与游戏新闻：四个待核实的档案",
-        "intro": "本纪录片汇编了观测站已发布的四个近期档案。摘要、结论和建议均按原样复述，不添加新事实。链接可用于查看原始来源，未确定的内容仍被标注。",
+        "title": "科技与游戏新闻：四个待核实的专题",
+        "intro": "本纪录片汇总了观察站已发布的四个近期专题。摘要、结论和建议均按原样呈现，不添加新事实。链接可供查阅原始来源，未确定信息仍标注。",
         "chapters": [
           {
-            "title": "Nintendo Switch 2：已公布的游戏与前景",
-            "summary": "IGN France 列出了多款 Switch 2 的主要游戏，包括 Metroid Ravenous、Kirby 和 Mario Party，显示系列多元化。Harry Potter 系列的前两集获得正面评价，暗示未来季节可能稳健。发行日期仍不明确，官方未公布具体上市时间。",
-            "verdict": "信息仅来自 IGN France 报告；未得到官方编辑来源的确认。",
-            "tip": "此处未记录发行日期，并不意味着它们未在其他地方公布。"
+            "title": "游戏及其他领域的创新与人工智能：未确认的数字细节",
+            "summary": "所查阅的来源提及游戏及其他领域的创新与人工智能，但未提供足够信息以确认所述数字特征。性能、兼容性和技术规格需在官方资料中核实。",
+            "verdict": "所述数字和详细特征未被所查阅来源确立。",
+            "tip": "在确定具体数字前，请先查阅官方公告和技术规格表。"
           },
           {
-            "title": "IGN France 文章未提及游戏行业的 AI 创新或无障碍功能",
-            "summary": "IGN France 参考的文章主要是对系列和游戏的评测，未提及任何新的人工智能技术或游戏行业的无障碍措施。缺乏报道使读者无法获得这些领域的最新状态，仍不确定是否存在近期进展或仅未在这些来源中公布。",
+            "title": "任天堂Switch 2与哈利·波特系列：游戏与基调概览",
+            "summary": "IGN France宣布Switch 2将推出标志性游戏如Metroid Ravenous、Kirby和Mario Party，强调回归知名系列的策略，但未给出发布日期。同一来源指出新哈利·波特系列的前两集超过电影，暗示良好开局但不保证系列长期性。读者可预见即将推出的大作，同时保持对系列寿命的不确定性。",
+            "verdict": "信息来自IGN France，可靠的新闻来源，但未提及官方发布日期。",
+            "tip": "关注任天堂官方公告以确认Switch 2的发布日期。"
+          },
+          {
+            "title": "任天堂Switch 2：已公布的游戏与前景",
+            "summary": "IGN France列出了多款Switch 2的主要游戏，包括Metroid Ravenous、Kirby和Mario Party，显示系列多元化。哈利·波特系列的前两集获得正面评价，暗示季节稳固。发布日期仍不明确，官方未公布具体时间表。",
+            "verdict": "信息仅来自IGN France报告；未得到官方编辑来源确认发布日期。",
+            "tip": "此处未记录发布日期，并不意味着它们未在其他渠道公布。"
+          },
+          {
+            "title": "IGN France文章未证实游戏中AI创新或可访问性",
+            "summary": "IGN France所查阅的文章主要是对系列和游戏的评测，未提及新人工智能技术或游戏行业的可访问性措施。此缺失使读者无法明确了解这些领域的现状。仍不确定是否存在近期进展，或仅未在这些来源中公开。",
             "verdict": "无定论",
-            "tip": "如需跟踪 AI 与无障碍发展，请关注发行商官方公告或专门技术出版物。"
-          },
-          {
-            "title": "2027 年游戏：目前无具体公告",
-            "summary": "IGN France 发布的文章仅提及“前往 2027”的模糊前景，未列出具体游戏或日期。缺乏细节使读者无法获得关于未来游戏的具体信息。缺少官方来源或发行商公告，难以确认任何内容。粉丝需等待更详细的公告后再做购买计划。",
-            "verdict": "所查资料未记录 2027 年的游戏或发行日期；并不意味着它们尚未公布。",
-            "tip": "关注发行商公告和大型会议以获取可靠信息。"
-          },
-          {
-            "title": "技术监测：可参考来源",
-            "summary": "所查流媒体提供了关于技术、人工智能和游戏的视频链接。本备份摘要未确认任何公告、日期、可用性、价格或具体特征：所有细节需直接在原始文章中核实。本选择为文档入口点，不能替代阅读原始来源。",
-            "verdict": "链接可用，但本摘要未验证任何具体公告。",
-            "tip": "打开原始文章并在其原始来源中核实每条重要信息。"
+            "tip": "要跟踪AI和可访问性进展，请查阅发行商官方公告或专门技术出版物。"
           }
         ]
       }
