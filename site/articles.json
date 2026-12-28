@@ -1,5 +1,110 @@
 [
   {
+    "id": "20261228T194423-5793ed32",
+    "date": "2026-12-28T19:44+00:00",
+    "theme": "Innovation et IA dans le gaming et au-delà",
+    "title": "Innovation et IA dans le gaming et au-delà : détails chiffrés non confirmés",
+    "summary": "Les sources consultées mentionnent Innovation et IA dans le gaming et au-delà, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
+    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
+    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
+    "sources": [
+      {
+        "title": "Pardon My French Toast - screen éditeur",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 28 Dec 2026 15:46:04 +0000",
+        "description": "",
+        "url": "https://fr.ign.com/pardon-my-french-toast/95111/pardon-my-french-toast-screen-editeur",
+        "source_type": "media"
+      },
+      {
+        "title": "Pardon My French Toast débarque sur Switch 2",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 28 Dec 2026 15:46:04 +0000",
+        "description": "",
+        "url": "https://fr.ign.com/pardon-my-french-toast/95110/pardon-my-french-toast-debarque-sur-switch-2",
+        "source_type": "media"
+      },
+      {
+        "title": "Test Pardon My French Toast : le collectathon à la française savoureux",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 28 Dec 2026 15:46:04 +0000",
+        "description": "Le collectathon à la française savoureux. ReRolled Studio signe un collectathon 3D accessible et plein de personnalité, malgré quelques maladresses, désormais enrichi d’un contenu gratuit aux couleurs de Noël.",
+        "url": "https://fr.ign.com/pardon-my-french-toast/95075/test-pardon-my-french-toast-le-collectathon-a-la-francaise-savoureux",
+        "source_type": "media"
+      },
+      {
+        "title": "STARDUST Wish of Witch - screen éditeur",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Mon, 28 Dec 2026 15:32:47 +0000",
+        "description": "",
+        "url": "https://fr.ign.com/stardust-wish-of-witch/95109/stardust-wish-of-witch-screen-editeur",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Innovation and AI in gaming and beyond",
+        "title": "Innovation and AI in gaming and beyond: unconfirmed figures",
+        "summary": "Sources consulted mention Innovation and AI in gaming and beyond, but they do not provide enough information to confirm the advanced numerical details. Performance, compatibility, and technical specifications should be verified in official datasheets.",
+        "verdict": "The detailed figures and specifications are not established by the consulted sources.",
+        "tip": "Check official announcements and technical sheets before relying on precise numbers.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for full context.",
+        "audio_url": "audio/20261228T194423-5793ed32-en.mp3"
+      },
+      "es": {
+        "theme": "Innovación e IA en los videojuegos y más allá",
+        "title": "Innovación e IA en los videojuegos y más allá: cifras no confirmadas",
+        "summary": "Las fuentes consultadas mencionan Innovación e IA en los videojuegos y más allá, pero no proporcionan suficientes datos para confirmar las cifras avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
+        "verdict": "Las cifras y especificaciones detalladas no están establecidas por las fuentes consultadas.",
+        "tip": "Consulte los anuncios y fichas técnicas oficiales antes de confiar en cifras precisas.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261228T194423-5793ed32-es.mp3"
+      },
+      "de": {
+        "theme": "Innovation und KI im Gaming und darüber hinaus",
+        "title": "Innovation und KI im Gaming und darüber hinaus: nicht bestätigte Zahlen",
+        "summary": "Die konsultierten Quellen erwähnen Innovation und KI im Gaming und darüber hinaus, liefern jedoch nicht genügend Informationen, um die fortgeschrittenen numerischen Details zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in offiziellen Datenblättern überprüft werden.",
+        "verdict": "Die detaillierten Zahlen und Spezifikationen sind von den konsultierten Quellen nicht festgelegt.",
+        "tip": "Überprüfen Sie offizielle Ankündigungen und technische Blätter, bevor Sie sich auf genaue Zahlen verlassen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Bitte prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261228T194423-5793ed32-de.mp3"
+      },
+      "pt": {
+        "theme": "Inovação e IA em jogos e além",
+        "title": "Inovação e IA em jogos e além: números não confirmados",
+        "summary": "As fontes consultadas mencionam Inovação e IA em jogos e além, mas não fornecem informações suficientes para confirmar os detalhes numéricos avançados. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nas fichas oficiais.",
+        "verdict": "Os números e especificações detalhados não são estabelecidos pelas fontes consultadas.",
+        "tip": "Consulte anúncios e fichas técnicas oficiais antes de confiar em números precisos.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261228T194423-5793ed32-pt.mp3"
+      },
+      "ar": {
+        "theme": "الابتكار والذكاء الاصطناعي في الألعاب وما بعدها",
+        "title": "الابتكار والذكاء الاصطناعي في الألعاب وما بعدها: أرقام غير مؤكدة",
+        "summary": "تشير المصادر التي تم استشارتها إلى الابتكار والذكاء الاصطناعي في الألعاب وما بعدها، لكنها لا توفر معلومات كافية لتأكيد التفاصيل الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الأوراق الرسمية.",
+        "verdict": "الأرقام والمواصفات المفصلة غير مثبتة من قبل المصادر التي تم استشارتها.",
+        "tip": "راجع الإعلانات والأوراق التقنية الرسمية قبل الاعتماد على أرقام دقيقة.",
+        "ai_notice": "تم كتابة المقال بمساعدة groq استنادًا إلى المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261228T194423-5793ed32-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏及其他领域的创新与人工智能",
+        "title": "游戏及其他领域的创新与人工智能：未确认的数字",
+        "summary": "所咨询的来源提及游戏及其他领域的创新与人工智能，但未提供足够信息来确认先进的数值细节。性能、兼容性和技术规格应在官方数据表中核实。",
+        "verdict": "详细数字和规格未被所咨询的来源确立。",
+        "tip": "在依赖精确数字之前，请查阅官方公告和技术规格表。",
+        "ai_notice": "文章使用 groq 根据所列来源撰写。请参阅链接获取完整背景。",
+        "audio_url": "audio/20261228T194423-5793ed32-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261228T194423-5793ed32.mp3"
+  },
+  {
     "id": "20261227T215148-6e676bcd",
     "date": "2026-12-27T21:51+00:00",
     "theme": "Gaming et jeux vidéo — veille générale (recherche de secours)",
@@ -2656,101 +2761,5 @@
       }
     },
     "audio_url": "audio/20261208T181357-f278ac2c.mp3"
-  },
-  {
-    "id": "20261208T180915-911cad56",
-    "date": "2026-12-08T18:09+00:00",
-    "theme": "GamingTechFuture",
-    "title": "Nouveautés de survie et de boucle temporelle, plus une adaptation série",
-    "summary": "Les bandes‑annonces officielles d’IGN France présentent deux jeux : « Ancestors : The Humankind Odyssey » promet des ajouts de gameplay dans sa version console, tandis que « Rewinding Cadence » introduit une boucle temporelle où chaque mort réécrit l’histoire. En parallèle, le titre « South of Midnight » est annoncé comme série par Higher Ground, bien que les détails de production restent à confirmer. Les lecteurs peuvent ainsi anticiper de nouvelles mécaniques de survie et de narration, mais les spécificités restent à venir.",
-    "verdict": "Les informations proviennent uniquement de bandes‑annonces officielles ; aucune confirmation supplémentaire n’est disponible.",
-    "tip": "Vérifier les sites officiels des éditeurs pour les mises à jour de gameplay et les dates de sortie.",
-    "sources": [
-      {
-        "title": "Ancestors: The Humankind Odyssey - Trailer de lancement officiel",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 08 Dec 2026 17:53:10 +0000",
-        "description": "Découvrez la bande-annonce de lancement d’Ancestors: The Humankind Odyssey, un jeu de survie en monde ouvert développé par Panache Digital Games. Les joueurs pourront profiter de nouvelles fonctionnalités avec cette version destinée aux consoles actuelles, notamment des ajouts, des améliorations, des optimisations de confort de jeu et bien plus encore. Explorez l'évolution de l'humanité dans Ancestors: The Humankind Odyssey, désormais disponible sur PlayStation 5 (PS5), Xbox Series X|S, Nintendo Switch 2 et PC (Steam et Epic Games Store). Découvrez la bande-annonce de lancement d’Ancestors: The Humankind Odyssey, un jeu de survie en monde ouvert développé par Panache Digital Games. Les joueu",
-        "url": "https://fr.ign.com/ancestors-the-humankind-odyssey/94588/ancestors-the-humankind-odyssey-trailer-de-lancement-officiel",
-        "source_type": "media"
-      },
-      {
-        "title": "Rewinding Cadence - Trailer d'annonce officiel",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 08 Dec 2026 17:49:57 +0000",
-        "description": "Découvrez la bande-annonce de Rewinding Cadence, un RPG en monde ouvert axé sur l'histoire et basé sur une boucle temporelle, dans lequel chaque mort réécrit le cours des événements. Rewinding Cadence sera disponible sur PC. Dans Rewinding Cadence, les joueurs incarnent le Recursor, un héros prophétisé qui revient d'entre les morts et revit sans cesse le même cycle. Accompagné de l’Eidolon mystérieux, Ori, le Recursor tire les leçons de chaque échec, découvre de nouveaux indices et cherche un moyen de changer le destin.",
-        "url": "https://fr.ign.com/rewinding-cadence/94587/rewinding-cadence-trailer-dannonce-officiel",
-        "source_type": "media"
-      },
-      {
-        "title": "« South of Midnight » va être adapté en série par Higher Ground, le studio de Barack et Michelle Obama",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 08 Dec 2026 17:49:55 +0000",
-        "description": "La série sera dirigée par le réalisateur du futur film Children of Blood and Bone.",
-        "url": "https://fr.ign.com/south-of-midnight/94591/south-of-midnight-va-etre-adapte-en-serie-par-higher-ground-le-studio-de-barack-et-michelle-obama",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "GamingTechFuture",
-        "title": "Survival and Time Loop Updates, Plus a Series Adaptation",
-        "summary": "IGN France’s official trailers showcase two games: \"Ancestors: The Humankind Odyssey\" promises gameplay additions in its console version, while \"Rewinding Cadence\" introduces a time loop where each death rewrites the story. Meanwhile, \"South of Midnight\" is announced as a series by Higher Ground, though production details remain to be confirmed. Readers can anticipate new survival mechanics and narrative approaches, but specifics are yet to come.",
-        "verdict": "The information comes solely from official trailers; no further confirmation is available.",
-        "tip": "Check the publishers’ official sites for gameplay updates and release dates.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for full context.",
-        "audio_url": "audio/20261208T180915-911cad56-en.mp3"
-      },
-      "es": {
-        "theme": "GamingTechFuture",
-        "title": "Novedades de supervivencia y bucle temporal, más una adaptación de serie",
-        "summary": "Los tráileres oficiales de IGN France presentan dos juegos: \"Ancestors: The Humankind Odyssey\" promete añadidos de jugabilidad en su versión para consola, mientras que \"Rewinding Cadence\" introduce un bucle temporal donde cada muerte reescribe la historia. Paralelamente, \"South of Midnight\" se anuncia como serie por Higher Ground, aunque los detalles de producción aún están por confirmar. Los lectores pueden anticipar nuevas mecánicas de supervivencia y narrativas, pero las especificaciones aún están por venir.",
-        "verdict": "La información proviene únicamente de los tráileres oficiales; no hay confirmación adicional disponible.",
-        "tip": "Verifique los sitios oficiales de los editores para actualizaciones de jugabilidad y fechas de lanzamiento.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261208T180915-911cad56-es.mp3"
-      },
-      "de": {
-        "theme": "GamingTechFuture",
-        "title": "Überlebens- und Zeitschleifen-Updates, plus eine Serienanpassung",
-        "summary": "Die offiziellen Trailer von IGN France zeigen zwei Spiele: \"Ancestors: The Humankind Odyssey\" verspricht Gameplay-Erweiterungen in seiner Konsolenversion, während \"Rewinding Cadence\" eine Zeitschleife einführt, in der jeder Tod die Geschichte neu schreibt. Gleichzeitig wird \"South of Midnight\" als Serie von Higher Ground angekündigt, obwohl Produktionsdetails noch bestätigt werden müssen. Leser können neue Überlebensmechaniken und Erzählansätze erwarten, aber die Details stehen noch aus.",
-        "verdict": "Die Informationen stammen ausschließlich aus offiziellen Trailern; keine weitere Bestätigung ist verfügbar.",
-        "tip": "Überprüfen Sie die offiziellen Websites der Publisher für Gameplay-Updates und Veröffentlichungsdaten.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Bitte prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261208T180915-911cad56-de.mp3"
-      },
-      "pt": {
-        "theme": "GamingTechFuture",
-        "title": "Novidades de sobrevivência e loop temporal, mais uma adaptação de série",
-        "summary": "Os trailers oficiais da IGN France apresentam dois jogos: \"Ancestors: The Humankind Odyssey\" promete adições de jogabilidade na sua versão para console, enquanto \"Rewinding Cadence\" introduz um loop temporal onde cada morte reescreve a história. Paralelamente, \"South of Midnight\" é anunciado como série pela Higher Ground, embora os detalhes de produção ainda devam ser confirmados. Os leitores podem antecipar novas mecânicas de sobrevivência e narrativas, mas as especificidades ainda não foram divulgadas.",
-        "verdict": "As informações vêm apenas de trailers oficiais; nenhuma confirmação adicional está disponível.",
-        "tip": "Verifique os sites oficiais dos editores para atualizações de jogabilidade e datas de lançamento.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261208T180915-911cad56-pt.mp3"
-      },
-      "zh": {
-        "theme": "GamingTechFuture",
-        "title": "生存与时间循环更新，及系列改编",
-        "summary": "IGN France 的官方预告片展示了两款游戏：\"Ancestors: The Humankind Odyssey\" 承诺在其主机版本中增加游戏玩法，而 \"Rewinding Cadence\" 引入了一个时间循环，每一次死亡都会重写故事。与此同时，Higher Ground 宣布 \"South of Midnight\" 将改编为系列，尽管制作细节尚待确认。读者可以预期新的生存机制和叙事方式，但具体细节尚未公布。",
-        "verdict": "信息仅来自官方预告片；暂无进一步确认。",
-        "tip": "请查看发行商的官方网站以获取游戏玩法更新和发布日期。",
-        "ai_notice": "文章使用 groq 根据所列来源撰写。请参阅链接获取完整背景。",
-        "audio_url": "audio/20261208T180915-911cad56-zh.mp3"
-      },
-      "ar": {
-        "theme": "GamingTechFuture",
-        "title": "تحديثات البقاء وحلقات الزمن، بالإضافة إلى تحويل مسلسلي",
-        "summary": "تُظهر مقاطع الترويج الرسمية من IGN France لعبتين: \"Ancestors: The Humankind Odyssey\" تعد بإضافة عناصر لعب في نسخته للكمبيوتر، بينما \"Rewinding Cadence\" تُدخل حلقة زمنية حيث يعيد كل موت كتابة القصة. في الوقت نفسه، يُعلن عن \"South of Midnight\" كسلسلة من قبل Higher Ground، رغم أن تفاصيل الإنتاج ما زالت بحاجة إلى تأكيد. يمكن للقراء توقع آليات بقاء جديدة وسرد قصصي، لكن التفاصيل لا تزال قيد التحقق.",
-        "verdict": "المعلومات تأتي فقط من مقاطع الترويج الرسمية؛ لا توجد تأكيدات إضافية متاحة.",
-        "tip": "تحقق من مواقع الناشرين الرسمية للحصول على تحديثات اللعب وتواريخ الإصدار.",
-        "ai_notice": "تم كتابة المقال بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261208T180915-911cad56-ar.mp3"
-      }
-    },
-    "audio_url": "audio/20261208T180915-911cad56.mp3"
   }
 ]
