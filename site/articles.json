@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261229T165728-974e15a6",
+    "date": "2026-12-29T16:57+00:00",
+    "theme": "AI-Driven Innovations in Gaming and Tech Events",
+    "title": "Un Monde entre Nous et le relancement de l’AYANEO Pocket Play : deux projets à surveiller",
+    "summary": "Le nouveau titre de Kohei Kadowaki, *Un Monde entre Nous*, a reçu une critique de IGN France qui souligne son exploration du temps et de l’amitié, sans toutefois préciser son impact commercial. Parallèlement, la console portable *AYANEO Pocket Play* revient sur Kickstarter, indiquant un regain d’intérêt pour les smartphones‑consoles, mais les retours utilisateurs et la viabilité restent à confirmer. Les deux initiatives montrent comment l’IA et les nouvelles plateformes continuent de façonner le paysage vidéoludique, bien que leurs succès restent incertains.",
+    "verdict": "Les informations proviennent exclusivement de critiques IGN France ; aucune donnée supplémentaire n’est disponible pour confirmer l’impact commercial ou la viabilité commerciale.",
+    "tip": "Surveillez les retours des utilisateurs sur Kickstarter et les prochaines analyses de marché pour évaluer l’adhésion réelle aux deux projets.",
+    "sources": [
+      {
+        "title": "Critique : Un Monde entre Nous, les enfants sont formidables",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 29 Dec 2026 15:00:50 +0000",
+        "description": "Et c'est le temps qui court, court (qui nous rend sérieux) Le premier long de Kohei Kadowaki parle des affres du temps et d'un grain de sable dans les mécaniques d'une amitié - aussi sensible que sans pitié.",
+        "url": "https://fr.ign.com/un-monde-entre-nous-1/95112/critique-un-monde-entre-nous-les-enfants-sont-formidables",
+        "source_type": "media"
+      },
+      {
+        "title": "AYANEO Pocket Play : le smartphone-console enfin relancé sur Kickstarter",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 29 Dec 2026 13:33:18 +0000",
+        "description": "Un retour pour de bon ?",
+        "url": "https://fr.ign.com/ayaneo-pocket-play/95119/ayaneo-pocket-play-le-smartphone-console-enfin-relance-sur-kickstarter",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "AI-Driven Innovations in Gaming and Tech Events",
+        "title": "A World Between Us and the Relaunch of the AYANEO Pocket Play: Two Projects to Watch",
+        "summary": "Kohei Kadowaki’s new title, *A World Between Us*, received an IGN France review that highlights its exploration of time and friendship, without specifying its commercial impact. Meanwhile, the portable console *AYANEO Pocket Play* returns to Kickstarter, indicating renewed interest in smartphone‑consoles, but user feedback and viability remain to be confirmed. Both initiatives show how AI and new platforms continue to shape the gaming landscape, though their success remains uncertain.",
+        "verdict": "The information comes exclusively from IGN France reviews; no additional data is available to confirm commercial impact or viability.",
+        "tip": "Monitor user feedback on Kickstarter and upcoming market analyses to assess real adoption of both projects.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
+        "audio_url": "audio/20261229T165728-974e15a6-en.mp3"
+      },
+      "es": {
+        "theme": "Innovaciones impulsadas por IA en eventos de juegos y tecnología",
+        "title": "Un Mundo Entre Nosotros y el relanzamiento del AYANEO Pocket Play: dos proyectos a vigilar",
+        "summary": "El nuevo título de Kohei Kadowaki, *Un Mundo Entre Nosotros*, recibió una crítica de IGN France que destaca su exploración del tiempo y la amistad, sin especificar su impacto comercial. Paralelamente, la consola portátil *AYANEO Pocket Play* regresa a Kickstarter, indicando un renovado interés en los smartphones‑consolas, pero los comentarios de usuarios y la viabilidad siguen por confirmar. Ambas iniciativas muestran cómo la IA y las nuevas plataformas continúan dando forma al panorama de los videojuegos, aunque su éxito sigue siendo incierto.",
+        "verdict": "La información proviene exclusivamente de críticas de IGN France; no hay datos adicionales disponibles para confirmar el impacto comercial o la viabilidad.",
+        "tip": "Supervisa los comentarios de los usuarios en Kickstarter y los próximos análisis de mercado para evaluar la adopción real de ambos proyectos.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261229T165728-974e15a6-es.mp3"
+      },
+      "de": {
+        "theme": "KI-gesteuerte Innovationen bei Gaming- und Technologietreffen",
+        "title": "Eine Welt Zwischen Uns und die Wiederbelebung des AYANEO Pocket Play: Zwei Projekte, die man im Auge behalten sollte",
+        "summary": "Der neue Titel von Kohei Kadowaki, *Eine Welt Zwischen Uns*, erhielt eine IGN France‑Bewertung, die seine Erkundung von Zeit und Freundschaft hervorhebt, ohne den kommerziellen Einfluss zu spezifizieren. Gleichzeitig kehrt die tragbare Konsole *AYANEO Pocket Play* zu Kickstarter zurück, was ein erneutes Interesse an Smartphone‑Konsolen signalisiert, jedoch bleiben Nutzerfeedback und Wirtschaftlichkeit noch zu bestätigen. Beide Initiativen zeigen, wie KI und neue Plattformen die Spielelandschaft weiterhin prägen, obwohl ihr Erfolg unsicher bleibt.",
+        "verdict": "Die Informationen stammen ausschließlich aus IGN France‑Bewertungen; es liegen keine zusätzlichen Daten vor, um den kommerziellen Einfluss oder die Wirtschaftlichkeit zu bestätigen.",
+        "tip": "Beobachte das Nutzerfeedback auf Kickstarter und kommende Marktanalysen, um die tatsächliche Akzeptanz beider Projekte zu bewerten.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261229T165728-974e15a6-de.mp3"
+      },
+      "pt": {
+        "theme": "Inovações impulsionadas por IA em eventos de jogos e tecnologia",
+        "title": "Um Mundo Entre Nós e o Relançamento do AYANEO Pocket Play: Dois Projetos para Observar",
+        "summary": "O novo título de Kohei Kadowaki, *Um Mundo Entre Nós*, recebeu uma crítica da IGN France que destaca sua exploração do tempo e da amizade, sem especificar seu impacto comercial. Enquanto isso, o console portátil *AYANEO Pocket Play* volta ao Kickstarter, indicando um renovado interesse em smartphones‑consoles, mas o feedback dos usuários e a viabilidade ainda precisam ser confirmados. Ambas as iniciativas mostram como a IA e as novas plataformas continuam a moldar o cenário dos jogos, embora seu sucesso permaneça incerto.",
+        "verdict": "As informações vêm exclusivamente de críticas da IGN France; não há dados adicionais disponíveis para confirmar o impacto comercial ou a viabilidade.",
+        "tip": "Acompanhe o feedback dos usuários no Kickstarter e as próximas análises de mercado para avaliar a adoção real de ambos os projetos.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261229T165728-974e15a6-pt.mp3"
+      },
+      "ar": {
+        "theme": "الابتكارات المدفوعة بالذكاء الاصطناعي في أحداث الألعاب والتكنولوجيا",
+        "title": "عالم بيننا وإعادة إطلاق AYANEO Pocket Play: مشروعان يجب مراقبتهما",
+        "summary": "تلقى عنوان كوهيدي كادواكي الجديد، *عالم بيننا*، مراجعة من IGN France تُبرز استكشافه للزمن والصداقة، دون تحديد تأثيره التجاري. في الوقت نفسه، تعود وحدة التحكم المحمولة *AYANEO Pocket Play* إلى Kickstarter، مما يشير إلى اهتمام متجدد بالهواتف الذكية‑أجهزة الألعاب، لكن ردود المستخدمين وقابلية التنفيذ ما زالت بحاجة إلى تأكيد. تُظهر المبادرتان كيف يواصل الذكاء الاصطناعي والمنصات الجديدة تشكيل مشهد الألعاب، على الرغم من عدم تأكيد نجاحهما.",
+        "verdict": "المعلومات تأتي حصراً من مراجعات IGN France؛ لا توجد بيانات إضافية متاحة لتأكيد التأثير التجاري أو القابلية للتنفيذ.",
+        "tip": "راقب ردود المستخدمين على Kickstarter والتحليلات السوقية القادمة لتقييم التبني الحقيقي للمشروعين.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261229T165728-974e15a6-ar.mp3"
+      },
+      "zh": {
+        "theme": "人工智能驱动的游戏与技术活动创新",
+        "title": "我们之间的世界与AYANEO Pocket Play的重新发布：两个值得关注的项目",
+        "summary": "Kohei Kadowaki的新作《我们之间的世界》收到了IGN France的评论，强调其对时间和友谊的探索，但未具体说明其商业影响。与此同时，便携式游戏机*AYANEO Pocket Play*重新出现在Kickstarter上，表明对智能手机游戏机的兴趣再次升温，但用户反馈和可行性仍待确认。两项举措展示了人工智能和新平台如何继续塑造游戏格局，尽管其成功仍不确定。",
+        "verdict": "信息仅来自IGN France的评论；没有额外数据可确认商业影响或可行性。",
+        "tip": "关注Kickstarter上的用户反馈和即将发布的市场分析，以评估两项目的实际接受度。",
+        "ai_notice": "文章在所列来源的帮助下由groq撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261229T165728-974e15a6-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261229T165728-974e15a6.mp3"
+  },
+  {
     "id": "20261228T194423-5793ed32",
     "date": "2026-12-28T19:44+00:00",
     "theme": "Innovation et IA dans le gaming et au-delà",
@@ -2674,92 +2761,5 @@
       }
     },
     "audio_url": "audio/20261208T184829-0aedf2b2.mp3"
-  },
-  {
-    "id": "20261208T181357-f278ac2c",
-    "date": "2026-12-08T18:13+00:00",
-    "theme": "Actualités intelligence artificielle",
-    "title": "Actualités intelligence artificielle : détails insuffisants dans les sources",
-    "summary": "Les résultats récupérés signalent une actualité liée à Actualités intelligence artificielle, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.",
-    "verdict": "Les extraits récupérés ne suffisent pas pour confirmer les détails.",
-    "tip": "Lire l'article original et rechercher un communiqué officiel avant de partager l'information.",
-    "sources": [
-      {
-        "title": "Les apps chinoises sont moches exprès, et ça marche",
-        "publisher": "Melvynx",
-        "domain": "www.youtube.com",
-        "published": "2026-12-08T17:01:10+00:00",
-        "description": "",
-        "url": "https://www.youtube.com/shorts/7X54wHxotOQ",
-        "source_type": "createur"
-      },
-      {
-        "title": "Comment Anthropic a gagné la guerre de l'IA (avec Claude)",
-        "publisher": "Melvynx",
-        "domain": "www.youtube.com",
-        "published": "2026-12-08T17:00:23+00:00",
-        "description": "",
-        "url": "https://www.youtube.com/watch?v=JIHimfKwrqg",
-        "source_type": "createur"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Artificial Intelligence News",
-        "title": "Artificial Intelligence News: Insufficient Details in Sources",
-        "summary": "The retrieved results indicate a news item related to Artificial Intelligence News, but the available excerpts mainly reproduce titles and do not provide enough information to confirm the scope, effects, or modalities of the announcement. Refer to the original article and the organization’s press release before accepting details.",
-        "verdict": "The retrieved excerpts are insufficient to confirm the details.",
-        "tip": "Read the original article and look for an official statement before sharing the information.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261208T181357-f278ac2c-en.mp3"
-      },
-      "es": {
-        "theme": "Noticias de Inteligencia Artificial",
-        "title": "Noticias de Inteligencia Artificial: Detalles insuficientes en las fuentes",
-        "summary": "Los resultados recuperados indican una noticia relacionada con Noticias de Inteligencia Artificial, pero los fragmentos disponibles reproducen principalmente los títulos y no proporcionan suficientes elementos para confirmar el alcance, los efectos o las modalidades del anuncio. Consulte el artículo original y el comunicado de la organización antes de aceptar detalles.",
-        "verdict": "Los fragmentos recuperados no son suficientes para confirmar los detalles.",
-        "tip": "Lea el artículo original y busque un comunicado oficial antes de compartir la información.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261208T181357-f278ac2c-es.mp3"
-      },
-      "de": {
-        "theme": "Künstliche Intelligenz Nachrichten",
-        "title": "Künstliche Intelligenz Nachrichten: Unzureichende Details in den Quellen",
-        "summary": "Die abgerufenen Ergebnisse deuten auf eine Nachricht im Zusammenhang mit Künstliche Intelligenz Nachrichten hin, aber die verfügbaren Auszüge wiedergeben hauptsächlich die Titel und liefern nicht genügend Informationen, um den Umfang, die Auswirkungen oder die Modalitäten der Ankündigung zu bestätigen. Konsultieren Sie den Originalartikel und die Pressemitteilung der betreffenden Organisation, bevor Sie Details übernehmen.",
-        "verdict": "Die abgerufenen Auszüge reichen nicht aus, um die Details zu bestätigen.",
-        "tip": "Lesen Sie den Originalartikel und suchen Sie nach einer offiziellen Mitteilung, bevor Sie die Information teilen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261208T181357-f278ac2c-de.mp3"
-      },
-      "pt": {
-        "theme": "Notícias de Inteligência Artificial",
-        "title": "Notícias de Inteligência Artificial: Detalhes Insuficientes nas Fontes",
-        "summary": "Os resultados recuperados indicam uma notícia relacionada a Notícias de Inteligência Artificial, mas os trechos disponíveis reproduzem principalmente os títulos e não fornecem elementos suficientes para confirmar o escopo, os efeitos ou as modalidades do anúncio. Consulte o artigo original e o comunicado da organização antes de aceitar detalhes.",
-        "verdict": "Os trechos recuperados não são suficientes para confirmar os detalhes.",
-        "tip": "Leia o artigo original e procure um comunicado oficial antes de compartilhar a informação.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Verifique os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261208T181357-f278ac2c-pt.mp3"
-      },
-      "ar": {
-        "theme": "أخبار الذكاء الاصطناعي",
-        "title": "أخبار الذكاء الاصطناعي: تفاصيل غير كافية في المصادر",
-        "summary": "تشير النتائج المسترجعة إلى خبر متعلق بأخبار الذكاء الاصطناعي، لكن المقتطفات المتاحة تعيد في الغالب العناوين ولا توفر ما يكفي من العناصر لتأكيد نطاق أو تأثير أو طُرُق الإعلان. راجع المقال الأصلي والبيان الصحفي للمنظمة المعنية قبل اعتماد التفاصيل.",
-        "verdict": "المقتطفات المسترجعة غير كافية لتأكيد التفاصيل.",
-        "tip": "اقرأ المقال الأصلي وابحث عن بيان رسمي قبل مشاركة المعلومات.",
-        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261208T181357-f278ac2c-ar.mp3"
-      },
-      "zh": {
-        "theme": "人工智能新闻",
-        "title": "人工智能新闻：来源细节不足",
-        "summary": "检索结果显示与人工智能新闻相关的新闻，但可用摘录主要复制标题，未提供足够信息来确认公告的范围、影响或方式。在接受细节之前，请参阅原始文章和相关组织的新闻稿。",
-        "verdict": "检索摘录不足以确认细节。",
-        "tip": "阅读原始文章并寻找官方声明后再分享信息。",
-        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261208T181357-f278ac2c-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261208T181357-f278ac2c.mp3"
   }
 ]
