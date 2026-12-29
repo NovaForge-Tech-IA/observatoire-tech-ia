@@ -1,5 +1,92 @@
 [
   {
+    "id": "20261229T230137-042c9157",
+    "date": "2026-12-29T23:01+00:00",
+    "theme": "GamingTechFuture",
+    "title": "GamingTechFuture : détails chiffrés non confirmés",
+    "summary": "Les sources consultées mentionnent GamingTechFuture, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.",
+    "verdict": "Les chiffres et caractéristiques détaillés ne sont pas établis par les sources consultées.",
+    "tip": "Consulter les annonces et fiches techniques officielles avant de retenir des chiffres précis.",
+    "sources": [
+      {
+        "title": "Celio x League of Legends : une première collection inédite avec Riot Games",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 29 Dec 2026 20:14:03 +0000",
+        "description": "3 champions à l’honneur.",
+        "url": "https://fr.ign.com/league-of-legends/95127/celio-x-league-of-legends-une-premiere-collection-inedite-avec-riot-games",
+        "source_type": "media"
+      },
+      {
+        "title": "Les jouets du 4e film Sonic le Hérisson nous offrent un premier aperçu d'Amy, Metal Sonic, et Knuckles avec un T-Rex",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 29 Dec 2026 18:17:16 +0000",
+        "description": "La gamme de JAKKS Pacific comprend également Sonic, Tails et Shadow ; les précommandes débuteront le 1er janvier.",
+        "url": "https://fr.ign.com/sonic-the-hedgehog-4/95130/les-jouets-du-4e-film-sonic-le-herisson-nous-offrent-un-premier-apercu-damy-metal-sonic-et-knuckles",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "GamingTechFuture",
+        "title": "GamingTechFuture: Unconfirmed Numerical Details",
+        "summary": "Sources consulted mention GamingTechFuture, but they do not provide sufficient information to confirm the advanced numerical specifications. Performance, compatibility, and technical specifications should be verified in official datasheets.",
+        "verdict": "The detailed figures and characteristics are not established by the consulted sources.",
+        "tip": "Consult official announcements and technical sheets before relying on precise figures.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "audio_url": "audio/20261229T230137-042c9157-en.mp3"
+      },
+      "es": {
+        "theme": "GamingTechFuture",
+        "title": "GamingTechFuture: Detalles numéricos no confirmados",
+        "summary": "Las fuentes consultadas mencionan GamingTechFuture, pero no proporcionan suficientes elementos para confirmar las especificaciones numéricas avanzadas. El rendimiento, la compatibilidad y las especificaciones técnicas deben verificarse en las fichas oficiales.",
+        "verdict": "Los números y características detalladas no están establecidos por las fuentes consultadas.",
+        "tip": "Consulte los anuncios y fichas técnicas oficiales antes de retener cifras precisas.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
+        "audio_url": "audio/20261229T230137-042c9157-es.mp3"
+      },
+      "de": {
+        "theme": "GamingTechFuture",
+        "title": "GamingTechFuture: Nicht bestätigte Zahlen",
+        "summary": "Die konsultierten Quellen erwähnen GamingTechFuture, liefern jedoch nicht genügend Informationen, um die fortgeschrittenen numerischen Spezifikationen zu bestätigen. Leistung, Kompatibilität und technische Spezifikationen sollten in den offiziellen Datenblättern überprüft werden.",
+        "verdict": "Die detaillierten Zahlen und Merkmale sind von den konsultierten Quellen nicht festgelegt.",
+        "tip": "Konsultieren Sie offizielle Ankündigungen und technische Blätter, bevor Sie sich auf genaue Zahlen verlassen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261229T230137-042c9157-de.mp3"
+      },
+      "pt": {
+        "theme": "GamingTechFuture",
+        "title": "GamingTechFuture: Detalhes numéricos não confirmados",
+        "summary": "As fontes consultadas mencionam GamingTechFuture, mas não fornecem elementos suficientes para confirmar as especificações numéricas avançadas. O desempenho, a compatibilidade e as especificações técnicas devem ser verificados nas fichas oficiais.",
+        "verdict": "Os números e características detalhadas não são estabelecidos pelas fontes consultadas.",
+        "tip": "Consulte anúncios e fichas técnicas oficiais antes de confiar em números precisos.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261229T230137-042c9157-pt.mp3"
+      },
+      "ar": {
+        "theme": "GamingTechFuture",
+        "title": "GamingTechFuture: تفاصيل رقمية غير مؤكدة",
+        "summary": "المصادر التي تم استشارتها تشير إلى GamingTechFuture، لكنها لا توفر عناصر كافية لتأكيد المواصفات الرقمية المتقدمة. يجب التحقق من الأداء والتوافق والمواصفات التقنية في الجداول الرسمية.",
+        "verdict": "الأرقام والمواصفات المفصلة غير معتمدة من قبل المصادر التي تم استشارتها.",
+        "tip": "راجع الإعلانات والجداول التقنية الرسمية قبل الاعتماد على أرقام دقيقة.",
+        "ai_notice": "المقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261229T230137-042c9157-ar.mp3"
+      },
+      "zh": {
+        "theme": "GamingTechFuture",
+        "title": "GamingTechFuture：未确认的数值细节",
+        "summary": "已咨询的来源提及GamingTechFuture，但未提供足够信息来确认先进的数值规格。性能、兼容性和技术规格应在官方数据表中核实。",
+        "verdict": "详细数字和特性未被已咨询的来源确立。",
+        "tip": "在依赖精确数字前，请查阅官方公告和技术表。",
+        "ai_notice": "文章使用groq根据所示来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261229T230137-042c9157-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261229T230137-042c9157.mp3"
+  },
+  {
     "id": "20261229T210345-f34635e0",
     "date": "2026-12-29T21:03+00:00",
     "theme": "Technologies et innovations transformatrices du gaming",
@@ -2672,102 +2759,6 @@
         "tip": "请关注发行商的官方公告，以获取关于发布日期和系列制作的更新。",
         "ai_notice": "文章在所列来源的帮助下使用groq撰写。请查看链接以获取完整背景。",
         "audio_url": "audio/20261208T190335-3a177b97-zh.mp3"
-      }
-    }
-  },
-  {
-    "id": "20261208T185028-97f42d40",
-    "date": "2026-12-08T18:50+00:00",
-    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
-    "title": "Nouveaux trailers et adaptation en série : ce que nous savons",
-    "summary": "Les trailers publiés par IGN France annoncent la sortie prochaine d’Ancestors : The Humankind Odyssey sur PS5, Xbox Series X|S, Nintendo Switch 2 et PC, ainsi que celle de Rewinding Cadence, un RPG à boucle temporelle prévu uniquement pour PC. Aucun communiqué officiel n’indique encore de date de lancement, laissant planer une incertitude sur la disponibilité réelle des titres. En parallèle, South of Midnight est cité comme source d’inspiration pour une série produite par Higher Ground, mais les détails de production et de diffusion restent à confirmer.",
-    "verdict": "Les informations proviennent de sources médiatiques (IGN France) et ne constituent pas des annonces officielles de l’éditeur. Les dates de sortie ne sont pas confirmées par l’éditeur.",
-    "tip": "Pour connaître la date de sortie officielle, surveillez les communiqués des éditeurs Panache Digital Games et du studio de Rewinding Cadence.",
-    "sources": [
-      {
-        "title": "Ancestors: The Humankind Odyssey - Trailer de lancement officiel",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 08 Dec 2026 17:53:10 +0000",
-        "description": "Découvrez la bande-annonce de lancement d’Ancestors: The Humankind Odyssey, un jeu de survie en monde ouvert développé par Panache Digital Games. Les joueurs pourront profiter de nouvelles fonctionnalités avec cette version destinée aux consoles actuelles, notamment des ajouts, des améliorations, des optimisations de confort de jeu et bien plus encore. Explorez l'évolution de l'humanité dans Ancestors: The Humankind Odyssey, désormais disponible sur PlayStation 5 (PS5), Xbox Series X|S, Nintendo Switch 2 et PC (Steam et Epic Games Store). Découvrez la bande-annonce de lancement d’Ancestors: The Humankind Odyssey, un jeu de survie en monde ouvert développé par Panache Digital Games. Les joueu",
-        "url": "https://fr.ign.com/ancestors-the-humankind-odyssey/94588/ancestors-the-humankind-odyssey-trailer-de-lancement-officiel",
-        "source_type": "media"
-      },
-      {
-        "title": "Rewinding Cadence - Trailer d'annonce officiel",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 08 Dec 2026 17:49:57 +0000",
-        "description": "Découvrez la bande-annonce de Rewinding Cadence, un RPG en monde ouvert axé sur l'histoire et basé sur une boucle temporelle, dans lequel chaque mort réécrit le cours des événements. Rewinding Cadence sera disponible sur PC. Dans Rewinding Cadence, les joueurs incarnent le Recursor, un héros prophétisé qui revient d'entre les morts et revit sans cesse le même cycle. Accompagné de l’Eidolon mystérieux, Ori, le Recursor tire les leçons de chaque échec, découvre de nouveaux indices et cherche un moyen de changer le destin.",
-        "url": "https://fr.ign.com/rewinding-cadence/94587/rewinding-cadence-trailer-dannonce-officiel",
-        "source_type": "media"
-      },
-      {
-        "title": "« South of Midnight » va être adapté en série par Higher Ground, le studio de Barack et Michelle Obama",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 08 Dec 2026 17:49:55 +0000",
-        "description": "La série sera dirigée par le réalisateur du futur film Children of Blood and Bone.",
-        "url": "https://fr.ign.com/south-of-midnight/94591/south-of-midnight-va-etre-adapte-en-serie-par-higher-ground-le-studio-de-barack-et-michelle-obama",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261208T185028-97f42d40.mp3",
-    "translations": {
-      "en": {
-        "theme": "Technology, AI and video games — general backup watch",
-        "title": "New trailers and series adaptation: what we know",
-        "summary": "IGN France’s released trailers announce the upcoming launch of Ancestors: The Humankind Odyssey on PS5, Xbox Series X|S, Nintendo Switch 2 and PC, as well as Rewinding Cadence, a time-loop RPG slated exclusively for PC. No official statement yet indicates a release date, leaving uncertainty about the titles’ actual availability. Meanwhile, South of Midnight is cited as an inspiration for a series produced by Higher Ground, but production and broadcast details remain to be confirmed.",
-        "verdict": "The information comes from media sources (IGN France) and does not constitute official announcements from the publisher. Release dates are not confirmed by the publisher.",
-        "tip": "To find the official release date, monitor press releases from publisher Panache Digital Games and Rewinding Cadence studio.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
-        "audio_url": "audio/20261208T185028-97f42d40-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
-        "title": "Nuevos trailers y adaptación en serie: lo que sabemos",
-        "summary": "Los trailers publicados por IGN France anuncian la próxima salida de Ancestors: The Humankind Odyssey en PS5, Xbox Series X|S, Nintendo Switch 2 y PC, así como Rewinding Cadence, un RPG de bucle temporal previsto solo para PC. Aún no hay comunicado oficial que indique una fecha de lanzamiento, dejando una incertidumbre sobre la disponibilidad real de los títulos. Paralelamente, South of Midnight se cita como fuente de inspiración para una serie producida por Higher Ground, pero los detalles de producción y difusión siguen por confirmar.",
-        "verdict": "La información proviene de fuentes mediáticas (IGN France) y no constituye anuncios oficiales del editor. Las fechas de lanzamiento no están confirmadas por el editor.",
-        "tip": "Para conocer la fecha de lanzamiento oficial, vigila los comunicados de prensa del editor Panache Digital Games y del estudio Rewinding Cadence.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261208T185028-97f42d40-es.mp3"
-      },
-      "de": {
-        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
-        "title": "Neue Trailer und Serienanpassung: Was wir wissen",
-        "summary": "Die von IGN France veröffentlichten Trailer kündigen die bevorstehende Veröffentlichung von Ancestors: The Humankind Odyssey für PS5, Xbox Series X|S, Nintendo Switch 2 und PC sowie Rewinding Cadence, ein Zeitloop-RPG, das ausschließlich für PC geplant ist, an. Noch gibt es keine offizielle Mitteilung, die ein Veröffentlichungsdatum angibt, was Unsicherheit über die tatsächliche Verfügbarkeit der Titel schafft. Gleichzeitig wird South of Midnight als Inspirationsquelle für eine von Higher Ground produzierte Serie genannt, aber Produktions- und Ausstrahlungsdetails müssen noch bestätigt werden.",
-        "verdict": "Die Informationen stammen aus Medienquellen (IGN France) und stellen keine offiziellen Ankündigungen des Herausgebers dar. Die Veröffentlichungstermine sind vom Herausgeber nicht bestätigt.",
-        "tip": "Um das offizielle Veröffentlichungsdatum zu erfahren, verfolgen Sie die Pressemitteilungen des Herausgebers Panache Digital Games und des Studios Rewinding Cadence.",
-        "ai_notice": "Artikel mit Hilfe von groq aus den angegebenen Quellen verfasst. Prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261208T185028-97f42d40-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
-        "title": "Novos trailers e adaptação em série: o que sabemos",
-        "summary": "Os trailers publicados pela IGN France anunciam o próximo lançamento de Ancestors: The Humankind Odyssey para PS5, Xbox Series X|S, Nintendo Switch 2 e PC, bem como Rewinding Cadence, um RPG de loop temporal previsto apenas para PC. Ainda não há comunicado oficial indicando uma data de lançamento, deixando uma incerteza sobre a disponibilidade real dos títulos. Paralelamente, South of Midnight é citado como fonte de inspiração para uma série produzida pela Higher Ground, mas os detalhes de produção e transmissão ainda precisam ser confirmados.",
-        "verdict": "As informações vêm de fontes de mídia (IGN France) e não constituem anúncios oficiais do editor. As datas de lançamento não são confirmadas pelo editor.",
-        "tip": "Para conhecer a data de lançamento oficial, acompanhe os comunicados de imprensa do editor Panache Digital Games e do estúdio Rewinding Cadence.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261208T185028-97f42d40-pt.mp3"
-      },
-      "ar": {
-        "theme": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
-        "title": "المقاطع الدعائية الجديدة وتكييف السلسلة: ما نعرفه",
-        "summary": "الإعلانات التي نشرتها IGN France تُعلن عن الإطلاق القادم لـ Ancestors: The Humankind Odyssey على PS5، Xbox Series X|S، Nintendo Switch 2 وPC، بالإضافة إلى Rewinding Cadence، وهو لعبة RPG ذات حلقة زمنية مخصصة فقط للـ PC. لا توجد بيانات رسمية حتى الآن تُحدد تاريخ الإطلاق، مما يترك عدم يقين حول توفر العناوين فعليًا. في الوقت نفسه، يُذكر South of Midnight كمصدر إلهام لسلسلة تُنتجها Higher Ground، لكن تفاصيل الإنتاج والبث لا تزال بحاجة إلى تأكيد.",
-        "verdict": "المعلومات تأتي من مصادر إعلامية (IGN France) ولا تشكل إعلانات رسمية من الناشر. لا يتم تأكيد تواريخ الإطلاق من قبل الناشر.",
-        "tip": "لمعرفة تاريخ الإطلاق الرسمي، راقب بيانات النشر من ناشر Panache Digital Games واستوديو Rewinding Cadence.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261208T185028-97f42d40-ar.mp3"
-      },
-      "zh": {
-        "theme": "技术、人工智能与电子游戏——一般备份监控",
-        "title": "新预告片与系列改编：我们所知",
-        "summary": "IGN France发布的预告片宣布即将推出Ancestors：The Humankind Odyssey，适用于PS5、Xbox Series X|S、Nintendo Switch 2和PC，以及仅限PC的时间循环RPG Rewinding Cadence。尚未有官方声明给出发布日期，导致对这些标题的实际可用性存在不确定性。同时，South of Midnight被引用为Higher Ground制作的系列的灵感来源，但制作和播出细节仍待确认。",
-        "verdict": "信息来自媒体来源（IGN France），并不构成发行商的官方公告。发行日期未得到发行商确认。",
-        "tip": "要了解官方发布日期，请关注Panache Digital Games发行商和Rewinding Cadence工作室的新闻稿。",
-        "ai_notice": "文章使用groq根据所述来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261208T185028-97f42d40-zh.mp3"
       }
     }
   }
