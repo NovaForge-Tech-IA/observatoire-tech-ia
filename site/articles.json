@@ -1,5 +1,101 @@
 [
   {
+    "id": "20261229T210345-f34635e0",
+    "date": "2026-12-29T21:03+00:00",
+    "theme": "Technologies et innovations transformatrices du gaming",
+    "title": "Riot et JAKKS lancent de nouveaux jouets sans chiffres de vente annoncés",
+    "summary": "Riot Games a collaboré avec Celio pour créer une collection de trois champions, tandis que JAKKS Pacific a dévoilé des figurines inspirées du 4e film Sonic le Hérisson, incluant Amy, Metal Sonic et Knuckles. Les deux partenariats n’ont pas encore communiqué d’indicateurs de performance commerciale. Les précommandes pour les jouets Sonic débuteront le 1er janvier, mais les retours du public restent à confirmer.",
+    "verdict": "Les annonces sont confirmées par IGN France, mais aucune donnée de ventes ou de réception n’est disponible à ce jour.",
+    "tip": "Surveillez les rapports de ventes et les avis des consommateurs après la sortie pour évaluer l’impact commercial.",
+    "sources": [
+      {
+        "title": "Celio x League of Legends : une première collection inédite avec Riot Games",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 29 Dec 2026 20:14:03 +0000",
+        "description": "3 champions à l’honneur.",
+        "url": "https://fr.ign.com/league-of-legends/95127/celio-x-league-of-legends-une-premiere-collection-inedite-avec-riot-games",
+        "source_type": "media"
+      },
+      {
+        "title": "Sonic the Hedgehog 4 x JAKKS",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 29 Dec 2026 18:17:16 +0000",
+        "description": "",
+        "url": "https://fr.ign.com/sonic-the-hedgehog-4/95131/sonic-the-hedgehog-4-x-jakks",
+        "source_type": "media"
+      },
+      {
+        "title": "Les jouets du 4e film Sonic le Hérisson nous offrent un premier aperçu d'Amy, Metal Sonic, et Knuckles avec un T-Rex",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Tue, 29 Dec 2026 18:17:16 +0000",
+        "description": "La gamme de JAKKS Pacific comprend également Sonic, Tails et Shadow ; les précommandes débuteront le 1er janvier.",
+        "url": "https://fr.ign.com/sonic-the-hedgehog-4/95130/les-jouets-du-4e-film-sonic-le-herisson-nous-offrent-un-premier-apercu-damy-metal-sonic-et-knuckles",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Transformative gaming technologies and innovations",
+        "title": "Riot and JAKKS launch new toys with no sales figures announced",
+        "summary": "Riot Games collaborated with Celio to create a collection of three champions, while JAKKS Pacific unveiled figurines inspired by the 4th Sonic the Hedgehog film, including Amy, Metal Sonic and Knuckles. Neither partnership has yet released commercial performance indicators. Pre‑orders for the Sonic toys will begin on January 1, but public reception remains to be confirmed.",
+        "verdict": "The announcements are confirmed by IGN France, but no sales or reception data is available to date.",
+        "tip": "Monitor sales reports and consumer reviews after release to assess commercial impact.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for full context.",
+        "audio_url": "audio/20261229T210345-f34635e0-en.mp3"
+      },
+      "es": {
+        "theme": "Tecnologías e innovaciones transformadoras del gaming",
+        "title": "Riot y JAKKS lanzan nuevos juguetes sin cifras de ventas anunciadas",
+        "summary": "Riot Games colaboró con Celio para crear una colección de tres campeones, mientras que JAKKS Pacific reveló figuras inspiradas en la 4ª película de Sonic the Hedgehog, incluyendo a Amy, Metal Sonic y Knuckles. Ninguna de las asociaciones ha comunicado aún indicadores de rendimiento comercial. Las preventas de los juguetes Sonic comenzarán el 1 de enero, pero la recepción del público sigue por confirmarse.",
+        "verdict": "Los anuncios están confirmados por IGN France, pero no hay datos de ventas ni recepción disponibles a la fecha.",
+        "tip": "Supervisa los informes de ventas y las reseñas de los consumidores después del lanzamiento para evaluar el impacto comercial.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261229T210345-f34635e0-es.mp3"
+      },
+      "de": {
+        "theme": "Transformative Gaming-Technologien und Innovationen",
+        "title": "Riot und JAKKS starten neue Spielzeuge ohne angekündigte Verkaufszahlen",
+        "summary": "Riot Games arbeitete mit Celio zusammen, um eine Kollektion von drei Champions zu erstellen, während JAKKS Pacific Figuren auf Basis des 4. Sonic the Hedgehog-Films vorstellte, darunter Amy, Metal Sonic und Knuckles. Keine der Partnerschaften hat noch Leistungsindikatoren veröffentlicht. Die Vorbestellungen für die Sonic-Spielzeuge beginnen am 1. Januar, aber die öffentliche Resonanz steht noch zur Bestätigung.",
+        "verdict": "Die Ankündigungen werden von IGN France bestätigt, jedoch liegen bis dato keine Verkaufs- oder Resonanzdaten vor.",
+        "tip": "Beobachte Verkaufsberichte und Verbraucherbewertungen nach der Veröffentlichung, um die kommerzielle Wirkung zu bewerten.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfe die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261229T210345-f34635e0-de.mp3"
+      },
+      "pt": {
+        "theme": "Tecnologias e inovações transformadoras do gaming",
+        "title": "Riot e JAKKS lançam novos brinquedos sem números de vendas anunciados",
+        "summary": "Riot Games colaborou com Celio para criar uma coleção de três campeões, enquanto JAKKS Pacific revelou figuras inspiradas no 4º filme Sonic the Hedgehog, incluindo Amy, Metal Sonic e Knuckles. Nenhum dos parceiros divulgou ainda indicadores de desempenho comercial. As pré‑ordens dos brinquedos Sonic começarão em 1º de janeiro, mas a recepção do público ainda precisa ser confirmada.",
+        "verdict": "Os anúncios são confirmados pela IGN France, mas não há dados de vendas ou recepção disponíveis até o momento.",
+        "tip": "Monitore os relatórios de vendas e as avaliações dos consumidores após o lançamento para avaliar o impacto comercial.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261229T210345-f34635e0-pt.mp3"
+      },
+      "ar": {
+        "theme": "التقنيات والابتكارات التحويلية في الألعاب",
+        "title": "ريوت وجاكز تطلقان ألعابًا جديدة دون إعلانات عن أرقام المبيعات",
+        "summary": "تعاونت Riot Games مع Celio لإنشاء مجموعة من ثلاثة أبطال، بينما كشفت JAKKS Pacific عن تماثيل مستوحاة من الفيلم الرابع لسونيك السلحفاة، بما في ذلك Amy و Metal Sonic و Knuckles. لم تكشف أي من الشراكتين بعد مؤشرات الأداء التجاري. ستبدأ طلبات ما قبل البيع لألعاب سونيك في 1 يناير، لكن استجابة الجمهور لا تزال بحاجة إلى التأكيد.",
+        "verdict": "الإعلانات مؤكدة من قبل IGN France، لكن لا توجد بيانات مبيعات أو استجابة متاحة حتى الآن.",
+        "tip": "راقب تقارير المبيعات ومراجعات المستهلكين بعد الإصدار لتقييم الأثر التجاري.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المحددة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261229T210345-f34635e0-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏的变革性技术与创新",
+        "title": "Riot 与 JAKKS 推出新玩具，未公布销售数字",
+        "summary": "Riot Games 与 Celio 合作推出三位冠军的系列，而 JAKKS Pacific 发布了受第四部《刺猬索尼克》电影启发的手办，包括 Amy、Metal Sonic 和 Knuckles。两项合作尚未公布商业绩效指标。索尼克玩具的预售将于1月1日开始，但公众反响仍待确认。",
+        "verdict": "公告已由 IGN France 确认，但截至目前暂无销售或接收数据。",
+        "tip": "在发布后监测销售报告和消费者评价，以评估商业影响。",
+        "ai_notice": "文章使用 groq 根据所示来源撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20261229T210345-f34635e0-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261229T210345-f34635e0.mp3"
+  },
+  {
     "id": "20261229T165728-974e15a6",
     "date": "2026-12-29T16:57+00:00",
     "theme": "AI-Driven Innovations in Gaming and Tech Events",
@@ -2674,92 +2770,5 @@
         "audio_url": "audio/20261208T185028-97f42d40-zh.mp3"
       }
     }
-  },
-  {
-    "id": "20261208T184829-0aedf2b2",
-    "date": "2026-12-08T18:48+00:00",
-    "theme": "Moteurs et logiciels de création de jeux",
-    "title": "Unity Spark facilite la création rapide de jeux, mais son impact sur la qualité reste à vérifier",
-    "summary": "Unity Spark permet de concevoir des jeux en quelques heures, comme le montre Egor qui a créé un jeu viking pour sa compagne. Le blog souligne l’importance du son pour les débutants, sans détailler comment ces conseils améliorent l’expérience. Les utilisateurs peuvent ainsi lancer des projets rapidement, mais la valeur ajoutée en termes de gameplay n’est pas encore démontrée.",
-    "verdict": "Les sources consultées ne confirment pas l’impact réel de Unity Spark sur la qualité du gameplay.",
-    "tip": "Pour approfondir, consultez les retours d’utilisateurs et les études de cas publiées par Unity.",
-    "sources": [
-      {
-        "title": "Egor missed his wife, so he built her a Viking game with Unity Spark",
-        "publisher": "Unity",
-        "domain": "unity.com",
-        "published": "Tue, 08 Dec 2026 00:00:00 GMT",
-        "description": "Egor missed his wife on a long trip, so he used Unity Spark to build her a Viking game with her as the hero. Here is why he made it and how.",
-        "url": "https://unity.com/blog/egor-viking-game-unity-spark",
-        "source_type": "source_editeur"
-      },
-      {
-        "title": "Game audio for beginners: sound effects and music",
-        "publisher": "Unity",
-        "domain": "unity.com",
-        "published": "Mon, 07 Dec 2026 00:00:00 GMT",
-        "description": "New to making games? Learn how sound effects and music shape the way a game feels, and what to plan before you build with Unity Spark.",
-        "url": "https://unity.com/blog/game-audio-for-beginners",
-        "source_type": "source_editeur"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Game engines and creation software",
-        "title": "Unity Spark enables rapid game creation, but its impact on quality remains to be verified",
-        "summary": "Unity Spark allows designing games in a few hours, as Egor demonstrates by creating a Viking game for his partner. The blog highlights the importance of sound for beginners, without detailing how these tips improve the experience. Users can thus launch projects quickly, but the added value in terms of gameplay has not yet been demonstrated.",
-        "verdict": "The consulted sources do not confirm the real impact of Unity Spark on gameplay quality.",
-        "tip": "To delve deeper, consult user feedback and case studies published by Unity.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261208T184829-0aedf2b2-en.mp3"
-      },
-      "es": {
-        "theme": "Motores y software de creación de juegos",
-        "title": "Unity Spark facilita la creación rápida de juegos, pero su impacto en la calidad sigue por comprobar",
-        "summary": "Unity Spark permite diseñar juegos en pocas horas, como demuestra Egor al crear un juego vikingo para su pareja. El blog destaca la importancia del sonido para principiantes, sin detallar cómo estos consejos mejoran la experiencia. Los usuarios pueden lanzar proyectos rápidamente, pero el valor añadido en términos de jugabilidad aún no se ha demostrado.",
-        "verdict": "Las fuentes consultadas no confirman el impacto real de Unity Spark en la calidad del juego.",
-        "tip": "Para profundizar, consulte los comentarios de usuarios y los estudios de caso publicados por Unity.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261208T184829-0aedf2b2-es.mp3"
-      },
-      "de": {
-        "theme": "Spiele-Engines und Erstellungssoftware",
-        "title": "Unity Spark erleichtert die schnelle Spieleentwicklung, aber seine Wirkung auf die Qualität bleibt zu prüfen",
-        "summary": "Unity Spark ermöglicht die Gestaltung von Spielen in wenigen Stunden, wie Egor demonstriert, indem er ein Wikinger-Spiel für seine Partnerin erstellt. Der Blog hebt die Bedeutung von Sound für Anfänger hervor, ohne zu erläutern, wie diese Tipps das Erlebnis verbessern. Benutzer können Projekte schnell starten, aber der Mehrwert in Bezug auf Gameplay wurde noch nicht nachgewiesen.",
-        "verdict": "Die konsultierten Quellen bestätigen nicht die tatsächliche Wirkung von Unity Spark auf die Spielqualität.",
-        "tip": "Um tiefer einzutauchen, konsultieren Sie Nutzerfeedback und von Unity veröffentlichte Fallstudien.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261208T184829-0aedf2b2-de.mp3"
-      },
-      "pt": {
-        "theme": "Motores e softwares de criação de jogos",
-        "title": "Unity Spark facilita a criação rápida de jogos, mas seu impacto na qualidade ainda precisa ser verificado",
-        "summary": "Unity Spark permite projetar jogos em poucas horas, como demonstra Egor ao criar um jogo viking para sua parceira. O blog destaca a importância do som para iniciantes, sem detalhar como essas dicas melhoram a experiência. Os usuários podem lançar projetos rapidamente, mas o valor agregado em termos de gameplay ainda não foi demonstrado.",
-        "verdict": "As fontes consultadas não confirmam o impacto real do Unity Spark na qualidade do gameplay.",
-        "tip": "Para aprofundar, consulte os comentários de usuários e os estudos de caso publicados pela Unity.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261208T184829-0aedf2b2-pt.mp3"
-      },
-      "ar": {
-        "theme": "محركات وبرامج إنشاء الألعاب",
-        "title": "يُسهل Unity Spark إنشاء الألعاب بسرعة، لكن تأثيره على الجودة لا يزال بحاجة إلى التحقق",
-        "summary": "يتيح Unity Spark تصميم الألعاب في غضون ساعات قليلة، كما يوضح إيغور من خلال إنشاءه لعبة فيكينية لشريكةه. يبرز المدونة أهمية الصوت للمبتدئين، دون توضيح كيف تُحسّن هذه النصائح التجربة. يمكن للمستخدمين إطلاق المشاريع بسرعة، لكن القيمة المضافة من حيث اللعب لم تُظهر بعد.",
-        "verdict": "المصادر التي تم استشارتها لا تؤكد التأثير الحقيقي لـ Unity Spark على جودة اللعب.",
-        "tip": "للتعمق، راجع تعليقات المستخدمين ودراسات الحالة المنشورة من قبل Unity.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المحددة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261208T184829-0aedf2b2-ar.mp3"
-      },
-      "zh": {
-        "theme": "游戏引擎与创作软件",
-        "title": "Unity Spark 方便快速创建游戏，但其对质量的影响仍待验证",
-        "summary": "Unity Spark 允许在数小时内设计游戏，正如 Egor 通过为其伴侣创建一款维京游戏所示。博客强调声音对初学者的重要性，却未说明这些建议如何提升体验。用户可以快速启动项目，但在游戏玩法方面的增值尚未得到证明。",
-        "verdict": "所参考的来源并未确认 Unity Spark 对游戏玩法质量的真实影响。",
-        "tip": "如需深入了解，请查阅 Unity 发布的用户反馈和案例研究。",
-        "ai_notice": "文章在 groq 的帮助下根据所示来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261208T184829-0aedf2b2-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261208T184829-0aedf2b2.mp3"
   }
 ]
