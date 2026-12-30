@@ -1,5 +1,119 @@
 [
   {
+    "id": "20261230T231546-2af3a76d",
+    "date": "2026-12-30T23:15+00:00",
+    "theme": "Veille générale — résumé documentaire de secours",
+    "title": "Veille technologique : sources à consulter",
+    "summary": "Les flux consultés ont fourni des liens vers des publications sur la technologie, l’intelligence artificielle et les jeux vidéo. Ce résumé de secours ne confirme aucune annonce, date, disponibilité, prix ou caractéristique précise : les éléments détaillés doivent être vérifiés directement dans les articles d’origine. Cette sélection sert de point d’entrée documentaire et ne remplace pas la lecture des sources.",
+    "verdict": "Les liens sont disponibles, mais aucune annonce précise n’est validée par ce résumé.",
+    "tip": "Ouvrir les articles d’origine et vérifier chaque information importante dans sa source primaire.",
+    "sources": [
+      {
+        "title": "Critique : You Can See Everything, Nathan Fielder, la vérité, la justice, l'amour, et le manque de réponses",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 30 Dec 2026 14:56:40 +0000",
+        "description": "\"Je sais à quoi vous pensez\" Le documentaire-marathon de Nathan Fielder, au summum de son concept, sème les questions et les apories. Méta et brillant.",
+        "url": "https://fr.ign.com/you-can-see-everything/95126/critique-you-can-see-everything-nathan-fielder-la-verite-la-justice-lamour-et-le-manque-de-reponses",
+        "source_type": "media"
+      },
+      {
+        "title": "Un 17 pouces avec RTX 5060 ultra léger : la nouvelle gamme LG Gram Pro 2027 dévoilée avant le CES",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 30 Dec 2026 14:03:19 +0000",
+        "description": "Grand écran, poids plume.",
+        "url": "https://fr.ign.com/lg-gram-laptops/95135/un-17-pouces-avec-rtx-5060-ultra-leger-la-nouvelle-gamme-lg-gram-pro-2027-devoilee-avant-le-ces",
+        "source_type": "media"
+      },
+      {
+        "title": "Moore Threads MTT S180 : la carte graphique gaming chinoise avec 96 Go de VRAM annoncée",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 30 Dec 2026 09:25:17 +0000",
+        "description": "Une grosse quantité de VRAM pour jouer.",
+        "url": "https://fr.ign.com/moore-threads-mtt-s180/95134/moore-threads-mtt-s180-la-carte-graphique-gaming-chinoise-avec-96-go-de-vram-annonce",
+        "source_type": "media"
+      },
+      {
+        "title": "Des documents relatifs au procès GTA 6 révèlent des e-mails de Rockstar adressés à l’acteur en conflit au sujet de Boobie Ike",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 30 Dec 2026 08:32:09 +0000",
+        "description": "Face à face.",
+        "url": "https://fr.ign.com/grand-theft-auto-6/95133/des-documents-relatifs-au-proces-gta-6-revelent-des-e-mails-de-rockstar-adresses-a-lacteur-en-confli",
+        "source_type": "media"
+      },
+      {
+        "title": "Des IA de plus en plus incontrôlables, des robots humanoïdes par milliers, des percées médicales majeures… Les 15 prédictions de Microsoft pour 2027",
+        "publisher": "Le Figaro",
+        "domain": "news.google.com",
+        "published": "Wed, 30 Dec 2026 19:43:07 GMT",
+        "description": "Des IA de plus en plus incontrôlables, des robots humanoïdes par milliers, des percées médicales majeures… Les 15 prédictions de Microsoft pour 2027    Le Figaro",
+        "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOZl9OcGNXcXJMOEJ4NFlra3J6WGZJYXdHMm9RMkdWYVZBT0xSdFFUMF9vN1NVRTBUNy15eWwwNnlyLW9nUnN1Um5UQTBhNUg0SUdWckdVUElDT25XbXlLZWNJM0dsWlZYMXA5RHE0UVlCVW9qcVhnVkx6ZEF2cFNZSlJ1TGFfanhQYUp6OThNR2JfMmdFckZJNkZvTWdQTVpfUFJFQmxpVEFUcmZ6elhkelVWX0ZrZlczOGtwZjBHTTBuV3ZFYXVBTEpfeHg5Rk1POFh3TW96cmd0b0I0ZW84cVpLWmdiam1hRk1JeWgtT2xwX3lYTU5OYWJDQ3k4VjE2bjJRT0pMVFF1MFFnLUxhbDU4U0prYWpqTkZfLWMtZHlwZw?oc=5",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Résumé documentaire de secours assemblé automatiquement à partir des liens collectés ; aucune annonce spécifique n’est confirmée.",
+    "translations": {
+      "en": {
+        "theme": "General monitoring — emergency documentary summary",
+        "title": "Technology watch: sources to consult",
+        "summary": "The consulted feeds provided links to publications on technology, artificial intelligence, and video games. This emergency summary does not confirm any announcement, date, availability, price, or specific feature: the detailed items must be verified directly in the original articles. This selection serves as a documentary entry point and does not replace reading the sources.",
+        "verdict": "The links are available, but no specific announcement is validated by this summary.",
+        "tip": "Open the original articles and verify each important piece of information in its primary source.",
+        "ai_notice": "Emergency documentary summary automatically assembled from collected links; no specific announcement is confirmed.",
+        "audio_url": "audio/20261230T231546-2af3a76d-en.mp3"
+      },
+      "es": {
+        "theme": "Vigilancia general — resumen documental de emergencia",
+        "title": "Vigilancia tecnológica: fuentes a consultar",
+        "summary": "Los flujos consultados proporcionaron enlaces a publicaciones sobre tecnología, inteligencia artificial y videojuegos. Este resumen de emergencia no confirma ningún anuncio, fecha, disponibilidad, precio o característica específica: los elementos detallados deben verificarse directamente en los artículos originales. Esta selección sirve como punto de entrada documental y no reemplaza la lectura de las fuentes.",
+        "verdict": "Los enlaces están disponibles, pero ningún anuncio específico está validado por este resumen.",
+        "tip": "Abra los artículos originales y verifique cada información importante en su fuente primaria.",
+        "ai_notice": "Resumen documental de emergencia ensamblado automáticamente a partir de los enlaces recopilados; no se confirma ningún anuncio específico.",
+        "audio_url": "audio/20261230T231546-2af3a76d-es.mp3"
+      },
+      "de": {
+        "theme": "Allgemeine Überwachung — Notfall-Dokumentationszusammenfassung",
+        "title": "Technologieüberwachung: zu konsultierende Quellen",
+        "summary": "Die konsultierten Feeds lieferten Links zu Publikationen über Technologie, künstliche Intelligenz und Videospiele. Diese Notfall-Zusammenfassung bestätigt keine Ankündigung, Datum, Verfügbarkeit, Preis oder spezifische Eigenschaft: die detaillierten Angaben müssen direkt in den Originalartikeln überprüft werden. Diese Auswahl dient als dokumentarischer Einstiegspunkt und ersetzt nicht das Lesen der Quellen.",
+        "verdict": "Die Links sind verfügbar, aber keine spezifische Ankündigung wird durch diese Zusammenfassung bestätigt.",
+        "tip": "Öffnen Sie die Originalartikel und überprüfen Sie jede wichtige Information in ihrer Primärquelle.",
+        "ai_notice": "Notfall-Dokumentationszusammenfassung automatisch aus gesammelten Links zusammengestellt; keine spezifische Ankündigung wird bestätigt.",
+        "audio_url": "audio/20261230T231546-2af3a76d-de.mp3"
+      },
+      "pt": {
+        "theme": "Monitoramento geral — resumo documental de emergência",
+        "title": "Monitoramento tecnológico: fontes a consultar",
+        "summary": "Os fluxos consultados forneceram links para publicações sobre tecnologia, inteligência artificial e videogames. Este resumo de emergência não confirma nenhuma anúncio, data, disponibilidade, preço ou característica específica: os itens detalhados devem ser verificados diretamente nos artigos originais. Esta seleção serve como ponto de entrada documental e não substitui a leitura das fontes.",
+        "verdict": "Os links estão disponíveis, mas nenhuma anúncio específico é validado por este resumo.",
+        "tip": "Abra os artigos originais e verifique cada informação importante em sua fonte primária.",
+        "ai_notice": "Resumo documental de emergência montado automaticamente a partir dos links coletados; nenhuma anúncio específico é confirmado.",
+        "audio_url": "audio/20261230T231546-2af3a76d-pt.mp3"
+      },
+      "ar": {
+        "theme": "المراقبة العامة — ملخص وثائقي طارئ",
+        "title": "المراقبة التقنية: المصادر التي يجب الاطلاع عليها",
+        "summary": "قدمت التدفقات التي تم استشارتها روابط إلى منشورات حول التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو. لا يؤكد هذا الملخص الطارئ أي إعلان، تاريخ، توافر، سعر أو ميزة محددة: يجب التحقق من العناصر المفصلة مباشرةً في المقالات الأصلية. تُعد هذه الاختيار نقطة دخول وثائقية ولا تحل محل قراءة المصادر.",
+        "verdict": "الروابط متاحة، لكن لا يتم تأكيد أي إعلان محدد من خلال هذا الملخص.",
+        "tip": "افتح المقالات الأصلية وتحقق من كل معلومة مهمة في المصدر الأساسي.",
+        "ai_notice": "ملخص وثائقي طارئ مجمع تلقائيًا من الروابط المجمعة؛ لا يتم تأكيد أي إعلان محدد.",
+        "audio_url": "audio/20261230T231546-2af3a76d-ar.mp3"
+      },
+      "zh": {
+        "theme": "一般监测 — 紧急文档摘要",
+        "title": "技术监测：待查阅来源",
+        "summary": "所查询的流提供了关于技术、人工智能和视频游戏的出版物链接。本紧急摘要未确认任何公告、日期、可用性、价格或具体特征：详细项目需直接在原始文章中核实。此选择作为文档入口点，并不替代阅读来源。",
+        "verdict": "链接可用，但此摘要未验证任何具体公告。",
+        "tip": "打开原始文章并在其原始来源中核实每条重要信息。",
+        "ai_notice": "紧急文档摘要自动从收集的链接组装；未确认任何具体公告。",
+        "audio_url": "audio/20261230T231546-2af3a76d-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261230T231546-2af3a76d.mp3"
+  },
+  {
     "id": "20261230T164802-2994508d",
     "date": "2026-12-30T16:48+00:00",
     "theme": "GamingTechInnovation",
@@ -781,120 +895,6 @@
       }
     },
     "audio_url": "audio/20261226T153104-d11f2a2a.mp3"
-  },
-  {
-    "id": "20261225T222652-492b1e38",
-    "date": "2026-12-25T22:26+00:00",
-    "theme": "Veille générale — résumé documentaire de secours",
-    "title": "Veille technologique : sources à consulter",
-    "summary": "Les flux consultés ont fourni des liens vers des publications sur la technologie, l’intelligence artificielle et les jeux vidéo. Ce résumé de secours ne confirme aucune annonce, date, disponibilité, prix ou caractéristique précise : les éléments détaillés doivent être vérifiés directement dans les articles d’origine. Cette sélection sert de point d’entrée documentaire et ne remplace pas la lecture des sources.",
-    "verdict": "Les liens sont disponibles, mais aucune annonce précise n’est validée par ce résumé.",
-    "tip": "Ouvrir les articles d’origine et vérifier chaque information importante dans sa source primaire.",
-    "sources": [
-      {
-        "title": "Si vous voulez faire un cadeau à IGN France pour Noel, rajoutez le site dans vos sources privilégiées Google",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Fri, 25 Dec 2026 11:15:17 +0000",
-        "description": "En route pour 2027.",
-        "url": "https://fr.ign.com/ign-france/95090/si-vous-voulez-faire-un-cadeau-a-ign-france-pour-noel-rajoutez-le-site-dans-vos-sources-privilegiees",
-        "source_type": "media"
-      },
-      {
-        "title": "Fable rend le divorce si cher que vous n'allez probablement pas tenter de vous marier à tous les PNJ que vous croiserez",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Fri, 25 Dec 2026 10:07:14 +0000",
-        "description": "C'est ça aussi le cynisme.",
-        "url": "https://fr.ign.com/fable-next-gen/95088/fable-rend-le-divorce-si-cher-que-vous-nallez-probablement-pas-tenter-de-vous-marier-a-tous-les-pnj",
-        "source_type": "media"
-      },
-      {
-        "title": "Les réalisateurs d'Avengers: Doomsday ont une explication hors-champ pour l'expérience ratée de Doctor Doom",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Fri, 25 Dec 2026 09:36:52 +0000",
-        "description": "La moitié du film est hors-champ.",
-        "url": "https://fr.ign.com/avengers-doomsday/95087/les-realisateurs-davengers-doomsday-ont-une-explication-hors-champ-pour-lexperience-ratee-de-doctor",
-        "source_type": "media"
-      },
-      {
-        "title": "OpenAI's Video Game Wedding",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Thu, 24 Dec 2026 18:38:37 +0000",
-        "description": "",
-        "url": "https://fr.ign.com/gallery/95086/openais-video-game-wedding",
-        "source_type": "media"
-      },
-      {
-        "title": "OpenAI propose à certains partenaires une IA plus avancée que ses modèles grand public",
-        "publisher": "Le Figaro",
-        "domain": "news.google.com",
-        "published": "Mon, 21 Dec 2026 21:35:12 GMT",
-        "description": "OpenAI propose à certains partenaires une IA plus avancée que ses modèles grand public    Le Figaro",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa0dXN0J5OEFkRG5OMlNId0tRWFdmdXJORFVkc2dxU09reEEyNnVLeUVmSVpObmFTYWR0c1JUSnAwNGZTeUdqeTRWQUdiX3I0a0ZsVFhUMVJQYkVyZ3NIT3NEZXIzdHRQM1RBOWVSRUpQLVU2NFBYUGFVa2l1Q2thS1RlZkRHdFNNU245TE14REpuNm1wSDJBbTZ5S005aUZSaDQwWkMzWUZ0dG9DLTBjQ1I2TjdDTldJNnhhVEkwNW02RU5FV1FWeEd3OWpUclFNRU5B?oc=5",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Résumé documentaire de secours assemblé automatiquement à partir des liens collectés ; aucune annonce spécifique n’est confirmée.",
-    "translations": {
-      "en": {
-        "theme": "General monitoring — emergency documentary summary",
-        "title": "Technology watch: sources to consult",
-        "summary": "The consulted feeds provided links to publications on technology, artificial intelligence, and video games. This emergency summary does not confirm any announcement, date, availability, price, or specific feature: the detailed items must be verified directly in the original articles. This selection serves as a documentary entry point and does not replace reading the sources.",
-        "verdict": "The links are available, but no specific announcement is validated by this summary.",
-        "tip": "Open the original articles and verify each important piece of information in its primary source.",
-        "ai_notice": "Emergency documentary summary automatically assembled from collected links; no specific announcement is confirmed.",
-        "audio_url": "audio/20261225T222652-492b1e38-en.mp3"
-      },
-      "es": {
-        "theme": "Vigilancia general — resumen documental de emergencia",
-        "title": "Vigilancia tecnológica: fuentes a consultar",
-        "summary": "Los flujos consultados proporcionaron enlaces a publicaciones sobre tecnología, inteligencia artificial y videojuegos. Este resumen de emergencia no confirma ningún anuncio, fecha, disponibilidad, precio o característica específica: los elementos detallados deben verificarse directamente en los artículos originales. Esta selección sirve como punto de entrada documental y no reemplaza la lectura de las fuentes.",
-        "verdict": "Los enlaces están disponibles, pero ningún anuncio específico está validado por este resumen.",
-        "tip": "Abra los artículos originales y verifique cada información importante en su fuente primaria.",
-        "ai_notice": "Resumen documental de emergencia ensamblado automáticamente a partir de los enlaces recopilados; no se confirma ningún anuncio específico.",
-        "audio_url": "audio/20261225T222652-492b1e38-es.mp3"
-      },
-      "de": {
-        "theme": "Allgemeine Überwachung — Notfall-Dokumentationszusammenfassung",
-        "title": "Technologieüberwachung: zu konsultierende Quellen",
-        "summary": "Die konsultierten Feeds lieferten Links zu Publikationen über Technologie, künstliche Intelligenz und Videospiele. Diese Notfall-Zusammenfassung bestätigt keine Ankündigung, Datum, Verfügbarkeit, Preis oder spezifische Eigenschaft: die detaillierten Angaben müssen direkt in den Originalartikeln überprüft werden. Diese Auswahl dient als dokumentarischer Einstiegspunkt und ersetzt nicht das Lesen der Quellen.",
-        "verdict": "Die Links sind verfügbar, aber keine spezifische Ankündigung wird durch diese Zusammenfassung bestätigt.",
-        "tip": "Öffnen Sie die Originalartikel und überprüfen Sie jede wichtige Information in ihrer Primärquelle.",
-        "ai_notice": "Notfall-Dokumentationszusammenfassung automatisch aus gesammelten Links zusammengestellt; keine spezifische Ankündigung wird bestätigt.",
-        "audio_url": "audio/20261225T222652-492b1e38-de.mp3"
-      },
-      "pt": {
-        "theme": "Monitoramento geral — resumo documental de emergência",
-        "title": "Monitoramento tecnológico: fontes a consultar",
-        "summary": "Os fluxos consultados forneceram links para publicações sobre tecnologia, inteligência artificial e videogames. Este resumo de emergência não confirma nenhuma anúncio, data, disponibilidade, preço ou característica específica: os itens detalhados devem ser verificados diretamente nos artigos originais. Esta seleção serve como ponto de entrada documental e não substitui a leitura das fontes.",
-        "verdict": "Os links estão disponíveis, mas nenhuma anúncio específico é validado por este resumo.",
-        "tip": "Abra os artigos originais e verifique cada informação importante em sua fonte primária.",
-        "ai_notice": "Resumo documental de emergência montado automaticamente a partir dos links coletados; nenhuma anúncio específico é confirmado.",
-        "audio_url": "audio/20261225T222652-492b1e38-pt.mp3"
-      },
-      "ar": {
-        "theme": "المراقبة العامة — ملخص وثائقي طارئ",
-        "title": "المراقبة التقنية: المصادر التي يجب الاطلاع عليها",
-        "summary": "قدمت التدفقات التي تم استشارتها روابط إلى منشورات حول التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو. لا يؤكد هذا الملخص الطارئ أي إعلان، تاريخ، توافر، سعر أو ميزة محددة: يجب التحقق من العناصر المفصلة مباشرةً في المقالات الأصلية. تُعد هذه الاختيار نقطة دخول وثائقية ولا تحل محل قراءة المصادر.",
-        "verdict": "الروابط متاحة، لكن لا يتم تأكيد أي إعلان محدد من خلال هذا الملخص.",
-        "tip": "افتح المقالات الأصلية وتحقق من كل معلومة مهمة في المصدر الأساسي.",
-        "ai_notice": "ملخص وثائقي طارئ مجمع تلقائيًا من الروابط المجمعة؛ لا يتم تأكيد أي إعلان محدد.",
-        "audio_url": "audio/20261225T222652-492b1e38-ar.mp3"
-      },
-      "zh": {
-        "theme": "一般监测 — 紧急文档摘要",
-        "title": "技术监测：待查阅来源",
-        "summary": "所查询的流提供了关于技术、人工智能和视频游戏的出版物链接。本紧急摘要未确认任何公告、日期、可用性、价格或具体特征：详细项目需直接在原始文章中核实。此选择作为文档入口点，并不替代阅读来源。",
-        "verdict": "链接可用，但本摘要未验证任何具体公告。",
-        "tip": "打开原始文章并在其原始来源中核实每条重要信息。",
-        "ai_notice": "紧急文档摘要自动从收集的链接组装；未确认任何具体公告。",
-        "audio_url": "audio/20261225T222652-492b1e38-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261225T222652-492b1e38.mp3"
   },
   {
     "id": "20261225T161414-3e84f69c",
