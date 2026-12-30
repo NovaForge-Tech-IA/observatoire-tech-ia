@@ -830,3 +830,7 @@ Sources : https://fr.ign.com/league-of-legends/95127/celio-x-league-of-legends-u
 [2026-12-29T23:01+00:00] GamingTechFuture — GamingTechFuture : détails chiffrés non confirmés
 Les sources consultées mentionnent GamingTechFuture, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.
 Sources : https://fr.ign.com/league-of-legends/95127/celio-x-league-of-legends-une-premiere-collection-inedite-avec-riot-games ; https://fr.ign.com/sonic-the-hedgehog-4/95130/les-jouets-du-4e-film-sonic-le-herisson-nous-offrent-un-premier-apercu-damy-metal-sonic-et-knuckles
+
+[2026-12-30T16:48+00:00] GamingTechInnovation — Carte graphique Moore Threads MTT S180 : 96 Go de VRAM sans détails techniques
+IGN France rapporte la sortie d’une carte graphique gaming chinoise, le Moore Threads MTT S180, qui prétend offrir 96 Go de VRAM. Aucun détail sur le processeur, la fréquence ou la consommation n’est fourni, laissant son positionnement sur le marché incertain. Les lecteurs intéressés par les performances extrêmes resteront dans l’attente de spécifications concrètes. La couverture ne mentionne pas de date de disponibilité ni de prix.
+Sources : https://fr.ign.com/moore-threads-mtt-s180/95134/moore-threads-mtt-s180-la-carte-graphique-gaming-chinoise-avec-96-go-de-vram-annonce

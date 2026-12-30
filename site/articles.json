@@ -1,5 +1,83 @@
 [
   {
+    "id": "20261230T164802-2994508d",
+    "date": "2026-12-30T16:48+00:00",
+    "theme": "GamingTechInnovation",
+    "title": "Carte graphique Moore Threads MTT S180 : 96 Go de VRAM sans détails techniques",
+    "summary": "IGN France rapporte la sortie d’une carte graphique gaming chinoise, le Moore Threads MTT S180, qui prétend offrir 96 Go de VRAM. Aucun détail sur le processeur, la fréquence ou la consommation n’est fourni, laissant son positionnement sur le marché incertain. Les lecteurs intéressés par les performances extrêmes resteront dans l’attente de spécifications concrètes. La couverture ne mentionne pas de date de disponibilité ni de prix.",
+    "verdict": "Inconnu",
+    "tip": "Vérifier les communiqués officiels de Moore Threads pour confirmer les caractéristiques et la disponibilité.",
+    "sources": [
+      {
+        "title": "Moore Threads MTT S180 : la carte graphique gaming chinoise avec 96 Go de VRAM annoncée",
+        "publisher": "IGN France",
+        "domain": "fr.ign.com",
+        "published": "Wed, 30 Dec 2026 09:25:17 +0000",
+        "description": "Une grosse quantité de VRAM pour jouer.",
+        "url": "https://fr.ign.com/moore-threads-mtt-s180/95134/moore-threads-mtt-s180-la-carte-graphique-gaming-chinoise-avec-96-go-de-vram-annonce",
+        "source_type": "media"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "GamingTechInnovation",
+        "title": "Moore Threads MTT S180 Graphics Card: 96GB VRAM Without Technical Details",
+        "summary": "IGN France reports the release of a Chinese gaming graphics card, the Moore Threads MTT S180, which claims to offer 96GB of VRAM. No details on the processor, clock speed, or power consumption are provided, leaving its market positioning uncertain. Readers interested in extreme performance will remain awaiting concrete specifications. The coverage does not mention a release date or price.",
+        "verdict": "Unknown",
+        "tip": "Check official Moore Threads statements to confirm specifications and availability.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Refer to the links for full context.",
+        "audio_url": "audio/20261230T164802-2994508d-en.mp3"
+      },
+      "es": {
+        "theme": "GamingTechInnovation",
+        "title": "Tarjeta gráfica Moore Threads MTT S180: 96GB de VRAM sin detalles técnicos",
+        "summary": "IGN France informa sobre el lanzamiento de una tarjeta gráfica gaming china, la Moore Threads MTT S180, que afirma ofrecer 96GB de VRAM. No se proporcionan detalles sobre el procesador, la frecuencia o el consumo, dejando su posicionamiento en el mercado incierto. Los lectores interesados en el rendimiento extremo seguirán esperando especificaciones concretas. La cobertura no menciona fecha de disponibilidad ni precio.",
+        "verdict": "Desconocido",
+        "tip": "Verifique los comunicados oficiales de Moore Threads para confirmar las características y disponibilidad.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20261230T164802-2994508d-es.mp3"
+      },
+      "de": {
+        "theme": "GamingTechInnovation",
+        "title": "Moore Threads MTT S180 Grafikkarte: 96 GB VRAM ohne technische Details",
+        "summary": "IGN France berichtet über die Veröffentlichung einer chinesischen Gaming-Grafikkarte, der Moore Threads MTT S180, die angeblich 96 GB VRAM bietet. Es werden keine Angaben zum Prozessor, zur Taktrate oder zum Stromverbrauch gemacht, sodass die Marktpositionierung ungewiss bleibt. Leser, die an extremen Leistungen interessiert sind, werden weiterhin auf konkrete Spezifikationen warten. Die Berichterstattung nennt weder ein Veröffentlichungsdatum noch einen Preis.",
+        "verdict": "Unbekannt",
+        "tip": "Überprüfen Sie die offiziellen Mitteilungen von Moore Threads, um die Eigenschaften und Verfügbarkeit zu bestätigen.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Bitte prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20261230T164802-2994508d-de.mp3"
+      },
+      "pt": {
+        "theme": "GamingTechInnovation",
+        "title": "Placa de vídeo Moore Threads MTT S180: 96GB de VRAM sem detalhes técnicos",
+        "summary": "IGN France relata o lançamento de uma placa de vídeo gaming chinesa, a Moore Threads MTT S180, que afirma oferecer 96GB de VRAM. Nenhum detalhe sobre o processador, frequência ou consumo é fornecido, deixando seu posicionamento no mercado incerto. Os leitores interessados em desempenho extremo continuarão aguardando especificações concretas. A cobertura não menciona data de disponibilidade nem preço.",
+        "verdict": "Desconhecido",
+        "tip": "Verifique os comunicados oficiais da Moore Threads para confirmar as características e disponibilidade.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20261230T164802-2994508d-pt.mp3"
+      },
+      "ar": {
+        "theme": "GamingTechInnovation",
+        "title": "بطاقة الرسوميات Moore Threads MTT S180: 96 جيجابايت VRAM بدون تفاصيل تقنية",
+        "summary": "يبلغ IGN France عن إصدار بطاقة رسومات ألعاب صينية، Moore Threads MTT S180، التي تدعي توفير 96 جيجابايت VRAM. لا توجد تفاصيل حول المعالج أو التردد أو استهلاك الطاقة، مما يترك وضعها في السوق غير مؤكد. سيظل القراء المهتمون بالأداء المتفوق في انتظار مواصفات ملموسة. لا يذكر التغطية تاريخ التوفر أو السعر.",
+        "verdict": "مجهول",
+        "tip": "تحقق من البيانات الرسمية لـ Moore Threads لتأكيد المواصفات والتوافر.",
+        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20261230T164802-2994508d-ar.mp3"
+      },
+      "zh": {
+        "theme": "GamingTechInnovation",
+        "title": "Moore Threads MTT S180 显卡：96GB VRAM 无技术细节",
+        "summary": "IGN France 报道一款中国游戏显卡 Moore Threads MTT S180，声称提供 96GB VRAM。未提供关于处理器、频率或功耗的细节，导致其市场定位不确定。对极限性能感兴趣的读者将继续等待具体规格。报道未提及发布日期或价格。",
+        "verdict": "未知",
+        "tip": "请核实 Moore Threads 官方公告以确认规格和可用性。",
+        "ai_notice": "文章使用 groq 辅助撰写，基于所示来源。请查看链接获取完整背景。",
+        "audio_url": "audio/20261230T164802-2994508d-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20261230T164802-2994508d.mp3"
+  },
+  {
     "id": "20261229T230137-042c9157",
     "date": "2026-12-29T23:01+00:00",
     "theme": "GamingTechFuture",
@@ -2665,101 +2743,5 @@
       }
     },
     "audio_url": "audio/20261208T192047-9f8f25bd.mp3"
-  },
-  {
-    "id": "20261208T190335-3a177b97",
-    "date": "2026-12-08T19:03+00:00",
-    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
-    "title": "Nouveautés à venir : deux jeux et une série en préparation",
-    "summary": "Les derniers trailers publiés par IGN France annoncent que *Ancestors : The Humankind Odyssey* et *Rewinding Cadence* seront disponibles sur les consoles actuelles et le PC, bien que les dates précises restent inconnues. Parallèlement, le jeu *South of Midnight* est annoncé comme série par Higher Ground, studio fondé par Barack et Michelle Obama, mais aucune confirmation officielle de production n’a encore été publiée. Les fans attendent donc des précisions sur les échéances et les détails de la série.",
-    "verdict": "Les informations proviennent de sources médiatiques fiables (IGN France) mais aucune date de sortie ou confirmation de production officielle n’est disponible à ce jour.",
-    "tip": "Suivez les communiqués officiels des éditeurs pour les mises à jour sur les dates de sortie et la production de la série.",
-    "sources": [
-      {
-        "title": "Ancestors: The Humankind Odyssey - Trailer de lancement officiel",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 08 Dec 2026 17:53:10 +0000",
-        "description": "Découvrez la bande-annonce de lancement d’Ancestors: The Humankind Odyssey, un jeu de survie en monde ouvert développé par Panache Digital Games. Les joueurs pourront profiter de nouvelles fonctionnalités avec cette version destinée aux consoles actuelles, notamment des ajouts, des améliorations, des optimisations de confort de jeu et bien plus encore. Explorez l'évolution de l'humanité dans Ancestors: The Humankind Odyssey, désormais disponible sur PlayStation 5 (PS5), Xbox Series X|S, Nintendo Switch 2 et PC (Steam et Epic Games Store). Découvrez la bande-annonce de lancement d’Ancestors: The Humankind Odyssey, un jeu de survie en monde ouvert développé par Panache Digital Games. Les joueu",
-        "url": "https://fr.ign.com/ancestors-the-humankind-odyssey/94588/ancestors-the-humankind-odyssey-trailer-de-lancement-officiel",
-        "source_type": "media"
-      },
-      {
-        "title": "Rewinding Cadence - Trailer d'annonce officiel",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 08 Dec 2026 17:49:57 +0000",
-        "description": "Découvrez la bande-annonce de Rewinding Cadence, un RPG en monde ouvert axé sur l'histoire et basé sur une boucle temporelle, dans lequel chaque mort réécrit le cours des événements. Rewinding Cadence sera disponible sur PC. Dans Rewinding Cadence, les joueurs incarnent le Recursor, un héros prophétisé qui revient d'entre les morts et revit sans cesse le même cycle. Accompagné de l’Eidolon mystérieux, Ori, le Recursor tire les leçons de chaque échec, découvre de nouveaux indices et cherche un moyen de changer le destin.",
-        "url": "https://fr.ign.com/rewinding-cadence/94587/rewinding-cadence-trailer-dannonce-officiel",
-        "source_type": "media"
-      },
-      {
-        "title": "« South of Midnight » va être adapté en série par Higher Ground, le studio de Barack et Michelle Obama",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Tue, 08 Dec 2026 17:49:55 +0000",
-        "description": "La série sera dirigée par le réalisateur du futur film Children of Blood and Bone.",
-        "url": "https://fr.ign.com/south-of-midnight/94591/south-of-midnight-va-etre-adapte-en-serie-par-higher-ground-le-studio-de-barack-et-michelle-obama",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "audio_url": "audio/20261208T190335-3a177b97.mp3",
-    "translations": {
-      "en": {
-        "theme": "Technology, AI and video games — general backup watch",
-        "title": "Upcoming releases: two games and a series in development",
-        "summary": "The latest trailers released by IGN France announce that *Ancestors: The Humankind Odyssey* and *Rewinding Cadence* will be available on current consoles and PC, although exact dates remain unknown. Meanwhile, the game *South of Midnight* is announced as a series by Higher Ground, a studio founded by Barack and Michelle Obama, but no official production confirmation has yet been published. Fans are therefore awaiting details on timelines and series specifics.",
-        "verdict": "The information comes from reliable media sources (IGN France) but no release date or official production confirmation is available to date.",
-        "tip": "Follow the publishers’ official statements for updates on release dates and series production.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
-        "audio_url": "audio/20261208T190335-3a177b97-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
-        "title": "Novedades próximas: dos juegos y una serie en desarrollo",
-        "summary": "Los últimos tráileres publicados por IGN France anuncian que *Ancestors: The Humankind Odyssey* y *Rewinding Cadence* estarán disponibles en las consolas actuales y PC, aunque las fechas exactas siguen siendo desconocidas. Paralelamente, el juego *South of Midnight* se anuncia como serie por Higher Ground, estudio fundado por Barack y Michelle Obama, pero aún no se ha publicado ninguna confirmación oficial de producción. Los fans esperan por lo tanto detalles sobre plazos y especificaciones de la serie.",
-        "verdict": "La información proviene de fuentes mediáticas fiables (IGN France) pero no hay fecha de lanzamiento ni confirmación oficial de producción disponible a día de hoy.",
-        "tip": "Sigue los comunicados oficiales de los editores para actualizaciones sobre fechas de lanzamiento y producción de la serie.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulta los enlaces para obtener el contexto completo.",
-        "audio_url": "audio/20261208T190335-3a177b97-es.mp3"
-      },
-      "de": {
-        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
-        "title": "Baldige Neuheiten: zwei Spiele und eine Serie in Entwicklung",
-        "summary": "Die neuesten Trailer, die von IGN France veröffentlicht wurden, kündigen an, dass *Ancestors: The Humankind Odyssey* und *Rewinding Cadence* auf aktuellen Konsolen und PC verfügbar sein werden, obwohl die genauen Termine noch unbekannt sind. Gleichzeitig wird das Spiel *South of Midnight* als Serie von Higher Ground angekündigt, einem Studio, das von Barack und Michelle Obama gegründet wurde, jedoch wurde noch keine offizielle Produktionsbestätigung veröffentlicht. Fans erwarten daher Details zu Zeitplänen und Serieninhalten.",
-        "verdict": "Die Informationen stammen aus zuverlässigen Medienquellen (IGN France), jedoch sind zum heutigen Zeitpunkt noch keine Veröffentlichungsdaten oder offizielle Produktionsbestätigungen verfügbar.",
-        "tip": "Folgen Sie den offiziellen Mitteilungen der Publisher für Updates zu Veröffentlichungsdaten und Serienproduktion.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
-        "audio_url": "audio/20261208T190335-3a177b97-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
-        "title": "Novidades em breve: dois jogos e uma série em desenvolvimento",
-        "summary": "Os últimos trailers publicados pela IGN France anunciam que *Ancestors: The Humankind Odyssey* e *Rewinding Cadence* estarão disponíveis nas consoles atuais e PC, embora as datas exatas ainda sejam desconhecidas. Paralelamente, o jogo *South of Midnight* é anunciado como série pela Higher Ground, estúdio fundado por Barack e Michelle Obama, mas ainda não há confirmação oficial de produção publicada. Os fãs aguardam, portanto, detalhes sobre prazos e especificações da série.",
-        "verdict": "As informações vêm de fontes de mídia confiáveis (IGN France), mas ainda não há data de lançamento ou confirmação oficial de produção disponível até o momento.",
-        "tip": "Siga os comunicados oficiais dos editores para atualizações sobre datas de lançamento e produção da série.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
-        "audio_url": "audio/20261208T190335-3a177b97-pt.mp3"
-      },
-      "ar": {
-        "theme": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
-        "title": "الابتكارات القادمة: لعبتين وسلسلة قيد التطوير",
-        "summary": "الإعلانات الأخيرة التي نشرها IGN France تشير إلى أن *Ancestors: The Humankind Odyssey* و *Rewinding Cadence* ستكون متاحة على أجهزة الألعاب الحالية والكمبيوتر، على الرغم من أن التواريخ الدقيقة لا تزال غير معروفة. في الوقت نفسه، يُعلن عن لعبة *South of Midnight* كسلسلة من قبل Higher Ground، وهو استوديو أسسه باراك وميليندس أوباما، لكن لم يتم نشر أي تأكيد رسمي للإنتاج بعد. ينتظر المعجبون بالتالي تفاصيل حول الجداول الزمنية ومحتوى السلسلة.",
-        "verdict": "المعلومات تأتي من مصادر إعلامية موثوقة (IGN France) ولكن لا توجد تاريخ إصدار أو تأكيد رسمي للإنتاج متاح حتى الآن.",
-        "tip": "تابع البيانات الرسمية للناشرين للحصول على تحديثات حول تواريخ الإصدار وإنتاج السلسلة.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
-        "audio_url": "audio/20261208T190335-3a177b97-ar.mp3"
-      },
-      "zh": {
-        "theme": "技术、人工智能与电子游戏——一般备份监控",
-        "title": "即将发布：两款游戏和一部系列正在开发中",
-        "summary": "IGN France发布的最新预告片宣布，*Ancestors: The Humankind Odyssey*和*Rewinding Cadence*将可在当前主机和PC上使用，尽管确切日期尚不确定。同时，游戏*South of Midnight*被Higher Ground宣布为系列，Higher Ground是由巴拉克和米歇尔·奥巴马创立的工作室，但尚未发布任何官方制作确认。粉丝们因此期待关于时间表和系列细节的进一步说明。",
-        "verdict": "信息来自可靠媒体来源（IGN France），但截至目前尚无官方发布日期或制作确认。",
-        "tip": "请关注发行商的官方公告，以获取关于发布日期和系列制作的更新。",
-        "ai_notice": "文章在所列来源的帮助下使用groq撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261208T190335-3a177b97-zh.mp3"
-      }
-    }
   }
 ]
