@@ -1,5 +1,101 @@
 [
   {
+    "id": "20270101T231307-8b534073",
+    "date": "2027-01-01T23:13+00:00",
+    "theme": "Moteurs et logiciels de création de jeux",
+    "title": "Unity Spark : prototype rapide, mais avenir commercial incertain",
+    "summary": "Unity Spark permet de transformer rapidement des idées de jeux en prototypes, comme le montre l’article « 50 video game ideas to start from, by genre ». Le cas de Jesse, qui a construit « Mourning Light » en parallèle de son travail, illustre la flexibilité de la plateforme. Cependant, il reste incertain de savoir dans quelle mesure ces prototypes peuvent évoluer vers des titres commerciaux complets. Les utilisateurs peuvent publier leurs jeux sur Google Playground et Unity Play, mais l’impact réel sur la qualité finale demeure à confirmer.",
+    "verdict": "Les sources consultées indiquent que Unity Spark facilite la création de prototypes, mais ne garantissent pas la transition vers des jeux commerciaux complets.",
+    "tip": "Les créateurs intéressés par la rapidité de prototypage devraient tester Unity Spark, tout en gardant à l’esprit que la commercialisation reste un défi non résolu.",
+    "sources": [
+      {
+        "title": "50 video game ideas to start from, by genre",
+        "publisher": "Unity",
+        "domain": "unity.com",
+        "published": "Wed, 30 Dec 2026 00:00:00 GMT",
+        "description": "Find 50 video game ideas sorted into 10 genres, each with thought starters to make it yours, and how to start building your favorite one in Unity Spark.",
+        "url": "https://unity.com/blog/50-video-game-ideas",
+        "source_type": "source_editeur"
+      },
+      {
+        "title": "How Jesse, a fiction writer, built his story as a game with Unity Spark",
+        "publisher": "Unity",
+        "domain": "unity.com",
+        "published": "Tue, 29 Dec 2026 00:00:00 GMT",
+        "description": "Jesse, a senior technical product manager at Unity, built Mourning Light with Unity Spark in the gaps of a busy life: parking lots and school runs.",
+        "url": "https://unity.com/blog/jesse-mourning-light-game-unity-spark",
+        "source_type": "source_editeur"
+      },
+      {
+        "title": "How to publish your Unity Spark game to Google Playground and Unity Play",
+        "publisher": "Unity",
+        "domain": "unity.com",
+        "published": "Mon, 28 Dec 2026 00:00:00 GMT",
+        "description": "How to publish your Unity Spark game to Google Playground and Unity Play: what each one needs, the steps for both, who can play it, and how to update it.",
+        "url": "https://unity.com/blog/publish-unity-spark-game",
+        "source_type": "source_editeur"
+      }
+    ],
+    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
+    "translations": {
+      "en": {
+        "theme": "Game engines and creation software",
+        "title": "Unity Spark: Rapid prototyping, but commercial future uncertain",
+        "summary": "Unity Spark allows quick transformation of game ideas into prototypes, as shown in the article \"50 video game ideas to start from, by genre.\" Jesse’s case, who built \"Mourning Light\" alongside his job, illustrates the platform’s flexibility. However, it remains uncertain how far these prototypes can evolve into full commercial titles. Users can publish their games on Google Playground and Unity Play, but the real impact on final quality is yet to be confirmed.",
+        "verdict": "Sources consulted indicate that Unity Spark facilitates prototype creation, but do not guarantee a transition to full commercial games.",
+        "tip": "Creators interested in rapid prototyping should test Unity Spark, while keeping in mind that commercialization remains an unresolved challenge.",
+        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links for the full context.",
+        "audio_url": "audio/20270101T231307-8b534073-en.mp3"
+      },
+      "es": {
+        "theme": "Motores y software de creación de juegos",
+        "title": "Unity Spark: prototipado rápido, pero futuro comercial incierto",
+        "summary": "Unity Spark permite transformar rápidamente ideas de juegos en prototipos, como muestra el artículo \"50 video game ideas to start from, by genre\". El caso de Jesse, que construyó \"Mourning Light\" junto a su trabajo, ilustra la flexibilidad de la plataforma. Sin embargo, sigue siendo incierto en qué medida estos prototipos pueden evolucionar hacia títulos comerciales completos. Los usuarios pueden publicar sus juegos en Google Playground y Unity Play, pero el impacto real en la calidad final aún está por confirmarse.",
+        "verdict": "Las fuentes consultadas indican que Unity Spark facilita la creación de prototipos, pero no garantizan la transición a juegos comerciales completos.",
+        "tip": "Los creadores interesados en la rapidez de prototipado deberían probar Unity Spark, manteniendo en mente que la comercialización sigue siendo un desafío no resuelto.",
+        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para obtener el contexto completo.",
+        "audio_url": "audio/20270101T231307-8b534073-es.mp3"
+      },
+      "de": {
+        "theme": "Spiel-Engines und Erstellungssoftware",
+        "title": "Unity Spark: Schnelles Prototyping, aber kommerzieller Zukunft unsicher",
+        "summary": "Unity Spark ermöglicht die schnelle Umwandlung von Spielideen in Prototypen, wie im Artikel \"50 video game ideas to start from, by genre\" gezeigt. Jesses Fall, der \"Mourning Light\" neben seiner Arbeit entwickelte, veranschaulicht die Flexibilität der Plattform. Es bleibt jedoch ungewiss, inwieweit diese Prototypen zu vollständigen kommerziellen Titeln werden können. Nutzer können ihre Spiele auf Google Playground und Unity Play veröffentlichen, aber die tatsächliche Auswirkung auf die Endqualität ist noch zu bestätigen.",
+        "verdict": "Die konsultierten Quellen zeigen, dass Unity Spark die Prototypenerstellung erleichtert, aber keine Garantie für den Übergang zu vollständigen kommerziellen Spielen geben.",
+        "tip": "Ersteller, die an schneller Prototypenerstellung interessiert sind, sollten Unity Spark testen, wobei sie bedenken sollten, dass die Kommerzialisierung weiterhin eine ungelöste Herausforderung darstellt.",
+        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links für den vollständigen Kontext.",
+        "audio_url": "audio/20270101T231307-8b534073-de.mp3"
+      },
+      "pt": {
+        "theme": "Motores e softwares de criação de jogos",
+        "title": "Unity Spark: prototipagem rápida, mas futuro comercial incerto",
+        "summary": "Unity Spark permite transformar rapidamente ideias de jogos em protótipos, como mostra o artigo \"50 video game ideas to start from, by genre\". O caso de Jesse, que construiu \"Mourning Light\" paralelamente ao seu trabalho, ilustra a flexibilidade da plataforma. No entanto, permanece incerta a medida em que esses protótipos podem evoluir para títulos comerciais completos. Os usuários podem publicar seus jogos no Google Playground e Unity Play, mas o impacto real na qualidade final ainda precisa ser confirmado.",
+        "verdict": "As fontes consultadas indicam que Unity Spark facilita a criação de protótipos, mas não garantem a transição para jogos comerciais completos.",
+        "tip": "Criadores interessados na rapidez de prototipagem devem testar Unity Spark, mantendo em mente que a comercialização continua sendo um desafio não resolvido.",
+        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para obter o contexto completo.",
+        "audio_url": "audio/20270101T231307-8b534073-pt.mp3"
+      },
+      "ar": {
+        "theme": "محركات وبرامج إنشاء الألعاب",
+        "title": "Unity Spark: نمذجة سريعة، لكن مستقبل تجاري غير مؤكد",
+        "summary": "يتيح Unity Spark تحويل أفكار الألعاب إلى نماذج أولية بسرعة، كما يُظهر المقال \"50 video game ideas to start from, by genre\". يوضح حالة جيسي، الذي بنى \"Mourning Light\" بجانب عمله، مرونة المنصة. ومع ذلك، لا يزال غير مؤكد إلى أي مدى يمكن أن تتطور هذه النماذج الأولية إلى عناوين تجارية كاملة. يمكن للمستخدمين نشر ألعابهم على Google Playground و Unity Play، لكن التأثير الحقيقي على الجودة النهائية لا يزال بحاجة إلى التأكيد.",
+        "verdict": "تشير المصادر التي تم الاطلاع عليها إلى أن Unity Spark يسهل إنشاء النماذج الأولية، لكنه لا يضمن الانتقال إلى ألعاب تجارية كاملة.",
+        "tip": "يجب على المبدعين المهتمين بسرعة النمذجة تجربة Unity Spark، مع مراعاة أن التسويق لا يزال تحديًا غير محلول.",
+        "ai_notice": "مقال مكتوب بمساعدة groq من المصادر المذكورة. راجع الروابط للحصول على السياق الكامل.",
+        "audio_url": "audio/20270101T231307-8b534073-ar.mp3"
+      },
+      "zh": {
+        "theme": "游戏引擎与创作软件",
+        "title": "Unity Spark：快速原型，但商业前景不确定",
+        "summary": "Unity Spark 让游戏创意能迅速转化为原型，正如文章 \"50 video game ideas to start from, by genre\" 所示。Jesse 在工作之余构建 \"Mourning Light\" 的案例，展示了平台的灵活性。然而，尚不确定这些原型能否进一步发展为完整的商业游戏。用户可以在 Google Playground 和 Unity Play 上发布游戏，但其对最终质量的真实影响仍待确认。",
+        "verdict": "所查阅的来源表明，Unity Spark 有助于原型制作，但并不保证能转化为完整的商业游戏。",
+        "tip": "对快速原型感兴趣的创作者应尝试 Unity Spark，同时要意识到商业化仍是未解决的挑战。",
+        "ai_notice": "文章在所列来源的帮助下由 groq 撰写。请查看链接获取完整背景。",
+        "audio_url": "audio/20270101T231307-8b534073-zh.mp3"
+      }
+    },
+    "audio_url": "audio/20270101T231307-8b534073.mp3"
+  },
+  {
     "id": "20270101T170545-83f8a463",
     "date": "2027-01-01T17:05+00:00",
     "theme": "Gaming et jeux vidéo",
@@ -2629,83 +2725,5 @@
       }
     },
     "audio_url": "audio/20261209T185137-9c82b190.mp3"
-  },
-  {
-    "id": "20261209T144359-632ad062",
-    "date": "2026-12-09T14:43+00:00",
-    "theme": "Technologie, IA et jeux vidéo — veille générale de secours",
-    "title": "Wildwood : un exploit technique sans consensus",
-    "summary": "Le film *Wildwood* de Laika est salué pour son côté technique, mais les critiques restent subjectives et varient selon les attentes des spectateurs. Les commentaires de IGN soulignent son impact visuel, tandis que d’autres sources n’offrent pas de détails concrets sur la narration. Cette ambivalence laisse les lecteurs incertains quant à la valeur globale du film. Les informations disponibles ne précisent pas de date de sortie supplémentaire ni de plateforme de diffusion.",
-    "verdict": "Les sources consultées ne confirment pas de consensus clair sur la qualité narrative de *Wildwood* ; elles indiquent uniquement un exploit technique. Les détails sur le scénario restent inconnus.",
-    "tip": "Pour approfondir, consultez les interviews officielles de Laika ou les communiqués de distribution.",
-    "sources": [
-      {
-        "title": "Critique : Wildwood, le tour de force de fin d'année",
-        "publisher": "IGN France",
-        "domain": "fr.ign.com",
-        "published": "Wed, 09 Dec 2026 13:35:00 +0000",
-        "description": "N'en jetez plus, voici l'exploit technique de 2026. Époustouflant techniquement, le dernier film de Laika étonne par sa noirceur et sa violence, parfois. L'épopée de l'année est animée.",
-        "url": "https://fr.ign.com/wildwood/94595/critique-wildwood-le-tour-de-force-de-fin-dannee",
-        "source_type": "media"
-      }
-    ],
-    "ai_notice": "Article rédigé avec l’aide de groq à partir des sources indiquées. Consultez les liens pour retrouver le contexte complet.",
-    "translations": {
-      "en": {
-        "theme": "Technology, AI and video games — general backup watch",
-        "title": "Wildwood: a technical feat without consensus",
-        "summary": "The film Wildwood by Laika is praised for its technical aspects, but reviews remain subjective and vary according to audience expectations. IGN comments highlight its visual impact, while other sources do not provide concrete details on the narrative. This ambivalence leaves readers uncertain about the film’s overall value. Available information does not specify any additional release date or distribution platform.",
-        "verdict": "The consulted sources do not confirm a clear consensus on the narrative quality of Wildwood; they only indicate a technical achievement. Details about the plot remain unknown.",
-        "tip": "To delve deeper, consult official Laika interviews or distribution press releases.",
-        "ai_notice": "Article written with the help of groq from the indicated sources. Check the links to find the full context.",
-        "audio_url": "audio/20261209T144359-632ad062-en.mp3"
-      },
-      "es": {
-        "theme": "Tecnología, IA y videojuegos — vigilancia general de respaldo",
-        "title": "Wildwood: un logro técnico sin consenso",
-        "summary": "La película Wildwood de Laika es elogiada por su aspecto técnico, pero las críticas siguen siendo subjetivas y varían según las expectativas de los espectadores. Los comentarios de IGN destacan su impacto visual, mientras que otras fuentes no ofrecen detalles concretos sobre la narrativa. Esta ambivalencia deja a los lectores inciertos sobre el valor global de la película. La información disponible no especifica una fecha de lanzamiento adicional ni una plataforma de distribución.",
-        "verdict": "Las fuentes consultadas no confirman un consenso claro sobre la calidad narrativa de Wildwood; solo indican un logro técnico. Los detalles sobre la trama siguen siendo desconocidos.",
-        "tip": "Para profundizar, consulte las entrevistas oficiales de Laika o los comunicados de distribución.",
-        "ai_notice": "Artículo redactado con la ayuda de groq a partir de las fuentes indicadas. Consulte los enlaces para encontrar el contexto completo.",
-        "audio_url": "audio/20261209T144359-632ad062-es.mp3"
-      },
-      "de": {
-        "theme": "Technologie, KI und Videospiele — allgemeine Backup-Überwachung",
-        "title": "Wildwood: ein technisches Meisterwerk ohne Konsens",
-        "summary": "Der Film Wildwood von Laika wird für seine technischen Aspekte gelobt, aber die Kritiken bleiben subjektiv und variieren je nach den Erwartungen der Zuschauer. IGN hebt die visuelle Wirkung hervor, während andere Quellen keine konkreten Details zur Erzählung liefern. Diese Ambivalenz lässt die Leser unsicher über den Gesamtwert des Films. Verfügbare Informationen geben keine zusätzliche Veröffentlichungsdatum oder Plattform an.",
-        "verdict": "Die konsultierten Quellen bestätigen keinen klaren Konsens über die narrative Qualität von Wildwood; sie weisen lediglich auf ein technisches Meisterwerk hin. Details zur Handlung bleiben unbekannt.",
-        "tip": "Um tiefer einzutauchen, konsultieren Sie offizielle Laika-Interviews oder Vertriebsmitteilungen.",
-        "ai_notice": "Artikel verfasst mit Hilfe von groq aus den angegebenen Quellen. Prüfen Sie die Links, um den vollständigen Kontext zu finden.",
-        "audio_url": "audio/20261209T144359-632ad062-de.mp3"
-      },
-      "pt": {
-        "theme": "Tecnologia, IA e videogames — monitoramento geral de backup",
-        "title": "Wildwood: um feito técnico sem consenso",
-        "summary": "O filme Wildwood da Laika é elogiado por seu aspecto técnico, mas as críticas permanecem subjetivas e variam de acordo com as expectativas dos espectadores. Os comentários da IGN destacam seu impacto visual, enquanto outras fontes não oferecem detalhes concretos sobre a narrativa. Essa ambivalência deixa os leitores incertos quanto ao valor global do filme. As informações disponíveis não especificam uma data de lançamento adicional nem uma plataforma de distribuição.",
-        "verdict": "As fontes consultadas não confirmam um consenso claro sobre a qualidade narrativa de Wildwood; elas indicam apenas um feito técnico. Os detalhes sobre o enredo permanecem desconhecidos.",
-        "tip": "Para aprofundar, consulte entrevistas oficiais da Laika ou comunicados de distribuição.",
-        "ai_notice": "Artigo escrito com a ajuda de groq a partir das fontes indicadas. Consulte os links para encontrar o contexto completo.",
-        "audio_url": "audio/20261209T144359-632ad062-pt.mp3"
-      },
-      "ar": {
-        "theme": "التكنولوجيا والذكاء الاصطناعي وألعاب الفيديو — المراقبة العامة للنسخ الاحتياطي",
-        "title": "Wildwood: إنجاز تقني بدون إجماع",
-        "summary": "يُشاد بفيلم Wildwood من Laika على جانب التقنية، لكن الانتقادات تبقى ذاتية وتختلف حسب توقعات المشاهدين. تُبرز تعليقات IGN تأثيره البصري، بينما لا توفر مصادر أخرى تفاصيل ملموسة عن السرد. تترك هذه الترددات القرّاء غير متأكدين من القيمة العامة للفيلم. لا تحدد المعلومات المتاحة أي تاريخ إضافي لإطلاق أو منصة توزيع.",
-        "verdict": "المصادر التي تم استشارة لا تؤكد وجود إجماع واضح حول جودة السرد في Wildwood؛ فهي تشير فقط إلى إنجاز تقني. تفاصيل حول القصة لا تزال غير معروفة.",
-        "tip": "للتعمق، راجع المقابلات الرسمية لـ Laika أو بيانات التوزيع.",
-        "ai_notice": "مقالة مكتوبة بمساعدة groq من المصادر المذكورة. راجع الروابط للعثور على السياق الكامل.",
-        "audio_url": "audio/20261209T144359-632ad062-ar.mp3"
-      },
-      "zh": {
-        "theme": "技术、人工智能与电子游戏——一般备份监控",
-        "title": "Wildwood：技术成就却无共识",
-        "summary": "Laika 的电影 Wildwood 因其技术方面受到赞誉，但评论仍然主观且因观众期望而异。IGN 的评论强调其视觉冲击力，而其他来源则未提供关于叙事的具体细节。这种两难让读者对影片整体价值感到不确定。可用信息未说明任何额外的上映日期或发行平台。",
-        "verdict": "所查阅的来源未确认 Wildwood 的叙事质量有明确共识；它们仅指出技术成就。情节细节仍不明。",
-        "tip": "如需深入了解，请查阅 Laika 官方访谈或发行方通稿。",
-        "ai_notice": "文章在 groq 的帮助下根据所列来源撰写。请查看链接以获取完整背景。",
-        "audio_url": "audio/20261209T144359-632ad062-zh.mp3"
-      }
-    },
-    "audio_url": "audio/20261209T144359-632ad062.mp3"
   }
 ]
