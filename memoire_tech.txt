@@ -846,3 +846,7 @@ Sources : https://fr.ign.com/ps5/95146/playstation-plus-quatre-jeux-a-venir-en-j
 [2026-12-31T23:07+00:00] Actualités intelligence artificielle — Actualités intelligence artificielle : détails insuffisants dans les sources
 Les résultats récupérés signalent une actualité liée à Actualités intelligence artificielle, mais les extraits disponibles reprennent surtout les titres et ne fournissent pas assez d'éléments pour confirmer la portée, les effets ou les modalités de l'annonce. Consultez l'article d'origine et le communiqué de l'organisation concernée avant de retenir des détails.
 Sources : https://www.youtube.com/shorts/egpTuJUwUXE ; https://www.youtube.com/shorts/PsrtH0l4tVM
+
+[2027-01-01T17:05+00:00] Gaming et jeux vidéo — Gaming et jeux vidéo : détails chiffrés non confirmés
+Les sources consultées mentionnent Gaming et jeux vidéo, mais elles ne fournissent pas suffisamment d'éléments pour confirmer les caractéristiques chiffrées avancées. Les performances, la compatibilité et les spécifications techniques doivent être vérifiées dans les fiches officielles.
+Sources : https://fr.ign.com/metro-2039/95157/lauteur-de-metro-riposte-apres-que-la-russie-a-qualifie-le-developpeur-4a-games-dorganisation-indesi ; https://fr.ign.com/grand-theft-auto-6/95156/un-youtuber-voyage-au-vrai-key-lento-et-croise-des-pnj-de-gta-6-en-faisant-la-tournee-des-lieux-icon
