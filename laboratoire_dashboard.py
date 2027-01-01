@@ -34,7 +34,8 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f6f2;padding:10px;
 @media(max-width:650px){body{padding:9px}.grid{grid-template-columns:1fr}}
 </style></head><body><main><h1>NEXORA · Laboratoire local</h1>
 <p class="warning"><b>Privé et local :</b> ce tableau de bord écoute uniquement sur 127.0.0.1. Les missions produisent des analyses textuelles bornées ; aucun code généré n'est exécuté et aucun compte externe n'est piloté.</p>
-<section><h2>Créer une mission</h2><form id="form">
+<section id="auth-panel"><h2>Connexion locale</h2><p>Cette interface n'a pas d'adresse « admin » ni de compte partagé. Saisis le jeton affiché dans le terminal qui a démarré ce serveur.</p><form id="auth-form"><label for="auth-token">Jeton d'accès local</label><input id="auth-token" type="password" autocomplete="off" spellcheck="false" required><button type="submit">Déverrouiller ce tableau de bord</button><span id="auth-status" role="status"></span></form></section>
+<div id="app" hidden><section><h2>Créer une mission</h2><form id="form">
 <label>Objectif</label><textarea id="mission" maxlength="12000" required></textarea>
 <label>Contexte facultatif</label><textarea id="context" maxlength="8000"></textarea>
 <div class="grid"><div><label>Agents</label><div class="agents">
@@ -58,11 +59,25 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f5f6f2;padding:10px;
 <div class="grid"><label>Douleur<input type="number" min="1" max="5" value="3" id="score-pain"></label><label>Demande<input type="number" min="1" max="5" value="3" id="score-demand"></label><label>Faisabilité<input type="number" min="1" max="5" value="3" id="score-feasibility"></label><label>Différenciation<input type="number" min="1" max="5" value="3" id="score-differentiation"></label><label>Coût<input type="number" min="1" max="5" value="3" id="score-affordability"></label><label>Marché<input type="number" min="1" max="5" value="3" id="score-market"></label></div>
 <button type="submit">Enregistrer l'opportunité</button><span id="product-form-status" role="status"></span></form>
 <hr><button class="secondary" id="refresh-products" type="button">Actualiser</button><span id="products-status" role="status"></span><div id="products"></div></section>
-<section><h2>Feuille de route du projet</h2><p>Priorités conservées localement dans .laboratoire_prive, hors du dépôt et du site publics.</p><button class="secondary" id="refresh-roadmap" type="button">Actualiser</button><span id="roadmap-status" role="status"></span><div id="roadmap-items"></div></section><section><h2>Détail de la mission</h2><pre id="detail">Choisis une mission.</pre></section></main>
+<section><h2>Feuille de route du projet</h2><p>Priorités conservées localement dans .laboratoire_prive, hors du dépôt et du site publics.</p><button class="secondary" id="refresh-roadmap" type="button">Actualiser</button><span id="roadmap-status" role="status"></span><div id="roadmap-items"></div></section><section><h2>Détail de la mission</h2><pre id="detail">Choisis une mission.</pre></section></div></main>
 <script>
-const TOKEN=__TOKEN__;
-async function api(path,options={}){const headers={Authorization:"Bearer "+TOKEN,...(options.headers||{})};if(options.body)headers["Content-Type"]="application/json";const r=await fetch(path,{...options,headers,cache:"no-store"});const data=await r.json().catch(()=>({error:"Réponse invalide"}));if(!r.ok)throw Error(data.error||"HTTP "+r.status);return data;}
+let accessToken = "";
+async function api(path,options={}){const headers={Authorization:"Bearer "+accessToken,...(options.headers||{})};if(options.body)headers["Content-Type"]="application/json";const r=await fetch(path,{...options,headers,cache:"no-store"});const data=await r.json().catch(()=>({error:"Réponse invalide"}));if(!r.ok)throw Error(data.error||"HTTP "+r.status);return data;}
 function el(tag,text,cls){const n=document.createElement(tag);n.textContent=text;if(cls)n.className=cls;return n;}
+document.getElementById("auth-form").onsubmit=async event=>{
+ event.preventDefault();
+ const status=document.getElementById("auth-status");
+ accessToken=document.getElementById("auth-token").value.trim();
+ try{
+  await api("/api/missions");
+  document.getElementById("auth-panel").hidden=true;
+  document.getElementById("app").hidden=false;
+  document.getElementById("auth-token").value="";
+  status.textContent="";
+  refresh();refreshProducts();refreshRoadmap();
+  setInterval(()=>{refresh();refreshProducts();refreshRoadmap();},15000);
+ }catch(e){accessToken="";status.textContent="Jeton refusé. Vérifie le jeton dans le terminal.";}
+};
 async function refreshProducts(){const box=document.getElementById("products"),status=document.getElementById("products-status");status.textContent="Chargement…";try{const rows=await api("/api/opportunities");box.replaceChildren();for(const item of rows){const card=el("article","","mission");card.append(el("b",item.name),el("span",item.score_percent+"/100 · "+item.decision));card.append(el("p",item.problem));const select=document.createElement("select");for(const value of ["candidate","research","prototype","validated","rejected"]){const option=el("option",value);option.value=value;option.selected=(item.workflow_status||"candidate")===value;select.append(option);}const save=el("button","Mettre à jour","secondary");save.onclick=async()=>{try{await api("/api/opportunities/"+encodeURIComponent(item.id)+"/status",{method:"POST",body:JSON.stringify({status:select.value})});await refreshProducts();}catch(e){status.textContent=e.message;}};card.append(select,save);box.append(card);}if(!rows.length)box.append(el("p","Aucune opportunité enregistrée dans le laboratoire."));status.textContent=rows.length+" opportunité(s)";}catch(e){status.textContent=e.message;}}
 
 async function refreshRoadmap(){const box=document.getElementById("roadmap-items"),status=document.getElementById("roadmap-status");status.textContent="Chargement…";try{const rows=await api("/api/roadmap");box.replaceChildren();for(const row of rows){const card=el("article","","mission");card.append(el("b",row.title),el("p",row.description),el("span","Priorité : "+row.priority));const select=document.createElement("select");for(const value of ["backlog","in_progress","blocked","done"]){const option=el("option",value==="backlog"?"À faire":value==="in_progress"?"En cours":value==="blocked"?"Bloqué":"Terminé");option.value=value;option.selected=row.status===value;select.append(option);}const due=document.createElement("input");due.type="datetime-local";due.setAttribute("aria-label","Échéance");if(row.due_at){const date=new Date(row.due_at);due.value=new Date(date.getTime()-date.getTimezoneOffset()*60000).toISOString().slice(0,16);}const save=el("button","Enregistrer","secondary");save.onclick=async()=>{try{await api("/api/roadmap/"+encodeURIComponent(row.id)+"/status",{method:"POST",body:JSON.stringify({status:select.value,due_at:due.value?new Date(due.value).toISOString():""})});await refreshRoadmap();}catch(e){status.textContent=e.message;}};card.append(select,due,save);box.append(card);}status.textContent=rows.filter(x=>x.status==="done").length+"/"+rows.length+" tâches terminées";}catch(e){status.textContent=e.message;}}
@@ -72,7 +87,6 @@ document.getElementById("product-form").onsubmit=async event=>{event.preventDefa
 document.getElementById("refresh").onclick=refresh;document.getElementById("refresh-products").onclick=refreshProducts;document.getElementById("refresh-roadmap").onclick=refreshRoadmap;document.getElementById("run-batch").onclick=async()=>{const status=document.getElementById("status");status.textContent="Lot borné en cours…";try{const result=await api("/api/worker/run-batch",{method:"POST",body:JSON.stringify({max_items:3})});status.textContent=result.processed+" mission(s) traitée(s) · "+result.status;await refresh();}catch(e){status.textContent=e.message;}};document.getElementById("run-next").onclick=async()=>{const status=document.getElementById("status");status.textContent="Exécution bornée en cours…";try{const result=await api("/api/worker/run-next",{method:"POST",body:"{}"});status.textContent=result.status||"Aucune mission en attente";await refresh();}catch(e){status.textContent=e.message;}};
 
 document.getElementById("form").onsubmit=async event=>{event.preventDefault();const out=document.getElementById("form-status");const deadline=document.getElementById("deadline").value;const payload={mission:document.getElementById("mission").value,context:document.getElementById("context").value,agents:[...document.querySelectorAll('input[name="agent"]:checked')].map(x=>x.value),priority:document.getElementById("priority").value,max_duration_seconds:Number(document.getElementById("duration").value),due_at:deadline?new Date(deadline).toISOString():null};try{const result=await api("/api/missions",{method:"POST",body:JSON.stringify(payload)});out.textContent="Mission ajoutée : "+result.id.slice(0,10);event.target.reset();document.getElementById("duration").value="180";document.querySelectorAll('input[name="agent"]').forEach(x=>x.checked=true);refresh();}catch(e){out.textContent=e.message;}};
-refresh();refreshProducts();refreshRoadmap();setInterval(()=>{refresh();refreshProducts();refreshRoadmap();},15000);
 </script></body></html>"""
 
 
@@ -133,8 +147,8 @@ def create_server(port: int = 8765, queue: MissionQueue | None = None, token: st
                 self.send_json(421, {"error": "Nom d'hôte refusé."})
                 return
             if self.path == "/":
-                body = PAGE.replace("__TOKEN__", json.dumps(access_token)).encode()
-                self.send_data(200, body, "text/html; charset=utf-8")
+                # Page de connexion statique : aucun secret n'est inclus dans le HTML.
+                self.send_data(200, PAGE.encode(), "text/html; charset=utf-8")
                 return
             if not self.authorized():
                 self.send_json(401, {"error": "Authentification locale requise."})
@@ -277,6 +291,9 @@ def main() -> int:
     parser.add_argument("--port", type=int, default=8765)
     server = create_server(parser.parse_args().port)
     print(f"Tableau de bord local : http://127.0.0.1:{server.server_port}/")
+    print("Jeton d'accès local (à saisir dans le formulaire ; ne le partage pas) :")
+    print(server.nexora_token)
+    print("Aucune route /admin ou route numérique ne donne accès au tableau de bord.")
     print("Arrête le serveur avec Ctrl+C ; l'adresse d'écoute reste 127.0.0.1.")
     try:
         server.serve_forever()
