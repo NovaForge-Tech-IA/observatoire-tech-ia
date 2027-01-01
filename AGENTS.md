@@ -24,6 +24,8 @@ Langue de communication avec le propriétaire du projet : français simple, phra
 
 Avant toute modification importante, inspecte le code, les workflows, les tests et la documentation actuels. Les descriptions ci-dessus sont un point de départ, pas une excuse pour ignorer le code.
 
+Avant toute fonctionnalité impliquant des comptes, des données personnelles, des mineurs, du contenu utilisateur, de la modération, des sanctions, de la publicité ou des paiements, lire et appliquer `docs/CONFORMITE_FRANCE_UE_MINEURS_DSA_RGPD.md`. Ce document est un cahier de garde-fous technique, pas un avis juridique ; ne jamais annoncer une conformité légale sans revue adaptée.
+
 ## 3. Règles non négociables
 
 1. Ne jamais inventer un résultat de test, une disponibilité, une intégration, une publication, un nombre d'utilisateurs ou un pourcentage d'avancement.
